@@ -1,0 +1,55 @@
+{
+  "id": "samsung/galaxy-s10-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S10 5G",
+  "modelCodes": [
+    "SM-G977B",
+    "SM-G977D",
+    "SM-G977N",
+    "SM-G977P"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 3040 × 1440",
+  "processor": "Exynos 9820 / Snapdragon 855",
+  "ram": "8 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "12.2 MP",
+  "battery": "4500 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 9 → Android 12",
+  "dimensions": "162.6 × 77.1 × 7.9 mm",
+  "weight": "198 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac/ax · Bluetooth 5.0 · NFC · 3.1, Type-C 1.0 reversible connector",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-g977n-galaxy-s10-5g-td-lte-kr-256gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S10",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

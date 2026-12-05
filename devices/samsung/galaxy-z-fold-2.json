@@ -1,0 +1,54 @@
+{
+  "id": "samsung/galaxy-z-fold-2",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Fold 2",
+  "modelCodes": [
+    "SM-F9160",
+    "SM-F916B",
+    "SM-F916N",
+    "SM-F916U1",
+    "SM-F916W"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "7.6\" AMOLED, 2208 × 1768 · aussen 6.22\"",
+  "processor": "Snapdragon 865+",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "12 + 12 + 12 MP",
+  "battery": null,
+  "charging": "25 W Kabel · 11 W kabellos",
+  "androidVersion": "Android 10 → Android 13",
+  "dimensions": "zugeklappt 159.2 × 68 × 16.8 mm · aufgeklappt 159.2 × 128.2 × 6.9 mm",
+  "weight": "282 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "weight",
+    "dimensions",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-z-fold-2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_2",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

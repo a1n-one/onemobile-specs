@@ -1,0 +1,66 @@
+{
+  "id": "samsung/galaxy-note-5",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note 5",
+  "modelCodes": [
+    "SM-N9200",
+    "SM-N9208",
+    "SM-N920A",
+    "SM-N920C",
+    "SM-N920F",
+    "SM-N920G",
+    "SM-N920I",
+    "SM-N920K",
+    "SM-N920L",
+    "SM-N920P",
+    "SM-N920R4",
+    "SM-N920S",
+    "SM-N920T",
+    "SM-N920V",
+    "SM-N920W8"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.7\" AMOLED, 2560 × 1440",
+  "processor": "Exynos 7420",
+  "ram": "4 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "16 MP",
+  "battery": "3000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 5.1.1 → Android 7.0",
+  "dimensions": "153.2 × 76.1 × 7.6 mm",
+  "weight": "171 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC · microUSB 2.0, USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/galaxy-note5/samsung-galaxy-note5-4gb-32gb-4g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_5",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

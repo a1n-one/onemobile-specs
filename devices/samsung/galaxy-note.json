@@ -1,0 +1,61 @@
+{
+  "id": "samsung/galaxy-note",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note",
+  "modelCodes": [
+    "GT-I9220",
+    "GT-I9228",
+    "GT-N7000",
+    "GT-N7005",
+    "SCH-I889",
+    "SGH-I717",
+    "SGH-I717D",
+    "SGH-T879",
+    "SHV-E160K",
+    "SHV-E160L",
+    "SHV-E160S"
+  ],
+  "releaseYear": null,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.3\" AMOLED, 1280 × 800",
+  "processor": "Exynos 4210 / Snapdragon S3 APQ8060",
+  "ram": "1 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": "8 MP",
+  "battery": "2500 mAh",
+  "charging": "5 W Kabel",
+  "androidVersion": "Android 2.3.5 → Android 4.1.2",
+  "dimensions": "146.85 × 82.95 × 9.65 mm",
+  "weight": "178 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 3.0 · NFC · microUSB 2.0 (MHL TV-out), USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/galaxy-note.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_(1st_generation)",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

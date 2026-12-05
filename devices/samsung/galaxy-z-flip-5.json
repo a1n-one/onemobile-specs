@@ -1,0 +1,65 @@
+{
+  "id": "samsung/galaxy-z-flip-5",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Flip 5",
+  "modelCodes": [
+    "SM-F731B",
+    "SM-F731N",
+    "SM-F731Q",
+    "SM-F731U1",
+    "SM-F731W"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 2640 × 1080",
+  "processor": "Snapdragon 8 Gen 2 for Galaxy",
+  "ram": "8 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "12 + 12 MP",
+  "battery": "3700 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 13 → Android 17",
+  "dimensions": "zugeklappt 85.1 × 71.9 × 15.1 mm · aufgeklappt 165.1 × 71.9 × 6.9 mm",
+  "weight": "187 g",
+  "ipRating": "IPX8",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2",
+  "availableColors": [
+    "Mint",
+    "Graphite",
+    "Cream",
+    "Lavender",
+    "Gray",
+    "Blue",
+    "Green",
+    "Yellow"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/galaxy-z-flip-5.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip_5",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

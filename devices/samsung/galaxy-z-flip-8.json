@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-z-flip-8",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Flip 8",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.9\" AMOLED, 2520 × 1080",
+  "processor": "Exynos 2600 / Snapdragon 8 Elite Gen 5 for Galaxy",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": null,
+  "battery": "4300 mAh",
+  "charging": null,
+  "androidVersion": "Android 17 → Android 17",
+  "dimensions": "zugeklappt 85.7 × 75.4 × 13.1 mm · aufgeklappt 166.9 × 75.4 × 6.1 mm",
+  "weight": "180 g",
+  "ipRating": "IP48",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/samsung-galaxy-z-flip-8.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip_8",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

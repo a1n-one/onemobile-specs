@@ -1,0 +1,67 @@
+{
+  "id": "samsung/galaxy-s6-edge-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S6 edge+",
+  "modelCodes": [
+    "SM-G9280",
+    "SM-G9287C",
+    "SM-G928A",
+    "SM-G928F",
+    "SM-G928G",
+    "SM-G928I",
+    "SM-G928K",
+    "SM-G928L",
+    "SM-G928N0",
+    "SM-G928P",
+    "SM-G928R4",
+    "SM-G928S",
+    "SM-G928T",
+    "SM-G928V",
+    "SM-G928W8",
+    "SM-G928X"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.7\" AMOLED, 2560 × 1440",
+  "processor": "Exynos 7420",
+  "ram": "4 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "16 MP",
+  "battery": "3000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 5.1.1 → Android 7.0",
+  "dimensions": "154.4 × 75.8 × 6.9 mm",
+  "weight": "153 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC · microUSB 2.0, USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/galaxy-s6-edge-plus-duos/samsung-galaxy-s6-edge-plus-duos.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S6",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

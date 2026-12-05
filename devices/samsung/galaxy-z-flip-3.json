@@ -1,0 +1,56 @@
+{
+  "id": "samsung/galaxy-z-flip-3",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Flip 3",
+  "modelCodes": [
+    "SM-F711B",
+    "SM-F711N",
+    "SM-F711U1",
+    "SM-F711W"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 2640 × 1080",
+  "processor": "Snapdragon 888",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "12 + 12 MP",
+  "battery": "3300 mAh",
+  "charging": "15 W Kabel · 10 W kabellos",
+  "androidVersion": "Android 11 → Android 15",
+  "dimensions": "zugeklappt 86.4 × 72.2 × 17.1 mm · aufgeklappt 166 × 72.2 × 6.9 mm",
+  "weight": "183 g",
+  "ipRating": "IPX8",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.2 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-f711u1-galaxy-z-flip-3-5g-uw-td-lte-us-256gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip_3",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

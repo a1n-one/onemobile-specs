@@ -1,0 +1,54 @@
+{
+  "id": "samsung/galaxy-s20-fe",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S20 FE",
+  "modelCodes": [
+    "SM-G780F",
+    "SM-G780G"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\" AMOLED, 2400 × 1080",
+  "processor": "Exynos 990 / Snapdragon 865",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "12 + 12 + 8 MP",
+  "battery": "4500 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 10 → Android 13",
+  "dimensions": "159.8 × 74.5 × 8.4 mm",
+  "weight": "190 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-s20-fe.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S20",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

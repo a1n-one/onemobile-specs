@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-s26-fe",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S26 FE",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": null,
+  "processor": "Exynos 2500",
+  "ram": null,
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": null,
+  "battery": "4900 mAh",
+  "charging": null,
+  "androidVersion": "Android 17 → Android 17",
+  "dimensions": "161.6 × 76.9 × 7.4 mm",
+  "weight": "193 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/samsung-galaxy-s26-fe.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S26",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

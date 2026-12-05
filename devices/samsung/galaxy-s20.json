@@ -1,0 +1,58 @@
+{
+  "id": "samsung/galaxy-s20",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S20",
+  "modelCodes": [
+    "SM-G980F",
+    "SM-G9810",
+    "SM-G981B",
+    "SM-G981N",
+    "SM-G981U1",
+    "SM-G981W"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.2\" AMOLED, 3200 × 1440",
+  "processor": "Exynos 990 / Snapdragon 865",
+  "ram": "8 GB / 12 GB",
+  "storage": "128 GB",
+  "camera": "64 + 12 + 12 MP",
+  "battery": "4000 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 10 → Android 13",
+  "dimensions": "151.7 × 69.1 × 7.9 mm",
+  "weight": "163 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac/6 · Bluetooth 5.0 · NFC · 3.2, Type-C 1.0 reversible connector, USB On-The-Go",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-s20.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S20",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

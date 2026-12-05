@@ -1,0 +1,57 @@
+{
+  "id": "samsung/galaxy-s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S",
+  "modelCodes": [
+    "GT-I9000",
+    "GT-I9008",
+    "GT-I9088",
+    "GT-S7562",
+    "GT-S7566",
+    "GT-S7568",
+    "SCH-I909",
+    "SGH-T959V"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4\" AMOLED, 800 × 480",
+  "processor": "Exynos 3110",
+  "ram": null,
+  "storage": "8 GB / 16 GB",
+  "camera": "5 MP",
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": "Android 2.1 → Android 2.3",
+  "dimensions": null,
+  "weight": "119 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2010/i9000-galaxy-s/samsung-i9000-galaxy-s.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S_(1st_generation)",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

@@ -47,5 +47,209 @@
     "wikipedia": 4883,
     "techapi": 5400,
     "techapiVariants": null
+  },
+  {
+    "id": "samsung/galaxy-s",
+    "field": "ram",
+    "wikipedia": [
+      0.5
+    ],
+    "techapi": 1
+  },
+  {
+    "id": "samsung/galaxy-s",
+    "field": "dimensions",
+    "wikipedia": [
+      122.4,
+      64.2,
+      9.9
+    ],
+    "techapi": [
+      122.4,
+      64.2,
+      14.0
+    ]
+  },
+  {
+    "id": "samsung/galaxy-s20-ultra",
+    "field": "weight",
+    "wikipedia": 220,
+    "techapi": 222.0
+  },
+  {
+    "id": "samsung/galaxy-s21-fe",
+    "field": "dimensions",
+    "wikipedia": [
+      155.7,
+      74.5,
+      7.9
+    ],
+    "techapi": [
+      159.8,
+      73.6,
+      8.2
+    ]
+  },
+  {
+    "id": "samsung/galaxy-s22-plus",
+    "field": "battery",
+    "wikipedia": 4500,
+    "techapi": 5000
+  },
+  {
+    "id": "samsung/galaxy-s25-plus",
+    "field": "dimensions",
+    "wikipedia": [
+      158.4,
+      75.8,
+      7.3
+    ],
+    "techapi": [
+      158.0,
+      75.8,
+      7.3
+    ]
+  },
+  {
+    "id": "samsung/galaxy-s25-fe",
+    "field": "ram",
+    "wikipedia": [
+      12
+    ],
+    "techapi": 8
+  },
+  {
+    "id": "samsung/galaxy-note",
+    "field": "releaseYear",
+    "wikipedia": 2011,
+    "techapi": 2012
+  },
+  {
+    "id": "samsung/galaxy-note-edge",
+    "field": "weight",
+    "wikipedia": 174,
+    "techapi": 176.0
+  },
+  {
+    "id": "samsung/galaxy-note-7",
+    "field": "dimensions",
+    "wikipedia": [
+      153.5,
+      73.7,
+      7.9
+    ],
+    "techapi": [
+      153.5,
+      73.9,
+      7.9
+    ]
+  },
+  {
+    "id": "samsung/galaxy-fold",
+    "field": "weight",
+    "wikipedia": 263,
+    "techapi": 276.0
+  },
+  {
+    "id": "samsung/galaxy-z-fold-2",
+    "field": "battery",
+    "wikipedia": 4400,
+    "techapi": 4500
+  },
+  {
+    "id": "samsung/galaxy-z-fold-3",
+    "field": "battery",
+    "wikipedia": 4400,
+    "techapi": 4335
+  },
+  {
+    "id": "samsung/galaxy-z-fold-5",
+    "field": "dimensions",
+    "wikipedia": [
+      154.9,
+      67.1,
+      13.4
+    ],
+    "techapi": [
+      154.9,
+      129.9,
+      6.1
+    ]
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8",
+    "field": "weight",
+    "wikipedia": 201,
+    "techapi": 215.0
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8-ultra",
+    "field": "battery",
+    "wikipedia": 5000,
+    "techapi": 4800
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8-ultra",
+    "field": "weight",
+    "wikipedia": 215,
+    "techapi": 199.0
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8-ultra",
+    "field": "androidVersion",
+    "wikipedia": "17",
+    "techapi": "16"
+  },
+  {
+    "id": "samsung/galaxy-z-flip-6",
+    "field": "ipRating",
+    "wikipedia": "IP48",
+    "techapi": "IPX8"
+  },
+  {
+    "id": "samsung/galaxy-a37-5g",
+    "field": "ipRating",
+    "wikipedia": "IP68",
+    "techapi": "IP67"
+  },
+  {
+    "id": "samsung/galaxy-a51",
+    "field": "releaseYear",
+    "wikipedia": 2019,
+    "techapi": 2020
+  },
+  {
+    "id": "samsung/galaxy-a55-5g",
+    "field": "dimensions",
+    "wikipedia": [
+      161.1,
+      77.4,
+      8.2
+    ],
+    "techapi": [
+      161.1,
+      77.1,
+      8.2
+    ]
+  },
+  {
+    "id": "samsung/galaxy-a57-5g",
+    "field": "dimensions",
+    "wikipedia": [
+      161.5,
+      76.8,
+      6.9
+    ],
+    "techapi": [
+      161.7,
+      76.7,
+      6.9
+    ]
+  },
+  {
+    "id": "samsung/galaxy-a57-5g",
+    "field": "ipRating",
+    "wikipedia": "IP68",
+    "techapi": "IP67"
   }
 ]

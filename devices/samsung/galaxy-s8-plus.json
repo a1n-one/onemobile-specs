@@ -1,0 +1,51 @@
+{
+  "id": "samsung/galaxy-s8-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S8+",
+  "modelCodes": [],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.2\" AMOLED, 2960 × 1440",
+  "processor": "Exynos 8895 / Snapdragon 835",
+  "ram": "4 GB / 6 GB",
+  "storage": "64 GB",
+  "camera": "12 MP",
+  "battery": "3500 mAh",
+  "charging": "15 W Kabel · 9 W kabellos",
+  "androidVersion": "Android 7.0 → Android 9",
+  "dimensions": "159.5 × 73.4 × 8.1 mm",
+  "weight": "173 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2017/galaxy-s8-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S8",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

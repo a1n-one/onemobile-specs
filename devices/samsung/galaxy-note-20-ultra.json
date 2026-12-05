@@ -1,0 +1,57 @@
+{
+  "id": "samsung/galaxy-note-20-ultra",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note 20 Ultra",
+  "modelCodes": [
+    "SM-N985F",
+    "SM-N9860",
+    "SM-N986B",
+    "SM-N986N",
+    "SM-N986U1",
+    "SM-N986W"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.9\" AMOLED, 3088 × 1440",
+  "processor": "Exynos 990 / Snapdragon 865+",
+  "ram": "12 GB",
+  "storage": null,
+  "camera": "108 + 12 + 12 MP",
+  "battery": "4500 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 10 → Android 13",
+  "dimensions": "164.8 × 77.2 × 8.1 mm",
+  "weight": "208 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-n986w-galaxy-note-20-ultra-5g-td-lte-ca-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_20",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

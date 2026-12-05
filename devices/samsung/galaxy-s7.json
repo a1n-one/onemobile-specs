@@ -1,0 +1,66 @@
+{
+  "id": "samsung/galaxy-s7",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S7",
+  "modelCodes": [
+    "SM-G9300",
+    "SM-G9308",
+    "SM-G930A",
+    "SM-G930AZ",
+    "SM-G930F",
+    "SM-G930FD",
+    "SM-G930K",
+    "SM-G930L",
+    "SM-G930P",
+    "SM-G930R4",
+    "SM-G930R7",
+    "SM-G930S",
+    "SM-G930U",
+    "SM-G930W8"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.1\" AMOLED, 2560 × 1440",
+  "processor": "Exynos 8890 / Snapdragon 820",
+  "ram": "4 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "12 MP",
+  "battery": "3000 mAh",
+  "charging": "15 W Kabel · 7.5 W kabellos",
+  "androidVersion": "Android 6.0.1 → Android 8.0",
+  "dimensions": "142.4 × 69.6 × 7.9 mm",
+  "weight": "152 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 4.2 · NFC · Micro-USB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/galaxy-s7.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S7",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

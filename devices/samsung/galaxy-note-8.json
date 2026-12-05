@@ -1,0 +1,57 @@
+{
+  "id": "samsung/galaxy-note-8",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note 8",
+  "modelCodes": [],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\" AMOLED, 2960 × 1440",
+  "processor": "Exynos 8895 / Snapdragon 835",
+  "ram": "6 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "12 + 12 MP",
+  "battery": "3300 mAh",
+  "charging": "15 W Kabel · 9 W kabellos",
+  "androidVersion": "Android 7.1.1 → Android 9",
+  "dimensions": "162.5 × 74.8 × 8.6 mm",
+  "weight": "195 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [
+    "Midnight Black",
+    "Maple Gold",
+    "Orchid Gray",
+    "Deep Sea Blue",
+    "Star Pink"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2017/galaxy-note-8.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_8",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

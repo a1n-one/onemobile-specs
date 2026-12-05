@@ -1,0 +1,53 @@
+{
+  "id": "samsung/galaxy-a32",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A32",
+  "modelCodes": [
+    "SM-A325F",
+    "SM-A325M",
+    "SM-A325N"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.4\" AMOLED, 2400 × 1080",
+  "processor": "Helio G80",
+  "ram": "4 GB / 6 GB / 8 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "57.9 MP",
+  "battery": "5000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 11 → Android 13",
+  "dimensions": "158.9 × 73.6 × 8.4 mm",
+  "weight": "184 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-a325m-ds-galaxy-a32-4g-2021-standard-edition-dual-sim-td-lte-latam-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A32",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

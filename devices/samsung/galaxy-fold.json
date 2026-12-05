@@ -1,0 +1,55 @@
+{
+  "id": "samsung/galaxy-fold",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Fold",
+  "modelCodes": [
+    "SM-F9000",
+    "SM-F900F",
+    "SM-F900U",
+    "SM-F900U1",
+    "SM-F907B",
+    "SM-F907N"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "7.3\" AMOLED, 2152 × 1536 · aussen 4.58\"",
+  "processor": "Snapdragon 855",
+  "ram": "12 GB",
+  "storage": "512 GB",
+  "camera": "16 + 12 + 12 MP",
+  "battery": "4380 mAh (Variante: 4235 mAh)",
+  "charging": "15 W Kabel · 9 W kabellos",
+  "androidVersion": "Android 9 → Android 12",
+  "dimensions": "zugeklappt 160.9 × 62.9 × 17.1 mm · aufgeklappt 160.9 × 117.9 × 6.9 mm",
+  "weight": null,
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac/6 · Bluetooth 5.0 · NFC · 3.1, Type-C 1.0 reversible connector",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "dimensions",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/galaxy-fold.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Fold",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "5G-Version: 4235 mAh.",
+  "updated": "2026-12-05"
+}

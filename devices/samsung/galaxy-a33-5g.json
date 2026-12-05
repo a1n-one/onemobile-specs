@@ -1,0 +1,54 @@
+{
+  "id": "samsung/galaxy-a33-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A33 5G",
+  "modelCodes": [
+    "SM-A336E",
+    "SM-A336N"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.4\" AMOLED, 2400 × 1080",
+  "processor": "Exynos 1280",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "48 MP",
+  "battery": "5000 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 12 → Android 16",
+  "dimensions": "159.7 × 74 × 8.1 mm",
+  "weight": "186 g",
+  "ipRating": "IP67",
+  "connectivity": "Yes · Bluetooth Yes · Yes, USB-C v2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/sm-a336e-galaxy-a33-5g-2022-standard-edition-global-td-lte-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A33_5G",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

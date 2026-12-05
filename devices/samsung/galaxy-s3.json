@@ -1,0 +1,77 @@
+{
+  "id": "samsung/galaxy-s3",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S III",
+  "modelCodes": [
+    "GT-I9300",
+    "GT-I9300T",
+    "GT-I9305T",
+    "GT-I9308",
+    "SCH-I939",
+    "SCH-I939D",
+    "SCH-R530",
+    "SCH-R530M",
+    "SGH-I747",
+    "SGH-I747M",
+    "SGH-IT999",
+    "SHV-E210K",
+    "SHV-E210L",
+    "SHV-E210S",
+    "SPH-L710",
+    "SPH-L710T"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.8\" AMOLED, 1280 × 720",
+  "processor": "Exynos 4 Quad / Snapdragon S4 MSM8960",
+  "ram": "1 GB / 2 GB",
+  "storage": "16 GB / 32 GB / 64 GB",
+  "camera": "8 MP",
+  "battery": "2100 mAh",
+  "charging": "5 W Kabel · 5 W kabellos",
+  "androidVersion": "Android 4.0.4 → Android 4.3",
+  "dimensions": "136.6 × 70.6 × 8.6 mm",
+  "weight": "133 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 4.0 · NFC · microUSB 2.0 (MHL TV-out), USB Host",
+  "availableColors": [
+    "Pebble Blue",
+    "Marble White",
+    "Amber Brown",
+    "Garnet Red",
+    "Sapphire Black",
+    "Titanium Grey",
+    "La Fleur White",
+    "Martian Pink",
+    "Amethyst Purple"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/galaxy-s3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S_III",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

@@ -292,6 +292,12 @@ def build(tech_root, out_root):
                       "confirmedCount": len(conf)})
         for c in conflicts:
             all_conflicts.append({"id": dev["id"], **c})
+    from build_samsung import build_samsung
+    s_index, s_conf = build_samsung(tech_root, out_root)
+    global LAST_SAMSUNG
+    LAST_SAMSUNG = s_index
+    index += [{k: v for k, v in x.items() if not k.startswith("_")} for x in s_index]
+    all_conflicts += s_conf
     index.sort(key=lambda x: (x["manufacturer"], x["releaseYear"] or 0, x["model"]))
     idx = {"schemaVersion": SCHEMA_VERSION, "version": today.replace("-", "."), "updated": today,
            "license": "CC BY-SA 4.0", "attribution": "Data from TechAPI (github.com/GetTechAPI/TechAPI) and Wikipedia",

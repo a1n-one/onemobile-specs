@@ -1,0 +1,60 @@
+{
+  "id": "samsung/galaxy-z-fold-4",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Fold 4",
+  "modelCodes": [
+    "SM-F936B",
+    "SM-F936N",
+    "SM-F936U1",
+    "SM-F936W"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "7.6\" AMOLED, 2176 × 1812 · aussen 6.19\"",
+  "processor": "Snapdragon 8+ Gen 1",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "50 + 12 + 10 + 10 MP",
+  "battery": "4400 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 12 → Android 16",
+  "dimensions": "zugeklappt 155.1 × 67.1 × 15.8 mm · aufgeklappt 155.1 × 130.1 × 6.3 mm",
+  "weight": "263 g",
+  "ipRating": "IPX8",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.2",
+  "availableColors": [
+    "Graygreen",
+    "Phantom Black",
+    "Beige",
+    "Burgundy"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-z-fold-4.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_4",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-s26-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S26+",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 3120 × 1440",
+  "processor": "Exynos 2600 / Snapdragon 8 Elite Gen 5",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "50 + 12 + 10 MP",
+  "battery": "4900 mAh",
+  "charging": "45 W Kabel · 20 W kabellos",
+  "androidVersion": "Android 16 → Android 17",
+  "dimensions": "158.4 × 75.8 × 7.3 mm",
+  "weight": "190 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 6.0 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/galaxy-s26-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S26",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

@@ -4,7 +4,7 @@
   "updated": "2026-12-05",
   "license": "CC BY-SA 4.0",
   "attribution": "Data from TechAPI (github.com/GetTechAPI/TechAPI) and Wikipedia",
-  "count": 55,
+  "count": 152,
   "devices": [
     {
       "id": "apple/iphone",
@@ -852,6 +852,1706 @@
       "os": "IOS",
       "path": "devices/apple/iphone-duo.json",
       "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-a51",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A51",
+      "modelCodes": [
+        "SM-A515F",
+        "SM-A515U1",
+        "SM-A515W"
+      ],
+      "releaseYear": null,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a51.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-note",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note",
+      "modelCodes": [
+        "GT-I9220",
+        "GT-I9228",
+        "GT-N7000",
+        "GT-N7005",
+        "SCH-I889",
+        "SGH-I717",
+        "SGH-I717D",
+        "SGH-T879",
+        "SHV-E160K",
+        "SHV-E160L",
+        "SHV-E160S"
+      ],
+      "releaseYear": null,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S",
+      "modelCodes": [
+        "GT-I9000",
+        "GT-I9008",
+        "GT-I9088",
+        "GT-S7562",
+        "GT-S7566",
+        "GT-S7568",
+        "SCH-I909",
+        "SGH-T959V"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-s2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S II",
+      "modelCodes": [
+        "GT-I9100",
+        "GT-I9100G",
+        "GT-I9100L",
+        "GT-I9100M",
+        "GT-I9108",
+        "SGH-I777",
+        "SHV-E110S",
+        "SPH-D710"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s2.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-note-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note II",
+      "modelCodes": [
+        "GT-N7100",
+        "GT-N7102",
+        "GT-N7105",
+        "GT-N7105T",
+        "GT-N7108",
+        "GT-N7108D",
+        "SCH-I605",
+        "SCH-R950",
+        "SGH-I317",
+        "SGH-I317M",
+        "SGH-T889",
+        "SGH-T889V",
+        "SHV-E250K",
+        "SHV-E250L",
+        "SHV-E250S",
+        "SPH-L900"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-2.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-s3",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S III",
+      "modelCodes": [
+        "GT-I9300",
+        "GT-I9300T",
+        "GT-I9305T",
+        "GT-I9308",
+        "SCH-I939",
+        "SCH-I939D",
+        "SCH-R530",
+        "SCH-R530M",
+        "SGH-I747",
+        "SGH-I747M",
+        "SGH-IT999",
+        "SHV-E210K",
+        "SHV-E210L",
+        "SHV-E210S",
+        "SPH-L710",
+        "SPH-L710T"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s3.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-note-3",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 3",
+      "modelCodes": [
+        "SM-N900",
+        "SM-N9000Q",
+        "SM-N9002",
+        "SM-N9005",
+        "SM-N9006",
+        "SM-N9007",
+        "SM-N9008S",
+        "SM-N9008V",
+        "SM-N9009V",
+        "SM-N900A",
+        "SM-N900K",
+        "SM-N900P",
+        "SM-N900R4",
+        "SM-N900S",
+        "SM-N900T",
+        "SM-N900U",
+        "SM-N900V",
+        "SM-N900W8"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-3.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s4",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S4",
+      "modelCodes": [
+        "GT-I9500",
+        "GT-I9505",
+        "GT-I9507V",
+        "GT-I9508",
+        "GT-I9508C",
+        "GT-I9508V",
+        "SCH-I545",
+        "SCH-I545L",
+        "SCH-I959",
+        "SCH-R970",
+        "SCH-R970X",
+        "SGH-M919",
+        "SGH-M919V",
+        "SHV-E300K",
+        "SHV-E300L",
+        "SHV-E300S",
+        "SHV-E330K",
+        "SHV-E330L",
+        "SHV-E330S",
+        "SPH-L720",
+        "SPH-L720T"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s4.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-note-4",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 4",
+      "modelCodes": [
+        "SM-N9100",
+        "SM-N9106W",
+        "SM-N9108V",
+        "SM-N9109W",
+        "SM-N910A",
+        "SM-N910C",
+        "SM-N910F",
+        "SM-N910G",
+        "SM-N910K",
+        "SM-N910L",
+        "SM-N910P",
+        "SM-N910R4",
+        "SM-N910S",
+        "SM-N910T",
+        "SM-N910U",
+        "SM-N910V",
+        "SM-N910W8"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-4.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-note-edge",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note Edge",
+      "modelCodes": [
+        "SM-N9150",
+        "SM-N915A",
+        "SM-N915F",
+        "SM-N915G",
+        "SM-N915P",
+        "SM-N915R4",
+        "SM-N915S",
+        "SM-N915T",
+        "SM-N915W8"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-edge.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-s5",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S5",
+      "modelCodes": [
+        "SM-G9006V",
+        "SM-G9008V",
+        "SM-G9008W",
+        "SM-G9009D",
+        "SM-G900A",
+        "SM-G900F",
+        "SM-G900FD",
+        "SM-G900FQ",
+        "SM-G900I",
+        "SM-G900K",
+        "SM-G900L",
+        "SM-G900M",
+        "SM-G900MD",
+        "SM-G900P",
+        "SM-G900R4",
+        "SM-G900R7",
+        "SM-G900S",
+        "SM-G900T",
+        "SM-G900V",
+        "SM-G900W8",
+        "SM-G906K",
+        "SM-G906L",
+        "SM-G906S"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s5.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-note-5",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 5",
+      "modelCodes": [
+        "SM-N9200",
+        "SM-N9208",
+        "SM-N920A",
+        "SM-N920C",
+        "SM-N920F",
+        "SM-N920G",
+        "SM-N920I",
+        "SM-N920K",
+        "SM-N920L",
+        "SM-N920P",
+        "SM-N920R4",
+        "SM-N920S",
+        "SM-N920T",
+        "SM-N920V",
+        "SM-N920W8"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-5.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s6",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S6",
+      "modelCodes": [
+        "SM-G9200",
+        "SM-G9208",
+        "SM-G9209",
+        "SM-G920A",
+        "SM-G920F",
+        "SM-G920FD",
+        "SM-G920I",
+        "SM-G920K",
+        "SM-G920L",
+        "SM-G920P",
+        "SM-G920R4",
+        "SM-G920R7",
+        "SM-G920S",
+        "SM-G920T",
+        "SM-G920W8",
+        "SM-G920X"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s6.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s6-edge",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S6 edge",
+      "modelCodes": [
+        "SM-G9250",
+        "SM-G925A",
+        "SM-G925F",
+        "SM-G925I",
+        "SM-G925K",
+        "SM-G925L",
+        "SM-G925P",
+        "SM-G925R4",
+        "SM-G925R7",
+        "SM-G925S",
+        "SM-G925T",
+        "SM-G925W8"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s6-edge.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s6-edge-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S6 edge+",
+      "modelCodes": [
+        "SM-G9280",
+        "SM-G9287C",
+        "SM-G928A",
+        "SM-G928F",
+        "SM-G928G",
+        "SM-G928I",
+        "SM-G928K",
+        "SM-G928L",
+        "SM-G928N0",
+        "SM-G928P",
+        "SM-G928R4",
+        "SM-G928S",
+        "SM-G928T",
+        "SM-G928V",
+        "SM-G928W8",
+        "SM-G928X"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s6-edge-plus.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-note-7",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 7",
+      "modelCodes": [
+        "SM-N930FD"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-7.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s7",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S7",
+      "modelCodes": [
+        "SM-G9300",
+        "SM-G9308",
+        "SM-G930A",
+        "SM-G930AZ",
+        "SM-G930F",
+        "SM-G930FD",
+        "SM-G930K",
+        "SM-G930L",
+        "SM-G930P",
+        "SM-G930R4",
+        "SM-G930R7",
+        "SM-G930S",
+        "SM-G930U",
+        "SM-G930W8"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s7.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s7-edge",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S7 edge",
+      "modelCodes": [
+        "SM-G9350",
+        "SM-G935A",
+        "SM-G935F",
+        "SM-G935FD",
+        "SM-G935K",
+        "SM-G935L",
+        "SM-G935P",
+        "SM-G935R4",
+        "SM-G935R7",
+        "SM-G935S",
+        "SM-G935U"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s7-edge.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-note-8",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 8",
+      "modelCodes": [],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-8.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s8",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S8",
+      "modelCodes": [],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s8.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s8-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S8+",
+      "modelCodes": [],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s8-plus.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-note-9",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 9",
+      "modelCodes": [
+        "SM-N9600",
+        "SM-N960F",
+        "SM-N960N",
+        "SM-N960U",
+        "SM-N960U1",
+        "SM-N960W"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-9.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s9",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S9",
+      "modelCodes": [
+        "SM-G9600",
+        "SM-G960F",
+        "SM-G960N",
+        "SM-G960U",
+        "SM-G960U1",
+        "SM-G960W"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s9.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s9-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S9+",
+      "modelCodes": [
+        "SM-G9608",
+        "SM-G9650",
+        "SM-G965F",
+        "SM-G965N",
+        "SM-G965U1",
+        "SM-G965W"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s9-plus.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-a30",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A30",
+      "modelCodes": [
+        "SM-A305F",
+        "SM-A305FN",
+        "SM-A305G",
+        "SM-A305N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a30.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-a50",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A50",
+      "modelCodes": [
+        "SM-A505F",
+        "SM-A505FM",
+        "SM-A505FN",
+        "SM-A505G",
+        "SM-A505N",
+        "SM-A505U1",
+        "SM-A505W"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a50.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-fold",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Fold",
+      "modelCodes": [
+        "SM-F9000",
+        "SM-F900F",
+        "SM-F900U",
+        "SM-F900U1",
+        "SM-F907B",
+        "SM-F907N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-fold.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-note-10",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 10",
+      "modelCodes": [
+        "SM-N970F",
+        "SM-N970U",
+        "SM-N970U1",
+        "SM-N970W",
+        "SM-N971N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-10.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-note-10-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 10+",
+      "modelCodes": [
+        "SM-N9750",
+        "SM-N975C",
+        "SM-N975F",
+        "SM-N975U",
+        "SM-N975U1",
+        "SM-N975W",
+        "SM-N9760",
+        "SM-N976B",
+        "SM-N976N",
+        "SM-N976Q"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-10-plus.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s10",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S10",
+      "modelCodes": [
+        "SM-G9730",
+        "SM-G973C",
+        "SM-G973F",
+        "SM-G973N",
+        "SM-G973U",
+        "SM-G973U1",
+        "SM-G973W"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s10.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s10-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S10 5G",
+      "modelCodes": [
+        "SM-G977B",
+        "SM-G977D",
+        "SM-G977N",
+        "SM-G977P"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s10-5g.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s10-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S10+",
+      "modelCodes": [
+        "SM-G9738",
+        "SM-G9750",
+        "SM-G9758",
+        "SM-G975F",
+        "SM-G975N",
+        "SM-G975U",
+        "SM-G975U1",
+        "SM-G975W"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s10-plus.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s10e",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S10e",
+      "modelCodes": [
+        "SM-G9700",
+        "SM-G970F",
+        "SM-G970N",
+        "SM-G970U",
+        "SM-G970U1",
+        "SM-G970W"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s10e.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-a31",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A31",
+      "modelCodes": [
+        "SM-A315F",
+        "SM-A315G",
+        "SM-A315N"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a31.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-a51-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A51 5G",
+      "modelCodes": [
+        "SM-A5160",
+        "SM-A516B",
+        "SM-A516N"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a51-5g.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-note-20",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 20",
+      "modelCodes": [
+        "SM-N980F",
+        "SM-N9810",
+        "SM-N981B",
+        "SM-N981N",
+        "SM-N981U1",
+        "SM-N981W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-20.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-note-20-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 20 Ultra",
+      "modelCodes": [
+        "SM-N985F",
+        "SM-N9860",
+        "SM-N986B",
+        "SM-N986N",
+        "SM-N986U1",
+        "SM-N986W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-20-ultra.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s20",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S20",
+      "modelCodes": [
+        "SM-G980F",
+        "SM-G9810",
+        "SM-G981B",
+        "SM-G981N",
+        "SM-G981U1",
+        "SM-G981W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s20.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s20-fe",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S20 FE",
+      "modelCodes": [
+        "SM-G780F",
+        "SM-G780G"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s20-fe.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s20-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S20 Ultra",
+      "modelCodes": [
+        "SM-G9880",
+        "SM-G988B",
+        "SM-G988N",
+        "SM-G988U1",
+        "SM-G988W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s20-ultra.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s20-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S20+",
+      "modelCodes": [
+        "SM-G985F",
+        "SM-G9860",
+        "SM-G986B",
+        "SM-G986N",
+        "SM-G986U1",
+        "SM-G986W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s20-plus.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-z-flip",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Flip",
+      "modelCodes": [
+        "SM-F7000",
+        "SM-F700N",
+        "SM-F700W",
+        "SM-F7070",
+        "SM-F707B",
+        "SM-F707N",
+        "SM-F707U",
+        "SM-F707W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-flip.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-z-fold-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Fold 2",
+      "modelCodes": [
+        "SM-F9160",
+        "SM-F916B",
+        "SM-F916N",
+        "SM-F916U1",
+        "SM-F916W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-fold-2.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a32",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A32",
+      "modelCodes": [
+        "SM-A325F",
+        "SM-A325M",
+        "SM-A325N"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a32.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-a32-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A32 5G",
+      "modelCodes": [
+        "SM-A326B",
+        "SM-A326U1",
+        "SM-A326W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a32-5g.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-a52",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A52",
+      "modelCodes": [
+        "SM-A525F",
+        "SM-A525M"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a52.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-a52-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A52 5G",
+      "modelCodes": [
+        "SM-A526B",
+        "SM-A526N",
+        "SM-A526U1",
+        "SM-A526W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a52-5g.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-a52s-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A52s 5G",
+      "modelCodes": [
+        "SM-A528B",
+        "SM-A528N"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a52s-5g.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-s21",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S21",
+      "modelCodes": [
+        "SM-G9910",
+        "SM-G991B",
+        "SM-G991N",
+        "SM-G991U1",
+        "SM-G991W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s21.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s21-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S21 Ultra",
+      "modelCodes": [
+        "SM-G9980",
+        "SM-G998B",
+        "SM-G998N",
+        "SM-G998U1",
+        "SM-G998W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s21-ultra.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s21-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S21+",
+      "modelCodes": [
+        "SM-G9960",
+        "SM-G996B",
+        "SM-G996N",
+        "SM-G996U1",
+        "SM-G996W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s21-plus.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-z-flip-3",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Flip 3",
+      "modelCodes": [
+        "SM-F711B",
+        "SM-F711N",
+        "SM-F711U1",
+        "SM-F711W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-flip-3.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-z-fold-3",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Fold 3",
+      "modelCodes": [
+        "SM-F926B",
+        "SM-F926N",
+        "SM-F926U1",
+        "SM-F926W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-fold-3.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-a33-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A33 5G",
+      "modelCodes": [
+        "SM-A336E",
+        "SM-A336N"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a33-5g.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-a53-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A53 5G",
+      "modelCodes": [
+        "SM-A536E",
+        "SM-A536N",
+        "SM-A536U1",
+        "SM-A536W"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a53-5g.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s21-fe",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S21 FE",
+      "modelCodes": [
+        "SM-G990B",
+        "SM-G990B2",
+        "SM-G990N"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s21-fe.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s22",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S22",
+      "modelCodes": [
+        "SM-S901E",
+        "SM-S901N",
+        "SM-S901U1",
+        "SM-S901W"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s22.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s22-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S22 Ultra",
+      "modelCodes": [
+        "SM-S908E",
+        "SM-S908N",
+        "SM-S908U1",
+        "SM-S908W"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s22-ultra.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s22-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S22+",
+      "modelCodes": [
+        "SM-S906E",
+        "SM-S906N",
+        "SM-S906U1",
+        "SM-S906W"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s22-plus.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-z-flip-4",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Flip 4",
+      "modelCodes": [
+        "SM-F721B",
+        "SM-F721C",
+        "SM-F721N",
+        "SM-F721U1",
+        "SM-F721W"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-flip-4.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-z-fold-4",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Fold 4",
+      "modelCodes": [
+        "SM-F936B",
+        "SM-F936N",
+        "SM-F936U1",
+        "SM-F936W"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-fold-4.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-a34-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A34 5G",
+      "modelCodes": [
+        "SM-A346N"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a34-5g.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-a54-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A54 5G",
+      "modelCodes": [
+        "SM-A546E",
+        "SM-A546U1"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a54-5g.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s23",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S23",
+      "modelCodes": [
+        "SM-S9110",
+        "SM-S911B",
+        "SM-S911C",
+        "SM-S911N",
+        "SM-S911U",
+        "SM-S911U1",
+        "SM-S911W"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s23.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s23-fe",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S23 FE",
+      "modelCodes": [
+        "SM-S711B",
+        "SM-S711N",
+        "SM-S711U1",
+        "SM-S711W"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s23-fe.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s23-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S23 Ultra",
+      "modelCodes": [
+        "SM-S9180",
+        "SM-S918B",
+        "SM-S918U1",
+        "SM-S918W"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s23-ultra.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s23-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S23+",
+      "modelCodes": [
+        "SM-S916B",
+        "SM-S916N",
+        "SM-S916U1",
+        "SM-S916W"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s23-plus.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-z-flip-5",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Flip 5",
+      "modelCodes": [
+        "SM-F731B",
+        "SM-F731N",
+        "SM-F731Q",
+        "SM-F731U1",
+        "SM-F731W"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-flip-5.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-z-fold-5",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Fold 5",
+      "modelCodes": [
+        "SM-F946B",
+        "SM-F946N",
+        "SM-F946Q",
+        "SM-F946U1",
+        "SM-F946W"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-fold-5.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-a35-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A35 5G",
+      "modelCodes": [
+        "SM-A356E",
+        "SM-A356N",
+        "SM-A356U1",
+        "SM-A356W"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a35-5g.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-a55-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A55 5G",
+      "modelCodes": [
+        "SM-A556E"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a55-5g.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s24",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S24",
+      "modelCodes": [
+        "SM-S921B",
+        "SM-S921N",
+        "SM-S921Q",
+        "SM-S921U1",
+        "SM-S921W"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s24.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s24-fe",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S24 FE",
+      "modelCodes": [
+        "SM-S721B",
+        "SM-S721N",
+        "SM-S721Q",
+        "SM-S721U1",
+        "SM-S721W"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s24-fe.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s24-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "modelCodes": [
+        "SM-S928B",
+        "SM-S928N",
+        "SM-S928Q",
+        "SM-S928U1",
+        "SM-S928W"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s24-ultra.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s24-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S24+",
+      "modelCodes": [
+        "SM-S926B",
+        "SM-S926N",
+        "SM-S926U1",
+        "SM-S926W"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s24-plus.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-z-flip-6",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Flip 6",
+      "modelCodes": [
+        "SM-F741B",
+        "SM-F741N",
+        "SM-F741Q",
+        "SM-F741U1",
+        "SM-F741W"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-flip-6.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-z-fold-6",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Fold 6",
+      "modelCodes": [
+        "SM-F956B",
+        "SM-F956J",
+        "SM-F956N",
+        "SM-F956Q",
+        "SM-F956U1",
+        "SM-F956W",
+        "SM-F958N"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-fold-6.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-a36-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A36 5G",
+      "modelCodes": [
+        "SM-A366B",
+        "SM-A366E",
+        "SM-A366N",
+        "SM-A366Q",
+        "SM-A366U1",
+        "SM-A366W"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a36-5g.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-a56-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A56 5G",
+      "modelCodes": [
+        "SM-A566B",
+        "SM-A566E",
+        "SM-A566W"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a56-5g.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s25",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S25",
+      "modelCodes": [
+        "SM-S931B",
+        "SM-S931N",
+        "SM-S931Q",
+        "SM-S931U1",
+        "SM-S931W",
+        "SM-S931Z"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s25.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s25-edge",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S25 Edge",
+      "modelCodes": [
+        "SM-S937B",
+        "SM-S937N",
+        "SM-S937U1",
+        "SM-S937W"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s25-edge.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s25-fe",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S25 FE",
+      "modelCodes": [
+        "SM-S731B",
+        "SM-S731N",
+        "SM-S731U1",
+        "SM-S731W"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s25-fe.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s25-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S25 Ultra",
+      "modelCodes": [
+        "SM-S938B",
+        "SM-S938N",
+        "SM-S938Q",
+        "SM-S938U1",
+        "SM-S938W",
+        "SM-S938Z"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s25-ultra.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s25-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S25+",
+      "modelCodes": [
+        "SM-S936B",
+        "SM-S936N",
+        "SM-S936U1",
+        "SM-S936W"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s25-plus.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-z-flip-7",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Flip 7",
+      "modelCodes": [
+        "SM-F766B",
+        "SM-F766N",
+        "SM-F766Q",
+        "SM-F766U1",
+        "SM-F766W",
+        "SM-F766Z"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-flip-7.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-z-flip-7-fe",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Flip 7 FE",
+      "modelCodes": [
+        "SM-F7610",
+        "SM-F761B",
+        "SM-F761N",
+        "SM-F761U1",
+        "SM-F761Z"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-flip-7-fe.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-z-fold-7",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Fold 7",
+      "modelCodes": [
+        "SM-F966B",
+        "SM-F966N",
+        "SM-F966Q",
+        "SM-F966U1",
+        "SM-F966W",
+        "SM-F966Z"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-fold-7.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-z-trifold",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z TriFold",
+      "modelCodes": [],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-trifold.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-a37-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A37 5G",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a37-5g.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-a57-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A57 5G",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a57-5g.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-s26",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S26",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s26.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-s26-fe",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S26 FE",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s26-fe.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-s26-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S26 Ultra",
+      "modelCodes": [
+        "SM-S948B",
+        "SM-S948U1",
+        "SM-S948W"
+      ],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s26-ultra.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-s26-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S26+",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s26-plus.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-z-flip-8",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Flip 8",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-flip-8.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-z-fold-8",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Fold 8",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-fold-8.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-z-fold-8-ultra",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Z Fold 8 Ultra",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-z-fold-8-ultra.json",
+      "confirmedCount": 3
     }
   ]
 }

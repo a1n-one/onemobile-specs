@@ -1,0 +1,54 @@
+{
+  "id": "samsung/galaxy-z-fold-3",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Fold 3",
+  "modelCodes": [
+    "SM-F926B",
+    "SM-F926N",
+    "SM-F926U1",
+    "SM-F926W"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "7.6\" AMOLED, 2208 × 1768 · aussen 6.23\"",
+  "processor": "Snapdragon 888",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "12 + 12 + 12 + 10 MP",
+  "battery": null,
+  "charging": "25 W Kabel · 11 W kabellos",
+  "androidVersion": "Android 11 → Android 15",
+  "dimensions": "zugeklappt 158.2 × 67.1 × 16 mm · aufgeklappt 158.2 × 128.1 × 6.4 mm",
+  "weight": "271 g",
+  "ipRating": "IPX8",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "weight",
+    "dimensions",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/galaxy-z-fold-3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_3",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "samsung/galaxy-z-fold-5",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Fold 5",
+  "modelCodes": [
+    "SM-F946B",
+    "SM-F946N",
+    "SM-F946Q",
+    "SM-F946U1",
+    "SM-F946W"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "7.6\" AMOLED, 2176 × 1812 · aussen 6.19\"",
+  "processor": "Snapdragon 8 Gen 2 for Galaxy",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "50 + 12 + 10 MP",
+  "battery": "4400 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 13 → Android 17",
+  "dimensions": null,
+  "weight": "253 g",
+  "ipRating": "IPX8",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/galaxy-z-fold-5.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_5",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

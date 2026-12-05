@@ -1,0 +1,59 @@
+{
+  "id": "samsung/galaxy-note-edge",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note Edge",
+  "modelCodes": [
+    "SM-N9150",
+    "SM-N915A",
+    "SM-N915F",
+    "SM-N915G",
+    "SM-N915P",
+    "SM-N915R4",
+    "SM-N915S",
+    "SM-N915T",
+    "SM-N915W8"
+  ],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.6\" AMOLED, 2560 × 1600",
+  "processor": "Exynos 5433 / Snapdragon 805",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "16 MP",
+  "battery": "3000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 4.4.4 → Android 6.0.1",
+  "dimensions": "151.3 × 82.4 × 8.3 mm",
+  "weight": null,
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · microUSB 2.0 (MHL 3 TV-out), USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/galaxy-note-edge/samsung-galaxy-note-edge-3gb-64gb-5g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_Edge",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

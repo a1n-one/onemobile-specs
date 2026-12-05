@@ -1,0 +1,59 @@
+{
+  "id": "samsung/galaxy-z-flip",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Flip",
+  "modelCodes": [
+    "SM-F7000",
+    "SM-F700N",
+    "SM-F700W",
+    "SM-F7070",
+    "SM-F707B",
+    "SM-F707N",
+    "SM-F707U",
+    "SM-F707W"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 2636 × 1080",
+  "processor": "Snapdragon 855+ / Snapdragon 865+",
+  "ram": "8 GB",
+  "storage": "256 GB",
+  "camera": "12 + 12 MP",
+  "battery": "3300 mAh",
+  "charging": "15 W Kabel · 9 W kabellos",
+  "androidVersion": "Android 10 → Android 13",
+  "dimensions": "aufgeklappt 167.3 × 73.6 × 7.2 mm",
+  "weight": "183 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-z-flip.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "4G: Snapdragon 855+, 5G: Snapdragon 865+. Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

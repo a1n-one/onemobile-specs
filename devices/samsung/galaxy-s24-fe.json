@@ -1,0 +1,63 @@
+{
+  "id": "samsung/galaxy-s24-fe",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S24 FE",
+  "modelCodes": [
+    "SM-S721B",
+    "SM-S721N",
+    "SM-S721Q",
+    "SM-S721U1",
+    "SM-S721W"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 2340 × 1080",
+  "processor": "Exynos 2400e",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "50 + 12 + 8 MP",
+  "battery": "4700 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 14 → Android 17",
+  "dimensions": "162 × 77.3 × 8 mm",
+  "weight": "213 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2",
+  "availableColors": [
+    "Blue",
+    "Graphite",
+    "Gray",
+    "Mint",
+    "Yellow"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/galaxy-s24-fe.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

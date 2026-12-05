@@ -1,0 +1,58 @@
+{
+  "id": "samsung/galaxy-s10e",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S10e",
+  "modelCodes": [
+    "SM-G9700",
+    "SM-G970F",
+    "SM-G970N",
+    "SM-G970U",
+    "SM-G970U1",
+    "SM-G970W"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.8\" AMOLED, 2280 × 1080",
+  "processor": "Exynos 9820 / Snapdragon 855",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "16 + 12 MP",
+  "battery": "3100 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 9 → Android 12",
+  "dimensions": "142.2 × 69.9 × 7.9 mm",
+  "weight": "150 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/galaxy-s10e.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S10",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

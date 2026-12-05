@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-a52s-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A52s 5G",
+  "modelCodes": [
+    "SM-A528B",
+    "SM-A528N"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\" AMOLED, 2400 × 1080",
+  "processor": "Snapdragon 778G",
+  "ram": "4 GB / 6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "63.7 MP",
+  "battery": "4500 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 11 → Android 14",
+  "dimensions": null,
+  "weight": "189 g",
+  "ipRating": "IP67",
+  "connectivity": "Yes · Bluetooth Yes · Yes, USB-C v2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "processor",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/galaxy-a52s-5g/samsung-galaxy-a52s-5g-8gb-128gb-5g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A52",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

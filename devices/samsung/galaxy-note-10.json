@@ -1,0 +1,56 @@
+{
+  "id": "samsung/galaxy-note-10",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note 10",
+  "modelCodes": [
+    "SM-N970F",
+    "SM-N970U",
+    "SM-N970U1",
+    "SM-N970W",
+    "SM-N971N"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\" AMOLED, 2280 × 1080",
+  "processor": "Exynos 9825 / Snapdragon 855",
+  "ram": "8 GB / 12 GB",
+  "storage": "256 GB",
+  "camera": "16 + 12 + 12 MP",
+  "battery": "3500 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 9 → Android 12",
+  "dimensions": "151 × 71.8 × 7.9 mm",
+  "weight": "168 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-n970u1-galaxy-note-10-td-lte-us-256gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_10",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

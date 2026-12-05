@@ -1,0 +1,55 @@
+{
+  "id": "samsung/galaxy-z-flip-7-fe",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Flip 7 FE",
+  "modelCodes": [
+    "SM-F7610",
+    "SM-F761B",
+    "SM-F761N",
+    "SM-F761U1",
+    "SM-F761Z"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 2640 × 1080",
+  "processor": "Exynos 2400",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "4000 mAh",
+  "charging": null,
+  "androidVersion": "Android 16 → Android 17",
+  "dimensions": "zugeklappt 85.1 × 71.9 × 14.9 mm · aufgeklappt 165.1 × 71.9 × 6.9 mm",
+  "weight": "187 g",
+  "ipRating": "IP48",
+  "connectivity": "Yes · Bluetooth Yes · Yes, USB-C",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/samsung-sm-f761b-galaxy-z-flip7-fe-5g-global-dual-sim-td-lte-128gb-samsung-b7r.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip_7_FE",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

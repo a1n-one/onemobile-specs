@@ -1,0 +1,57 @@
+{
+  "id": "samsung/galaxy-s21-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S21+",
+  "modelCodes": [
+    "SM-G9960",
+    "SM-G996B",
+    "SM-G996N",
+    "SM-G996U1",
+    "SM-G996W"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 2400 × 1080",
+  "processor": "Exynos 2100 / Snapdragon 888",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "64 + 12 + 12 MP",
+  "battery": "4800 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 11 → Android 15",
+  "dimensions": "161.5 × 75.6 × 7.8 mm",
+  "weight": "200 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-g996w-galaxy-s21-5g-dual-sim-td-lte-ca-256gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S21",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

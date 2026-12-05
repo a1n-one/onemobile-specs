@@ -1,0 +1,67 @@
+{
+  "id": "samsung/galaxy-s9-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S9+",
+  "modelCodes": [
+    "SM-G9608",
+    "SM-G9650",
+    "SM-G965F",
+    "SM-G965N",
+    "SM-G965U1",
+    "SM-G965W"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.2\" AMOLED, 2960 × 1440",
+  "processor": "Exynos 9810 / Snapdragon 845",
+  "ram": "6 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "12 + 12 MP",
+  "battery": "3500 mAh",
+  "charging": "15 W Kabel · 10 W kabellos",
+  "androidVersion": "Android 8.0 → Android 10",
+  "dimensions": "158.1 × 73.8 × 8.5 mm",
+  "weight": "189 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [
+    "Midnight Black",
+    "Coral Blue",
+    "Titanium Gray",
+    "Lilac Purple",
+    "Burgundy Red",
+    "Sunrise Gold",
+    "Ice Blue",
+    "Polaris Blue"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/galaxy-s9-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S9",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

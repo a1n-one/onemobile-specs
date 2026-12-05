@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-z-fold-6",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z Fold 6",
+  "modelCodes": [
+    "SM-F956B",
+    "SM-F956J",
+    "SM-F956N",
+    "SM-F956Q",
+    "SM-F956U1",
+    "SM-F956W",
+    "SM-F958N"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "7.6\" AMOLED, 2160 × 1856 · aussen 6.26\"",
+  "processor": "Snapdragon 8 Gen 3 for Galaxy",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "50 + 12 + 10 MP",
+  "battery": "4400 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 14 → Android 17",
+  "dimensions": "zugeklappt 153.5 × 68.1 × 12.1 mm · aufgeklappt 153.5 × 132.6 × 5.6 mm",
+  "weight": "239 g",
+  "ipRating": "IP48",
+  "connectivity": "Wi-Fi 7 · Bluetooth 5.3 · NFC · USB-C 3.2",
+  "availableColors": [
+    "Silver Shadow",
+    "Pink",
+    "Navy",
+    "Black",
+    "White"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/galaxy-z-fold-6.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_6",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

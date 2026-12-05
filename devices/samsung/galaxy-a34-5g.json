@@ -1,0 +1,53 @@
+{
+  "id": "samsung/galaxy-a34-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A34 5G",
+  "modelCodes": [
+    "SM-A346N"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.6\" AMOLED, 2340 × 1080",
+  "processor": "Dimensity 1080",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "48 + 8 + 5 MP",
+  "battery": "5000 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 13 → Android 17",
+  "dimensions": "161.3 × 78.1 × 8.2 mm",
+  "weight": "199 g",
+  "ipRating": "IP67",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.3 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/galaxy-a34.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A34_5G",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

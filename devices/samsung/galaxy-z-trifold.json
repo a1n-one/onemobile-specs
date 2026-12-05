@@ -1,0 +1,47 @@
+{
+  "id": "samsung/galaxy-z-trifold",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Z TriFold",
+  "modelCodes": [],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "10\" AMOLED, 2160 × 1584",
+  "processor": "Snapdragon 8 Elite",
+  "ram": "16 GB",
+  "storage": "512 GB",
+  "camera": null,
+  "battery": "5600 mAh",
+  "charging": null,
+  "androidVersion": "Android 16 → Android 17",
+  "dimensions": "159.2 × 75 × 12.9 mm",
+  "weight": "309 g",
+  "ipRating": "IP48",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "battery",
+    "weight",
+    "display",
+    "processor"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/galaxy-z-trifold.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_TriFold",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

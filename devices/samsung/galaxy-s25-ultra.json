@@ -1,0 +1,66 @@
+{
+  "id": "samsung/galaxy-s25-ultra",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S25 Ultra",
+  "modelCodes": [
+    "SM-S938B",
+    "SM-S938N",
+    "SM-S938Q",
+    "SM-S938U1",
+    "SM-S938W",
+    "SM-S938Z"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.9\" AMOLED, 3120 × 1440",
+  "processor": "Snapdragon 8 Elite for Galaxy",
+  "ram": "12 GB / 16 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "200 + 50 + 50 + 10 MP",
+  "battery": "5000 mAh",
+  "charging": "45 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 15 → Android 17",
+  "dimensions": "162.8 × 77.6 × 8.2 mm",
+  "weight": "218 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 5.4 · NFC · USB-C 3.2",
+  "availableColors": [
+    "Titanium Silverblue",
+    "Titanium Black",
+    "Titanium Whitesilver",
+    "Titanium Gray",
+    "Titanium Jadegreen",
+    "Titanium Jetblack",
+    "Titanium Pinkgold"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/galaxy-s25-ultra.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S25",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

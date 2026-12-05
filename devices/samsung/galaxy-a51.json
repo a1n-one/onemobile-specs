@@ -1,0 +1,53 @@
+{
+  "id": "samsung/galaxy-a51",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A51",
+  "modelCodes": [
+    "SM-A515F",
+    "SM-A515U1",
+    "SM-A515W"
+  ],
+  "releaseYear": null,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\" AMOLED, 2400 × 1080",
+  "processor": "Exynos 9611",
+  "ram": "4 GB / 6 GB / 8 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "48 + 12 + 5 + 5 MP",
+  "battery": "4000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 10 → Android 13",
+  "dimensions": "158.5 × 73.6 × 7.9 mm",
+  "weight": "172 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/galaxy-a51.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A51",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

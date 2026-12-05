@@ -1,0 +1,67 @@
+{
+  "id": "samsung/galaxy-s6",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S6",
+  "modelCodes": [
+    "SM-G9200",
+    "SM-G9208",
+    "SM-G9209",
+    "SM-G920A",
+    "SM-G920F",
+    "SM-G920FD",
+    "SM-G920I",
+    "SM-G920K",
+    "SM-G920L",
+    "SM-G920P",
+    "SM-G920R4",
+    "SM-G920R7",
+    "SM-G920S",
+    "SM-G920T",
+    "SM-G920W8",
+    "SM-G920X"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.1\" AMOLED, 2560 × 1440",
+  "processor": "Exynos 7420",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "16 MP",
+  "battery": "2550 mAh",
+  "charging": "15 W Kabel · 9 W kabellos",
+  "androidVersion": "Android 5.0.2 → Android 7.0",
+  "dimensions": "143.4 × 70.5 × 6.8 mm",
+  "weight": "138 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · microUSB 2.0, USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/galaxy-s6.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S6",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

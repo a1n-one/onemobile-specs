@@ -1,0 +1,55 @@
+{
+  "id": "samsung/galaxy-a56-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A56 5G",
+  "modelCodes": [
+    "SM-A566B",
+    "SM-A566E",
+    "SM-A566W"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 2340 × 1080",
+  "processor": "Exynos 1580",
+  "ram": "8 GB / 12 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "50 + 12 + 5 MP",
+  "battery": "5000 mAh",
+  "charging": "45 W Kabel",
+  "androidVersion": "Android 15 → Android 17",
+  "dimensions": "162.2 × 77.5 × 7.4 mm",
+  "weight": "198 g",
+  "ipRating": "IP67",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.3 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/galaxy-a56.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A56_5G",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

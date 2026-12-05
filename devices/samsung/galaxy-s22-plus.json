@@ -1,0 +1,55 @@
+{
+  "id": "samsung/galaxy-s22-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S22+",
+  "modelCodes": [
+    "SM-S906E",
+    "SM-S906N",
+    "SM-S906U1",
+    "SM-S906W"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.6\" AMOLED, 2340 × 1080",
+  "processor": "Exynos 2200 / Snapdragon 8 Gen 1",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "50 + 12 + 10 MP",
+  "battery": null,
+  "charging": "45 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 12 → Android 16",
+  "dimensions": "157.4 × 75.8 × 7.6 mm",
+  "weight": "195 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-s22-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S22",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

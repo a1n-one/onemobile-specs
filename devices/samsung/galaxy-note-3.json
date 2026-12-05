@@ -1,0 +1,69 @@
+{
+  "id": "samsung/galaxy-note-3",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note 3",
+  "modelCodes": [
+    "SM-N900",
+    "SM-N9000Q",
+    "SM-N9002",
+    "SM-N9005",
+    "SM-N9006",
+    "SM-N9007",
+    "SM-N9008S",
+    "SM-N9008V",
+    "SM-N9009V",
+    "SM-N900A",
+    "SM-N900K",
+    "SM-N900P",
+    "SM-N900R4",
+    "SM-N900S",
+    "SM-N900T",
+    "SM-N900U",
+    "SM-N900V",
+    "SM-N900W8"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.7\" AMOLED, 1920 × 1080",
+  "processor": "Exynos 5420 / Snapdragon 800",
+  "ram": "3 GB",
+  "storage": "16 GB / 32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "3200 mAh",
+  "charging": "9 W Kabel",
+  "androidVersion": "Android 4.3 → Android 5.0",
+  "dimensions": "151.2 × 79.2 × 8.3 mm",
+  "weight": "168 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 5 · Bluetooth 4.0 · NFC · Micro-USB 3.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/galaxy-note-3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_3",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

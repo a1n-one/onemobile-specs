@@ -1,0 +1,52 @@
+{
+  "id": "samsung/galaxy-s26-ultra",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S26 Ultra",
+  "modelCodes": [
+    "SM-S948B",
+    "SM-S948U1",
+    "SM-S948W"
+  ],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.89\" AMOLED, 3120 × 1440",
+  "processor": "Snapdragon 8 Elite Gen 5",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "200 + 50 + 50 + 10 MP",
+  "battery": "5000 mAh",
+  "charging": "60 W Kabel · 25 W kabellos",
+  "androidVersion": "Android 16 → Android 17",
+  "dimensions": "163.6 × 78.1 × 7.9 mm",
+  "weight": "214 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 6.0 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/galaxy-s26-ultra.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S26",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

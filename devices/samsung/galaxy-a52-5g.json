@@ -1,0 +1,54 @@
+{
+  "id": "samsung/galaxy-a52-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A52 5G",
+  "modelCodes": [
+    "SM-A526B",
+    "SM-A526N",
+    "SM-A526U1",
+    "SM-A526W"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\" AMOLED, 2400 × 1080",
+  "processor": "Snapdragon 750G",
+  "ram": "4 GB / 6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "64 + 12 + 5 + 5 MP",
+  "battery": "4500 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 11 → Android 14",
+  "dimensions": "159.9 × 75.1 × 8.4 mm",
+  "weight": "189 g",
+  "ipRating": "IP67",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/galaxy-a52.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A52",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "samsung/galaxy-note-7",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note 7",
+  "modelCodes": [
+    "SM-N930FD"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.7\" AMOLED, 2560 × 1440",
+  "processor": "Exynos 8890 / Snapdragon 820",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "12 MP",
+  "battery": "3500 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 6.0.1 → Android 6.0.1",
+  "dimensions": null,
+  "weight": "169 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC · 3.1, Type-C 1.0 reversible connector",
+  "availableColors": [
+    "Blue Coral",
+    "Gold Platinum",
+    "Silver Titanium",
+    "Black Onyx"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/galaxy-note-7/samsung-galaxy-note-7-4gb-64gb-4g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_7",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Wegen Akkuproblemen 2016 zurückgerufen. Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

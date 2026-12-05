@@ -1,0 +1,58 @@
+{
+  "id": "samsung/galaxy-s23-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S23+",
+  "modelCodes": [
+    "SM-S916B",
+    "SM-S916N",
+    "SM-S916U1",
+    "SM-S916W"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.6\" AMOLED, 2340 × 1080",
+  "processor": "Snapdragon 8 Gen 2 for Galaxy",
+  "ram": "8 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "50.1 MP",
+  "battery": "4700 mAh",
+  "charging": "45 W Kabel",
+  "androidVersion": "Android 13 → Android 17",
+  "dimensions": "157.8 × 76.2 × 7.6 mm",
+  "weight": "195 g",
+  "ipRating": "IP68",
+  "connectivity": null,
+  "availableColors": [
+    "Cream",
+    "Lavender"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/galaxy-s23-plus/samsung-galaxy-s23-plus-8gb-512gb-5g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S23",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

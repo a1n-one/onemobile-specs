@@ -1,0 +1,56 @@
+{
+  "id": "samsung/galaxy-a53-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A53 5G",
+  "modelCodes": [
+    "SM-A536E",
+    "SM-A536N",
+    "SM-A536U1",
+    "SM-A536W"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\" AMOLED, 2400 × 1080",
+  "processor": "Exynos 1280",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "64 + 12 + 5 + 5 MP",
+  "battery": "5000 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 12 → Android 16",
+  "dimensions": "159.6 × 74.8 × 8.1 mm",
+  "weight": "189 g",
+  "ipRating": "IP67",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.1 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-a53.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A53_5G",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

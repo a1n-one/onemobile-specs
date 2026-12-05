@@ -1,0 +1,66 @@
+{
+  "id": "samsung/galaxy-note-2",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note II",
+  "modelCodes": [
+    "GT-N7100",
+    "GT-N7102",
+    "GT-N7105",
+    "GT-N7105T",
+    "GT-N7108",
+    "GT-N7108D",
+    "SCH-I605",
+    "SCH-R950",
+    "SGH-I317",
+    "SGH-I317M",
+    "SGH-T889",
+    "SGH-T889V",
+    "SHV-E250K",
+    "SHV-E250L",
+    "SHV-E250S",
+    "SPH-L900"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.55\" AMOLED, 1280 × 720",
+  "processor": "Exynos 4412 / Snapdragon 600",
+  "ram": "2 GB",
+  "storage": "16 GB / 32 GB / 64 GB",
+  "camera": "8 MP",
+  "battery": "3100 mAh",
+  "charging": "5 W Kabel",
+  "androidVersion": "Android 4.1.1 → Android 4.4.2",
+  "dimensions": "151.1 × 80.5 × 9.4 mm",
+  "weight": "182 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 4.0 · NFC · microUSB 2.0 (MHL TV-out), USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/galaxy-note-2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_II",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

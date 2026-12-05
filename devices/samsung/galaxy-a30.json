@@ -1,0 +1,55 @@
+{
+  "id": "samsung/galaxy-a30",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A30",
+  "modelCodes": [
+    "SM-A305F",
+    "SM-A305FN",
+    "SM-A305G",
+    "SM-A305N"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.4\" AMOLED, 2340 × 1080",
+  "processor": "Exynos 7904",
+  "ram": "3 GB / 4 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "15.9 MP",
+  "battery": "4000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 9 → Android 11",
+  "dimensions": "158.5 × 74.7 × 7.7 mm",
+  "weight": "165 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 5.0 · 2.0, Type-C 1.0 reversible connector",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a305g-galaxy-a30-2019-td-lte-latam-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A30",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "samsung/galaxy-s24",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S24",
+  "modelCodes": [
+    "SM-S921B",
+    "SM-S921N",
+    "SM-S921Q",
+    "SM-S921U1",
+    "SM-S921W"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.2\" AMOLED, 2340 × 1080",
+  "processor": "Exynos 2400 / Snapdragon 8 Gen 3",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "50 + 12 + 10 MP",
+  "battery": "4000 mAh",
+  "charging": "25 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 14 → Android 17",
+  "dimensions": "147 × 70.6 × 7.6 mm",
+  "weight": "168 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 2.0",
+  "availableColors": [
+    "Onyx Black",
+    "Marble Grey",
+    "Cobalt Violet",
+    "Amber Yellow",
+    "Jade Green",
+    "Sandstone Orange",
+    "Sapphire Blue"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/galaxy-s24.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}

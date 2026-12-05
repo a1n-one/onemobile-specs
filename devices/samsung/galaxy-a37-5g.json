@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-a37-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A37 5G",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AMOLED, 2340 × 1080",
+  "processor": "Exynos 1480",
+  "ram": "6 GB / 8 GB / 12 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "50 + 8 + 5 MP",
+  "battery": "5000 mAh",
+  "charging": "45 W Kabel",
+  "androidVersion": "Android 16 → Android 17",
+  "dimensions": "162.9 × 78.2 × 7.4 mm",
+  "weight": "196 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.3 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/galaxy-a37.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A37_5G",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

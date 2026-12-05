@@ -10,6 +10,7 @@ Die App lädt die Daten automatisch, damit niemand Specs eintippen muss.
 | Hersteller | Geräte | Stand |
 |---|---|---|
 | Apple (alle iPhones 2007–2026) | 55 | 2026-12-05 |
+| Samsung (Galaxy S, Note, Z Fold/Flip, A3x/A5x) | 97 | 2026-12-05 |
 
 ## Aufbau
 
@@ -18,7 +19,9 @@ index.json                       Liste aller Geräte + Version/Datum
 devices/<marke>/<modell>.json    ein Gerät pro Datei
 review/conflicts.json            Werte, bei denen die Quellen sich widersprechen (Feld bleibt leer)
 tools/build.py                   baut die Datenbank aus TechAPI + Wikipedia
-tools/wiki_apple.py              Werte aus den Wikipedia-Infoboxen
+tools/wiki_apple.py              Werte aus den Wikipedia-Infoboxen (Apple)
+tools/wiki_samsung.py            Werte aus den Wikipedia-Infoboxen (Samsung)
+tools/build_samsung.py           Samsung-Abgleich (viele TechAPI-Datensätze pro Modell)
 ```
 
 ### Laden in der App
@@ -48,7 +51,7 @@ https://raw.githubusercontent.com/a1n-one/onemobile-specs/main/devices/apple/iph
 | `camera` | `48 + 12 + 12 MP` | Rückkameras |
 | `battery` | `3274 mAh` | |
 | `charging` | `27 W Kabel · 15 W kabellos` | |
-| `androidVersion` | `iOS 17 → aktuell` | Start → letzte Version (bei iPhones iOS) |
+| `androidVersion` | `Android 14 → Android 17` | Start → letzte Version (bei iPhones iOS) |
 | `dimensions` | `146.6 × 70.6 × 8.25 mm` | H × B × T |
 | `weight` | `187 g` | |
 | `ipRating` | `IP68` | |
@@ -70,6 +73,8 @@ Ein fehlender Wert ist `null` (bzw. `[]`). **Lieber leer als falsch.**
 4. **Nur eine Quelle:** Wert wird übernommen, aber nicht als bestätigt markiert (z. B. Farben nur aus Wikipedia, Laden/Konnektivität nur aus TechAPI).
 5. **Plausibilität:** RAM 0–32 GB (kein RAM bei Tastenhandys), Akku 300–12 000 mAh, Gewicht 50–500 g, Display 1–10", Masse 3–260 mm.
 6. **Modellnummern**, die TechAPI mehreren Modellen zuordnet, werden weggelassen.
+7. **Samsung:** TechAPI hat pro Modell viele Datensätze (Speicher, Region, Importquelle). Verglichen wird der häufigste TechAPI-Wert. RAM/Speicher gelten als bestätigt, wenn der TechAPI-Wert eine der Wikipedia-Ausführungen ist. Bei mehreren Prozessoren (Exynos/Snapdragon) steht ein Hinweis in `note`.
+8. **Faltbare:** Masse zugeklappt und aufgeklappt; nennt TechAPI nur das Aussendisplay, wird es zusätzlich angezeigt.
 
 ## Aktualisieren (monatlich)
 

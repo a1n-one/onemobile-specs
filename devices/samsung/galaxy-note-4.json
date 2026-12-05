@@ -1,0 +1,73 @@
+{
+  "id": "samsung/galaxy-note-4",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Note 4",
+  "modelCodes": [
+    "SM-N9100",
+    "SM-N9106W",
+    "SM-N9108V",
+    "SM-N9109W",
+    "SM-N910A",
+    "SM-N910C",
+    "SM-N910F",
+    "SM-N910G",
+    "SM-N910K",
+    "SM-N910L",
+    "SM-N910P",
+    "SM-N910R4",
+    "SM-N910S",
+    "SM-N910T",
+    "SM-N910U",
+    "SM-N910V",
+    "SM-N910W8"
+  ],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.7\" AMOLED, 2560 × 1440",
+  "processor": "Exynos 5433 / Snapdragon 805",
+  "ram": "3 GB",
+  "storage": "32 GB",
+  "camera": "16 MP",
+  "battery": "3220 mAh",
+  "charging": "15 W Kabel · 9 W kabellos",
+  "androidVersion": "Android 4.4.4 → Android 6.0.1",
+  "dimensions": "153.5 × 78.6 × 8.5 mm",
+  "weight": "176 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · microUSB 2.0 (MHL 3 TV-out), USB Host",
+  "availableColors": [
+    "Charcoal Black",
+    "Bronze Gold",
+    "Blossom Pink",
+    "Frost White"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/galaxy-note-4.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Note_4",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Prozessor je nach Region bzw. Ausführung.",
+  "updated": "2026-12-05"
+}
