@@ -1,0 +1,58 @@
+{
+  "id": "apple/iphone-12-pro-max",
+  "manufacturer": "Apple",
+  "model": "iPhone 12 Pro Max",
+  "modelCodes": [
+    "A2342",
+    "A2410",
+    "A2411",
+    "A2412",
+    "A2413"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.7\" OLED, 2778 × 1284",
+  "processor": "Apple A14 Bionic",
+  "ram": "6 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": "12 + 12 + 12 MP",
+  "battery": "3687 mAh",
+  "charging": "20 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 14 → aktuell",
+  "dimensions": "160.8 × 78.1 × 7.4 mm",
+  "weight": "228 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2020/iphone-12-pro-max.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_12_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

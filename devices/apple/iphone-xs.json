@@ -1,0 +1,57 @@
+{
+  "id": "apple/iphone-xs",
+  "manufacturer": "Apple",
+  "model": "iPhone XS",
+  "modelCodes": [
+    "A1920",
+    "A2097",
+    "A2098",
+    "A2099",
+    "A2100"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "5.85\" OLED, 2436 × 1125",
+  "processor": "Apple A12 Bionic",
+  "ram": "4 GB",
+  "storage": "64 GB / 256 GB / 512 GB",
+  "camera": "12 + 12 MP",
+  "battery": "2658 mAh",
+  "charging": "18 W Kabel · 7 W kabellos",
+  "androidVersion": "iOS 12 → iOS 18",
+  "dimensions": "143.6 × 70.9 × 7.7 mm",
+  "weight": "177 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2018/iphone-xs.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_XS",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

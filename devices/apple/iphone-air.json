@@ -1,0 +1,62 @@
+{
+  "id": "apple/iphone-air",
+  "manufacturer": "Apple",
+  "model": "iPhone Air",
+  "modelCodes": [
+    "A3260",
+    "A3516",
+    "A3517",
+    "A3518"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.5\" OLED, 2736 × 1260",
+  "processor": "Apple A19 Pro",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "48 MP",
+  "battery": "3149 mAh",
+  "charging": "20 W Kabel · 25 W kabellos",
+  "androidVersion": "iOS 26 → aktuell",
+  "dimensions": "156.2 × 74.7 × 5.64 mm",
+  "weight": "165 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 6.0 · NFC · USB-C 2.0",
+  "availableColors": [
+    "Sky Blue",
+    "Light Gold",
+    "Cloud White",
+    "Space Black"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2025/iphone-air.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_Air",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

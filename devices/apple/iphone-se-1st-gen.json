@@ -1,0 +1,60 @@
+{
+  "id": "apple/iphone-se-1st-gen",
+  "manufacturer": "Apple",
+  "model": "iPhone SE (1. Generation)",
+  "modelCodes": [
+    "A1662",
+    "A1723",
+    "A1724"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "4\" LCD, 1136 × 640",
+  "processor": "Apple A9",
+  "ram": "2 GB",
+  "storage": "16 GB / 32 GB / 64 GB / 128 GB",
+  "camera": "12 MP",
+  "battery": "1624 mAh",
+  "charging": "5 W Kabel",
+  "androidVersion": "iOS 9 → iOS 15",
+  "dimensions": "123.8 × 58.6 × 7.6 mm",
+  "weight": "113 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 5 · Bluetooth 4.2 · NFC · Lightning",
+  "availableColors": [
+    "Space Grey",
+    "Silver",
+    "Rose Gold",
+    "Gold"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2016/iphone-se-1st-gen.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_SE_(1st_generation)",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

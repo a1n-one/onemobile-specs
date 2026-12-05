@@ -1,0 +1,51 @@
+{
+  "id": "apple/iphone-18-pro",
+  "manufacturer": "Apple",
+  "model": "iPhone 18 Pro",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.3\" OLED, 2622 × 1206",
+  "processor": "Apple A20 Pro",
+  "ram": "12 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "4056 mAh (nur eSIM: 4288 mAh)",
+  "charging": null,
+  "androidVersion": "iOS 27 → aktuell",
+  "dimensions": null,
+  "weight": "211 g",
+  "ipRating": "IP68",
+  "connectivity": null,
+  "availableColors": [
+    "Burgundy",
+    "Glacier",
+    "Silver",
+    "Black"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "battery",
+    "weight",
+    "processor"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2026/iphone-18-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_18_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Akku: 4056 mAh mit physischer SIM, 4288 mAh bei eSIM-only. Masse in der Infobox identisch mit 17 Pro (vermutlich Kopierfehler) – nicht übernommen.",
+  "updated": "2026-12-05"
+}

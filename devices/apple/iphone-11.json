@@ -1,0 +1,56 @@
+{
+  "id": "apple/iphone-11",
+  "manufacturer": "Apple",
+  "model": "iPhone 11",
+  "modelCodes": [
+    "A2111",
+    "A2221",
+    "A2223"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.1\" LCD, 1792 × 828",
+  "processor": "Apple A13 Bionic",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "12 + 12 MP",
+  "battery": "3110 mAh",
+  "charging": "18 W Kabel · 7 W kabellos",
+  "androidVersion": "iOS 13 → aktuell",
+  "dimensions": "150.9 × 75.7 × 8.3 mm",
+  "weight": "194 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2019/iphone-11.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_11",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

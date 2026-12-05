@@ -1,0 +1,93 @@
+# OneMobile Specs
+
+Offene, geprüfte Handy-Datenbank für die Android-App **OneMobile** (Handy-Lebenslauf) von A1N.
+Die App lädt die Daten automatisch, damit niemand Specs eintippen muss.
+
+**Data from TechAPI** · Wikipedia · Lizenz: [CC BY-SA 4.0](LICENSE)
+
+## Inhalt
+
+| Hersteller | Geräte | Stand |
+|---|---|---|
+| Apple (alle iPhones 2007–2026) | 55 | 2026-12-05 |
+
+## Aufbau
+
+```
+index.json                       Liste aller Geräte + Version/Datum
+devices/<marke>/<modell>.json    ein Gerät pro Datei
+review/conflicts.json            Werte, bei denen die Quellen sich widersprechen (Feld bleibt leer)
+tools/build.py                   baut die Datenbank aus TechAPI + Wikipedia
+tools/wiki_apple.py              Werte aus den Wikipedia-Infoboxen
+```
+
+### Laden in der App
+
+```
+https://raw.githubusercontent.com/a1n-one/onemobile-specs/main/index.json
+https://raw.githubusercontent.com/a1n-one/onemobile-specs/main/devices/apple/iphone-15-pro.json
+```
+
+`index.json` enthält `version` (z. B. `2026.12.05`) und `schemaVersion`. Die App lädt nur neu, wenn sich `version` geändert hat, und zeigt Daten mit einer höheren `schemaVersion` nicht an.
+
+## Felder pro Gerät
+
+| Feld | Beispiel | Bemerkung |
+|---|---|---|
+| `id` | `apple/iphone-15-pro` | eindeutig, = Dateipfad |
+| `manufacturer`, `model` | `Apple`, `iPhone 15 Pro` | |
+| `modelCodes[]` | `A2848, A3101 …` | Modellnummern (nur eindeutige) |
+| `releaseYear` | `2023` | |
+| `deviceType` | `PHONE` | PHONE / FEATURE / TABLET / WATCH |
+| `os` | `IOS` | ANDROID / IOS / … |
+| `variant` | `null` | z. B. `EU · Exynos` |
+| `display` | `6.1" OLED, 2556 × 1179` | |
+| `processor` | `Apple A17 Pro` | |
+| `ram` | `8 GB` | |
+| `storage` | `128 GB / 256 GB / 512 GB / 1 TB` | |
+| `camera` | `48 + 12 + 12 MP` | Rückkameras |
+| `battery` | `3274 mAh` | |
+| `charging` | `27 W Kabel · 15 W kabellos` | |
+| `androidVersion` | `iOS 17 → aktuell` | Start → letzte Version (bei iPhones iOS) |
+| `dimensions` | `146.6 × 70.6 × 8.25 mm` | H × B × T |
+| `weight` | `187 g` | |
+| `ipRating` | `IP68` | |
+| `connectivity` | `Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2` | |
+| `availableColors[]` | `Natural Titanium …` | englische Originalnamen |
+| `updatesUntil` | `null` | Apple nennt kein festes Datum |
+| `confirmed[]` | `["ram", "battery", …]` | Felder, bei denen beide Quellen übereinstimmen |
+| `sources[]` | TechAPI, Wikipedia | mit Link und Lizenz |
+| `note` | | Hinweise, z. B. zwei Akkuwerte (SIM/eSIM) |
+
+Ein fehlender Wert ist `null` (bzw. `[]`). **Lieber leer als falsch.**
+
+## Regeln
+
+1. **Quellen:** nur [TechAPI](https://github.com/GetTechAPI/TechAPI) (CC BY-SA 4.0) und Wikipedia (CC BY-SA 4.0). Kein Auslesen von GSMArena, XDA oder Herstellerseiten.
+2. **Abgleich:** Stimmen TechAPI und Wikipedia überein → Feld kommt in `confirmed[]`.
+   Toleranzen: Gewicht ±1.5 g, Masse ±0.15 mm, Display ±0.06", Akku ±0.5 % (mind. 10 mAh).
+3. **Widerspruch:** Zuerst werden die TechAPI-Einzeldatensätze (pro Modellnummer) als Zweitmeinung geprüft. Bleibt der Widerspruch, bleibt das Feld **leer** und landet in `review/conflicts.json`.
+4. **Nur eine Quelle:** Wert wird übernommen, aber nicht als bestätigt markiert (z. B. Farben nur aus Wikipedia, Laden/Konnektivität nur aus TechAPI).
+5. **Plausibilität:** RAM 0–32 GB (kein RAM bei Tastenhandys), Akku 300–12 000 mAh, Gewicht 50–500 g, Display 1–10", Masse 3–260 mm.
+6. **Modellnummern**, die TechAPI mehreren Modellen zuordnet, werden weggelassen.
+
+## Aktualisieren (monatlich)
+
+```
+git clone --depth 1 https://github.com/GetTechAPI/TechAPI.git
+# neue Modelle in tools/wiki_apple.py (bzw. tools/wiki_<marke>.py) eintragen
+python3 tools/build.py TechAPI .
+```
+
+Danach `review/conflicts.json` ansehen, committen und pushen. Die App merkt die neue `version` automatisch.
+
+## Lizenz und Namensnennung
+
+Die Daten stehen unter **Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0 (CC BY-SA 4.0)**.
+
+- Data from TechAPI – <https://github.com/GetTechAPI/TechAPI> (CC BY-SA 4.0)
+- Wikipedia, englische Ausgabe – Infoboxen der jeweiligen iPhone-Artikel (CC BY-SA 4.0); der Link steht in jedem Gerät unter `sources`.
+
+Wer diese Daten weiterverwendet, muss die Quellen nennen und abgeleitete Daten ebenfalls unter CC BY-SA 4.0 veröffentlichen.
+
+Kontakt: A1N · a1n.oneapps@gmail.com

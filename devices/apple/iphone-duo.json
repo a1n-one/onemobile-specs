@@ -1,0 +1,50 @@
+{
+  "id": "apple/iphone-duo",
+  "manufacturer": "Apple",
+  "model": "iPhone Duo",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "7.6\" OLED",
+  "processor": "Apple A20 Pro",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB / 2 TB",
+  "camera": "48 + 48 MP",
+  "battery": null,
+  "charging": null,
+  "androidVersion": "iOS 27 → aktuell",
+  "dimensions": "117.8 × 84.1 × 11.3 mm",
+  "weight": "254 g",
+  "ipRating": "IP68",
+  "connectivity": null,
+  "availableColors": [
+    "Night Sky",
+    "Star White"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "weight",
+    "processor",
+    "androidVersion"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2026/iphone-duo.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_Duo",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Faltbar: innen 7.6\", aussen 5.4\". Masse zusammengeklappt; aufgeklappt 117.8 × 164.6 × 5.2 mm.",
+  "updated": "2026-12-05"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "apple/iphone-17e",
+  "manufacturer": "Apple",
+  "model": "iPhone 17e",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.1\" OLED, 2532 × 1170",
+  "processor": "Apple A19",
+  "ram": "8 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "48 MP",
+  "battery": "4005 mAh",
+  "charging": "30 W Kabel · 25 W kabellos",
+  "androidVersion": "iOS 26 → aktuell",
+  "dimensions": "146.7 × 71.5 × 7.8 mm",
+  "weight": "169 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 6.0 · NFC · USB-C 2.0",
+  "availableColors": [
+    "Soft Pink",
+    "White",
+    "Black"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2026/iphone-17e.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_17e",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

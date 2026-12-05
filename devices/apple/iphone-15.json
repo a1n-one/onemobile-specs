@@ -1,0 +1,63 @@
+{
+  "id": "apple/iphone-15",
+  "manufacturer": "Apple",
+  "model": "iPhone 15",
+  "modelCodes": [
+    "A2846",
+    "A3089",
+    "A3090",
+    "A3092"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.1\" OLED, 2556 × 1179",
+  "processor": "Apple A16 Bionic",
+  "ram": "6 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": "48 + 12 MP",
+  "battery": "3349 mAh",
+  "charging": "20 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 17 → aktuell",
+  "dimensions": "147.6 × 71.6 × 7.8 mm",
+  "weight": "171 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.3 · NFC · USB-C 2.0",
+  "availableColors": [
+    "Blue",
+    "Pink",
+    "Yellow",
+    "Green",
+    "Black"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2023/iphone-15.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_15",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

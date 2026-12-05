@@ -1,0 +1,65 @@
+{
+  "id": "apple/iphone-13-mini",
+  "manufacturer": "Apple",
+  "model": "iPhone 13 mini",
+  "modelCodes": [
+    "A2481",
+    "A2626",
+    "A2628",
+    "A2629",
+    "A2630"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "5.4\" OLED, 2340 × 1080",
+  "processor": "Apple A15 Bionic",
+  "ram": "4 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": "12 + 12 MP",
+  "battery": "2406 mAh",
+  "charging": "20 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 15 → aktuell",
+  "dimensions": "131.5 × 64.2 × 7.65 mm",
+  "weight": "140 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [
+    "Blue",
+    "Green",
+    "Midnight",
+    "Pink",
+    "(PRODUCT)RED",
+    "Starlight"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2021/iphone-13-mini.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_13",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "apple/iphone-11-pro",
+  "manufacturer": "Apple",
+  "model": "iPhone 11 Pro",
+  "modelCodes": [
+    "A2160",
+    "A2215",
+    "A2217"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "5.85\" OLED, 2436 × 1125",
+  "processor": "Apple A13 Bionic",
+  "ram": "4 GB",
+  "storage": "64 GB / 256 GB / 512 GB",
+  "camera": "12 + 12 + 12 MP",
+  "battery": "3046 mAh",
+  "charging": "18 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 13 → aktuell",
+  "dimensions": "144 × 71.4 × 8.1 mm",
+  "weight": "188 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2019/iphone-11-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_11_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

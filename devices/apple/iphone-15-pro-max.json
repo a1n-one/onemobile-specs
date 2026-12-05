@@ -1,0 +1,61 @@
+{
+  "id": "apple/iphone-15-pro-max",
+  "manufacturer": "Apple",
+  "model": "iPhone 15 Pro Max",
+  "modelCodes": [
+    "A2849",
+    "A3105",
+    "A3106"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.7\" OLED, 2796 × 1290",
+  "processor": "Apple A17 Pro",
+  "ram": "8 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "48 + 12 + 12 MP",
+  "battery": "4422 mAh",
+  "charging": "27 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 17 → aktuell",
+  "dimensions": "159.9 × 76.7 × 8.25 mm",
+  "weight": "221 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2",
+  "availableColors": [
+    "White Titanium",
+    "Blue Titanium",
+    "Natural Titanium",
+    "Black Titanium"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2023/iphone-15-pro-max.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_15_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

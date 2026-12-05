@@ -1,0 +1,65 @@
+{
+  "id": "apple/iphone-13",
+  "manufacturer": "Apple",
+  "model": "iPhone 13",
+  "modelCodes": [
+    "A2482",
+    "A2631",
+    "A2633",
+    "A2634",
+    "A2635"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.1\" OLED, 2532 × 1170",
+  "processor": "Apple A15 Bionic",
+  "ram": "4 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": "12 + 12 MP",
+  "battery": "3227 mAh",
+  "charging": "20 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 15 → aktuell",
+  "dimensions": "146.7 × 71.5 × 7.65 mm",
+  "weight": "173 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [
+    "Blue",
+    "Green",
+    "Midnight",
+    "Pink",
+    "(PRODUCT)RED",
+    "Starlight"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2021/iphone-13.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_13",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "apple/iphone-5s",
+  "manufacturer": "Apple",
+  "model": "iPhone 5s",
+  "modelCodes": [
+    "A1453",
+    "A1457",
+    "A1518",
+    "A1528",
+    "A1530",
+    "A1533"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "4\" LCD, 1136 × 640",
+  "processor": "Apple A7",
+  "ram": "1 GB",
+  "storage": "16 GB / 32 GB / 64 GB",
+  "camera": "8 MP",
+  "battery": "1560 mAh",
+  "charging": "5 W Kabel",
+  "androidVersion": "iOS 7 → iOS 12",
+  "dimensions": "123.8 × 58.6 × 7.6 mm",
+  "weight": "112 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 4 · Bluetooth 4.0 · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2013/iphone-5s.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_5s",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "apple/iphone-8-plus",
+  "manufacturer": "Apple",
+  "model": "iPhone 8 Plus",
+  "modelCodes": [
+    "A1864",
+    "A1897",
+    "A1898",
+    "A1899"
+  ],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "5.5\" LCD, 1920 × 1080",
+  "processor": "Apple A11 Bionic",
+  "ram": "3 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "12 + 12 MP",
+  "battery": "2691 mAh",
+  "charging": "18 W Kabel · 7 W kabellos",
+  "androidVersion": "iOS 11 → iOS 16",
+  "dimensions": "158.4 × 78.1 × 7.5 mm",
+  "weight": "202 g",
+  "ipRating": "IP67",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2017/iphone-8-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_8",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

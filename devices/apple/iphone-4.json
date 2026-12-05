@@ -1,0 +1,51 @@
+{
+  "id": "apple/iphone-4",
+  "manufacturer": "Apple",
+  "model": "iPhone 4",
+  "modelCodes": [
+    "A1332",
+    "A1349"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "3.5\" LCD, 960 × 640",
+  "processor": "Apple A4",
+  "ram": null,
+  "storage": "8 GB / 16 GB / 32 GB",
+  "camera": "5 MP",
+  "battery": "1420 mAh",
+  "charging": null,
+  "androidVersion": "iOS 4 → iOS 7.1.2",
+  "dimensions": "115.2 × 58.6 × 9.3 mm",
+  "weight": "137 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "processor",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2010/iphone-4.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_4",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

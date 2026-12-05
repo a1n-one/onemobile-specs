@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.05",
+  "updated": "2026-12-05",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Data from TechAPI (github.com/GetTechAPI/TechAPI) and Wikipedia",
+  "count": 55,
+  "devices": [
+    {
+      "id": "apple/iphone",
+      "manufacturer": "Apple",
+      "model": "iPhone",
+      "modelCodes": [
+        "A1203"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "apple/iphone-3g",
+      "manufacturer": "Apple",
+      "model": "iPhone 3G",
+      "modelCodes": [
+        "A1241",
+        "A1324"
+      ],
+      "releaseYear": 2008,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-3g.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "apple/iphone-3gs",
+      "manufacturer": "Apple",
+      "model": "iPhone 3GS",
+      "modelCodes": [
+        "A1303",
+        "A1325"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-3gs.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "apple/iphone-4",
+      "manufacturer": "Apple",
+      "model": "iPhone 4",
+      "modelCodes": [
+        "A1332",
+        "A1349"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-4.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "apple/iphone-4s",
+      "manufacturer": "Apple",
+      "model": "iPhone 4s",
+      "modelCodes": [
+        "A1387",
+        "A1431"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-4s.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "apple/iphone-5",
+      "manufacturer": "Apple",
+      "model": "iPhone 5",
+      "modelCodes": [
+        "A1428",
+        "A1429",
+        "A1442"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-5.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-5c",
+      "manufacturer": "Apple",
+      "model": "iPhone 5c",
+      "modelCodes": [
+        "A1456",
+        "A1507",
+        "A1516",
+        "A1526",
+        "A1529",
+        "A1532"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-5c.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-5s",
+      "manufacturer": "Apple",
+      "model": "iPhone 5s",
+      "modelCodes": [
+        "A1453",
+        "A1457",
+        "A1518",
+        "A1528",
+        "A1530",
+        "A1533"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-5s.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-6",
+      "manufacturer": "Apple",
+      "model": "iPhone 6",
+      "modelCodes": [
+        "A1549",
+        "A1586",
+        "A1589"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-6.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-6-plus",
+      "manufacturer": "Apple",
+      "model": "iPhone 6 Plus",
+      "modelCodes": [
+        "A1522",
+        "A1524",
+        "A1593"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-6-plus.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-6s",
+      "manufacturer": "Apple",
+      "model": "iPhone 6s",
+      "modelCodes": [
+        "A1633",
+        "A1688",
+        "A1691",
+        "A1700"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-6s.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-6s-plus",
+      "manufacturer": "Apple",
+      "model": "iPhone 6s Plus",
+      "modelCodes": [
+        "A1634",
+        "A1687",
+        "A1690",
+        "A1699"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-6s-plus.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-7",
+      "manufacturer": "Apple",
+      "model": "iPhone 7",
+      "modelCodes": [
+        "A1780"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-7.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-7-plus",
+      "manufacturer": "Apple",
+      "model": "iPhone 7 Plus",
+      "modelCodes": [
+        "A1786"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-7-plus.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-se-1st-gen",
+      "manufacturer": "Apple",
+      "model": "iPhone SE (1. Generation)",
+      "modelCodes": [
+        "A1662",
+        "A1723",
+        "A1724"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-se-1st-gen.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-8",
+      "manufacturer": "Apple",
+      "model": "iPhone 8",
+      "modelCodes": [
+        "A1863",
+        "A1905",
+        "A1906",
+        "A1907"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-8.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-8-plus",
+      "manufacturer": "Apple",
+      "model": "iPhone 8 Plus",
+      "modelCodes": [
+        "A1864",
+        "A1897",
+        "A1898",
+        "A1899"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-8-plus.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-x",
+      "manufacturer": "Apple",
+      "model": "iPhone X",
+      "modelCodes": [],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-x.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-xr",
+      "manufacturer": "Apple",
+      "model": "iPhone XR",
+      "modelCodes": [
+        "A1984",
+        "A2105",
+        "A2106",
+        "A2107",
+        "A2108"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-xr.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-xs",
+      "manufacturer": "Apple",
+      "model": "iPhone XS",
+      "modelCodes": [
+        "A1920",
+        "A2097",
+        "A2098",
+        "A2099",
+        "A2100"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-xs.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-xs-max",
+      "manufacturer": "Apple",
+      "model": "iPhone XS Max",
+      "modelCodes": [
+        "A1921",
+        "A2101",
+        "A2102",
+        "A2103",
+        "A2104"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-xs-max.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-11",
+      "manufacturer": "Apple",
+      "model": "iPhone 11",
+      "modelCodes": [
+        "A2111",
+        "A2221",
+        "A2223"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-11.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-11-pro",
+      "manufacturer": "Apple",
+      "model": "iPhone 11 Pro",
+      "modelCodes": [
+        "A2160",
+        "A2215",
+        "A2217"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-11-pro.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-11-pro-max",
+      "manufacturer": "Apple",
+      "model": "iPhone 11 Pro Max",
+      "modelCodes": [
+        "A2161",
+        "A2218",
+        "A2220"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-11-pro-max.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-12",
+      "manufacturer": "Apple",
+      "model": "iPhone 12",
+      "modelCodes": [
+        "A2172",
+        "A2402",
+        "A2403",
+        "A2404",
+        "A2405"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-12.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-12-pro",
+      "manufacturer": "Apple",
+      "model": "iPhone 12 Pro",
+      "modelCodes": [
+        "A2341",
+        "A2406",
+        "A2407",
+        "A2408",
+        "A2409"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-12-pro.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-12-pro-max",
+      "manufacturer": "Apple",
+      "model": "iPhone 12 Pro Max",
+      "modelCodes": [
+        "A2342",
+        "A2410",
+        "A2411",
+        "A2412",
+        "A2413"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-12-pro-max.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-12-mini",
+      "manufacturer": "Apple",
+      "model": "iPhone 12 mini",
+      "modelCodes": [
+        "A2176",
+        "A2398",
+        "A2399",
+        "A2400",
+        "A2401"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-12-mini.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-se-2nd-gen",
+      "manufacturer": "Apple",
+      "model": "iPhone SE (2. Generation)",
+      "modelCodes": [
+        "A2275",
+        "A2296",
+        "A2297",
+        "A2298"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-se-2nd-gen.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-13",
+      "manufacturer": "Apple",
+      "model": "iPhone 13",
+      "modelCodes": [
+        "A2482",
+        "A2631",
+        "A2633",
+        "A2634",
+        "A2635"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-13.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-13-pro",
+      "manufacturer": "Apple",
+      "model": "iPhone 13 Pro",
+      "modelCodes": [
+        "A2483",
+        "A2636",
+        "A2638",
+        "A2639",
+        "A2640"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-13-pro.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-13-pro-max",
+      "manufacturer": "Apple",
+      "model": "iPhone 13 Pro Max",
+      "modelCodes": [
+        "A2484",
+        "A2641",
+        "A2643",
+        "A2644",
+        "A2645"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-13-pro-max.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "apple/iphone-13-mini",
+      "manufacturer": "Apple",
+      "model": "iPhone 13 mini",
+      "modelCodes": [
+        "A2481",
+        "A2626",
+        "A2628",
+        "A2629",
+        "A2630"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-13-mini.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-14",
+      "manufacturer": "Apple",
+      "model": "iPhone 14",
+      "modelCodes": [
+        "A2649",
+        "A2881",
+        "A2882",
+        "A2883",
+        "A2884"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-14.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-14-plus",
+      "manufacturer": "Apple",
+      "model": "iPhone 14 Plus",
+      "modelCodes": [
+        "A2632",
+        "A2885",
+        "A2886",
+        "A2887",
+        "A2888"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-14-plus.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-14-pro",
+      "manufacturer": "Apple",
+      "model": "iPhone 14 Pro",
+      "modelCodes": [
+        "A2650",
+        "A2889",
+        "A2890",
+        "A2891",
+        "A2892"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-14-pro.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-14-pro-max",
+      "manufacturer": "Apple",
+      "model": "iPhone 14 Pro Max",
+      "modelCodes": [
+        "A2651",
+        "A2893",
+        "A2894",
+        "A2895",
+        "A2896"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-14-pro-max.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-se-3rd-gen",
+      "manufacturer": "Apple",
+      "model": "iPhone SE (3. Generation)",
+      "modelCodes": [
+        "A2595",
+        "A2782",
+        "A2783",
+        "A2784",
+        "A2785"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-se-3rd-gen.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-15",
+      "manufacturer": "Apple",
+      "model": "iPhone 15",
+      "modelCodes": [
+        "A2846",
+        "A3089",
+        "A3090",
+        "A3092"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-15.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-15-plus",
+      "manufacturer": "Apple",
+      "model": "iPhone 15 Plus",
+      "modelCodes": [
+        "A2847",
+        "A3093",
+        "A3094",
+        "A3096"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-15-plus.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-15-pro",
+      "manufacturer": "Apple",
+      "model": "iPhone 15 Pro",
+      "modelCodes": [
+        "A2848",
+        "A3101",
+        "A3102"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-15-pro.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-15-pro-max",
+      "manufacturer": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "modelCodes": [
+        "A2849",
+        "A3105",
+        "A3106"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-15-pro-max.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-16",
+      "manufacturer": "Apple",
+      "model": "iPhone 16",
+      "modelCodes": [
+        "A3286",
+        "A3287",
+        "A3288"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-16.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-16-plus",
+      "manufacturer": "Apple",
+      "model": "iPhone 16 Plus",
+      "modelCodes": [
+        "A3289",
+        "A3290",
+        "A3291"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-16-plus.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-16-pro",
+      "manufacturer": "Apple",
+      "model": "iPhone 16 Pro",
+      "modelCodes": [
+        "A3083",
+        "A3292",
+        "A3293",
+        "A3294"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-16-pro.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-16-pro-max",
+      "manufacturer": "Apple",
+      "model": "iPhone 16 Pro Max",
+      "modelCodes": [
+        "A3084",
+        "A3295",
+        "A3296",
+        "A3297"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-16-pro-max.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-16e",
+      "manufacturer": "Apple",
+      "model": "iPhone 16e",
+      "modelCodes": [
+        "A3212",
+        "A3408",
+        "A3409",
+        "A3410"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-16e.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-17",
+      "manufacturer": "Apple",
+      "model": "iPhone 17",
+      "modelCodes": [
+        "A3258",
+        "A3519",
+        "A3520",
+        "A3521"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-17.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-17-pro",
+      "manufacturer": "Apple",
+      "model": "iPhone 17 Pro",
+      "modelCodes": [
+        "A3256",
+        "A3522",
+        "A3523",
+        "A3524"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-17-pro.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-17-pro-max",
+      "manufacturer": "Apple",
+      "model": "iPhone 17 Pro Max",
+      "modelCodes": [
+        "A3257",
+        "A3525",
+        "A3526",
+        "A3527"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-17-pro-max.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-air",
+      "manufacturer": "Apple",
+      "model": "iPhone Air",
+      "modelCodes": [
+        "A3260",
+        "A3516",
+        "A3517",
+        "A3518"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-air.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-17e",
+      "manufacturer": "Apple",
+      "model": "iPhone 17e",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-17e.json",
+      "confirmedCount": 11
+    },
+    {
+      "id": "apple/iphone-18-pro",
+      "manufacturer": "Apple",
+      "model": "iPhone 18 Pro",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-18-pro.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "apple/iphone-18-pro-max",
+      "manufacturer": "Apple",
+      "model": "iPhone 18 Pro Max",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-18-pro-max.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "apple/iphone-duo",
+      "manufacturer": "Apple",
+      "model": "iPhone Duo",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "IOS",
+      "path": "devices/apple/iphone-duo.json",
+      "confirmedCount": 6
+    }
+  ]
+}

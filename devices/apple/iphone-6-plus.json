@@ -1,0 +1,55 @@
+{
+  "id": "apple/iphone-6-plus",
+  "manufacturer": "Apple",
+  "model": "iPhone 6 Plus",
+  "modelCodes": [
+    "A1522",
+    "A1524",
+    "A1593"
+  ],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "5.5\" LCD, 1920 × 1080",
+  "processor": "Apple A8",
+  "ram": "1 GB",
+  "storage": "16 GB / 64 GB / 128 GB",
+  "camera": "8 MP",
+  "battery": "2915 mAh",
+  "charging": "5 W Kabel",
+  "androidVersion": "iOS 8 → iOS 12.5.8",
+  "dimensions": "158.1 × 77.8 × 7.1 mm",
+  "weight": "172 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 5 · Bluetooth 4.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2014/iphone-6-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_6",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

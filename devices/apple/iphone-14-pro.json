@@ -1,0 +1,63 @@
+{
+  "id": "apple/iphone-14-pro",
+  "manufacturer": "Apple",
+  "model": "iPhone 14 Pro",
+  "modelCodes": [
+    "A2650",
+    "A2889",
+    "A2890",
+    "A2891",
+    "A2892"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.1\" OLED, 2556 × 1179",
+  "processor": "Apple A16 Bionic",
+  "ram": "6 GB",
+  "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+  "camera": "48 + 12 + 12 MP",
+  "battery": "3200 mAh",
+  "charging": "27 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 16 → aktuell",
+  "dimensions": "147.5 × 71.5 × 7.85 mm",
+  "weight": "206 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · Lightning",
+  "availableColors": [
+    "Deep Purple",
+    "Gold",
+    "Silver",
+    "Space Black"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2022/iphone-14-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_14_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

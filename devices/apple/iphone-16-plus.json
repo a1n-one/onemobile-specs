@@ -1,0 +1,62 @@
+{
+  "id": "apple/iphone-16-plus",
+  "manufacturer": "Apple",
+  "model": "iPhone 16 Plus",
+  "modelCodes": [
+    "A3289",
+    "A3290",
+    "A3291"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.7\" OLED, 2796 × 1290",
+  "processor": "Apple A18",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": "48 + 12 MP",
+  "battery": "4674 mAh",
+  "charging": "27 W Kabel · 25 W kabellos",
+  "androidVersion": "iOS 18 → aktuell",
+  "dimensions": "160.9 × 77.8 × 7.8 mm",
+  "weight": "199 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 5.3 · NFC · USB-C 2.0",
+  "availableColors": [
+    "Ultramarine",
+    "Teal",
+    "Pink",
+    "White",
+    "Black"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2024/iphone-16-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_16",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

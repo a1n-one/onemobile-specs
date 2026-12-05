@@ -1,0 +1,51 @@
+[
+  {
+    "id": "apple/iphone-3g",
+    "field": "ram",
+    "wikipedia": 0.125,
+    "techapi": 1,
+    "techapiVariants": 1
+  },
+  {
+    "id": "apple/iphone-3gs",
+    "field": "ram",
+    "wikipedia": 0.25,
+    "techapi": 1,
+    "techapiVariants": 1
+  },
+  {
+    "id": "apple/iphone-4",
+    "field": "ram",
+    "wikipedia": 0.5,
+    "techapi": 1,
+    "techapiVariants": 1
+  },
+  {
+    "id": "apple/iphone-4s",
+    "field": "ram",
+    "wikipedia": 0.5,
+    "techapi": 1,
+    "techapiVariants": 1
+  },
+  {
+    "id": "apple/iphone-12-pro",
+    "field": "weight",
+    "wikipedia": 189,
+    "techapi": 187.0,
+    "techapiVariants": 187.0
+  },
+  {
+    "id": "apple/iphone-13-pro-max",
+    "field": "weight",
+    "wikipedia": 240,
+    "techapi": 238.0,
+    "techapiVariants": 238.0
+  },
+  {
+    "id": "apple/iphone-duo",
+    "field": "battery",
+    "wikipedia": 4883,
+    "techapi": 5400,
+    "techapiVariants": null
+  }
+]

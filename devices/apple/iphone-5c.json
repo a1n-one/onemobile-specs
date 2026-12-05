@@ -1,0 +1,58 @@
+{
+  "id": "apple/iphone-5c",
+  "manufacturer": "Apple",
+  "model": "iPhone 5c",
+  "modelCodes": [
+    "A1456",
+    "A1507",
+    "A1516",
+    "A1526",
+    "A1529",
+    "A1532"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "4\" LCD, 1136 × 640",
+  "processor": "Apple A6",
+  "ram": "1 GB",
+  "storage": "8 GB / 16 GB / 32 GB",
+  "camera": "8 MP",
+  "battery": "1510 mAh",
+  "charging": "5 W Kabel",
+  "androidVersion": "iOS 7 → iOS 10.3.3",
+  "dimensions": "124.4 × 59.2 × 8.97 mm",
+  "weight": "132 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 4 · Bluetooth 4.0 · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2013/iphone-5c.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_5c",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

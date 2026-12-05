@@ -1,0 +1,61 @@
+{
+  "id": "apple/iphone-6s",
+  "manufacturer": "Apple",
+  "model": "iPhone 6s",
+  "modelCodes": [
+    "A1633",
+    "A1688",
+    "A1691",
+    "A1700"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "4.7\" LCD, 1334 × 750",
+  "processor": "Apple A9",
+  "ram": "2 GB",
+  "storage": "16 GB / 32 GB / 64 GB / 128 GB",
+  "camera": "12 MP",
+  "battery": "1715 mAh",
+  "charging": "5 W Kabel",
+  "androidVersion": "iOS 9 → iOS 15",
+  "dimensions": "138.3 × 67.1 × 7.1 mm",
+  "weight": "143 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 5 · Bluetooth 4.2 · NFC · Lightning",
+  "availableColors": [
+    "Space Grey",
+    "Silver",
+    "Rose Gold",
+    "Gold"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2015/iphone-6s.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_6s",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

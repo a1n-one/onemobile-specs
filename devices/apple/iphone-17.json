@@ -1,0 +1,63 @@
+{
+  "id": "apple/iphone-17",
+  "manufacturer": "Apple",
+  "model": "iPhone 17",
+  "modelCodes": [
+    "A3258",
+    "A3519",
+    "A3520",
+    "A3521"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.3\" OLED, 2622 × 1206",
+  "processor": "Apple A19",
+  "ram": "8 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "48 + 48 MP",
+  "battery": "3692 mAh",
+  "charging": "40 W Kabel · 25 W kabellos",
+  "androidVersion": "iOS 26 → aktuell",
+  "dimensions": "149.6 × 71.5 × 7.95 mm",
+  "weight": "177 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 6.0 · NFC · USB-C 2.0",
+  "availableColors": [
+    "Lavender",
+    "Sage",
+    "Mist Blue",
+    "White",
+    "Black"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2025/iphone-17.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_17",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

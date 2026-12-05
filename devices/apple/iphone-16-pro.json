@@ -1,0 +1,62 @@
+{
+  "id": "apple/iphone-16-pro",
+  "manufacturer": "Apple",
+  "model": "iPhone 16 Pro",
+  "modelCodes": [
+    "A3083",
+    "A3292",
+    "A3293",
+    "A3294"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.3\" OLED, 2622 × 1206",
+  "processor": "Apple A18 Pro",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+  "camera": "48 + 48 + 12 MP",
+  "battery": "3582 mAh",
+  "charging": "27 W Kabel · 25 W kabellos",
+  "androidVersion": "iOS 18 → aktuell",
+  "dimensions": "149.6 × 71.5 × 8.25 mm",
+  "weight": "199 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 5.3 · NFC · USB-C 3.0",
+  "availableColors": [
+    "Desert Titanium",
+    "Natural Titanium",
+    "White Titanium",
+    "Black Titanium"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2024/iphone-16-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_16_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

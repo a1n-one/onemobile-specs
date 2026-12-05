@@ -1,0 +1,63 @@
+{
+  "id": "apple/iphone-13-pro-max",
+  "manufacturer": "Apple",
+  "model": "iPhone 13 Pro Max",
+  "modelCodes": [
+    "A2484",
+    "A2641",
+    "A2643",
+    "A2644",
+    "A2645"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.7\" OLED, 2778 × 1284",
+  "processor": "Apple A15 Bionic",
+  "ram": "6 GB",
+  "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+  "camera": "12 + 12 + 12 MP",
+  "battery": "4352 mAh",
+  "charging": "27 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 15 → aktuell",
+  "dimensions": "160.8 × 78.1 × 7.65 mm",
+  "weight": null,
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [
+    "Sierra Blue",
+    "Graphite",
+    "Gold",
+    "Silver",
+    "Alpine Green"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2021/iphone-13-pro-max.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_13_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

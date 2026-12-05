@@ -1,0 +1,57 @@
+{
+  "id": "apple/iphone-8",
+  "manufacturer": "Apple",
+  "model": "iPhone 8",
+  "modelCodes": [
+    "A1863",
+    "A1905",
+    "A1906",
+    "A1907"
+  ],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "4.7\" LCD, 1334 × 750",
+  "processor": "Apple A11 Bionic",
+  "ram": "2 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "12 MP",
+  "battery": "1821 mAh",
+  "charging": "18 W Kabel · 7 W kabellos",
+  "androidVersion": "iOS 11 → iOS 16",
+  "dimensions": "138.4 × 67.3 × 7.3 mm",
+  "weight": "148 g",
+  "ipRating": "IP67",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2017/iphone-8.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_8",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

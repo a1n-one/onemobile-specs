@@ -1,0 +1,61 @@
+{
+  "id": "apple/iphone-17-pro",
+  "manufacturer": "Apple",
+  "model": "iPhone 17 Pro",
+  "modelCodes": [
+    "A3256",
+    "A3522",
+    "A3523",
+    "A3524"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.3\" OLED, 2622 × 1206",
+  "processor": "Apple A19 Pro",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "48 + 48 + 48 MP",
+  "battery": "3988 mAh (nur eSIM: 4252 mAh)",
+  "charging": "40 W Kabel · 25 W kabellos",
+  "androidVersion": "iOS 26 → aktuell",
+  "dimensions": "150 × 71.9 × 8.75 mm",
+  "weight": "206 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 6.0 · NFC · USB-C 3.0",
+  "availableColors": [
+    "Cosmic Orange",
+    "Deep Blue",
+    "Silver"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2025/iphone-17-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_17_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": "Akku: 3988 mAh mit physischer SIM, 4252 mAh bei eSIM-only",
+  "updated": "2026-12-05"
+}

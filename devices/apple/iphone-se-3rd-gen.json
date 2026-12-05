@@ -1,0 +1,62 @@
+{
+  "id": "apple/iphone-se-3rd-gen",
+  "manufacturer": "Apple",
+  "model": "iPhone SE (3. Generation)",
+  "modelCodes": [
+    "A2595",
+    "A2782",
+    "A2783",
+    "A2784",
+    "A2785"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "4.7\" LCD, 1334 × 750",
+  "processor": "Apple A15 Bionic",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "12 MP",
+  "battery": "2018 mAh",
+  "charging": "20 W Kabel · 7 W kabellos",
+  "androidVersion": "iOS 15 → aktuell",
+  "dimensions": "138.4 × 67.3 × 7.3 mm",
+  "weight": "144 g",
+  "ipRating": "IP67",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [
+    "Midnight",
+    "(PRODUCT)RED",
+    "Starlight"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2022/iphone-se-3rd-gen.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_SE_(3rd_generation)",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

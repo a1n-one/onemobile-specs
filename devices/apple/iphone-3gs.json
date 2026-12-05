@@ -1,0 +1,50 @@
+{
+  "id": "apple/iphone-3gs",
+  "manufacturer": "Apple",
+  "model": "iPhone 3GS",
+  "modelCodes": [
+    "A1303",
+    "A1325"
+  ],
+  "releaseYear": 2009,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "3.5\" LCD, 480 × 320",
+  "processor": "Samsung S5PC100",
+  "ram": null,
+  "storage": "8 GB / 16 GB / 32 GB",
+  "camera": "3 MP",
+  "battery": "1220 mAh",
+  "charging": null,
+  "androidVersion": "iOS 3 → iOS 6.1.6",
+  "dimensions": "115.5 × 62.1 × 12.3 mm",
+  "weight": "135 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2009/iphone-3gs.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_3GS",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

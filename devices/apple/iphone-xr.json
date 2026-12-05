@@ -1,0 +1,58 @@
+{
+  "id": "apple/iphone-xr",
+  "manufacturer": "Apple",
+  "model": "iPhone XR",
+  "modelCodes": [
+    "A1984",
+    "A2105",
+    "A2106",
+    "A2107",
+    "A2108"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.1\" LCD, 1792 × 828",
+  "processor": "Apple A12 Bionic",
+  "ram": "3 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "12 MP",
+  "battery": "2942 mAh",
+  "charging": "15 W Kabel · 7 W kabellos",
+  "androidVersion": "iOS 12 → iOS 18",
+  "dimensions": "150.9 × 75.7 × 8.3 mm",
+  "weight": "194 g",
+  "ipRating": "IP67",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2018/iphone-xr.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_XR",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

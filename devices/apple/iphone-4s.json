@@ -1,0 +1,51 @@
+{
+  "id": "apple/iphone-4s",
+  "manufacturer": "Apple",
+  "model": "iPhone 4s",
+  "modelCodes": [
+    "A1387",
+    "A1431"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "3.5\" LCD, 960 × 640",
+  "processor": "Apple A5",
+  "ram": null,
+  "storage": "8 GB / 16 GB / 32 GB / 64 GB",
+  "camera": "8 MP",
+  "battery": "1430 mAh",
+  "charging": null,
+  "androidVersion": "iOS 5 → iOS 9.3.6",
+  "dimensions": "115.2 × 58.6 × 9.3 mm",
+  "weight": "140 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "processor",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2011/iphone-4s.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_4s",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

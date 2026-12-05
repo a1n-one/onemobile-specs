@@ -1,0 +1,50 @@
+{
+  "id": "apple/iphone",
+  "manufacturer": "Apple",
+  "model": "iPhone",
+  "modelCodes": [
+    "A1203"
+  ],
+  "releaseYear": 2007,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "3.5\" LCD, 480 × 320",
+  "processor": null,
+  "ram": "128 MB",
+  "storage": "4 GB / 8 GB / 16 GB",
+  "camera": "2 MP",
+  "battery": "1400 mAh",
+  "charging": null,
+  "androidVersion": "iOS 1 → iOS 3.1.3",
+  "dimensions": "115 × 61 × 11.6 mm",
+  "weight": "135 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.0 (headset support only) · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2007/iphone.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

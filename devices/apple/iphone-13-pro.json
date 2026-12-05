@@ -1,0 +1,64 @@
+{
+  "id": "apple/iphone-13-pro",
+  "manufacturer": "Apple",
+  "model": "iPhone 13 Pro",
+  "modelCodes": [
+    "A2483",
+    "A2636",
+    "A2638",
+    "A2639",
+    "A2640"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.1\" OLED, 2532 × 1170",
+  "processor": "Apple A15 Bionic",
+  "ram": "6 GB",
+  "storage": "128 GB / 256 GB / 512 GB / 1 TB",
+  "camera": "12 + 12 + 12 MP",
+  "battery": "3095 mAh",
+  "charging": "20 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 15 → aktuell",
+  "dimensions": "146.7 × 71.5 × 7.65 mm",
+  "weight": "204 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [
+    "Sierra Blue",
+    "Graphite",
+    "Gold",
+    "Silver",
+    "Alpine Green"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2021/iphone-13-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_13_Pro",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

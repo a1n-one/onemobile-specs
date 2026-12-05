@@ -1,0 +1,65 @@
+{
+  "id": "apple/iphone-14-plus",
+  "manufacturer": "Apple",
+  "model": "iPhone 14 Plus",
+  "modelCodes": [
+    "A2632",
+    "A2885",
+    "A2886",
+    "A2887",
+    "A2888"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.7\" OLED, 2778 × 1284",
+  "processor": "Apple A15 Bionic",
+  "ram": "6 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": "12 + 12 MP",
+  "battery": "4325 mAh",
+  "charging": "20 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 16 → aktuell",
+  "dimensions": "160.8 × 78.1 × 7.8 mm",
+  "weight": "203 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.3 · NFC · USB-C 2.0",
+  "availableColors": [
+    "Blue",
+    "Midnight",
+    "(PRODUCT)RED",
+    "Starlight",
+    "Purple",
+    "Yellow"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2022/iphone-14-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_14",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

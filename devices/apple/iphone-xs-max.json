@@ -1,0 +1,57 @@
+{
+  "id": "apple/iphone-xs-max",
+  "manufacturer": "Apple",
+  "model": "iPhone XS Max",
+  "modelCodes": [
+    "A1921",
+    "A2101",
+    "A2102",
+    "A2103",
+    "A2104"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "6.46\" OLED, 2688 × 1242",
+  "processor": "Apple A12 Bionic",
+  "ram": "4 GB",
+  "storage": "64 GB / 256 GB / 512 GB",
+  "camera": "12 + 12 MP",
+  "battery": "3174 mAh",
+  "charging": "18 W Kabel · 7.5 W kabellos",
+  "androidVersion": "iOS 12 → iOS 18",
+  "dimensions": "157.5 × 77.4 × 7.7 mm",
+  "weight": "208 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2018/iphone-xs-max.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_XS",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

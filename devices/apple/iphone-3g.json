@@ -1,0 +1,50 @@
+{
+  "id": "apple/iphone-3g",
+  "manufacturer": "Apple",
+  "model": "iPhone 3G",
+  "modelCodes": [
+    "A1241",
+    "A1324"
+  ],
+  "releaseYear": 2008,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "3.5\" LCD, 480 × 320",
+  "processor": null,
+  "ram": null,
+  "storage": "8 GB / 16 GB",
+  "camera": "2 MP",
+  "battery": "1150 mAh",
+  "charging": null,
+  "androidVersion": "iOS 2 → iOS 4.2.1",
+  "dimensions": "115.5 × 62.1 × 12.3 mm",
+  "weight": "133 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.0 · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "weight",
+    "display",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2008/iphone-3g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_3G",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}

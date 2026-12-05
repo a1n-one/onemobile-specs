@@ -1,0 +1,58 @@
+{
+  "id": "apple/iphone-12-mini",
+  "manufacturer": "Apple",
+  "model": "iPhone 12 mini",
+  "modelCodes": [
+    "A2176",
+    "A2398",
+    "A2399",
+    "A2400",
+    "A2401"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "IOS",
+  "variant": null,
+  "display": "5.4\" OLED, 2340 × 1080",
+  "processor": "Apple A14 Bionic",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "12 + 12 MP",
+  "battery": "2227 mAh",
+  "charging": "20 W Kabel · 15 W kabellos",
+  "androidVersion": "iOS 14 → aktuell",
+  "dimensions": "131.5 × 64.2 × 7.4 mm",
+  "weight": "133 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating",
+    "camera"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2020/iphone-12-mini.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IPhone_12",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "note": null,
+  "updated": "2026-12-05"
+}
