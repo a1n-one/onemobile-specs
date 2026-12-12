@@ -1,0 +1,66 @@
+{
+  "id": "blackberry/torch-9850-9860",
+  "manufacturer": "BlackBerry",
+  "model": "Torch 9850/9860",
+  "modelCodes": [],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "BLACKBERRY",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1230 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "135 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2011/blackberry-torch-9850-9860.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "135 g",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "BlackBerry OS",
+        "source": ""
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1230 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

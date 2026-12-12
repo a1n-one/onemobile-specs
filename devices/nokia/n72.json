@@ -1,0 +1,102 @@
+{
+  "id": "nokia/n72",
+  "manufacturer": "Nokia",
+  "model": "N72",
+  "modelCodes": [],
+  "releaseYear": 2006,
+  "deviceType": "PHONE",
+  "os": "SYMBIAN",
+  "variant": null,
+  "display": "2.15\" Color TN-TFT LCD, 208 × 176",
+  "processor": "Texas Instruments Omap 1710",
+  "ram": null,
+  "storage": null,
+  "camera": "2 MP",
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "124 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.0 · Pop-Port 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "camera": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/n72.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2006,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "124 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.15\" Color TN-TFT LCD, 208 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 256K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "130 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Symbian",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Texas Instruments Omap 1710",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Pop-Port 2.0",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

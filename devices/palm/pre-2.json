@@ -1,0 +1,109 @@
+{
+  "id": "palm/pre-2",
+  "manufacturer": "Palm",
+  "model": "Pre 2",
+  "modelCodes": [],
+  "releaseYear": 2010,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "3.1\" TFT capacitive touchscreen, 16M colors, 480 × 320",
+  "processor": "Ti Omap 3630",
+  "ram": null,
+  "storage": null,
+  "camera": "5 MP",
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "145 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2010/pre-2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "145 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.1\" TFT capacitive touchscreen, 16M colors, 480 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "186 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Ti Omap 3630",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "5 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP, EDR",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

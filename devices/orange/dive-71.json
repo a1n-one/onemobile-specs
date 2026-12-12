@@ -1,0 +1,106 @@
+{
+  "id": "orange/dive-71",
+  "manufacturer": "Orange",
+  "model": "Dive 71",
+  "modelCodes": [],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.2\" Color IPS TFT LCD, 1280 × 720",
+  "processor": "Mediatek Mt6735",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2540 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "135 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Eastern Europe",
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/orange/2016/orange-dive-71-lte-dual-sim.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2016,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2016-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "135 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.2\" Color IPS TFT LCD, 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "283 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Mediatek Mt6735",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2540 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

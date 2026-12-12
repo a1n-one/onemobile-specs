@@ -1,0 +1,173 @@
+{
+  "id": "huawei/p50-pro",
+  "manufacturer": "Huawei",
+  "model": "P50 Pro",
+  "modelCodes": [
+    "JAD-AL50",
+    "JAD-L09",
+    "JAD-L29",
+    "JAD-LX9"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "HARMONYOS",
+  "variant": null,
+  "display": "6.59\" AM-OLED, 2700 × 1228",
+  "processor": null,
+  "ram": "8 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "64 + 50 + 40 + 13 MP",
+  "battery": "4360 mAh",
+  "charging": "66 W Kabel · 50 W kabellos",
+  "androidVersion": "HarmonyOS 2",
+  "dimensions": "158.8 × 72.8 × 8.5 mm",
+  "weight": "195 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "South America",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2021/p50-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2021-08-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "158.8 × 72.8 × 8.5 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "195 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.59\" AM-OLED, 2700 × 1228",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "450 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "HarmonyOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "HarmonyOS 2",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "13 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4360 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "66 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "JAD-AL50",
+          "JAD-L09",
+          "JAD-L29",
+          "JAD-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

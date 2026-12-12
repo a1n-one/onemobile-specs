@@ -1,0 +1,155 @@
+{
+  "id": "wiko/view-2-plus",
+  "manufacturer": "Wiko",
+  "model": "View 2 Plus",
+  "modelCodes": [
+    "M2356"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.93\" Color IPS TFT LCD, 1512 × 720",
+  "processor": "Snapdragon 450",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "12 MP",
+  "battery": "4000 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "166 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.2 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/wiko/2018/view2-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "166 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.93\" Color IPS TFT LCD, 1512 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "282 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 450",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.2, A2DP, LE",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0, USB On-The-Go",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "M2356"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

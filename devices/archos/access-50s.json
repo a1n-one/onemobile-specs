@@ -1,0 +1,116 @@
+{
+  "id": "archos/access-50s",
+  "manufacturer": "Archos",
+  "model": "Access 50s",
+  "modelCodes": [],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.95\" Color TN-TFT LCD, 960 × 480",
+  "processor": "Unisoc Sc9832E",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "150 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Central America",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe",
+    "Worldwide"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/archos/2018/archos-access-50s-global-dual-sim-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2018-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "150 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.95\" Color TN-TFT LCD, 960 × 480",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "217 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Unisoc Sc9832E",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2000 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

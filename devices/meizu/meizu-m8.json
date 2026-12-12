@@ -1,0 +1,92 @@
+{
+  "id": "meizu/meizu-m8",
+  "manufacturer": "Meizu",
+  "model": "Meizu M8",
+  "modelCodes": [],
+  "releaseYear": 2007,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "3.4\", 720 × 480",
+  "processor": null,
+  "ram": "256 MB",
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "105 × 58 × 11.8 mm",
+  "weight": "118 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/meizu/2007/meizu-m8.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2007-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "105 × 58 × 11.8 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "118 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.4\", 720 × 480",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "255 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "256 MB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1200 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "ulefone/power-3s",
+  "manufacturer": "Ulefone",
+  "model": "Power 3s",
+  "modelCodes": [],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6\" Color IPS TFT LCD, 2160 × 1080",
+  "processor": "Helio P23",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "13 MP",
+  "battery": "6350 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 7",
+  "dimensions": null,
+  "weight": "210 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.1 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/ulefone/2018/power-3s-dual-sim-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2018-02-02",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "210 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6\" Color IPS TFT LCD, 2160 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "402 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 7",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio P23",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 4.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "6350 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "sony-ericsson/live-with-walkman",
+  "manufacturer": "Sony Ericsson",
+  "model": "Live with Walkman",
+  "modelCodes": [],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.2\" TFT capacitive touchscreen, 16M colors, 480 × 320",
+  "processor": "Qualcomm Snapdragon S2",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": "5 MP",
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "115 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0, USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2011/live-with-walkman.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "115 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.2\" TFT capacitive touchscreen, 16M colors, 480 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "180 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Qualcomm Snapdragon S2",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "5 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, DLNA, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP, EDR",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0, USB Host",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1200 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

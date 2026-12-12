@@ -1,0 +1,147 @@
+{
+  "id": "huawei/huawei-y6",
+  "manufacturer": "Huawei",
+  "model": "Huawei Y6",
+  "modelCodes": [
+    "SCL-L01",
+    "SCL-L02",
+    "SCL-L03",
+    "SCL-L32",
+    "SCL-U31"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\" Color IPS TFT LCD, 1280 × 720",
+  "processor": "Snapdragon 210",
+  "ram": "1 GB / 2 GB",
+  "storage": "8 GB",
+  "camera": "8 MP",
+  "battery": "2200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.1 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "South America"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2015/y6.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5\" Color IPS TFT LCD, 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "294 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 210",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB / 2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "8 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "2 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.1, LE",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2200 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SCL-L01",
+          "SCL-L02",
+          "SCL-L03",
+          "SCL-L32",
+          "SCL-U31"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

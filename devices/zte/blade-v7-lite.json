@@ -1,0 +1,127 @@
+{
+  "id": "zte/blade-v7-lite",
+  "manufacturer": "ZTE",
+  "model": "Blade V7 Lite",
+  "modelCodes": [],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\" Color IPS TFT LCD, 1280 × 720",
+  "processor": "Mediatek Mt6735P",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": "13 MP",
+  "battery": "2500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/zte/2016/blade-v7-lite.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2016,
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5\" Color IPS TFT LCD, 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "294 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Mediatek Mt6735P",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

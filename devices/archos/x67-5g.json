@@ -1,0 +1,142 @@
+{
+  "id": "archos/x67-5g",
+  "manufacturer": "Archos",
+  "model": "X67 5G",
+  "modelCodes": [],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\" Color IPS TFT LCD, 2400 × 1080",
+  "processor": "Dimensity 800",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": "48 MP",
+  "battery": "8000 mAh",
+  "charging": "18 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "380 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.1 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/archos/2021/x67-5g-global-dual-sim-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2021-02-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "380 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\" Color IPS TFT LCD, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "395 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Dimensity 800",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "8000 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "18 W",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

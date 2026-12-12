@@ -1,0 +1,101 @@
+{
+  "id": "nokia/e61",
+  "manufacturer": "Nokia",
+  "model": "E61",
+  "modelCodes": [],
+  "releaseYear": 2005,
+  "deviceType": "PHONE",
+  "os": "SYMBIAN",
+  "variant": null,
+  "display": "2.9\" TFT, 16M colors, 320 × 240",
+  "processor": "Texas Instruments Omap 1710",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "144 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11i/e/g · Bluetooth 1.2 · Pop-Port",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2005/e61.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2005,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "144 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.9\" TFT, 16M colors, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "138 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Symbian",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Texas Instruments Omap 1710",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11i/e/g, VoIP over WLAN",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 1.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Pop-Port",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

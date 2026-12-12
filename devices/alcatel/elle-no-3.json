@@ -1,0 +1,95 @@
+{
+  "id": "alcatel/elle-no-3",
+  "manufacturer": "Alcatel",
+  "model": "ELLE No 3",
+  "modelCodes": [],
+  "releaseYear": 2007,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "1.9\" TFT, 256K colors, 220 × 176",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "1.3 MP",
+  "battery": "700 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "99 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.0 · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2007/elle-no-3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "99 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.9\" TFT, 256K colors, 220 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 256K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "148 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "1.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.0, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "700 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

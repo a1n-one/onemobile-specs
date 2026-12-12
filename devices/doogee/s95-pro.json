@@ -1,0 +1,142 @@
+{
+  "id": "doogee/s95-pro",
+  "manufacturer": "Doogee",
+  "model": "S95 Pro",
+  "modelCodes": [],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\" Color IPS TFT LCD, 2340 × 1080",
+  "processor": "Helio P90",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": "48 MP",
+  "battery": "5150 mAh",
+  "charging": "24 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "285 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth Yes · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/doogee/2020/s95-pro-global-dual-sim-td-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "285 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.3\" Color IPS TFT LCD, 2340 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "409 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio P90",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth Yes",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5150 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "24 W",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

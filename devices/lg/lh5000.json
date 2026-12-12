@@ -1,0 +1,57 @@
+{
+  "id": "lg/lh5000",
+  "manufacturer": "LG",
+  "model": "LH5000",
+  "modelCodes": [],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.2\", 320 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2008/lg-lh5000.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2008,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2008-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.2\", 320 × 240",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

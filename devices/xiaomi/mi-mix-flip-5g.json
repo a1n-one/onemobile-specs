@@ -1,0 +1,127 @@
+{
+  "id": "xiaomi/mi-mix-flip-5g",
+  "manufacturer": "Xiaomi",
+  "model": "Mi Mix Flip 5G",
+  "modelCodes": [
+    "2405CPX3DC",
+    "2405CPX3DG"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.86\" AM-OLED, 2912 × 1224",
+  "processor": "Snapdragon 8 Gen 3",
+  "ram": "12 GB / 16 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": null,
+  "battery": "4780 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "192 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Central America",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-mi-mix-flip-5g-premium-edition-dual-sim-td-lte-cn-1tb-2405cpx3dc-xiaomi-ruyi.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2024-07-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "192 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.86\" AM-OLED, 2912 × 1224",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "460 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Gen 3",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4780 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "2405CPX3DC",
+          "2405CPX3DG"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

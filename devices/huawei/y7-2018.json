@@ -1,0 +1,159 @@
+{
+  "id": "huawei/y7-2018",
+  "manufacturer": "Huawei",
+  "model": "Y7 2018",
+  "modelCodes": [
+    "LDN-L01",
+    "LDN-L23",
+    "LDN-LX3"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.99\" Color IPS TFT LCD, 1440 × 720",
+  "processor": "Snapdragon 430",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": "13 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "155 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.1 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "South America",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2018/y7-2018.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "155 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.99\" Color IPS TFT LCD, 1440 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "269 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 430",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.2, A2DP, LE",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "LDN-L01",
+          "LDN-L23",
+          "LDN-LX3"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "motorola/a6188",
+  "manufacturer": "Motorola",
+  "model": "A6188",
+  "modelCodes": [],
+  "releaseYear": 2000,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "137 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2000/a6188.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2000,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "137 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "Monochrome resistive touchscreen",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

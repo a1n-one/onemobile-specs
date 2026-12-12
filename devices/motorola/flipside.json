@@ -1,0 +1,132 @@
+{
+  "id": "motorola/flipside",
+  "manufacturer": "Motorola",
+  "model": "FLIPSIDE",
+  "modelCodes": [
+    "MB508"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.1\" TFT capacitive touchscreen, 480 × 320",
+  "processor": "Ti Omap 3410",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": "3.15 MP",
+  "battery": "1170 mAh",
+  "charging": null,
+  "androidVersion": "Android 2",
+  "dimensions": null,
+  "weight": "145 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2010/flipside-mb508.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "145 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.1\" TFT capacitive touchscreen, 480 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT capacitive touchscreen",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "186 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Ti Omap 3410",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "3.15 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1170 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "MB508"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

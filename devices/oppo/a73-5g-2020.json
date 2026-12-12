@@ -1,0 +1,160 @@
+{
+  "id": "oppo/a73-5g-2020",
+  "manufacturer": "Oppo",
+  "model": "A73 5G 2020",
+  "modelCodes": [
+    "CPH2161"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\" Color IPS TFT LCD, 2400 × 1080",
+  "processor": "Dimensity 720",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": "16 MP",
+  "battery": "4040 mAh",
+  "charging": "18 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "177 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.1 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2020/a73-5g-2020-dual-sim-td-lte-v3-tw-128gb-cph2161.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-11-03",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "177 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.5\" Color IPS TFT LCD, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "405 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Dimensity 720",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "16 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4040 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "18 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "CPH2161"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

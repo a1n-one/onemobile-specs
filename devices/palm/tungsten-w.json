@@ -1,0 +1,86 @@
+{
+  "id": "palm/tungsten-w",
+  "manufacturer": "Palm",
+  "model": "Tungsten W",
+  "modelCodes": [],
+  "releaseYear": 2003,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "3.03\" Color TN-TFT LCD, 320 × 320",
+  "processor": "Motorola Dragonball Vz Mc68Vz328",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "184 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2003/palm-tungsten-w.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2003,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2003-02-24",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "184 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.03\" Color TN-TFT LCD, 320 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "149 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Motorola Dragonball Vz Mc68Vz328",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

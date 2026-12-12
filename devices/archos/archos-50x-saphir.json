@@ -1,0 +1,134 @@
+{
+  "id": "archos/archos-50x-saphir",
+  "manufacturer": "Archos",
+  "model": "Archos 50X Saphir",
+  "modelCodes": [],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\" Color IPS TFT LCD, 1280 × 720",
+  "processor": "Mediatek Mt6737",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": "13 MP",
+  "battery": "4000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "210 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.0 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Eastern Europe",
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/archos/2018/50x-saphir-dual-sim-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2018-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "210 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5\" Color IPS TFT LCD, 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "294 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Mediatek Mt6737",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "5 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 4.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

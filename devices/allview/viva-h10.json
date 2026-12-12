@@ -1,0 +1,125 @@
+{
+  "id": "allview/viva-h10",
+  "manufacturer": "Allview",
+  "model": "Viva H10",
+  "modelCodes": [],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": null,
+  "processor": "Mediatek Mt8732",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": "5 MP",
+  "battery": "6500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "150 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/allview/2014/viva-h10-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2014,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "150 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "149 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Mediatek Mt8732",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "5 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "2 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "6500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

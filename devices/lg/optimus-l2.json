@@ -1,0 +1,94 @@
+{
+  "id": "lg/optimus-l2",
+  "manufacturer": "LG",
+  "model": "Optimus L2",
+  "modelCodes": [],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.2\"",
+  "processor": null,
+  "ram": "384 MB",
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": "Android 2",
+  "dimensions": "102.6 × 61.6 × 11.9 mm",
+  "weight": "119 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2012/lg-optimus-l2-e405.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-07-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "102.6 × 61.6 × 11.9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "119 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.2\"",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "384 MB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

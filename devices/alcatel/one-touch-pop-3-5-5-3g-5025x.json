@@ -1,0 +1,106 @@
+{
+  "id": "alcatel/one-touch-pop-3-5-5-3g-5025x",
+  "manufacturer": "Alcatel",
+  "model": "One Touch Pop 3 5.5 3G 5025X",
+  "modelCodes": [],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.5\" Color IPS TFT LCD, 1280 × 720",
+  "processor": "Mediatek Mt6580",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2910 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "150 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Eastern Europe",
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2015/alcatel-one-touch-pop-3-5-5-3g-5025x.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2015-11-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "150 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.5\" Color IPS TFT LCD, 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "267 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Mediatek Mt6580",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2910 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

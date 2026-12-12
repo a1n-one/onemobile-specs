@@ -1,0 +1,97 @@
+{
+  "id": "t-mobile/blackberry-bold-9780",
+  "manufacturer": "T-Mobile",
+  "model": "BlackBerry Bold 9780",
+  "modelCodes": [],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "BLACKBERRY",
+  "variant": null,
+  "display": "2.44\" Color TN-TFT LCD, 480 × 360",
+  "processor": "Marvell Pxa930",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "122 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2010/t-mobile-blackberry-bold-9780-rim-onyx-delta.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2010-11-17",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "122 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.44\" Color TN-TFT LCD, 480 × 360",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "246 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "BlackBerry OS",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Marvell Pxa930",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

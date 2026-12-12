@@ -1,0 +1,128 @@
+{
+  "id": "vivo/y85",
+  "manufacturer": "Vivo",
+  "model": "Y85",
+  "modelCodes": [],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.22\" Color IPS TFT LCD",
+  "processor": null,
+  "ram": "4 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "3260 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.2 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Southeast Asia"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2018/vivo-y85-dual-sim-td-lte-cn-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2018-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.22\" Color IPS TFT LCD",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "403 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "16.3 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-B (Micro-USB)",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3260 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

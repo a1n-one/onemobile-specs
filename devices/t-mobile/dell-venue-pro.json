@@ -1,0 +1,100 @@
+{
+  "id": "t-mobile/dell-venue-pro",
+  "manufacturer": "T-Mobile",
+  "model": "Dell Venue Pro",
+  "modelCodes": [],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": "4.09\" AM-OLED, 800 × 480",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1400 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "180 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "North America",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2010/t-mobile-dell-venue-pro-8gb-dell-lightning.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2010-12-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "180 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.09\" AM-OLED, 800 × 480",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "228 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Qualcomm Msm7227 Snapdragon S1",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1400 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

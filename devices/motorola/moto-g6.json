@@ -1,0 +1,177 @@
+{
+  "id": "motorola/moto-g6",
+  "manufacturer": "Motorola",
+  "model": "Moto G6",
+  "modelCodes": [
+    "XT1925-1",
+    "XT1925-12",
+    "XT1925-13",
+    "XT1925-2",
+    "XT1925-3",
+    "XT1925-4",
+    "XT1925-5",
+    "XT1925-6",
+    "XT1925-7",
+    "XT1925DL"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.67\" Color IPS TFT LCD, 2160 × 1080",
+  "processor": "Snapdragon 450",
+  "ram": "3 GB / 4 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "12 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.2 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Central America",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2018/moto-g6.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2018-04-19",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.67\" Color IPS TFT LCD, 2160 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "424 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 450",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB / 4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 a/b/g/n, dual-band, WiFi Direct, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.2, A2DP, LE, EDR",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0, Type-C 1.0 reversible connector",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "XT1925-1",
+          "XT1925-12",
+          "XT1925-13",
+          "XT1925-2",
+          "XT1925-3",
+          "XT1925-4",
+          "XT1925-5",
+          "XT1925-6",
+          "XT1925-7",
+          "XT1925DL"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

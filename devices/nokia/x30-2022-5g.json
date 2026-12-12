@@ -1,0 +1,111 @@
+{
+  "id": "nokia/x30-2022-5g",
+  "manufacturer": "Nokia",
+  "model": "X30 2022 5G",
+  "modelCodes": [],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.43\" AM-OLED, 2400 × 1080",
+  "processor": "Snapdragon 695",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "4200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "185 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2022/nokia-x30-2022-5g-standard-edition-global-td-lte-128gb-hmd-witch.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2022,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2022-09-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "185 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.43\" AM-OLED, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "409 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 695",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB / 8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4200 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

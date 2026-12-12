@@ -1,0 +1,120 @@
+{
+  "id": "xiaomi/mi-17-5g",
+  "manufacturer": "Xiaomi",
+  "model": "Mi 17 5G",
+  "modelCodes": [
+    "25113PN0EC",
+    "25113PN0EG",
+    "25113PN0EI"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\" AM-OLED, 2656 × 1220",
+  "processor": "Snapdragon 8 Elite Gen 5",
+  "ram": "12 GB / 16 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "191 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2025/xiaomi-mi-17-5g-premium-edition-dual-sim-td-lte-cn-1tb-25113pn0ec-xiaomi-pudding.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2025-09-27",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "191 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.3\" AM-OLED, 2656 × 1220",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "464 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Elite Gen 5",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "25113PN0EC",
+          "25113PN0EG",
+          "25113PN0EI"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

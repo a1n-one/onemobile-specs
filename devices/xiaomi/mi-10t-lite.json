@@ -1,0 +1,166 @@
+{
+  "id": "xiaomi/mi-10t-lite",
+  "manufacturer": "Xiaomi",
+  "model": "Mi 10T Lite",
+  "modelCodes": [
+    "M2007J17G"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\" Color IPS TFT LCD, 2400 × 1080",
+  "processor": "Snapdragon 750G",
+  "ram": "6 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "63.7 MP",
+  "battery": "4820 mAh",
+  "charging": "33 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": "165.38 × 76.8 × 9 mm",
+  "weight": "214.5 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.1 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Oceania",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2020/mi-10t-lite.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-10-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "165.38 × 76.8 × 9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "214.5 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\" Color IPS TFT LCD, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS TFT LCD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "395 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 750G",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "63.7 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4820 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "33 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "M2007J17G"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

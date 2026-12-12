@@ -1,0 +1,116 @@
+{
+  "id": "alcatel/one-touch",
+  "manufacturer": "Alcatel",
+  "model": "One Touch",
+  "modelCodes": [
+    "OT-890D",
+    "OT-908F",
+    "OT-916D",
+    "OT-918D",
+    "OT-918N",
+    "OT-980A",
+    "OT-981A",
+    "OT-985D",
+    "OT-985N",
+    "OT-990A",
+    "OT-991D",
+    "OT-992D",
+    "OT-993D",
+    "OT-997D",
+    "OT-S988W"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "ram": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2010/alcatel-one-touch-ot-981a.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2010-09-01",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "143 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "OT-890D",
+          "OT-908F",
+          "OT-916D",
+          "OT-918D",
+          "OT-918N",
+          "OT-980A",
+          "OT-981A",
+          "OT-985D",
+          "OT-985N",
+          "OT-990A",
+          "OT-991D",
+          "OT-992D",
+          "OT-993D",
+          "OT-997D",
+          "OT-S988W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

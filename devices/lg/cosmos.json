@@ -1,0 +1,51 @@
+{
+  "id": "lg/cosmos",
+  "manufacturer": "LG",
+  "model": "Cosmos",
+  "modelCodes": [],
+  "releaseYear": null,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "112.01 × 52.07 × 17.02 mm",
+  "weight": "124.7 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "dimensions": "TechAPI",
+    "weight": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/unknown/lg-cosmos.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "112.01 × 52.07 × 17.02 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "124.7 g",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

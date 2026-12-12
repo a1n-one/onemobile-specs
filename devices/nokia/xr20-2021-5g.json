@@ -1,0 +1,115 @@
+{
+  "id": "nokia/xr20-2021-5g",
+  "manufacturer": "Nokia",
+  "model": "XR20 2021 5G",
+  "modelCodes": [],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\" Color IPS TFT LCD, 2400 × 1080",
+  "processor": "Snapdragon 480",
+  "ram": "4 GB / 6 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": null,
+  "battery": "4630 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "248 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Central America",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2021/nokia-xr20-2021-5g-td-lte-am-128gb-hmd-r1.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2021-09-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "248 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\" Color IPS TFT LCD, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "395 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 480",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4630 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

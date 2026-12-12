@@ -1,0 +1,144 @@
+{
+  "id": "lg/lmg850em-g8x-thinq",
+  "manufacturer": "LG",
+  "model": "LMG850EM G8X ThinQ",
+  "modelCodes": [],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.4\" AM-OLED, 2340 × 1080",
+  "processor": "Snapdragon 855",
+  "ram": "6 GB",
+  "storage": "128 GB",
+  "camera": "12.2 MP",
+  "battery": "4000 mAh",
+  "charging": "21 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "192 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.0 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe",
+    "South America",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2019/lmg850em-g8x-thinq-global-td-lte-g850em.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2019-12-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "192 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.4\" AM-OLED, 2340 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "403 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 855",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12.2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "32 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "21 W",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

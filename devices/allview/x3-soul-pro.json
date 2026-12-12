@@ -1,0 +1,134 @@
+{
+  "id": "allview/x3-soul-pro",
+  "manufacturer": "Allview",
+  "model": "X3 Soul Pro",
+  "modelCodes": [],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.5\" AM-OLED, 1920 × 1080",
+  "processor": "Mediatek Helio P10 Mt6755",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "16 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "144 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · 2.0, Type-C 1.0 reversible connector",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Eastern Europe",
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/allview/2016/x3-soul-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2016,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "144 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.5\" AM-OLED, 1920 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AMOLED capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "401 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Mediatek Helio P10 Mt6755",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "16 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0, A2DP, EDR",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0, Type-C 1.0 reversible connector",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3000 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

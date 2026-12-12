@@ -1,0 +1,86 @@
+{
+  "id": "palm/iiic",
+  "manufacturer": "Palm",
+  "model": "IIIc",
+  "modelCodes": [],
+  "releaseYear": 2000,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "3.31\" Color TN-TFT LCD, 160 × 160",
+  "processor": "Motorola Dragonball Ez Mc68Ez328",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "190 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2000/palm-iiic.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2000,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2000-02-22",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "190 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.31\" Color TN-TFT LCD, 160 × 160",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "68 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Motorola Dragonball Ez Mc68Ez328",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

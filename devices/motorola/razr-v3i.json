@@ -1,0 +1,95 @@
+{
+  "id": "motorola/razr-v3i",
+  "manufacturer": "Motorola",
+  "model": "RAZR V3i",
+  "modelCodes": [],
+  "releaseYear": 2005,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.2\" TFT, 256K colors, 220 × 176",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "1.23 MP",
+  "battery": "710 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "100 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 1.2 · miniUSB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2005/razr-v3i.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2005,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "100 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.2\" TFT, 256K colors, 220 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 256K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "128 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "1.23 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 1.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "miniUSB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "710 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "lg/l-series-iii-l35",
+  "manufacturer": "LG",
+  "model": "L Series III L35",
+  "modelCodes": [],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.19\" Color IPS TFT LCD, 480 × 320",
+  "processor": "Snapdragon 200",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "108.4 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2014/lg-d150-l-series-iii-l35.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2014,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2014-05-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "108.4 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.19\" Color IPS TFT LCD, 480 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "181 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 200",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

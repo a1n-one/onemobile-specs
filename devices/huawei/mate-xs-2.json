@@ -1,0 +1,167 @@
+{
+  "id": "huawei/mate-xs-2",
+  "manufacturer": "Huawei",
+  "model": "Mate Xs 2",
+  "modelCodes": [
+    "PAL-AL00",
+    "PAL-L29",
+    "PAL-LX9"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "HARMONYOS",
+  "variant": null,
+  "display": "6.5\" AM-OLED, 2480 × 1176",
+  "processor": "Snapdragon 888",
+  "ram": "8 GB / 12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "50.3 MP",
+  "battery": null,
+  "charging": "66 W Kabel",
+  "androidVersion": "HarmonyOS 12",
+  "dimensions": "156.5 × 75.5 × 11.1 mm",
+  "weight": "255 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.2 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/mate-xs-2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2022,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2022-04-29",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "156.5 × 75.5 × 11.1 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "255 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.5\" AM-OLED, 2480 × 1176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "423 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "HarmonyOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "HarmonyOS 12",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 888",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "10.7 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "wiredCharging": {
+        "value": "66 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "PAL-AL00",
+          "PAL-L29",
+          "PAL-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

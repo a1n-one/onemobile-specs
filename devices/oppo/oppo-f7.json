@@ -1,0 +1,158 @@
+{
+  "id": "oppo/oppo-f7",
+  "manufacturer": "Oppo",
+  "model": "Oppo F7",
+  "modelCodes": [
+    "CPH1819",
+    "CPH1821"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.23\" Color IPS TFT LCD, 2280 × 1080",
+  "processor": "Helio P60",
+  "ram": "4 GB / 6 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "16 MP",
+  "battery": "3400 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": "156 × 75.3 × 7.8 mm",
+  "weight": "158 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.2 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Middle East",
+    "Oceania",
+    "Southeast Asia"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2018/f7.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2018-04-09",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "156 × 75.3 × 7.8 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "158 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.23\" Color IPS TFT LCD, 2280 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS TFT LCD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "405 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio P60",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "16 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "24.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 4.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3400 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "CPH1819",
+          "CPH1821"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

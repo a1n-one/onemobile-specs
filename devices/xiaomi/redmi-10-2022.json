@@ -1,0 +1,148 @@
+{
+  "id": "xiaomi/redmi-10-2022",
+  "manufacturer": "Xiaomi",
+  "model": "Redmi 10 2022",
+  "modelCodes": [
+    "21121119SG",
+    "220333QBI"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": "4 GB / 6 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "50.3 MP",
+  "battery": null,
+  "charging": "18 W Kabel",
+  "androidVersion": "Android 11",
+  "dimensions": "161.95 × 75.53 × 8.92 mm",
+  "weight": null,
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.1 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-10-2022-premium-edition.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2022,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2022-02-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "161.95 × 75.53 × 8.92 mm",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "IPS TFT LCD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "405 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "wiredCharging": {
+        "value": "18 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "21121119SG",
+          "220333QBI"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

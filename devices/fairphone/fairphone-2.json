@@ -1,0 +1,108 @@
+{
+  "id": "fairphone/fairphone-2",
+  "manufacturer": "Fairphone",
+  "model": "Fairphone 2",
+  "modelCodes": [],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\", 1920 × 1080",
+  "processor": "Snapdragon 801",
+  "ram": "2 GB",
+  "storage": "32 GB",
+  "camera": null,
+  "battery": "2420 mAh",
+  "charging": null,
+  "androidVersion": "Android 5",
+  "dimensions": "143 × 73 × 11 mm",
+  "weight": "168 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/fairphone/2015/fairphone-2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2015-12-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "143 × 73 × 11 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "168 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5\", 1920 × 1080",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "446 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 5",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 801",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "32 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2420 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

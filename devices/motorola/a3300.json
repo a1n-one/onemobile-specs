@@ -1,0 +1,86 @@
+{
+  "id": "motorola/a3300",
+  "manufacturer": "Motorola",
+  "model": "A3300",
+  "modelCodes": [],
+  "releaseYear": 2009,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": "3.19\" Color TN-TFT LCD, 800 × 480",
+  "processor": "Marvell Pxa320",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "150 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2009/motorola-a3300-motorola-tianyi.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "150 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.19\" Color TN-TFT LCD, 800 × 480",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "293 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Marvell Pxa320",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

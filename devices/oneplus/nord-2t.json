@@ -1,0 +1,166 @@
+{
+  "id": "oneplus/nord-2t",
+  "manufacturer": "OnePlus",
+  "model": "Nord 2T",
+  "modelCodes": [
+    "CPH2399",
+    "CPH2401"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.43\" AM-OLED, 2400 × 1080",
+  "processor": "Dimensity 1300",
+  "ram": "8 GB / 12 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "50 MP",
+  "battery": "4500 mAh",
+  "charging": "80 W Kabel",
+  "androidVersion": "Android 12",
+  "dimensions": "159.1 × 73.2 × 8.2 mm",
+  "weight": "190 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2022/nord-2t.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2022,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2022-05-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "159.1 × 73.2 × 8.2 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "190 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.43\" AM-OLED, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "409 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 12",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Dimensity 1300",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "32 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4500 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "80 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "CPH2399",
+          "CPH2401"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

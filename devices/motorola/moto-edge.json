@@ -1,0 +1,166 @@
+{
+  "id": "motorola/moto-edge",
+  "manufacturer": "Motorola",
+  "model": "Moto Edge",
+  "modelCodes": [
+    "XT2063-2",
+    "XT2063-3",
+    "XT2063-4"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AM-OLED, 2340 × 1080",
+  "processor": "Snapdragon 765",
+  "ram": "6 GB / 12 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "63.7 MP",
+  "battery": null,
+  "charging": "18 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": "161.64 × 71.1 × 9.29 mm",
+  "weight": "188 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.1 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "South America",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2020/moto-edge.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-05-14",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "161.64 × 71.1 × 9.29 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "188 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.7\" AM-OLED, 2340 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "385 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 765",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB / 12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "63.7 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "24.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "wiredCharging": {
+        "value": "18 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "XT2063-2",
+          "XT2063-3",
+          "XT2063-4"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

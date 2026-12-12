@@ -1,0 +1,120 @@
+{
+  "id": "htc/desire-601",
+  "manufacturer": "HTC",
+  "model": "Desire 601",
+  "modelCodes": [],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.49\" Color PVA TFT LCD, 960 × 540",
+  "processor": null,
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": "5 MP",
+  "battery": "2100 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "130 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 4.0 · microUSB 2.0, USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2013/desire-601.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2013,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "130 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.49\" Color PVA TFT LCD, 960 × 540",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "245 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "5 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 a/b/g/n, Wi-Fi Direct, hotspot, DLNA",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0, A2DP, aptX",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0, USB Host",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2100 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

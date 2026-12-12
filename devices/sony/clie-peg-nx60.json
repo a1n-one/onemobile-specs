@@ -1,0 +1,96 @@
+{
+  "id": "sony/clie-peg-nx60",
+  "manufacturer": "Sony",
+  "model": "Clie PEG-NX60",
+  "modelCodes": [
+    "PEG-NX60U"
+  ],
+  "releaseYear": 2002,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "3.78\" Color TN-TFT LCD, 480 × 320",
+  "processor": "Intel Xscale Pxa250",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "900 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "220 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2002/sony-clie-peg-nx60-peg-nx60u.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2002,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2002-10-02",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "220 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.78\" Color TN-TFT LCD, 480 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "153 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Intel Xscale Pxa250",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "900 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "PEG-NX60U"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "xiaomi/redmi-8a",
+  "manufacturer": "Xiaomi",
+  "model": "Redmi 8A",
+  "modelCodes": [
+    "M1908C3KC",
+    "M1908C3KE",
+    "M1908C3KG",
+    "M1908C3KI",
+    "M2001C3K3I"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.22\" Color IPS TFT LCD, 1520 × 720",
+  "processor": "Snapdragon 439",
+  "ram": "2 GB / 3 GB / 4 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "12.2 MP",
+  "battery": "5000 mAh",
+  "charging": "18 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "188 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.2 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2019/redmi-8a.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "188 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.22\" Color IPS TFT LCD, 1520 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "270 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 439",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB / 3 GB / 4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.2, A2DP, LE",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0, Type-C 1.0 reversible connector, USB On-The-Go",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "M1908C3KC",
+          "M1908C3KE",
+          "M1908C3KG",
+          "M1908C3KI",
+          "M2001C3K3I"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

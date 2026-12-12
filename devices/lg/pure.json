@@ -1,0 +1,105 @@
+{
+  "id": "lg/pure",
+  "manufacturer": "LG",
+  "model": "Pure",
+  "modelCodes": [
+    "GD550"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.4\" TFT, 65K colors, 320 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "5 MP",
+  "battery": "900 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "132 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.1 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2010/gd550-pure.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "132 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\" TFT, 65K colors, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "167 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "5 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "900 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GD550"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

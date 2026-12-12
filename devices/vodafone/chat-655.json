@@ -1,0 +1,99 @@
+{
+  "id": "vodafone/chat-655",
+  "manufacturer": "Vodafone",
+  "model": "Chat 655",
+  "modelCodes": [],
+  "releaseYear": 2013,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.4\" TFT, 320 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "2 MP",
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "104 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth Yes · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vodafone/2013/chat-655.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2013,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "104 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\" TFT, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "167 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth Yes",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "myphone/myxl1",
+  "manufacturer": "myPhone",
+  "model": "myXl1",
+  "modelCodes": [],
+  "releaseYear": null,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "androidVersion": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/myphone/unknown/myphone-myxl1.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

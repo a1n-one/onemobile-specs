@@ -1,0 +1,156 @@
+{
+  "id": "xiaomi/mi-note-10-lite",
+  "manufacturer": "Xiaomi",
+  "model": "Mi Note 10 Lite",
+  "modelCodes": [
+    "M2002F4LG"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.47\" AM-OLED, 2340 × 1080",
+  "processor": null,
+  "ram": "6 GB / 8 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "64.2 MP",
+  "battery": "5260 mAh",
+  "charging": "30 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": "157.8 × 74.2 × 9.67 mm",
+  "weight": "204 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.0 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2020/mi-note-10-lite.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-05-14",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "157.8 × 74.2 × 9.67 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "204 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.47\" AM-OLED, 2340 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "398 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB / 8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "64.2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5260 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "30 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "M2002F4LG"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

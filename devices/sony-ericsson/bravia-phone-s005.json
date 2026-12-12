@@ -1,0 +1,69 @@
+{
+  "id": "sony-ericsson/bravia-phone-s005",
+  "manufacturer": "Sony Ericsson",
+  "model": "BRAVIA Phone S005",
+  "modelCodes": [],
+  "releaseYear": 2010,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "111 × 51 × 18 mm",
+  "weight": "145 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "processor": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2010/sony-ericsson-bravia-phone-s005.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2010-11-05",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "111 × 51 × 18 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "145 g",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Qualcomm Msm7227 Snapdragon S1",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

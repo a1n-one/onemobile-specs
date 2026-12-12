@@ -1,0 +1,169 @@
+{
+  "id": "huawei/y6p-2020",
+  "manufacturer": "Huawei",
+  "model": "Y6p 2020",
+  "modelCodes": [
+    "MED-L29",
+    "MED-L29N",
+    "MED-LX9",
+    "MED-LX9N"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\" Color IPS TFT LCD, 1600 × 720",
+  "processor": "Helio P22",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "13 MP",
+  "battery": "5000 mAh",
+  "charging": "10 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": "159.7 × 74.06 × 9.04 mm",
+  "weight": "185 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.0 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "Oceania",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2020/y6p-2020.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-05-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "159.7 × 74.06 × 9.04 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "185 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.3\" Color IPS TFT LCD, 1600 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS TFT LCD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "279 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio P22",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "10 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "MED-L29",
+          "MED-L29N",
+          "MED-LX9",
+          "MED-LX9N"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

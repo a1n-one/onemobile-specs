@@ -1,0 +1,95 @@
+{
+  "id": "lg/kg330",
+  "manufacturer": "LG",
+  "model": "KG330",
+  "modelCodes": [],
+  "releaseYear": 2006,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2\" TFT, 256K colors, 220 × 176",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "1.3 MP",
+  "battery": "1000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "70 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 1.2 · Proprietary",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2006/kg330.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2006,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "70 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2\" TFT, 256K colors, 220 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 256K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "141 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "1.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 1.2, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Proprietary",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1000 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

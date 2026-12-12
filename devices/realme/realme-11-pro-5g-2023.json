@@ -1,0 +1,119 @@
+{
+  "id": "realme/realme-11-pro-5g-2023",
+  "manufacturer": "realme",
+  "model": "realme 11 Pro+ 5G 2023",
+  "modelCodes": [
+    "RMX3741"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\" AM-OLED, 2412 × 1080",
+  "processor": "Mediatek Dimensity 7050 Mt6877V Ttza",
+  "ram": "8 GB / 12 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "189 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Oceania",
+    "South America",
+    "Southeast Asia"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2023/oppo-realme-11-pro-5g-2023-premium-edition-global-dual-sim-td-lte-v1-256gb-rmx3741-bbk-r3740.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-05-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "189 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.7\" AM-OLED, 2412 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "394 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Mediatek Dimensity 7050 Mt6877V Ttza",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "RMX3741"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

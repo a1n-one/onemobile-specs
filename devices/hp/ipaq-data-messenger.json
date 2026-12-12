@@ -1,0 +1,110 @@
+{
+  "id": "hp/ipaq-data-messenger",
+  "manufacturer": "HP",
+  "model": "iPAQ Data Messenger",
+  "modelCodes": [],
+  "releaseYear": 2008,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": "2.81\" TFT resistive touchscreen, 65K colors, 320 × 240",
+  "processor": "Qualcomm Msm7201A",
+  "ram": null,
+  "storage": null,
+  "camera": "3.15 MP",
+  "battery": "1140 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "160 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.0 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/hp/2008/ipaq-data-messenger.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2008,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "160 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.81\" TFT resistive touchscreen, 65K colors, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT resistive touchscreen, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "142 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Qualcomm Msm7201A",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "3.15 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11b/g",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.0, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1140 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

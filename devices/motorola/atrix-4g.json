@@ -1,0 +1,131 @@
+{
+  "id": "motorola/atrix-4g",
+  "manufacturer": "Motorola",
+  "model": "ATRIX 4G",
+  "modelCodes": [
+    "MB860"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4\" TFT capacitive touchscreen, 16M colors, 960 × 540",
+  "processor": "Nvidia Tegra 2",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": "5 MP",
+  "battery": "1930 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "135 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 2.1 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2011/atrix-4g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2011-02-22",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "135 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4\" TFT capacitive touchscreen, 16M colors, 960 × 540",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "275 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Nvidia Tegra 2",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "5 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 a/b/g/n, dual-band, DLNA, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP, EDR",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1930 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "MB860"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

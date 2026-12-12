@@ -1,0 +1,75 @@
+{
+  "id": "motorola/q9c",
+  "manufacturer": "Motorola",
+  "model": "Q9C",
+  "modelCodes": [],
+  "releaseYear": 2007,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1170 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "116.84 × 64.77 × 11.68 mm",
+  "weight": "129.8 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "battery": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2007/motorola-q9c.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2007-11-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "116.84 × 64.77 × 11.68 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "129.8 g",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1170 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

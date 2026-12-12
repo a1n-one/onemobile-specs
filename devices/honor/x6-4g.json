@@ -1,0 +1,134 @@
+{
+  "id": "honor/x6-4g",
+  "manufacturer": "Honor",
+  "model": "X6 4G",
+  "modelCodes": [
+    "VNE-L03",
+    "VNE-L21",
+    "VNE-L22",
+    "VNE-L23",
+    "VNE-LX1",
+    "VNE-LX2",
+    "VNE-LX3"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\" Color IPS TFT LCD, 1600 × 720",
+  "processor": "Helio G25",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "194 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/huawei-honor-x6-4g-td-lte-latam-64gb-vne-lx3-vne-l03-huawei-vinnie-4g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2022,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2022-09-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "194 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.5\" Color IPS TFT LCD, 1600 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "270 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Helio G25",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "VNE-L03",
+          "VNE-L21",
+          "VNE-L22",
+          "VNE-L23",
+          "VNE-LX1",
+          "VNE-LX2",
+          "VNE-LX3"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "asus/rog-phone",
+  "manufacturer": "Asus",
+  "model": "ROG Phone",
+  "modelCodes": [
+    "ZS600KL"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6\" AM-OLED, 2160 × 1080",
+  "processor": "Snapdragon 845",
+  "ram": "8 GB",
+  "storage": "128 GB / 512 GB",
+  "camera": "12 MP",
+  "battery": "4000 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "200 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac/ad · Bluetooth 5.0 · NFC · 3.1, Type-C 1.0 reversible connector; accessory connector",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "South America",
+    "Southeast Asia",
+    "Western Europe",
+    "Worldwide"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2018/rog-phone.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2018-10-18",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "200 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6\" AM-OLED, 2160 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AMOLED capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "402 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 845",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 a/b/g/n/ac/ad, dual-band, WiFi Direct, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.0, A2DP, LE, aptX HD",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "3.1, Type-C 1.0 reversible connector; accessory connector",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "ZS600KL"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

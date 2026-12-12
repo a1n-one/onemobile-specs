@@ -1,0 +1,73 @@
+{
+  "id": "motorola/v300",
+  "manufacturer": "Motorola",
+  "model": "V300",
+  "modelCodes": [],
+  "releaseYear": 2003,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "700 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "122 g",
+  "ipRating": null,
+  "connectivity": "Proprietary",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2003/v300.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2003,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "122 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "TFT, 65K colors",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "usb": {
+        "value": "Proprietary",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "700 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

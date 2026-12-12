@@ -1,0 +1,115 @@
+{
+  "id": "huawei/nova-13",
+  "manufacturer": "Huawei",
+  "model": "Nova 13",
+  "modelCodes": [
+    "BLK-AL80",
+    "BLK-L09",
+    "BLK-L29",
+    "BLK-LX9"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "HARMONYOS",
+  "variant": null,
+  "display": "6.69\" AM-OLED, 2412 × 1084",
+  "processor": null,
+  "ram": "8 GB / 12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "50 MP",
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2024/nova-13.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.69\" AM-OLED, 2412 × 1084",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "HarmonyOS",
+        "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "50 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "BLK-AL80",
+          "BLK-L09",
+          "BLK-L29",
+          "BLK-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

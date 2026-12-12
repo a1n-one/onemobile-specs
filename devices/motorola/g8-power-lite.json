@@ -1,0 +1,159 @@
+{
+  "id": "motorola/g8-power-lite",
+  "manufacturer": "Motorola",
+  "model": "G8 Power Lite",
+  "modelCodes": [
+    "XT2055-1",
+    "XT2055-2",
+    "XT2055-4"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": null,
+  "processor": "Helio P35",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "15.9 MP",
+  "battery": "5000 mAh",
+  "charging": "10 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": "164.94 × 75.76 × 9.2 mm",
+  "weight": null,
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.2 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2020/g8-power-lite.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-04-03",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "164.94 × 75.76 × 9.2 mm",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "IPS TFT LCD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "270 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio P35",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 4.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "10 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "XT2055-1",
+          "XT2055-2",
+          "XT2055-4"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

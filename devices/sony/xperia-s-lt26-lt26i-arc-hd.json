@@ -1,0 +1,97 @@
+{
+  "id": "sony/xperia-s-lt26-lt26i-arc-hd",
+  "manufacturer": "Sony",
+  "model": "Xperia S LT26 / LT26i / Arc HD",
+  "modelCodes": [],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.29\" Color PVA TFT LCD, 1280 × 720",
+  "processor": "Qualcomm Snapdragon S3",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1750 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "144 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2012/sony-xperia-s-lt26-lt26i-arc-hd-sony-nozomi.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-03-06",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "144 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.29\" Color PVA TFT LCD, 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color PVA TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "342 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Qualcomm Snapdragon S3",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1750 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sony/cmd-j6",
+  "manufacturer": "Sony",
+  "model": "CMD J6",
+  "modelCodes": [],
+  "releaseYear": 2001,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "82 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2001/cmd-j6.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2001,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "82 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "Grayscale graphic, 4 shades",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

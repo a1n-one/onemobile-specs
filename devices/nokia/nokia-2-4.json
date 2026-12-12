@@ -1,0 +1,154 @@
+{
+  "id": "nokia/nokia-2-4",
+  "manufacturer": "Nokia",
+  "model": "Nokia 2.4",
+  "modelCodes": [],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\" Color IPS TFT LCD, 1600 × 720",
+  "processor": "Helio P22",
+  "ram": "2 GB / 3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "4500 mAh",
+  "charging": "5 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": "165 × 76.3 × 8.69 mm",
+  "weight": "189 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.0 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "South America",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2020/2-4-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-09-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "165 × 76.3 × 8.69 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "189 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.5\" Color IPS TFT LCD, 1600 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS TFT LCD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "270 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio P22",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB / 3 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "4.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4500 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "5 W",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

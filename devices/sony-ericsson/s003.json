@@ -1,0 +1,109 @@
+{
+  "id": "sony-ericsson/s003",
+  "manufacturer": "Sony Ericsson",
+  "model": "S003",
+  "modelCodes": [],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "3.2\" TFT, 26M colors, 854 × 480",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": "12 MP",
+  "battery": "870 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "154 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.0 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2010/s003.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "154 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.2\" TFT, 26M colors, 854 × 480",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 26M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "306 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Qualcomm Msm7227 Snapdragon S1",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.0, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "870 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

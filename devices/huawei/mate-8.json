@@ -1,0 +1,162 @@
+{
+  "id": "huawei/mate-8",
+  "manufacturer": "Huawei",
+  "model": "Mate 8",
+  "modelCodes": [
+    "NXT-AL10",
+    "NXT-CL00",
+    "NXT-DL00",
+    "NXT-L09",
+    "NXT-L29",
+    "NXT-TL00"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.98\" Color IPS TFT LCD, 1920 × 1080",
+  "processor": "Kirin 950",
+  "ram": "3 GB / 4 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "16 MP",
+  "battery": "4000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "185 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC · microUSB 2.0, USB Host",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2015/mate-8.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "185 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.98\" Color IPS TFT LCD, 1920 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS-NEO LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "367 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Kirin 950",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB / 4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB / 128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "16 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, DLNA, WiFi Direct, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.2, A2DP, EDR, LE",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0, USB Host",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "NXT-AL10",
+          "NXT-CL00",
+          "NXT-DL00",
+          "NXT-L09",
+          "NXT-L29",
+          "NXT-TL00"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

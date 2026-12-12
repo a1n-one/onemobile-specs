@@ -1,0 +1,110 @@
+{
+  "id": "hp/ipaq-514",
+  "manufacturer": "HP",
+  "model": "iPAQ 514",
+  "modelCodes": [],
+  "releaseYear": 2007,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": "2\" TFT, 65K colors, 220 × 176",
+  "processor": "Texas Instruments Omap 850",
+  "ram": null,
+  "storage": null,
+  "camera": "1.3 MP",
+  "battery": "1100 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "102 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11b/g · Bluetooth 1.2 · miniUSB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/hp/2007/ipaq-514.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "102 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2\" TFT, 65K colors, 220 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "141 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Texas Instruments Omap 850",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "1.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11b/g",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 1.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "miniUSB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1100 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

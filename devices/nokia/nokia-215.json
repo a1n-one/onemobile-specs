@@ -1,0 +1,86 @@
+{
+  "id": "nokia/nokia-215",
+  "manufacturer": "Nokia",
+  "model": "Nokia 215",
+  "modelCodes": [],
+  "releaseYear": 2015,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.4\" TFT, 256K colors, 320 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1100 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "78.6 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 3.0 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2015/215-dual-sim.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "78.6 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\" TFT, 256K colors, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 256K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "167 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 3.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1100 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

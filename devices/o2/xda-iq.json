@@ -1,0 +1,93 @@
+{
+  "id": "o2/xda-iq",
+  "manufacturer": "O2",
+  "model": "XDA IQ",
+  "modelCodes": [],
+  "releaseYear": 2006,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": "2.24\" Color TN-TFT LCD, 320 × 240",
+  "processor": "Texas Instruments Omap 850",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1050 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "106 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/o2/2006/o2-xda-iq-htc-tornado-noble.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2006,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2006-05-02",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "106 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.24\" Color TN-TFT LCD, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "178 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Texas Instruments Omap 850",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1050 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

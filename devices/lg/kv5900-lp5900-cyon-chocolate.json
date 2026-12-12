@@ -1,0 +1,60 @@
+{
+  "id": "lg/kv5900-lp5900-cyon-chocolate",
+  "manufacturer": "LG",
+  "model": "/ KV5900 / LP5900 CYON Chocolate",
+  "modelCodes": [
+    "SV590"
+  ],
+  "releaseYear": 2005,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2005/lg-sv590-kv5900-lp5900-cyon-chocolate.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2005,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2005-11-22",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SV590"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

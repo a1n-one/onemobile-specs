@@ -1,0 +1,69 @@
+{
+  "id": "htc/s11ht",
+  "manufacturer": "HTC",
+  "model": "S11HT",
+  "modelCodes": [],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.8\", 320 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "112 × 59 × 19 mm",
+  "weight": "190 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2008/htc-s11ht.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2008,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2008-03-28",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "112 × 59 × 19 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "190 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.8\", 320 × 240",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

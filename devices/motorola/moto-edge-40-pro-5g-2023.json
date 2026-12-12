@@ -1,0 +1,120 @@
+{
+  "id": "motorola/moto-edge-40-pro-5g-2023",
+  "manufacturer": "Motorola",
+  "model": "Moto Edge 40 Pro 5G 2023",
+  "modelCodes": [
+    "XT2301-4"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\" AM-OLED, 2400 × 1080",
+  "processor": "Snapdragon 8 Gen 2",
+  "ram": "12 GB",
+  "storage": "256 GB",
+  "camera": null,
+  "battery": "4600 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "199 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2023/motorola-moto-edge-40-pro-5g-2023-premium-edition-global-dual-sim-td-lte-256gb-xt2301-4-motorola-rtwo.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "199 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\" AM-OLED, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "395 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Gen 2",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4600 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "XT2301-4"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "fly/iq400w-era",
+  "manufacturer": "Fly",
+  "model": "IQ400W Era",
+  "modelCodes": [],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "4\"",
+  "processor": "Snapdragon 200",
+  "ram": "512 MB",
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/fly/2014/fly-iq400w-era.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2014,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2014-09-01",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4\"",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Snapdragon 200",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "512 MB",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

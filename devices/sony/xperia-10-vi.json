@@ -1,0 +1,202 @@
+{
+  "id": "sony/xperia-10-vi",
+  "manufacturer": "Sony",
+  "model": "Xperia 10 VI",
+  "modelCodes": [
+    "A402SO",
+    "SO-52E",
+    "SOG14",
+    "XQ-ES04",
+    "XQ-ES14",
+    "XQ-ES24",
+    "XQ-ES44",
+    "XQ-ES54",
+    "XQ-ES72"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.1\" AM-OLED, 2520 × 1080",
+  "processor": "Snapdragon 6 Gen 1",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB",
+  "camera": "48 + 8 + 8 MP",
+  "battery": "5000 mAh",
+  "charging": "30 W Kabel",
+  "androidVersion": "Android 14",
+  "dimensions": "155 × 68 × 8.2 mm",
+  "weight": "164 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.3 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2024/xperia-10-vi.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2024-06-07",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "155 × 68 × 8.2 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "164 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.1\" AM-OLED, 2520 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "449 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "1200 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 14",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 6 Gen 1",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB / 8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP, f/1.8, Sony IMX563, OIS (Haupt)",
+          "8 MP, f/2.2 (Ultraweitwinkel)",
+          "8 MP, f/2.5, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.3",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "30 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "A402SO",
+          "SO-52E",
+          "SOG14",
+          "XQ-ES04",
+          "XQ-ES14",
+          "XQ-ES24",
+          "XQ-ES44",
+          "XQ-ES54",
+          "XQ-ES72"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

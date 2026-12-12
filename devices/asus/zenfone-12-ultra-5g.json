@@ -1,0 +1,119 @@
+{
+  "id": "asus/zenfone-12-ultra-5g",
+  "manufacturer": "Asus",
+  "model": "Zenfone 12 Ultra 5G",
+  "modelCodes": [
+    "AI2501"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.78\" AM-OLED, 2400 × 1080",
+  "processor": "Snapdragon 8 Elite",
+  "ram": "12 GB / 16 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": null,
+  "battery": "5500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "220 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2025/asus-zenfone-12-ultra-5g-premium-edition-global-dual-sim-td-lte-512gb-ai2501-asus-i2501h.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2025-02-28",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "220 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.78\" AM-OLED, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "388 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Elite",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5500 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "AI2501"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

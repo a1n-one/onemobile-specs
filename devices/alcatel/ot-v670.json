@@ -1,0 +1,86 @@
+{
+  "id": "alcatel/ot-v670",
+  "manufacturer": "Alcatel",
+  "model": "OT-V670",
+  "modelCodes": [],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "1.8\" TFT, 65K colors, 160 × 128",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "750 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "83 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.0 · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2008/ot-v670.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2008,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "83 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.8\" TFT, 65K colors, 160 × 128",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "114 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.0, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "750 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

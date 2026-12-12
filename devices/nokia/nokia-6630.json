@@ -1,0 +1,90 @@
+{
+  "id": "nokia/nokia-6630",
+  "manufacturer": "Nokia",
+  "model": "Nokia 6630",
+  "modelCodes": [],
+  "releaseYear": 2004,
+  "deviceType": "PHONE",
+  "os": "SYMBIAN",
+  "variant": null,
+  "display": "2.15\" Color TN-TFT LCD, 208 × 176",
+  "processor": "Texas Instruments Omap 1710",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "900 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "127 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2004/nokia-6630-nokia-charlie.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2004,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2004-11-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "127 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.15\" Color TN-TFT LCD, 208 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "127 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Symbian",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Texas Instruments Omap 1710",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "900 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

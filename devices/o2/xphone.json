@@ -1,0 +1,93 @@
+{
+  "id": "o2/xphone",
+  "manufacturer": "O2",
+  "model": "Xphone",
+  "modelCodes": [],
+  "releaseYear": 2003,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": "2.17\" Color TN-TFT LCD, 220 × 176",
+  "processor": "Ti Omap 710",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "130 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth Yes · Proprietary",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/o2/2003/xphone.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2003,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "130 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.17\" Color TN-TFT LCD, 220 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "128 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Ti Omap 710",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth Yes",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Proprietary",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

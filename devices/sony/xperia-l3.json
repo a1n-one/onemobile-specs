@@ -1,0 +1,166 @@
+{
+  "id": "sony/xperia-l3",
+  "manufacturer": "Sony",
+  "model": "Xperia L3",
+  "modelCodes": [
+    "I3312",
+    "I3322",
+    "I4312",
+    "I4332"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.67\" Color IPS TFT LCD, 1440 × 720",
+  "processor": "Helio P22",
+  "ram": "3 GB",
+  "storage": "32 GB",
+  "camera": "12.8 MP",
+  "battery": "3300 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": "154 × 72 × 8.9 mm",
+  "weight": "156 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.0 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2019/xperia-l3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2019-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "154 × 72 × 8.9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "156 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.67\" Color IPS TFT LCD, 1440 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS TFT LCD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "284 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio P22",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "32 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12.8 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "7.7 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3300 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "I3312",
+          "I3322",
+          "I4312",
+          "I4332"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

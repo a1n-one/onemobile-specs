@@ -1,0 +1,67 @@
+{
+  "id": "nothing/phone-4a",
+  "manufacturer": "Nothing",
+  "model": "Phone (4a)",
+  "modelCodes": [],
+  "releaseYear": null,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": null,
+  "processor": "Snapdragon 7S Gen 4",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": "Android 16",
+  "dimensions": "164 × 77.6 × 8.6 mm",
+  "weight": "204.5 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nothing/unknown/nothing-phone-4a.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "164 × 77.6 × 8.6 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "204.5 g",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 16",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 7S Gen 4",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

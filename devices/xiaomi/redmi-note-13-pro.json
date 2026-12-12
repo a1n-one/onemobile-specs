@@ -1,0 +1,183 @@
+{
+  "id": "xiaomi/redmi-note-13-pro",
+  "manufacturer": "Xiaomi",
+  "model": "Redmi Note 13 Pro",
+  "modelCodes": [
+    "23117RA68G",
+    "2312CRAD3C",
+    "2312DRA50C",
+    "2312DRA50G",
+    "2312DRA50I",
+    "2312DRA50J",
+    "XIG05"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\" AM-OLED",
+  "processor": null,
+  "ram": "8 GB / 12 GB / 16 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
+  "camera": "200 + 8 + 2 MP",
+  "battery": null,
+  "charging": "67 W Kabel",
+  "androidVersion": "Android 13",
+  "dimensions": "161.2 × 74.2 × 8.03 mm",
+  "weight": null,
+  "ipRating": "IP54",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/redmi-note-13-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-09-21",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "161.2 × 74.2 × 8.03 mm",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP54",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\" AM-OLED",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "446 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "1800 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB / 16 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "200 MP, f/1.7, Samsung HP3, OIS (Haupt)",
+          "8 MP, f/2.2 (Ultraweitwinkel)",
+          "2 MP, f/2.4 (Makro)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "16 MP, f/2.4"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6E",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.2",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "wiredCharging": {
+        "value": "67 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "23117RA68G",
+          "2312CRAD3C",
+          "2312DRA50C",
+          "2312DRA50G",
+          "2312DRA50I",
+          "2312DRA50J",
+          "XIG05"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

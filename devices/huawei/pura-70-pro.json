@@ -1,0 +1,138 @@
+{
+  "id": "huawei/pura-70-pro",
+  "manufacturer": "Huawei",
+  "model": "Pura 70 Pro",
+  "modelCodes": [
+    "HBN-AL00",
+    "HBN-L09",
+    "HBN-L29",
+    "HBN-LX9"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "HARMONYOS",
+  "variant": null,
+  "display": "6.8\" AM-OLED, 2844 × 1266",
+  "processor": "Kirin 9010",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "50 MP",
+  "battery": "5050 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "220 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2024/pura-70-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2024-04-18",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "220 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.8\" AM-OLED, 2844 × 1266",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "HarmonyOS",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Kirin 9010",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "13 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5050 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "HBN-AL00",
+          "HBN-L09",
+          "HBN-L29",
+          "HBN-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

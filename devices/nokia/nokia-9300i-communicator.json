@@ -1,0 +1,93 @@
+{
+  "id": "nokia/nokia-9300i-communicator",
+  "manufacturer": "Nokia",
+  "model": "Nokia 9300i Communicator",
+  "modelCodes": [],
+  "releaseYear": 2006,
+  "deviceType": "PHONE",
+  "os": "SYMBIAN",
+  "variant": null,
+  "display": "4.06\" Color TN-TFT LCD, 640 × 200",
+  "processor": "Ti Omap 1510",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1100 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "172 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/nokia-9300i-communicator.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2006,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2006-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "172 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.06\" Color TN-TFT LCD, 640 × 200",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "165 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Symbian",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Ti Omap 1510",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1100 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

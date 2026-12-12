@@ -1,0 +1,92 @@
+{
+  "id": "nokia/nokia-5530-xpressmusic-games",
+  "manufacturer": "Nokia",
+  "model": "Nokia 5530 XpressMusic Games",
+  "modelCodes": [],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "SYMBIAN",
+  "variant": null,
+  "display": "2.87\" Color TN-TFT LCD, 640 × 360",
+  "processor": null,
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "107 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2010/nokia-5530-xpressmusic-games-edition.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2010-01-14",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "107 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.87\" Color TN-TFT LCD, 640 × 360",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "255 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Symbian",
+        "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1000 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

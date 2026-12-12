@@ -1,0 +1,82 @@
+{
+  "id": "sony-ericsson/k508",
+  "manufacturer": "Sony Ericsson",
+  "model": "K508",
+  "modelCodes": [],
+  "releaseYear": 2004,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "1.9\" TFT, 65K colors, 160 × 128",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "700 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "88 g",
+  "ipRating": null,
+  "connectivity": "Proprietary",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2004/k508.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2004,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "88 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.9\" TFT, 65K colors, 160 × 128",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "108 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "usb": {
+        "value": "Proprietary",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "700 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

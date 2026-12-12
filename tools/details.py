@@ -56,7 +56,10 @@ def build_specs(dev, t):
     if d.get("brightness_nits"):
         put(S["display"], "brightness", f"{d['brightness_nits']:g} nits", "TechAPI")
 
-    put(S["platform"], "os", {"IOS": "iOS", "ANDROID": "Android"}.get(dev.get("os"), None), "")
+    put(S["platform"], "os", {"IOS": "iOS", "ANDROID": "Android", "HARMONYOS": "HarmonyOS", "WINDOWS": "Windows Mobile/Phone",
+        "SYMBIAN": "Symbian", "BLACKBERRY": "BlackBerry OS", "KAIOS": "KaiOS", "BADA": "bada", "TIZEN": "Tizen",
+        "SAILFISH": "Sailfish OS", "FIREFOX": "Firefox OS", "UBUNTU": "Ubuntu Touch", "PALM": "Palm OS",
+        "LINUX": "Linux", "MOTOMAGX": "MOTOMAGX"}.get(dev.get("os"), None), "")
     put(S["platform"], "osVersions", dev.get("androidVersion"), src("androidVersion"))
     put(S["platform"], "chipset", dev.get("processor"), src("processor"))
 

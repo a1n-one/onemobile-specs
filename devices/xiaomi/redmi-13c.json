@@ -1,0 +1,190 @@
+{
+  "id": "xiaomi/redmi-13c",
+  "manufacturer": "Xiaomi",
+  "model": "Redmi 13C",
+  "modelCodes": [
+    "23100RN82L",
+    "23106RN0DA",
+    "2311DRN14I"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.74\" Color IPS TFT LCD, 1600 × 720",
+  "processor": "Helio G85",
+  "ram": "4 GB / 6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "50 + 2 MP",
+  "battery": "5000 mAh",
+  "charging": "18 W Kabel",
+  "androidVersion": "Android 13",
+  "dimensions": "168 × 76.6 × 8.09 mm",
+  "weight": "192 g",
+  "ipRating": "IP52",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.3 · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/redmi-13c.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-11-06",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "168 × 76.6 × 8.09 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "192 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP52",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.74\" Color IPS TFT LCD, 1600 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS LCD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "264 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "600 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio G85",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB / 8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP, f/1.8, Samsung JN1 (Haupt)",
+          "2 MP, f/2.4 (Tiefe)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2.05"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.3",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Nein",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "18 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "23100RN82L",
+          "23106RN0DA",
+          "2311DRN14I"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

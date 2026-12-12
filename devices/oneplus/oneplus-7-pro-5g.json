@@ -1,0 +1,127 @@
+{
+  "id": "oneplus/oneplus-7-pro-5g",
+  "manufacturer": "OnePlus",
+  "model": "OnePlus 7 Pro 5G",
+  "modelCodes": [
+    "GM1920"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\" AM-OLED, 3140 × 1440",
+  "processor": "Snapdragon 855",
+  "ram": "8 GB / 12 GB",
+  "storage": "256 GB",
+  "camera": "48 MP",
+  "battery": "4000 mAh",
+  "charging": "30 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "206 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 5.0 · USB C reversible",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2019/7-pro-5g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "206 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\" AM-OLED, 3140 × 1440",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 855",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "16 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GM1920"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

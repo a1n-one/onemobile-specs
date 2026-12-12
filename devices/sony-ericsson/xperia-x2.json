@@ -1,0 +1,110 @@
+{
+  "id": "sony-ericsson/xperia-x2",
+  "manufacturer": "Sony Ericsson",
+  "model": "Xperia X2",
+  "modelCodes": [],
+  "releaseYear": 2009,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": "3.2\" TFT resistive touchscreen, 65K colors, 800 × 480",
+  "processor": "Qualcomm Msm7200A",
+  "ram": null,
+  "storage": null,
+  "camera": "8 MP",
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "155 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.1 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2009/xperia-x2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "155 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.2\" TFT resistive touchscreen, 65K colors, 800 × 480",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT resistive touchscreen, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "292 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Qualcomm Msm7200A",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "8 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11b/g, DLNA",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

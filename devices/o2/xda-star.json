@@ -1,0 +1,109 @@
+{
+  "id": "o2/xda-star",
+  "manufacturer": "O2",
+  "model": "XDA Star",
+  "modelCodes": [],
+  "releaseYear": 2007,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
+  "variant": null,
+  "display": "2.6\" TFT resistive touchscreen, 65K colors, 320 × 240",
+  "processor": "Qualcomm Msm7200",
+  "ram": null,
+  "storage": null,
+  "camera": "2 MP",
+  "battery": "1120 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "120 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.0 · miniUSB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/o2/2007/xda-star.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "120 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.6\" TFT resistive touchscreen, 65K colors, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT resistive touchscreen, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "154 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Qualcomm Msm7200",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "miniUSB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1120 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

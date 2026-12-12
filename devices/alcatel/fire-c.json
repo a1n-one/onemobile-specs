@@ -1,0 +1,97 @@
+{
+  "id": "alcatel/fire-c",
+  "manufacturer": "Alcatel",
+  "model": "Fire C",
+  "modelCodes": [],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "3.5\" TFT capacitive touchscreen, 256K colors, 480 × 320",
+  "processor": null,
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1300 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "100 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/fire-c.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2014,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "100 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.5\" TFT capacitive touchscreen, 256K colors, 480 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT capacitive touchscreen, 256K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "165 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1300 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

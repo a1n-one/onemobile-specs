@@ -1,0 +1,128 @@
+{
+  "id": "huawei/nova-11-pro-4g",
+  "manufacturer": "Huawei",
+  "model": "nova 11 Pro 4G",
+  "modelCodes": [
+    "GOA-AL80",
+    "GOA-L09",
+    "GOA-L29",
+    "GOA-LX9"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "HARMONYOS",
+  "variant": null,
+  "display": "6.78\" AM-OLED, 2652 × 1200",
+  "processor": "Snapdragon 778G",
+  "ram": "8 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": null,
+  "battery": "4500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "188 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2023/huawei-nova-11-pro-4g-dual-sim-td-lte-cn-512gb-goa-al80-huawei-giona.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "188 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.78\" AM-OLED, 2652 × 1200",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "429 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "HarmonyOS",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 778G",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4500 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GOA-AL80",
+          "GOA-L09",
+          "GOA-L29",
+          "GOA-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

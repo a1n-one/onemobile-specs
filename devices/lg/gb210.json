@@ -1,0 +1,95 @@
+{
+  "id": "lg/gb210",
+  "manufacturer": "LG",
+  "model": "GB210",
+  "modelCodes": [],
+  "releaseYear": 2009,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "1.77\" TFT, 65K colors, 160 × 120",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "1.3 MP",
+  "battery": "950 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "79 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.0 · Proprietary",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2009/gb210.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "79 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.77\" TFT, 65K colors, 160 × 120",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "113 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "1.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.0, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Proprietary",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "950 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

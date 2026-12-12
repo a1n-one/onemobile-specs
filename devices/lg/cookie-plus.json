@@ -1,0 +1,105 @@
+{
+  "id": "lg/cookie-plus",
+  "manufacturer": "LG",
+  "model": "Cookie Plus",
+  "modelCodes": [
+    "GS500"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "3\" TFT resistive touchscreen, 256K colors, 400 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "3.15 MP",
+  "battery": "900 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "92.5 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.1 · 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2010/gs500-cookie-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "92.5 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3\" TFT resistive touchscreen, 256K colors, 400 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT resistive touchscreen, 256K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "155 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "3.15 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "900 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GS500"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "palm/treo-650",
+  "manufacturer": "Palm",
+  "model": "Treo 650",
+  "modelCodes": [],
+  "releaseYear": 2004,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.4\" TFT resistive touchscreen, 65K colors, 320 × 320",
+  "processor": "Intel Xscale Pxa270",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "178 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth Yes · Proprietary",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2004/treo-650.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2004,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "178 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\" TFT resistive touchscreen, 65K colors, 320 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT resistive touchscreen, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "189 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Intel Xscale Pxa270",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth Yes",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Proprietary",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "huawei/mate-80-pro",
+  "manufacturer": "Huawei",
+  "model": "Mate 80 Pro",
+  "modelCodes": [
+    "SGT-AL10",
+    "SGT-AL50",
+    "SGT-L09",
+    "SGT-L29",
+    "SGT-LX9"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "HARMONYOS",
+  "variant": null,
+  "display": "6.75\" AM-OLED, 2832 × 1280",
+  "processor": null,
+  "ram": "12 GB / 16 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": null,
+  "battery": "5750 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "219 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2025/huawei-mate-80-pro-premium-edition-dual-sim-td-lte-cn-1tb-sgt-al10-huawei-sagittarius.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2025-11-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "219 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.75\" AM-OLED, 2832 × 1280",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "460 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "HarmonyOS",
+        "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5750 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGT-AL10",
+          "SGT-AL50",
+          "SGT-L09",
+          "SGT-L29",
+          "SGT-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

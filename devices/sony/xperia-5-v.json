@@ -1,0 +1,197 @@
+{
+  "id": "sony/xperia-5-v",
+  "manufacturer": "Sony",
+  "model": "Xperia 5 V",
+  "modelCodes": [
+    "SO-53D",
+    "SOG12",
+    "XQ-DE44",
+    "XQ-DE54",
+    "XQ-DE72"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.1\" AM-OLED, 2520 × 1080",
+  "processor": "Snapdragon 8 Gen 2",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "48 + 12 MP",
+  "battery": "5000 mAh",
+  "charging": "30 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 13",
+  "dimensions": "154 × 68 × 8.6 mm",
+  "weight": "182 g",
+  "ipRating": "IP65/IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.4 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2023/xperia-5-v.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-10-26",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "154 × 68 × 8.6 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "182 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP65/IP68",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.1\" AM-OLED, 2520 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "449 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "2000 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Gen 2",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP, f/1.9, Exmor T, OIS (Haupt)",
+          "12 MP, f/2.2 (Ultraweitwinkel)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "12 MP, f/2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6E",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.4",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "30 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SO-53D",
+          "SOG12",
+          "XQ-DE44",
+          "XQ-DE54",
+          "XQ-DE72"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

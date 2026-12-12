@@ -1,0 +1,86 @@
+{
+  "id": "palm/tungsten-t2",
+  "manufacturer": "Palm",
+  "model": "Tungsten T2",
+  "modelCodes": [],
+  "releaseYear": 2003,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "3.03\" Color TN-TFT LCD, 320 × 320",
+  "processor": "Ti Omap 1510",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "900 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "157 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2003/palm-tungsten-t2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2003,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2003-07-23",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "157 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.03\" Color TN-TFT LCD, 320 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "149 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Ti Omap 1510",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "900 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

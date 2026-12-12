@@ -1,0 +1,71 @@
+{
+  "id": "lg/versa",
+  "manufacturer": "LG",
+  "model": "Versa",
+  "modelCodes": [],
+  "releaseYear": 2009,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": "Qualcomm Msm7500A",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1100 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "140 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2009/lg-versa.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2009-09-09",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "140 g",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Qualcomm Msm7500A",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1100 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

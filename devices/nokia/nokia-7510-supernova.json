@@ -1,0 +1,95 @@
+{
+  "id": "nokia/nokia-7510-supernova",
+  "manufacturer": "Nokia",
+  "model": "Nokia 7510 Supernova",
+  "modelCodes": [],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.2\" TFT, 16M colors, 320 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "2 MP",
+  "battery": "870 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "124 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.1 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2008/7510-supernova.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2008,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "124 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.2\" TFT, 16M colors, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "182 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "870 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

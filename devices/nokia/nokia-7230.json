@@ -1,0 +1,72 @@
+{
+  "id": "nokia/nokia-7230",
+  "manufacturer": "Nokia",
+  "model": "Nokia 7230",
+  "modelCodes": [],
+  "releaseYear": 2010,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.4\"",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "860 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "106.4 × 43.6 × 11.7 mm",
+  "weight": "100 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2010/nokia-7230.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "106.4 × 43.6 × 11.7 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "100 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\"",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "860 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "motorola/a768",
+  "manufacturer": "Motorola",
+  "model": "A768",
+  "modelCodes": [],
+  "releaseYear": 2004,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.48\" Color TN-TFT LCD, 320 × 240",
+  "processor": "Intel Xscale Pxa262",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "780 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "120 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2004/motorola-a768.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2004,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2004-02-19",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "120 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.48\" Color TN-TFT LCD, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "161 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Intel Xscale Pxa262",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "780 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

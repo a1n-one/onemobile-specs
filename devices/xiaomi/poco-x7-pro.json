@@ -1,0 +1,132 @@
+{
+  "id": "xiaomi/poco-x7-pro",
+  "manufacturer": "Xiaomi",
+  "model": "POCO X7 Pro",
+  "modelCodes": [
+    "2412DPC0AG",
+    "2412DPC0AI"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\" AM-OLED, 2712 × 1220",
+  "processor": null,
+  "ram": "8 GB / 12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "50 + 8 MP",
+  "battery": null,
+  "charging": "90 W Kabel",
+  "androidVersion": "Android 15",
+  "dimensions": "160.8 × 75.2 × 8.4 mm",
+  "weight": null,
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.4 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe",
+    "Worldwide"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2025/x7-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "160.8 × 75.2 × 8.4 mm",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\" AM-OLED, 2712 × 1220",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 15",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "108 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "20 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "2412DPC0AG",
+          "2412DPC0AI"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "nokia/c3-2020",
+  "manufacturer": "Nokia",
+  "model": "C3 2020",
+  "modelCodes": [],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.99\" Color IPS TFT LCD, 1440 × 720",
+  "processor": "Unisoc Sc9863A",
+  "ram": "2 GB / 3 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": null,
+  "battery": "3040 mAh",
+  "charging": null,
+  "androidVersion": "Android 10",
+  "dimensions": "159.9 × 77 × 8.7 mm",
+  "weight": "184.5 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "South America"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2020/nokia-c3-2020-premium-edition-dual-sim-lte-in-32gb-hmd-gamoraplus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-08-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "159.9 × 77 × 8.7 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "184.5 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.99\" Color IPS TFT LCD, 1440 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "269 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Unisoc Sc9863A",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB / 3 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB / 32 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3040 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

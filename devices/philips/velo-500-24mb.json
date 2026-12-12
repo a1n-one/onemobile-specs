@@ -1,0 +1,86 @@
+{
+  "id": "philips/velo-500-24mb",
+  "manufacturer": "Philips",
+  "model": "Velo 500 24MB",
+  "modelCodes": [],
+  "releaseYear": 1998,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "6.18\" MSTN LCD, 640 × 240",
+  "processor": "Philips Pr31700",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "425 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/philips/1998/philips-velo-500-24mb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 1998,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "1998-07-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "425 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.18\" MSTN LCD, 640 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "MSTN LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "111 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Philips Pr31700",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ericsson/mc16",
+  "manufacturer": "Ericsson",
+  "model": "MC16",
+  "modelCodes": [],
+  "releaseYear": 1998,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "6.57\" MSTN LCD, 640 × 240",
+  "processor": "Hitachi Superh Sh3",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "457 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/ericsson/1998/ericsson-mc16.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 1998,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "1998-06-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "457 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.57\" MSTN LCD, 640 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "MSTN LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "104 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Hitachi Superh Sh3",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

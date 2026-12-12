@@ -1,0 +1,102 @@
+{
+  "id": "caterpillar/b100",
+  "manufacturer": "Cat",
+  "model": "B100",
+  "modelCodes": [],
+  "releaseYear": 2013,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.2\" TFT, 320 × 240",
+  "processor": "Mediatek Mt6276W",
+  "ram": null,
+  "storage": null,
+  "camera": "3.15 MP",
+  "battery": "1150 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "136 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.0 · microUSB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/caterpillar/2013/b100.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2013,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "136 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.2\" TFT, 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "182 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Mediatek Mt6276W",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "3.15 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.0, A2DP, EDR",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1150 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

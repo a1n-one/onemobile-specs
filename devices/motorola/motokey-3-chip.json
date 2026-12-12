@@ -1,0 +1,105 @@
+{
+  "id": "motorola/motokey-3-chip",
+  "manufacturer": "Motorola",
+  "model": "MOTOKEY 3-CHIP",
+  "modelCodes": [
+    "EX117"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2\" TFT, 256K colors, 220 × 176",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": "2 MP",
+  "battery": "750 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "87 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 2.1 · Proprietary",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2012/motokey-3-chip-ex117.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "87 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2\" TFT, 256K colors, 220 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 256K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "141 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP, EDR",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Proprietary",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "750 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "EX117"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "huawei/nova-15-4g",
+  "manufacturer": "Huawei",
+  "model": "Nova 15 4G",
+  "modelCodes": [
+    "PSN-AL00",
+    "PSN-L09",
+    "PSN-L29",
+    "PSN-LX9"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.69\" AM-OLED, 2412 × 1084",
+  "processor": "Hisilicon Kirin8020 5G Hi62B0",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": null,
+  "battery": "6000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "196 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2025/huawei-nova-15-4g-dual-sim-td-lte-cn-512gb-psn-al00-huawei-pushkin.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2025-12-27",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "196 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.69\" AM-OLED, 2412 × 1084",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "395 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Hisilicon Kirin8020 5G Hi62B0",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "6000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "PSN-AL00",
+          "PSN-L09",
+          "PSN-L29",
+          "PSN-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

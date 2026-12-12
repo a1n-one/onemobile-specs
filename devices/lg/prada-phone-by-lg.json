@@ -1,0 +1,62 @@
+{
+  "id": "lg/prada-phone-by-lg",
+  "manufacturer": "LG",
+  "model": "PRADA Phone by LG",
+  "modelCodes": [],
+  "releaseYear": 2007,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "98.8 × 54 × 12 mm",
+  "weight": "85 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2007/lg-2007.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2007-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "98.8 × 54 × 12 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "85 g",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

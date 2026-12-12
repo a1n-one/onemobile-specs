@@ -1,0 +1,97 @@
+{
+  "id": "t-mobile/blackberry-torch-9810",
+  "manufacturer": "T-Mobile",
+  "model": "BlackBerry Torch 9810",
+  "modelCodes": [],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "BLACKBERRY",
+  "variant": null,
+  "display": "3.17\" Color TN-TFT LCD, 640 × 480",
+  "processor": "Qualcomm Snapdragon S2",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1270 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "161.1 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2011/t-mobile-blackberry-torch-9810-rim-jennings.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2011-11-09",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "161.1 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.17\" Color TN-TFT LCD, 640 × 480",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "252 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "BlackBerry OS",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Qualcomm Snapdragon S2",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1270 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

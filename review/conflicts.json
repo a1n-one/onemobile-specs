@@ -161,5 +161,3565 @@
     "field": "releaseYear",
     "wikipedia": 2019,
     "techapi": 2020
+  },
+  {
+    "id": "alcatel/alcatel-1s-2020",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/alcatel-1v-2020",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/alcatel-3l",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/alcatel-3l",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/alcatel-3l",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/alcatel-3v",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/idol-3",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/idol-3",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/idol-3",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/idol-3",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-idol-ultra",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-3-5",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-3-5",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-4-0",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-4-0",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-4-5",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-4-5",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-5-0",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-5-0",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-3-5-0",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pixi-4-5-0-3g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pop-2-5-0",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-pop-2-5-0",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-scribe-easy",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-scribe-easy",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-snap",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-snap",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-snap",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/one-touch-snap",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/pixi-3",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/pixi-3",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/pixi-3",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/pixi-3",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/pop-2-5",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/pop-2-5",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/pop-star",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/u3-2018-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "alcatel/u5-hd",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "allview/a10-lite-2019",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "allview/impera-i",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "allview/p10-style",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "allview/p8-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "allview/viva-h8",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "allview/viva-h8",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "archos/diamond-plus",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/padfone-s",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/rog-phone-5",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/rog-phone-6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/rog-phone-6",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/rog-phone-6-5g-batman",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/rog-phone-6-5g-diablo-immortal",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/rog-phone-ii",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2-laser",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2-laser",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2-laser",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2-laser",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2-laser-5-5",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2-laser-5-5",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-2-laser-6-0",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-3",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-3",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-3",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-3",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-5-lite-2018",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-9",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-live-l1",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-max-m1",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-selfie",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "asus/zenfone-selfie",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "benq/b502",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "benq/f52",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "benq/f52",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "benq/f52",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "bq/aquaris-e5",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "bq/aquaris-e5",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "bq/aquaris-e5",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "caterpillar/s61",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "dell/venue-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/energy-400",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/energy-400",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/energy-400",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/energy-e500",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/energy-e500",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/energy-e500s",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/energy-e500s",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/hardcase-h550s",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "energizer/power-max-p600s",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/honor-4x",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/honor-4x",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/honor-9c",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/honor-9x",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/honor-9x",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/honor-9x-lite",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/honor-9x-lite",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/magic-4-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/magic-5",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/magic-5",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/magic-5-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/magic-vs",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "honor/x7a",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/advantage-x7500",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/advantage-x7510",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/desire",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/desire",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/desire",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/desire",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/desire-300",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/desire-601",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/desire-620",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/droid-incredible",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/droid-incredible",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/droid-incredible",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/droid-incredible",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/exodus-1",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/htc-7-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/mteor",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/one-m8-2014",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/one-xl",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/p3300",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/p3350",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/p3350",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/p3600",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/p3600",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/p4350",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/p6300",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/s310",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/s620",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/s740",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/snap",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/touch-diamond2",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/touch-diamond2",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/touch-diamond2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/touch-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/touch-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/u20-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/wildfire",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/windows-phone-8x",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "htc/windows-phone-8x",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/huawei-y3",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/huawei-y6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-20-rs-porsche-design",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-30",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-30-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-30-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-30-pro-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-40-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-50-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-70-pro",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-70-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-70-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-80-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-x-3",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-x-3",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-x6",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-x6",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-x6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-x6",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-x7-4g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/mate-xs-2",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-12-se-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-13",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-13",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-13",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-13-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-13-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-13-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-14i",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-7-se",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-y70",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-y70",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/nova-y70",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p20",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p30-lite-new",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p40",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p40-lite-e",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p40-pro",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p50-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p8-lite",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p9-lite",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p-smart-2020",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p-smart-z",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/pura-70",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/pura-70",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/pura-70",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/pura-70-ultra",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/pura-80",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/pura-80-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/pura-80-ultra",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/y3-2018",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/y3ii",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/y6-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/hot-7",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/hot-7-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/hot-8-lite",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/hot-9",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/hot-9",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/hot-9-play",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/hot-9-play",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/note-7-lite",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "infinix/s5-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "inq/cloud-touch",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/cyon",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/cyon",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/cyon",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/expo",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/fathom",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g2-mini",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g2-mini",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g3-beat",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g3-beat",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g3-s",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g3-stylus",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g3-stylus",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g4-stylus",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/g4-stylus",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/gm750",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k10",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k10-4g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k10-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k10-4g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k3",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k4-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k4-4g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k8-4g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k8-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/k-series-k8-4g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l40",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l60",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l60",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l70",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l80",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lg",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lg",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lg",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lg",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lg-g4",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lg-g4",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lg-g5",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lmf100emw-wing-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lmg900em-velvet-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/lmg900emw-velvet-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l-prime",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l-series-iii-l35",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l-series-iii-l60",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/l-series-iii-l70",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-7q",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-chat",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-chic",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-f5",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-g-pro",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-g-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-g-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-l3-ii",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-l7-ii",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-l7-ii",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-l9",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-l9",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/optimus-sol",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/prada",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/prada",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/ray",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/secret",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/shine",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/shine",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/shine",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/spirit-4g",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/spirit-4g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/spirit-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/spirit-4g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/town",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/town",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/town",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/v10",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "lg/zero",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "microsoft/lumia-550",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/a920",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/a925",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/a925",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/bravo",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/defy-mini",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/droid-2",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/droid-2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/droid-2",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/droid-bionic",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/droid-bionic",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/droid-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/fire",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/fire-xt",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/flipout",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/g8-power-lite",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/g8-power-lite",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/mc70",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/milestone",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/milestone",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/milestone",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/milestone",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e-2nd-gen",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e-2nd-gen",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e32-2022",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e5-play-go",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e5-play-go",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e5-play-go",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e5-plus",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-e6-play",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-edge",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-edge-20-fusion",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-edge-20-lite-5g-2021",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-edge-20-pro-5g-2021",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-edge-50-fusion-5g-2024",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g10-2021",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g50-5g-2021",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g50-5g-2021",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g51-5g-2021",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g54-5g-nfc-2024",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g62-5g-2022",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g6-play",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g6-play",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g71-5g-2021",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g72-2022",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g7-play",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g7-power",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g9-plus-2020",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g9-power-2020",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/motoluxe",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/motoluxe",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/motoluxe",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/motoluxe",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-one-action",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-one-fusion",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-one-fusion",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/mpx",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/mpx220",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/quench",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/razr-m",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/rokr-e2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/rokr-z6",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/rokr-z6",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/rokr-z6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/talkabout",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/xprt",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/c2-2020",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/c32-2023",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/e55",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/g11-plus-2022",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/lumia-1020",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/lumia-525",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/lumia-610-nfc",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/lumia-820",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/lumia-920",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/lumia-925",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/lumia-925",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/n70",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/n72",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/n91",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/n95",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/n95",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/n95",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/n97-mini",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/n-gage",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-1-plus",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-3-1-plus",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-3-1-plus",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-5-1-2018",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-5235-comes-with-music",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-8-1",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-8-3-2020-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-9000-communicator",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-9110i-communicator",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-9110i-communicator",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nokia/nokia-xl",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nothing/cmf-phone-1",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nothing/phone-1",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "nothing/phone-2a",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-argon",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-atom-exec",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-comet",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-comet",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-exec",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-ii",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-iii",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-ii-mini",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-mini-s",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-mini-s",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-neo",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-nova",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-nova",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-orbit",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-orion",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-phone",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-phone",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-terra",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-trion",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-zest",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xda-zest",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xphone",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "o2/xphone-ii",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/nord",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/nord",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/nord-2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/nord-3",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/nord-ce-4-lite-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/nord-n100",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-10-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-10t-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-12r",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-12r",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-12r",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-7-pro",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-9",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oneplus/oneplus-x",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/a74-2021",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/a74-2021",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/a74-2021",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/f1s",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/find-x",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/find-x2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/find-x2-lite",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/find-x2-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/find-x8-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/find-x8-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/find-x8-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/oppo-r7",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/oppo-r7",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/r7-plus",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno10-5g-2023",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno10-5g-2023",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno10-5g-2023",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno-10x-zoom",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno11-5g-2024",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno11-5g-2024",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno11-5g-2024",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno12-5g-2024",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno12-5g-2024",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno12-pro-5g-2024",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno12-pro-5g-2024",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno13-pro-5g-2025",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno2",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno3-pro-5g",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno3-pro-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno4-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno5-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno5-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno-5z-5g-2021",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno6",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno6",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno6",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno-6-pro-5g-2021",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno-6-pro-5g-2021",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "oppo/reno-6z-5g-2021",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "orange/gova",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "orange/monte-carlo",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "palm/treo-500v",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "palm/treo-680",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "palm/treo-680",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "palm/treo-750",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "palm/treo-750v",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "palm/treo-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/eluga-a",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/eluga-l-4g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/eluga-l-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/eluga-mark",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/eluga-power",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/eluga-u2",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/eluga-z",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/p55-novo",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/p55-novo",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/p81",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "panasonic/t11",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "philips/s396",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "philips/s396",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "qtek/s100",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "qtek/s100",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "qtek/s110",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "qtek/s110",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "razer/phone-2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/c25y-2021",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/c35-2022",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/gt2-5g-2022",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/gt2-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/gt-master",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-10-pro-5g-nfc-2022",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-11-5g-2023",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-11-5g-2023",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-11-5g-2023",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-3",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-6",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-6-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-6s",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-7",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-9-5g-2022",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-9-5g-2022",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/realme-9-5g-2022",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/x2",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/x2-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/x2-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/x3-superzoom",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "realme/x50-pro-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sagem/my-s-7",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sagem/wa-3050",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sharp/aquos-d10",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "siemens/sx45",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "siemens/sx45",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "siemens/sx66",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "siemens/sx66",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/clie",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/clie",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/clie",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/walkman",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/walkman",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/walkman",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-1",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-1",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-10-v",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-1-ii",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-1-iii",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-1-iv",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-5-iii",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-e1",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-e4",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-e4",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-ion",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-m",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-m",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-m2-aqua",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-sp",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-t",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-tipo",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-x",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-x",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-x",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-x",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-xz",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-xz",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-xz",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-xz",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-xz2",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-xz2",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-xz2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-xz2-compact",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-z1s",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-z3",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-z4v",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-z4v",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-z5",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-z5",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony/xperia-z5",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony-ericsson/aspen",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "sony-ericsson/g700-business",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "t-mobile/comet",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "t-mobile/mda-vario-iv",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "t-mobile/mytouch-3g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "t-mobile/pulse",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "t-mobile/sda",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "t-mobile/sda",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "t-mobile/sda",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "t-mobile/sda",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "tcl/tcl-10-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "ulefone/armor-5s",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "ulefone/armor-x5",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "ulefone/armor-x6",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vertu/signature-touch",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/bbk-vivo-y22-2022",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/bbk-vivo-y72-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/bbk-vivo-y72-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/nex",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/nex",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/nex",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/nex-3",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v11",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v11",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v11",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v11",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v17",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v17",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v17",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v19",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/v19",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/vivo-v9",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/y72-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/y72-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/y85",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/y85",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vivo/y85",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vodafone/smart-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vodafone/smart-prime-6",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vodafone/smart-prime-6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vodafone/smart-prime-6",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "vodafone/vodafone-858-smart",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "wiko/rainbow-lite-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "wiko/sunny3",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "wiko/view-max",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "wiko/view-max",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-10-lite-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-10-pro-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-11",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-11-lite",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-11-ultra",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-12t",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-14-ultra-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-15-ultra-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-15-ultra-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-17-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-a2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-mix-2s",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-mix-3-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-note-10",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-note-10-lite",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/mi-note-10-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-f3",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-f6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-f6",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-f7-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-f7-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-m6-pro",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-m6-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-m6-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x4-pro-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x6",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x6",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x6-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x6-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x7",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x7",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x7",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x7-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x7-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-x7-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-10-2021",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-10-2022",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-10-2022",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-10-2022",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-10-2022",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-14c-5g",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-14c-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-14c-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-14c-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-9",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-9",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-9",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-10",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-10",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-10",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-11-4g",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-11-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-11-4g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-11-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-11-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-11-pro-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-11-pro-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-11-pro-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-12",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-12",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-12-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-12-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-13-pro",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-13-pro",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-13-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-13-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-14-pro-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-14-pro-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-14-pro-4g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-14-pro-4g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-14-pro-4g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-8-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-9-pro",
+    "field": "dimensions",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-9t",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-s2",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/axon-10-pro-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/axon-10-pro-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/axon-11-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/axon-20-5g",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/axon-9-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-a7-2019",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-a7-2019",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-a7-2019",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-a7-vita",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-v10",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-v10-vita",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-v2",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-v2",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-v2",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/blade-v7-lite",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/grand-x",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/grand-x",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/grand-x",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/grand-x",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-flip-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-z20",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
   }
 ]

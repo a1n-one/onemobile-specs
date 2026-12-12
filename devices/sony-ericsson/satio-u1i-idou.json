@@ -1,0 +1,90 @@
+{
+  "id": "sony-ericsson/satio-u1i-idou",
+  "manufacturer": "Sony Ericsson",
+  "model": "Satio U1i / Idou",
+  "modelCodes": [],
+  "releaseYear": 2009,
+  "deviceType": "PHONE",
+  "os": "SYMBIAN",
+  "variant": null,
+  "display": "3.5\" Color TN-TFT LCD, 640 × 360",
+  "processor": "Texas Instruments Omap 3430",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "126 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2009/sony-ericsson-satio-u1i-idou-se-satio.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2009-10-19",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "126 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.5\" Color TN-TFT LCD, 640 × 360",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "210 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Symbian",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Texas Instruments Omap 3430",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1000 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

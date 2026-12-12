@@ -1,0 +1,107 @@
+{
+  "id": "bq/aquaris-e4-5-ubuntu",
+  "manufacturer": "BQ",
+  "model": "Aquaris E4.5 Ubuntu",
+  "modelCodes": [],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "UBUNTU",
+  "variant": null,
+  "display": "4.5\" Color IPS TFT LCD, 960 × 540",
+  "processor": "Mediatek Mt6582",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2150 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "137 × 67 × 9 mm",
+  "weight": "123 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/bq/2015/bq-aquaris-e4-5-ubuntu-edition-dual-sim.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2015-02-11",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "137 × 67 × 9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "123 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.5\" Color IPS TFT LCD, 960 × 540",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "245 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Ubuntu Touch",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Mediatek Mt6582",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2150 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

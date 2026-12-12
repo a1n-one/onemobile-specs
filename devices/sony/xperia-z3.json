@@ -1,0 +1,187 @@
+{
+  "id": "sony/xperia-z3",
+  "manufacturer": "Sony",
+  "model": "Xperia Z3",
+  "modelCodes": [
+    "401SO",
+    "D6603",
+    "D6616",
+    "D6633",
+    "D6653",
+    "SO-01G",
+    "SOL26"
+  ],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.2\" Color PVA TFT LCD, 1920 × 1080",
+  "processor": "Snapdragon 801",
+  "ram": "3 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": "20.7 MP",
+  "battery": "3100 mAh",
+  "charging": "10 W Kabel",
+  "androidVersion": "Android 4",
+  "dimensions": "146 × 72 × 7.3 mm",
+  "weight": null,
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 4.0 · NFC · Micro-USB 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2014/sony-xperia-z3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2014,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2014-09-23",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "146 × 72 × 7.3 mm",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.2\" Color PVA TFT LCD, 1920 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "IPS LCD TRILUMINOS",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "424 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "600 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 801",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB / 32 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "20.7 MP, f/2, Sony Exmor RS (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "2.2 MP, f/2.8"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Micro-USB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3100 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "10 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "401SO",
+          "D6603",
+          "D6616",
+          "D6633",
+          "D6653",
+          "SO-01G",
+          "SOL26"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

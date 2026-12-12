@@ -1,0 +1,200 @@
+{
+  "id": "huawei/p60-pro",
+  "manufacturer": "Huawei",
+  "model": "P60 Pro",
+  "modelCodes": [
+    "MNA-AL00",
+    "MNA-L09",
+    "MNA-L29",
+    "MNA-LX9"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\" AM-OLED, 2700 × 1220",
+  "processor": "Snapdragon 8 Plus Gen 1",
+  "ram": "8 GB / 12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "48 + 48 + 13 MP",
+  "battery": "4815 mAh",
+  "charging": "88 W Kabel · 50 W kabellos",
+  "androidVersion": "Android 13",
+  "dimensions": "161.3 × 74.5 × 8.3 mm",
+  "weight": "200 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2023/huawei-p60-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-03-23",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "161.3 × 74.5 × 8.3 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "200 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\" AM-OLED, 2700 × 1220",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "440 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "2500 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Plus Gen 1",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP, f/1.4, Sony LYT-888, OIS (Haupt)",
+          "13 MP, f/2.2 (Ultraweitwinkel)",
+          "48 MP, f/2.1, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "13 MP, f/2.4"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6E",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.2",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4815 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "88 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "50 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "MNA-AL00",
+          "MNA-L09",
+          "MNA-L29",
+          "MNA-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

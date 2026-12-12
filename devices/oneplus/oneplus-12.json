@@ -1,0 +1,197 @@
+{
+  "id": "oneplus/oneplus-12",
+  "manufacturer": "OnePlus",
+  "model": "OnePlus 12",
+  "modelCodes": [
+    "CPH2573",
+    "CPH2581",
+    "CPH2583",
+    "PJD110"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.82\" AM-OLED, 3168 × 1440",
+  "processor": "Snapdragon 8 Gen 3",
+  "ram": "12 GB / 16 GB / 24 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "64 + 50 + 48 MP",
+  "battery": "5400 mAh",
+  "charging": "100 W Kabel · 50 W kabellos",
+  "androidVersion": "Android 14",
+  "dimensions": "164.3 × 75.8 × 9.15 mm",
+  "weight": "220 g",
+  "ipRating": "IP65",
+  "connectivity": "Wi-Fi 7 · Bluetooth 5.4 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2024/oneplus-12.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2024-01-23",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "164.3 × 75.8 × 9.15 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "220 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP65",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.82\" AM-OLED, 3168 × 1440",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "LTPO AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "510 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "4500 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 14",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Gen 3",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB / 24 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP, f/1.6, Sony LYT-808, OIS (Haupt)",
+          "48 MP, f/2.2 (Ultraweitwinkel)",
+          "64 MP, f/2.6, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "32 MP, f/2.4"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 7",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.4",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5400 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "100 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "50 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "CPH2573",
+          "CPH2581",
+          "CPH2583",
+          "PJD110"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

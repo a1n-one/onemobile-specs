@@ -1,0 +1,76 @@
+{
+  "id": "htc/isw13ht",
+  "manufacturer": "HTC",
+  "model": "ISW13HT",
+  "modelCodes": [],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": null,
+  "variant": null,
+  "display": "4.3\", 960 × 540",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1810 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "132 × 66 × 10 mm",
+  "weight": "142 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2012/htc-isw13ht.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-05-25",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "132 × 66 × 10 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "142 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.3\", 960 × 540",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1810 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

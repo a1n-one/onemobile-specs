@@ -1,0 +1,50 @@
+{
+  "id": "lg/kb6100",
+  "manufacturer": "LG",
+  "model": "/ KB6100 /",
+  "modelCodes": [
+    "LB6100",
+    "SB610"
+  ],
+  "releaseYear": null,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {},
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/unknown/lg-sb610-kb6100-lb6100.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "LB6100",
+          "SB610"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

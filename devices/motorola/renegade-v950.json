@@ -1,0 +1,51 @@
+{
+  "id": "motorola/renegade-v950",
+  "manufacturer": "Motorola",
+  "model": "Renegade v950",
+  "modelCodes": [],
+  "releaseYear": null,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "104 × 53 × 17 mm",
+  "weight": "118 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "dimensions": "TechAPI",
+    "weight": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/unknown/motorola-renegade-v950.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "104 × 53 × 17 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "118 g",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

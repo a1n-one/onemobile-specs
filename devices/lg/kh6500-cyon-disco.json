@@ -1,0 +1,86 @@
+{
+  "id": "lg/kh6500-cyon-disco",
+  "manufacturer": "LG",
+  "model": "/ KH6500 CYON Disco",
+  "modelCodes": [
+    "SH650"
+  ],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "3\", 400 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "850 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "102 × 51 × 14.85 mm",
+  "weight": "118 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2008/lg-sh650-kh6500-cyon-disco.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2008,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2008-04-22",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "102 × 51 × 14.85 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "118 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3\", 400 × 240",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "850 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SH650"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

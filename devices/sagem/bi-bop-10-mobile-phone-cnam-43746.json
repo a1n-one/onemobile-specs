@@ -1,0 +1,51 @@
+{
+  "id": "sagem/bi-bop-10-mobile-phone-cnam-43746",
+  "manufacturer": "Sagem",
+  "model": "Bi-Bop 10 mobile phone - CnAM 43746",
+  "modelCodes": [],
+  "releaseYear": null,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "160 × 55 × 25 mm",
+  "weight": "150 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "dimensions": "TechAPI",
+    "weight": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sagem/unknown/sagem-bi-bop-10-mobile-phone-cnam-43746.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "160 × 55 × 25 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "150 g",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

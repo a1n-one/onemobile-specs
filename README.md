@@ -7,11 +7,104 @@ Die App lädt die Daten automatisch, damit niemand Specs eintippen muss.
 
 ## Inhalt
 
-| Hersteller | Geräte | Stand |
+Stand 2026-12-12: **6878 Geräte** von 92 Herstellern (4004 Smartphones, 2874 Tastenhandys).
+
+Apple, Samsung und Google Pixel: Werte aus den offiziellen Herstellerdatenblättern. Alle übrigen Marken: vorerst nur TechAPI (nicht bestätigt, siehe Regel 10).
+
+| Hersteller | Geräte | davon mit Herstellerwerten bzw. bestätigt |
 |---|---|---|
-| Apple (alle iPhones 2007–2026) | 55 | 2026-12-05 |
-| Samsung: alle in Europa verkauften Handys (Galaxy S, Note, Z, A, M, J, Xcover, ältere Galaxy-Modelle, Tastenhandys) | 456 | 2026-12-12 |
-| Google Pixel (Pixel 1 bis Pixel 11, inkl. Fold) | 38 | 2026-12-12 |
+| LG | 852 | 0 |
+| Motorola | 796 | 0 |
+| Nokia | 705 | 0 |
+| Samsung | 456 | 189 |
+| Alcatel | 454 | 0 |
+| HTC | 338 | 0 |
+| Sony Ericsson | 307 | 0 |
+| Philips | 185 | 0 |
+| Sony | 183 | 0 |
+| Xiaomi | 160 | 0 |
+| BlackBerry | 144 | 0 |
+| Huawei | 134 | 0 |
+| Sagem | 115 | 0 |
+| Panasonic | 111 | 0 |
+| Siemens | 104 | 0 |
+| Oppo | 101 | 0 |
+| Allview | 95 | 0 |
+| T-Mobile | 93 | 0 |
+| Prestigio | 70 | 0 |
+| Vivo | 70 | 0 |
+| Wiko | 70 | 0 |
+| Archos | 63 | 0 |
+| Orange | 61 | 0 |
+| ZTE | 61 | 0 |
+| O2 | 58 | 0 |
+| Asus | 57 | 0 |
+| realme | 57 | 0 |
+| Vodafone | 56 | 0 |
+| Apple | 55 | 55 |
+| Ericsson | 48 | 0 |
+| Honor | 44 | 0 |
+| Google | 43 | 34 |
+| Palm | 43 | 0 |
+| Ulefone | 37 | 0 |
+| Mitsubishi | 36 | 0 |
+| BenQ | 35 | 0 |
+| Doogee | 34 | 0 |
+| OnePlus | 34 | 0 |
+| HP | 29 | 0 |
+| Vertu | 25 | 0 |
+| BenQ-Siemens | 24 | 0 |
+| Microsoft | 24 | 0 |
+| Blackview | 23 | 0 |
+| Fujitsu Siemens | 23 | 0 |
+| Qtek | 23 | 0 |
+| Cat | 22 | 0 |
+| TCL | 20 | 0 |
+| BQ | 18 | 0 |
+| Sendo | 18 | 0 |
+| Lenovo | 16 | 0 |
+| Meizu | 16 | 0 |
+| Dell | 15 | 0 |
+| Haier | 15 | 0 |
+| Sonim | 15 | 0 |
+| Emporia | 14 | 0 |
+| Energizer | 12 | 0 |
+| Infinix | 10 | 0 |
+| i-mate | 10 | 0 |
+| Benefon | 9 | 0 |
+| Nothing | 9 | 0 |
+| myPhone | 9 | 0 |
+| Fairphone | 8 | 0 |
+| Ibm | 8 | 0 |
+| Mobira | 8 | 0 |
+| Toshiba | 8 | 0 |
+| Casio | 7 | 0 |
+| Sharp | 7 | 0 |
+| General Mobile | 6 | 0 |
+| Yota | 6 | 0 |
+| Fly | 5 | 0 |
+| INQ | 5 | 0 |
+| Maxcom | 5 | 0 |
+| Acer | 4 | 0 |
+| HMD | 3 | 0 |
+| Hisense | 3 | 0 |
+| Medion | 3 | 0 |
+| NGM | 3 | 0 |
+| Neffos | 3 | 0 |
+| Tecno | 3 | 0 |
+| Unihertz | 3 | 0 |
+| Coolpad | 2 | 0 |
+| Hagenuk | 2 | 0 |
+| Kruger&Matz | 2 | 0 |
+| Wileyfox | 2 | 0 |
+| Bittium | 1 | 0 |
+| Crosscall | 1 | 0 |
+| Gigabyte | 1 | 0 |
+| Jolla | 1 | 0 |
+| Mitac | 1 | 0 |
+| Razer | 1 | 0 |
+| Thuraya | 1 | 0 |
+| Trekstor | 1 | 0 |
 
 ## Aufbau
 
@@ -84,6 +177,7 @@ Zusätzlich hat jedes Gerät ein ausführliches Datenblatt in Abschnitten: `laun
 6. **Modellnummern**, die TechAPI mehreren Modellen zuordnet, werden weggelassen.
 7. **Samsung:** TechAPI hat pro Modell viele Datensätze (Speicher, Region, Importquelle). Verglichen wird der häufigste TechAPI-Wert. RAM/Speicher gelten als bestätigt, wenn der TechAPI-Wert eine der Wikipedia-Ausführungen ist. Bei mehreren Prozessoren (Exynos/Snapdragon) steht ein Hinweis in `note`.
 9. **Weitere Samsung-Modelle (Europa):** Ein Modell = eine Samsung-Modellnummern-Familie mit mindestens einer europäischen Variante (SM-…F/FN/B, GT-, SGH-). Werte aus Samsungs Spec-Tabellen, sonst TechAPI (dann als «TechAPI» markiert, nicht bestätigt). RAM/Speicher aus automatisch gelesenen Herstellertabellen nur, wenn TechAPI denselben Wert kennt. Vor 2013 bleiben RAM/Speicher leer, wenn nur TechAPI sie nennt.
+10. **Übrige Marken (alle ausser Apple, Samsung, Google Pixel):** Ein Modell = alle TechAPI-Datensätze mit gleichem bereinigtem Namen (ohne Region, Speicher, Edition, Modellcode). Aufgenommen wird ein Modell, wenn mindestens ein Datensatz den Markt «Europe» nennt; ohne Marktangabe nur bei Marken, die in Europa verkauft werden, und nur vor 2016. Modelle mit Betreiber-/Ländercodes ausserhalb Europas (z. B. Verizon, docomo, CN, US) und Tablets (ab 7") fallen weg. Widersprechen sich die Datensätze bei Akku, Gewicht, Display, Massen oder Chip, bleibt das Feld leer. Vor 2013 kein Speicher, RAM nur plausibel zum Jahr (vor 2010 ≤ 512 MB). Die Märkte stehen in `markets`. Herstellerwerte folgen Marke für Marke (Datei `tools/official_<marke>.py`).
 8. **Faltbare:** Masse zugeklappt und aufgeklappt; nennt TechAPI nur das Aussendisplay, wird es zusätzlich angezeigt.
 
 ## Aktualisieren (monatlich)

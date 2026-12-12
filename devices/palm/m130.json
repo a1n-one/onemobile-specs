@@ -1,0 +1,86 @@
+{
+  "id": "palm/m130",
+  "manufacturer": "Palm",
+  "model": "m130",
+  "modelCodes": [],
+  "releaseYear": 2002,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "2.76\" Color TN-TFT LCD, 160 × 160",
+  "processor": "Motorola Dragonball Vz Mc68Vz328",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "157 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2002/palm-m130.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2002,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2002-03-04",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "157 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.76\" Color TN-TFT LCD, 160 × 160",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "82 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Motorola Dragonball Vz Mc68Vz328",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

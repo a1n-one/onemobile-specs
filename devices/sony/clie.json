@@ -1,0 +1,85 @@
+{
+  "id": "sony/clie",
+  "manufacturer": "Sony",
+  "model": "Clie",
+  "modelCodes": [
+    "PEG-N610C",
+    "PEG-N710C",
+    "PEG-S300",
+    "PEG-S320",
+    "PEG-S500C"
+  ],
+  "releaseYear": 2000,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "battery": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2000/sony-clie-peg-s300.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2000,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2000-07-01",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "MSTN LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "68 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "PEG-N610C",
+          "PEG-N710C",
+          "PEG-S300",
+          "PEG-S320",
+          "PEG-S500C"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

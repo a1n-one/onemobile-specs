@@ -1,0 +1,188 @@
+{
+  "id": "huawei/mate-x-3",
+  "manufacturer": "Huawei",
+  "model": "Mate X 3",
+  "modelCodes": [
+    "ALT-AL00",
+    "ALT-L29",
+    "ALT-LX9"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "HARMONYOS",
+  "variant": null,
+  "display": null,
+  "processor": "Snapdragon 8 Plus Gen 1",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "50 + 13 + 12 MP",
+  "battery": "4800 mAh",
+  "charging": "66 W Kabel · 50 W kabellos",
+  "androidVersion": "HarmonyOS 3",
+  "dimensions": "156.9 × 141.5 × 5.3 mm",
+  "weight": null,
+  "ipRating": "IPX8",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.2 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2023/huawei-mate-x3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-03-23",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "156.9 × 141.5 × 5.3 mm",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IPX8",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "LTPO OLED (foldable)",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "426 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "2500 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "HarmonyOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "HarmonyOS 3",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Plus Gen 1",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP, f/1.8, Sony IMX766, OIS (Haupt)",
+          "13 MP, f/2.2 (Ultraweitwinkel)",
+          "12 MP, f/3.4, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2.4"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.2",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4800 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "66 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "50 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "ALT-AL00",
+          "ALT-L29",
+          "ALT-LX9"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

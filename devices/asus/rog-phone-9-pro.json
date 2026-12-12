@@ -1,0 +1,192 @@
+{
+  "id": "asus/rog-phone-9-pro",
+  "manufacturer": "Asus",
+  "model": "ROG Phone 9 Pro",
+  "modelCodes": [
+    "AI2501"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.78\" AM-OLED, 2400 × 1080",
+  "processor": "Snapdragon 8 Elite",
+  "ram": "16 GB / 24 GB",
+  "storage": "512 GB / 1 TB / 1 TB",
+  "camera": "50 + 32 + 13 MP",
+  "battery": "5800 mAh",
+  "charging": "65 W Kabel · 15 W kabellos",
+  "androidVersion": "Android 15",
+  "dimensions": "163.8 × 76.8 × 8.9 mm",
+  "weight": "227 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 5.4 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "battery": "TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "Oceania",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2024/asus-rog-phone-9-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2024-11-19",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "163.8 × 76.8 × 8.9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "227 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.78\" AM-OLED, 2400 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "LTPO AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "388 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "185 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "2500 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 15",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Elite",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "16 GB / 24 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "512 GB / 1 TB / 1 TB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP, f/1.9, Sony LYT-700, OIS (Haupt)",
+          "13 MP, f/2.2 (Ultraweitwinkel)",
+          "32 MP, f/2.4 (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "32 MP, f/2.5"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 7",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.4",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5800 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "65 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "AI2501"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

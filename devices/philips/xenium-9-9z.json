@@ -1,0 +1,82 @@
+{
+  "id": "philips/xenium-9-9z",
+  "manufacturer": "Philips",
+  "model": "Xenium 9@9z",
+  "modelCodes": [],
+  "releaseYear": 2007,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "1.46\" CSTN, 65K colors, 128 × 128",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "900 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "74.5 g",
+  "ipRating": null,
+  "connectivity": "miniUSB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/philips/2007/xenium-9-9z.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "74.5 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.46\" CSTN, 65K colors, 128 × 128",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "CSTN, 65K colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "124 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "usb": {
+        "value": "miniUSB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "900 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

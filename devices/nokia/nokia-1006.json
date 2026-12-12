@@ -1,0 +1,72 @@
+{
+  "id": "nokia/nokia-1006",
+  "manufacturer": "Nokia",
+  "model": "Nokia 1006",
+  "modelCodes": [],
+  "releaseYear": 2009,
+  "deviceType": "FEATURE",
+  "os": null,
+  "variant": null,
+  "display": "1.8\"",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "860 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "108 × 44 × 13.5 mm",
+  "weight": "76 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2009/nokia-1006.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "108 × 44 × 13.5 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "76 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.8\"",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "860 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

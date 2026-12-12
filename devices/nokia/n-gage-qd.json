@@ -1,0 +1,88 @@
+{
+  "id": "nokia/n-gage-qd",
+  "manufacturer": "Nokia",
+  "model": "N-Gage QD",
+  "modelCodes": [],
+  "releaseYear": 2004,
+  "deviceType": "PHONE",
+  "os": "SYMBIAN",
+  "variant": null,
+  "display": "2.1\" TFT, 4096 colors, 208 × 176",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1070 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "143 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 1.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": null,
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2004/n-gage-qd.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2004,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "143 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.1\" TFT, 4096 colors, 208 × 176",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "TFT, 4096 colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "130 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Symbian",
+        "source": ""
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 1.1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1070 mAh",
+        "source": "TechAPI"
+      }
+    }
+  }
+}
