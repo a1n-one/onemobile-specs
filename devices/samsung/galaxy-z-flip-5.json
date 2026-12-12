@@ -13,7 +13,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.7\" AMOLED, 2640 × 1080",
+  "display": "6.7\" AMOLED, 2640 × 1080 · aussen 3.4\"",
   "processor": "Snapdragon 8 Gen 2 for Galaxy",
   "ram": "8 GB",
   "storage": "256 GB / 512 GB",
@@ -29,11 +29,7 @@
     "Mint",
     "Graphite",
     "Cream",
-    "Lavender",
-    "Gray",
-    "Blue",
-    "Green",
-    "Yellow"
+    "Lavender"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -45,9 +41,32 @@
     "display",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "weight",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip5?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/galaxy-z-flip-5.json",

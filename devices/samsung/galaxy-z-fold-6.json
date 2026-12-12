@@ -15,7 +15,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "7.6\" AMOLED, 2160 × 1856 · aussen 6.26\"",
+  "display": "7.6\" AMOLED, 2160 × 1856 · aussen 6.3\"",
   "processor": "Snapdragon 8 Gen 3 for Galaxy",
   "ram": "12 GB",
   "storage": "256 GB / 512 GB / 1 TB",
@@ -30,9 +30,7 @@
   "availableColors": [
     "Silver Shadow",
     "Pink",
-    "Navy",
-    "Black",
-    "White"
+    "Navy"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -44,9 +42,32 @@
     "dimensions",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "display",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold6?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/galaxy-z-fold-6.json",

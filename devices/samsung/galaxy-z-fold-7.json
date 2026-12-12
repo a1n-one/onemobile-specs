@@ -14,8 +14,8 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "8\" AMOLED, 2184 × 1968 · aussen 6.49\"",
-  "processor": "Snapdragon 8 Elite",
+  "display": "8\" AMOLED, 2184 × 1968 · aussen 6.5\"",
+  "processor": "Snapdragon 8 Elite for Galaxy",
   "ram": "12 GB / 16 GB",
   "storage": "256 GB / 512 GB / 1 TB",
   "camera": "200 + 12 + 10 MP",
@@ -27,10 +27,9 @@
   "ipRating": "IP48",
   "connectivity": "Wi-Fi 7 · Bluetooth 5.4 · NFC · USB-C 3.2",
   "availableColors": [
-    "Jet Black",
-    "Blue",
+    "Blue Shadow",
     "Silver Shadow",
-    "Mint"
+    "Jetblack"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -42,9 +41,32 @@
     "dimensions",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "display",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold7?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/galaxy-z-fold-7.json",

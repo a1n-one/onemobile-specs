@@ -10,6 +10,7 @@ Regeln:
 - Plausibilitätsfilter verwirft unmögliche Werte vor dem Abgleich.
 """
 import datetime, glob, json, os, re, sys
+sys.modules.setdefault("build", sys.modules[__name__])  # gleiches Modul für build_samsung
 
 sys.path.insert(0, os.path.dirname(__file__))
 from wiki_apple import APPLE
@@ -304,6 +305,7 @@ def build(tech_root, out_root):
         off = OFFICIAL.get(m["key"])
         if off:
             overlay_official(f"apple/{m['key']}", vals, conf, off, "Apple (offiziell)", m)
+            conflicts = [x for x in conflicts if vals["_src"].get({"dimensions": "dimensions"}.get(x["field"], x["field"])) != "Apple (offiziell)"]
         dev = {
             "id": f"apple/{m['key']}",
             "manufacturer": "Apple",

@@ -55,7 +55,27 @@
     "processor",
     "androidVersion"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
+    "display": "Samsung (offiziell)",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Wikipedia"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-note-4?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/galaxy-note-4.json",

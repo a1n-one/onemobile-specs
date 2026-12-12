@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.9\" AMOLED, 2520 × 1080",
+  "display": "6.9\" AMOLED, 2520 × 1080 · aussen 4.1\"",
   "processor": "Exynos 2600 / Snapdragon 8 Elite Gen 5 for Galaxy",
   "ram": "12 GB",
   "storage": "256 GB / 512 GB",
@@ -19,7 +19,11 @@
   "weight": "180 g",
   "ipRating": "IP48",
   "connectivity": null,
-  "availableColors": [],
+  "availableColors": [
+    "Graphite",
+    "Cream",
+    "Pink"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -28,9 +32,31 @@
     "battery",
     "weight",
     "display",
-    "androidVersion"
+    "androidVersion",
+    "dimensions",
+    "ipRating",
+    "processor",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip8?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/samsung-galaxy-z-flip-8.json",

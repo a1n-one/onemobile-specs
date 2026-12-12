@@ -15,7 +15,7 @@
   "display": "6.4\" AMOLED, 2340 × 1080",
   "processor": "Exynos 2200 / Snapdragon 8 Gen 1",
   "ram": "8 GB",
-  "storage": "128 GB",
+  "storage": "128 GB / 256 GB",
   "camera": "50 + 12 + 8 MP",
   "battery": "4500 mAh",
   "charging": "25 W Kabel · 15 W kabellos",
@@ -42,7 +42,28 @@
     "androidVersion",
     "ipRating"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Wikipedia"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s23-fe?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/galaxy-s23-fe.json",

@@ -13,7 +13,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.7\" AMOLED, 2640 × 1080",
+  "display": "6.7\" AMOLED, 2640 × 1080 · aussen 1.9\"",
   "processor": "Snapdragon 8+ Gen 1",
   "ram": "8 GB",
   "storage": "128 GB / 256 GB / 512 GB",
@@ -27,9 +27,9 @@
   "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.1",
   "availableColors": [
     "Bora Purple",
-    "Blue",
+    "Graphite",
     "Pink Gold",
-    "Graphite"
+    "Blue"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -42,9 +42,31 @@
     "display",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip4?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-z-flip-4.json",

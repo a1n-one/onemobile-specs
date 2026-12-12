@@ -13,7 +13,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "7.6\" AMOLED, 2176 × 1812 · aussen 6.19\"",
+  "display": "7.6\" AMOLED, 2176 × 1812 · aussen 6.2\"",
   "processor": "Snapdragon 8 Gen 2 for Galaxy",
   "ram": "12 GB",
   "storage": "256 GB / 512 GB / 1 TB",
@@ -21,11 +21,15 @@
   "battery": "4400 mAh",
   "charging": "25 W Kabel · 15 W kabellos",
   "androidVersion": "Android 13 → Android 17",
-  "dimensions": null,
+  "dimensions": "zugeklappt 154.9 × 67.1 × 13.4 mm · aufgeklappt 154.9 × 129.9 × 6.1 mm",
   "weight": "253 g",
   "ipRating": "IPX8",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2",
-  "availableColors": [],
+  "availableColors": [
+    "Icy Blue",
+    "Phantom Black",
+    "Cream"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -35,9 +39,33 @@
     "weight",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "dimensions",
+    "display",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "dimensions": "Samsung (offiziell)",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold5?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/galaxy-z-fold-5.json",

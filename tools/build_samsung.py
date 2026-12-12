@@ -7,7 +7,9 @@ Regionen, verschiedene Importquellen). Deshalb wird pro Modell der häufigste Te
 import collections, datetime, glob, json, os, re
 
 from wiki_samsung import SAMSUNG
+import build as B
 from build import plausible, fmt_gb, fmt_storage, fmt_dims, res_key, TECHAPI_REPO
+from official_samsung import OFFICIAL
 
 CODE_RE = re.compile(r"\b((?:SM|GT|SGH|SCH|SHV|SPH|SCV|SC)-[A-Z]{0,2}\d{3,5}[A-Z0-9]{0,3})\b")
 
@@ -114,17 +116,18 @@ def build_samsung(tech_root, out_root):
 
     for m in SAMSUNG:
         c = cand_map[m["key"]]
-        conf, conflicts, out = [], [], {}
+        conf, conflicts, out, src = [], [], {}, {}
 
         def decide(field, w, tv, same, show):
             if w is not None and tv is not None:
                 if same(w, tv):
-                    conf.append(field); out[field] = show(w)
+                    conf.append(field); out[field] = show(w); src[field] = "TechAPI + Wikipedia"
                 else:
                     out[field] = None
                     conflicts.append({"field": field, "wikipedia": w, "techapi": tv})
             elif w is not None or tv is not None:
                 out[field] = show(w if w is not None else tv)
+                src[field] = "Wikipedia" if w is not None else "TechAPI"
             else:
                 out[field] = None
 
@@ -138,7 +141,7 @@ def build_samsung(tech_root, out_root):
         if wram and m["ram_series"]:
             # nur Serienangabe: anzeigen, was TechAPI hat, wenn es in der Serie vorkommt
             if tram is not None and any(abs(tram - x) < 0.01 for x in wram):
-                conf.append("ram"); out["ram"] = fmt_gb(tram)
+                conf.append("ram"); out["ram"] = fmt_gb(tram); src["ram"] = "TechAPI + Wikipedia"
             else:
                 out["ram"] = None
                 if tram is not None:
@@ -200,6 +203,7 @@ def build_samsung(tech_root, out_root):
         if foldable and wsize and tsize and tsize < wsize - 1:
             # TechAPI nennt hier das Aussendisplay, Wikipedia das Hauptdisplay -> kein Widerspruch
             out["display"] = disp_show(wsize) + f" · aussen {tsize:g}\""
+            src["display"] = "Wikipedia + TechAPI"
         else:
             decide("display", wsize, tsize, disp_same, disp_show)
 
@@ -237,6 +241,17 @@ def build_samsung(tech_root, out_root):
             if con.get("usb"): parts.append(str(con["usb"]).split("|")[0].strip())
         out["connectivity"] = " · ".join(parts) or None
 
+        if out.get("camera"): src["camera"] = "TechAPI"
+        if out.get("charging"): src["charging"] = "TechAPI"
+        if out.get("connectivity"): src["connectivity"] = "TechAPI"
+        colors = m["colors"]
+        if colors: src["availableColors"] = "Wikipedia"
+        off = OFFICIAL.get(m["key"])
+        if off:
+            colors = overlay(m, off, out, conf, src, colors)
+        out["availableColors"] = colors
+        conflicts = [x for x in conflicts if src.get(x["field"]) != MAKER]  # vom Hersteller geklärt
+
         codes = sorted({code.split("/")[0] for d in c for code in CODE_RE.findall(d["name"].upper())
                         if len(code_owner[code.split("/")[0]]) == 1})
         note = m.get("note")
@@ -250,9 +265,10 @@ def build_samsung(tech_root, out_root):
             "display": out["display"], "processor": out["processor"], "ram": out["ram"], "storage": out["storage"],
             "camera": out["camera"], "battery": out["battery"], "charging": out["charging"],
             "androidVersion": out["androidVersion"], "dimensions": out["dimensions"], "weight": out["weight"],
-            "ipRating": out["ipRating"], "connectivity": out["connectivity"], "availableColors": m["colors"],
-            "updatesUntil": None, "confirmed": conf,
+            "ipRating": out["ipRating"], "connectivity": out["connectivity"], "availableColors": out["availableColors"],
+            "updatesUntil": None, "confirmed": conf, "fieldSources": src,
             "sources": [s for s in [
+                {"name": "Samsung", "url": off["url"], "license": "Herstellerangaben (Fakten)"} if off else None,
                 {"name": "TechAPI", "url": f"{TECHAPI_REPO}/blob/main/{best['_file']}", "license": "CC BY-SA 4.0",
                  "attribution": "Data from TechAPI"} if best else None,
                 {"name": "Wikipedia", "url": m["url"], "license": "CC BY-SA 4.0"}] if s],
@@ -267,3 +283,68 @@ def build_samsung(tech_root, out_root):
         for x in conflicts:
             conflicts_all.append({"id": dev["id"], **x})
     return index, conflicts_all
+
+
+MAKER = "Samsung (offiziell)"
+
+def overlay(m, off, out, conf, src, colors):
+    """Samsung-Angaben sind massgeblich und ersetzen den abgeglichenen Wert."""
+    key = "samsung/" + m["key"]
+    def put(field, value):
+        if value in (None, [], ""):
+            return
+        old = out.get(field)
+        same = (sorted(old) == sorted(value)) if isinstance(old, list) and isinstance(value, list) else old == value
+        if old not in (None, []) and not same:
+            B.OFFICIAL_CHANGES.append({"id": key, "field": field, "vorher": old, "hersteller": value})
+        out[field] = value
+        src[field] = MAKER
+        if field not in conf:
+            conf.append(field)
+    # Masse
+    d, op = off.get("dims"), off.get("open")
+    if d and plausible("dims", d):
+        if op:
+            put("dimensions", "zugeklappt " + fmt_dims(d) + " · aufgeklappt " + fmt_dims(op))
+        else:
+            put("dimensions", fmt_dims(d))
+    if off.get("weight"):
+        put("weight", f"{off['weight']:g} g")
+    if off.get("display"):
+        old_r = re.search(r"(\d{3,4}) × (\d{3,4})", out.get("display") or "")
+        r = res_key(off.get("res") or m.get("resolution") or (old_r and f"{old_r.group(1)}x{old_r.group(2)}"))
+        txt = f"{off['display']:g}\" {m['panel']}" + (f", {r[1]} × {r[0]}" if r else "")
+        if off.get("cover"):
+            txt += f" · aussen {off['cover']:g}\""
+        put("display", txt)
+    if off.get("ram"):
+        extra = [] if m["ram_series"] else (m["ram_gb"] or [])
+        put("ram", " / ".join(fmt_gb(x) for x in sorted(set(off["ram"]) | set(extra))))
+    if off.get("storage"):
+        extra = [] if m["sto_series"] else (m["storage_gb"] or [])
+        put("storage", fmt_storage(sorted(set(off["storage"]) | set(extra))))
+    if off.get("battery"):
+        put("battery", f"{off['battery']} mAh")
+    if off.get("os"):
+        last = f"Android {m['os_last']}" if m["os_last"] else "aktuell"
+        start = off["os"]
+        if m["os_start"] and (m["os_start"] + ".").startswith(start + "."):
+            start = m["os_start"]  # Wikipedia nennt die genauere Version, Samsung bestätigt sie
+        put("androidVersion", f"Android {start} → {last}")
+    if off.get("ip"):
+        put("ipRating", off["ip"])
+    if off.get("soc"):
+        socs = list(off["soc"])
+        # Samsungs Presseseite nennt oft nur eine Region -> weitere Varianten aus Wikipedia ergänzen
+        for x in (m["soc"] or []):
+            if soc_key(x) not in {soc_key(y) for y in socs}:
+                socs.append(x)
+        put("processor", " / ".join(socs))
+    if off.get("colors"):
+        if colors and sorted(colors) != sorted(off["colors"]):
+            B.OFFICIAL_CHANGES.append({"id": key, "field": "availableColors", "vorher": colors, "hersteller": off["colors"]})
+        src["availableColors"] = MAKER
+        if "availableColors" not in conf:
+            conf.append("availableColors")
+        return off["colors"]
+    return colors

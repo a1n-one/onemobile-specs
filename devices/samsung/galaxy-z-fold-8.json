@@ -7,19 +7,23 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "7.6\" AMOLED, 2448 × 1848",
-  "processor": "Snapdragon 8 Elite Gen 5",
-  "ram": "12 GB",
+  "display": "7.6\" AMOLED, 2448 × 1848 · aussen 5.5\"",
+  "processor": "Snapdragon 8 Elite Gen 5 for Galaxy",
+  "ram": "12 GB / 16 GB",
   "storage": "256 GB / 512 GB / 1 TB",
   "camera": null,
   "battery": "4800 mAh",
   "charging": null,
   "androidVersion": "Android 17 → Android 17",
   "dimensions": "zugeklappt 123.9 × 81.9 × 9.7 mm · aufgeklappt 123.9 × 161.4 × 4.5 mm",
-  "weight": null,
+  "weight": "201 g",
   "ipRating": "IP48",
   "connectivity": "Yes · Bluetooth Yes · Yes, USB-C v3.2",
-  "availableColors": [],
+  "availableColors": [
+    "Graphite",
+    "Cream",
+    "Lavender"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -27,9 +31,33 @@
     "storage",
     "battery",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "dimensions",
+    "weight",
+    "display",
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "connectivity": "TechAPI",
+    "weight": "Samsung (offiziell)",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold8?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/galaxy-z-fold-8/samsung-galaxy-z-fold-8-12gb-256gb-5g.json",

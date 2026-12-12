@@ -106,5 +106,353 @@
     "field": "display",
     "vorher": "7.6\" OLED",
     "hersteller": "7.6\" OLED, 2670 × 1878"
+  },
+  {
+    "id": "samsung/galaxy-s2",
+    "field": "display",
+    "vorher": "4.3\" AMOLED, 800 × 480",
+    "hersteller": "4.27\" AMOLED, 800 × 480"
+  },
+  {
+    "id": "samsung/galaxy-s22",
+    "field": "weight",
+    "vorher": "167 g",
+    "hersteller": "168 g"
+  },
+  {
+    "id": "samsung/galaxy-s22-plus",
+    "field": "weight",
+    "vorher": "195 g",
+    "hersteller": "196 g"
+  },
+  {
+    "id": "samsung/galaxy-s22-ultra",
+    "field": "weight",
+    "vorher": "228 g",
+    "hersteller": "229 g"
+  },
+  {
+    "id": "samsung/galaxy-s23-plus",
+    "field": "weight",
+    "vorher": "195 g",
+    "hersteller": "196 g"
+  },
+  {
+    "id": "samsung/galaxy-s23-ultra",
+    "field": "weight",
+    "vorher": "233 g",
+    "hersteller": "234 g"
+  },
+  {
+    "id": "samsung/galaxy-s23-ultra",
+    "field": "ram",
+    "vorher": "8 GB",
+    "hersteller": "8 GB / 12 GB"
+  },
+  {
+    "id": "samsung/galaxy-s23-fe",
+    "field": "storage",
+    "vorher": "128 GB",
+    "hersteller": "128 GB / 256 GB"
+  },
+  {
+    "id": "samsung/galaxy-s24",
+    "field": "weight",
+    "vorher": "168 g",
+    "hersteller": "167 g"
+  },
+  {
+    "id": "samsung/galaxy-s24",
+    "field": "storage",
+    "vorher": "128 GB / 256 GB",
+    "hersteller": "128 GB / 256 GB / 512 GB"
+  },
+  {
+    "id": "samsung/galaxy-s24-plus",
+    "field": "weight",
+    "vorher": "197 g",
+    "hersteller": "196 g"
+  },
+  {
+    "id": "samsung/galaxy-s24-ultra",
+    "field": "weight",
+    "vorher": "233 g",
+    "hersteller": "232 g"
+  },
+  {
+    "id": "samsung/galaxy-s24-ultra",
+    "field": "processor",
+    "vorher": "Snapdragon 8 Gen 3",
+    "hersteller": "Snapdragon 8 Gen 3 for Galaxy"
+  },
+  {
+    "id": "samsung/galaxy-s24-fe",
+    "field": "storage",
+    "vorher": "128 GB / 256 GB",
+    "hersteller": "128 GB / 256 GB / 512 GB"
+  },
+  {
+    "id": "samsung/galaxy-s25-fe",
+    "field": "availableColors",
+    "vorher": [
+      "Icyblue",
+      "Jetblack",
+      "Navy",
+      "White",
+      "Blue"
+    ],
+    "hersteller": [
+      "Icyblue",
+      "Jetblack",
+      "Navy",
+      "White"
+    ]
+  },
+  {
+    "id": "samsung/galaxy-s26",
+    "field": "processor",
+    "vorher": "Exynos 2600 / Snapdragon 8 Elite Gen 5",
+    "hersteller": "Snapdragon 8 Elite Gen 5 for Galaxy / Exynos 2600"
+  },
+  {
+    "id": "samsung/galaxy-s26-plus",
+    "field": "processor",
+    "vorher": "Exynos 2600 / Snapdragon 8 Elite Gen 5",
+    "hersteller": "Snapdragon 8 Elite Gen 5 for Galaxy / Exynos 2600"
+  },
+  {
+    "id": "samsung/galaxy-s26-ultra",
+    "field": "display",
+    "vorher": "6.89\" AMOLED, 3120 × 1440",
+    "hersteller": "6.9\" AMOLED, 3120 × 1440"
+  },
+  {
+    "id": "samsung/galaxy-s26-ultra",
+    "field": "ram",
+    "vorher": "12 GB",
+    "hersteller": "12 GB / 16 GB"
+  },
+  {
+    "id": "samsung/galaxy-s26-ultra",
+    "field": "processor",
+    "vorher": "Snapdragon 8 Elite Gen 5",
+    "hersteller": "Snapdragon 8 Elite Gen 5 for Galaxy"
+  },
+  {
+    "id": "samsung/galaxy-z-fold-4",
+    "field": "display",
+    "vorher": "7.6\" AMOLED, 2176 × 1812 · aussen 6.19\"",
+    "hersteller": "7.6\" AMOLED, 2176 × 1812 · aussen 6.2\""
+  },
+  {
+    "id": "samsung/galaxy-z-fold-5",
+    "field": "display",
+    "vorher": "7.6\" AMOLED, 2176 × 1812 · aussen 6.19\"",
+    "hersteller": "7.6\" AMOLED, 2176 × 1812 · aussen 6.2\""
+  },
+  {
+    "id": "samsung/galaxy-z-fold-6",
+    "field": "display",
+    "vorher": "7.6\" AMOLED, 2160 × 1856 · aussen 6.26\"",
+    "hersteller": "7.6\" AMOLED, 2160 × 1856 · aussen 6.3\""
+  },
+  {
+    "id": "samsung/galaxy-z-fold-6",
+    "field": "availableColors",
+    "vorher": [
+      "Silver Shadow",
+      "Pink",
+      "Navy",
+      "Black",
+      "White"
+    ],
+    "hersteller": [
+      "Silver Shadow",
+      "Pink",
+      "Navy"
+    ]
+  },
+  {
+    "id": "samsung/galaxy-z-fold-7",
+    "field": "display",
+    "vorher": "8\" AMOLED, 2184 × 1968 · aussen 6.49\"",
+    "hersteller": "8\" AMOLED, 2184 × 1968 · aussen 6.5\""
+  },
+  {
+    "id": "samsung/galaxy-z-fold-7",
+    "field": "processor",
+    "vorher": "Snapdragon 8 Elite",
+    "hersteller": "Snapdragon 8 Elite for Galaxy"
+  },
+  {
+    "id": "samsung/galaxy-z-fold-7",
+    "field": "availableColors",
+    "vorher": [
+      "Jet Black",
+      "Blue",
+      "Silver Shadow",
+      "Mint"
+    ],
+    "hersteller": [
+      "Blue Shadow",
+      "Silver Shadow",
+      "Jetblack"
+    ]
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8",
+    "field": "display",
+    "vorher": "7.6\" AMOLED, 2448 × 1848",
+    "hersteller": "7.6\" AMOLED, 2448 × 1848 · aussen 5.5\""
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8",
+    "field": "ram",
+    "vorher": "12 GB",
+    "hersteller": "12 GB / 16 GB"
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8",
+    "field": "processor",
+    "vorher": "Snapdragon 8 Elite Gen 5",
+    "hersteller": "Snapdragon 8 Elite Gen 5 for Galaxy"
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8-ultra",
+    "field": "display",
+    "vorher": "8\" AMOLED, 2504 × 2256",
+    "hersteller": "8\" AMOLED, 2504 × 2256 · aussen 6.5\""
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8-ultra",
+    "field": "ram",
+    "vorher": "12 GB",
+    "hersteller": "12 GB / 16 GB"
+  },
+  {
+    "id": "samsung/galaxy-z-fold-8-ultra",
+    "field": "processor",
+    "vorher": "Snapdragon 8 Elite Gen 5",
+    "hersteller": "Snapdragon 8 Elite Gen 5 for Galaxy"
+  },
+  {
+    "id": "samsung/galaxy-z-flip-4",
+    "field": "display",
+    "vorher": "6.7\" AMOLED, 2640 × 1080",
+    "hersteller": "6.7\" AMOLED, 2640 × 1080 · aussen 1.9\""
+  },
+  {
+    "id": "samsung/galaxy-z-flip-5",
+    "field": "display",
+    "vorher": "6.7\" AMOLED, 2640 × 1080",
+    "hersteller": "6.7\" AMOLED, 2640 × 1080 · aussen 3.4\""
+  },
+  {
+    "id": "samsung/galaxy-z-flip-5",
+    "field": "availableColors",
+    "vorher": [
+      "Mint",
+      "Graphite",
+      "Cream",
+      "Lavender",
+      "Gray",
+      "Blue",
+      "Green",
+      "Yellow"
+    ],
+    "hersteller": [
+      "Mint",
+      "Graphite",
+      "Cream",
+      "Lavender"
+    ]
+  },
+  {
+    "id": "samsung/galaxy-z-flip-6",
+    "field": "display",
+    "vorher": "6.7\" AMOLED, 2640 × 1080",
+    "hersteller": "6.7\" AMOLED, 2640 × 1080 · aussen 3.4\""
+  },
+  {
+    "id": "samsung/galaxy-z-flip-6",
+    "field": "processor",
+    "vorher": "Snapdragon 8 Gen 3",
+    "hersteller": "Snapdragon 8 Gen 3 for Galaxy"
+  },
+  {
+    "id": "samsung/galaxy-z-flip-6",
+    "field": "availableColors",
+    "vorher": [
+      "Yellow",
+      "Silver Shadow",
+      "Mint",
+      "Blue",
+      "Black",
+      "White",
+      "Peach"
+    ],
+    "hersteller": [
+      "Silver Shadow",
+      "Yellow",
+      "Blue",
+      "Mint"
+    ]
+  },
+  {
+    "id": "samsung/galaxy-z-flip-7",
+    "field": "display",
+    "vorher": "6.9\" AMOLED, 2520 × 1080",
+    "hersteller": "6.9\" AMOLED, 2520 × 1080 · aussen 4.1\""
+  },
+  {
+    "id": "samsung/galaxy-z-flip-7",
+    "field": "availableColors",
+    "vorher": [
+      "Jet Black",
+      "Blue Shadow",
+      "Coral Red",
+      "Mint"
+    ],
+    "hersteller": [
+      "Blue Shadow",
+      "Jetblack",
+      "Coralred"
+    ]
+  },
+  {
+    "id": "samsung/galaxy-z-flip-7-fe",
+    "field": "display",
+    "vorher": "6.7\" AMOLED, 2640 × 1080",
+    "hersteller": "6.7\" AMOLED, 2640 × 1080 · aussen 3.4\""
+  },
+  {
+    "id": "samsung/galaxy-z-flip-8",
+    "field": "display",
+    "vorher": "6.9\" AMOLED, 2520 × 1080",
+    "hersteller": "6.9\" AMOLED, 2520 × 1080 · aussen 4.1\""
+  },
+  {
+    "id": "samsung/galaxy-z-trifold",
+    "field": "dimensions",
+    "vorher": "159.2 × 75 × 12.9 mm",
+    "hersteller": "zugeklappt 159.2 × 75 × 12.9 mm · aufgeklappt 159.2 × 214.1 × 3.9 mm"
+  },
+  {
+    "id": "samsung/galaxy-z-trifold",
+    "field": "display",
+    "vorher": "10\" AMOLED, 2160 × 1584",
+    "hersteller": "10\" AMOLED, 2160 × 1584 · aussen 6.5\""
+  },
+  {
+    "id": "samsung/galaxy-z-trifold",
+    "field": "storage",
+    "vorher": "512 GB",
+    "hersteller": "512 GB / 1 TB"
+  },
+  {
+    "id": "samsung/galaxy-z-trifold",
+    "field": "processor",
+    "vorher": "Snapdragon 8 Elite",
+    "hersteller": "Snapdragon 8 Elite for Galaxy"
   }
 ]

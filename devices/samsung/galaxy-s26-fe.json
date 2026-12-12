@@ -7,9 +7,9 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "6.7\" AMOLED",
   "processor": "Exynos 2500",
-  "ram": null,
+  "ram": "8 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": null,
   "battery": "4900 mAh",
@@ -17,9 +17,13 @@
   "androidVersion": "Android 17 → Android 17",
   "dimensions": "161.6 × 76.9 × 7.4 mm",
   "weight": "193 g",
-  "ipRating": null,
+  "ipRating": "IP68",
   "connectivity": null,
-  "availableColors": [],
+  "availableColors": [
+    "Blueberry",
+    "Graphite",
+    "Pistachio"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -28,9 +32,31 @@
     "weight",
     "dimensions",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "display",
+    "ram",
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "ram": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s26-fe?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/samsung-galaxy-s26-fe.json",

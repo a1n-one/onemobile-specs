@@ -12,7 +12,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "7.6\" AMOLED, 2176 × 1812 · aussen 6.19\"",
+  "display": "7.6\" AMOLED, 2176 × 1812 · aussen 6.2\"",
   "processor": "Snapdragon 8+ Gen 1",
   "ram": "12 GB",
   "storage": "256 GB / 512 GB / 1 TB",
@@ -40,9 +40,32 @@
     "dimensions",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "display",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold4?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-z-fold-4.json",

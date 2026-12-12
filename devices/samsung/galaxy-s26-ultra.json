@@ -11,9 +11,9 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.89\" AMOLED, 3120 × 1440",
-  "processor": "Snapdragon 8 Elite Gen 5",
-  "ram": "12 GB",
+  "display": "6.9\" AMOLED, 3120 × 1440",
+  "processor": "Snapdragon 8 Elite Gen 5 for Galaxy",
+  "ram": "12 GB / 16 GB",
   "storage": "256 GB / 512 GB / 1 TB",
   "camera": "200 + 50 + 50 + 10 MP",
   "battery": "5000 mAh",
@@ -32,9 +32,32 @@
     "weight",
     "dimensions",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "display",
+    "ram",
+    "ipRating"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s26-ultra?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/galaxy-s26-ultra.json",

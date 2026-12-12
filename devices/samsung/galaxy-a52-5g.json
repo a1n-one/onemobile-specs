@@ -36,6 +36,21 @@
     "androidVersion",
     "ipRating"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "TechAPI + Wikipedia",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI"
+  },
   "sources": [
     {
       "name": "TechAPI",

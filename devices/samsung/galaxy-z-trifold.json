@@ -7,19 +7,21 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "10\" AMOLED, 2160 × 1584",
-  "processor": "Snapdragon 8 Elite",
+  "display": "10\" AMOLED, 2160 × 1584 · aussen 6.5\"",
+  "processor": "Snapdragon 8 Elite for Galaxy",
   "ram": "16 GB",
-  "storage": "512 GB",
+  "storage": "512 GB / 1 TB",
   "camera": null,
   "battery": "5600 mAh",
   "charging": null,
   "androidVersion": "Android 16 → Android 17",
-  "dimensions": "159.2 × 75 × 12.9 mm",
+  "dimensions": "zugeklappt 159.2 × 75 × 12.9 mm · aufgeklappt 159.2 × 214.1 × 3.9 mm",
   "weight": "309 g",
   "ipRating": "IP48",
   "connectivity": null,
-  "availableColors": [],
+  "availableColors": [
+    "Crafted Black"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -27,9 +29,32 @@
     "battery",
     "weight",
     "display",
-    "processor"
+    "processor",
+    "dimensions",
+    "storage",
+    "androidVersion",
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-trifold?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/galaxy-z-trifold.json",

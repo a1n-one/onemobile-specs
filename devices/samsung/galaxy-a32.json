@@ -35,6 +35,19 @@
     "processor",
     "androidVersion"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "dimensions": "Wikipedia",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "TechAPI + Wikipedia",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
   "sources": [
     {
       "name": "TechAPI",

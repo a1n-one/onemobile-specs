@@ -13,7 +13,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.7\" AMOLED, 2640 × 1080",
+  "display": "6.7\" AMOLED, 2640 × 1080 · aussen 3.4\"",
   "processor": "Exynos 2400",
   "ram": "8 GB",
   "storage": "128 GB / 256 GB",
@@ -25,7 +25,10 @@
   "weight": "187 g",
   "ipRating": "IP48",
   "connectivity": "Yes · Bluetooth Yes · Yes, USB-C",
-  "availableColors": [],
+  "availableColors": [
+    "Black",
+    "White"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -35,9 +38,31 @@
     "weight",
     "display",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "dimensions",
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "connectivity": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip7-fe?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/samsung-sm-f761b-galaxy-z-flip7-fe-5g-global-dual-sim-td-lte-128gb-samsung-b7r.json",

@@ -14,7 +14,7 @@
   "variant": null,
   "display": "6.7\" AMOLED, 2340 × 1080",
   "processor": "Exynos 2400",
-  "ram": null,
+  "ram": "8 GB / 12 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "50 + 12 + 8 MP",
   "battery": "4900 mAh",
@@ -28,8 +28,7 @@
     "Icyblue",
     "Jetblack",
     "Navy",
-    "White",
-    "Blue"
+    "White"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -41,9 +40,32 @@
     "display",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "ram",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Samsung (offiziell)",
+    "ram": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25-fe?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/galaxy-s25-fe.json",

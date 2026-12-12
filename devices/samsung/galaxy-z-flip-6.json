@@ -13,26 +13,23 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.7\" AMOLED, 2640 × 1080",
-  "processor": "Snapdragon 8 Gen 3",
+  "display": "6.7\" AMOLED, 2640 × 1080 · aussen 3.4\"",
+  "processor": "Snapdragon 8 Gen 3 for Galaxy",
   "ram": "12 GB",
   "storage": "256 GB / 512 GB",
   "camera": "50 + 12 MP",
   "battery": "4000 mAh",
   "charging": "25 W Kabel · 15 W kabellos",
   "androidVersion": "Android 14 → Android 17",
-  "dimensions": null,
+  "dimensions": "zugeklappt 85.1 × 71.9 × 14.9 mm · aufgeklappt 165.1 × 71.9 × 6.9 mm",
   "weight": "187 g",
-  "ipRating": null,
+  "ipRating": "IP48",
   "connectivity": "Wi-Fi 7 · Bluetooth 5.3 · NFC · USB-C 3.2",
   "availableColors": [
-    "Yellow",
     "Silver Shadow",
-    "Mint",
+    "Yellow",
     "Blue",
-    "Black",
-    "White",
-    "Peach"
+    "Mint"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -42,9 +39,34 @@
     "battery",
     "display",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "dimensions",
+    "weight",
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "Samsung (offiziell)",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip6?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/galaxy-z-flip-6.json",

@@ -17,7 +17,7 @@
   "battery": "3500 mAh",
   "charging": "15 W Kabel",
   "androidVersion": "Android 6.0.1 → Android 6.0.1",
-  "dimensions": null,
+  "dimensions": "153.5 × 73.9 × 7.9 mm",
   "weight": "169 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC · 3.1, Type-C 1.0 reversible connector",
@@ -37,9 +37,31 @@
     "display",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "dimensions"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "TechAPI + Wikipedia",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "availableColors": "Wikipedia",
+    "dimensions": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-note7?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/galaxy-note-7/samsung-galaxy-note-7-4gb-64gb-4g.json",

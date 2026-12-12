@@ -909,7 +909,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s.json",
-      "confirmedCount": 7
+      "confirmedCount": 8
     },
     {
       "id": "samsung/galaxy-s2",
@@ -1098,7 +1098,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-note-edge.json",
-      "confirmedCount": 8
+      "confirmedCount": 9
     },
     {
       "id": "samsung/galaxy-s5",
@@ -1253,7 +1253,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-note-7.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-s7",
@@ -1974,7 +1974,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s22-plus.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-z-flip-4",
@@ -1991,7 +1991,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-flip-4.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-z-fold-4",
@@ -2007,7 +2007,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-fold-4.json",
-      "confirmedCount": 9
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-a34-5g",
@@ -2101,7 +2101,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s23-plus.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-z-flip-5",
@@ -2118,7 +2118,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-flip-5.json",
-      "confirmedCount": 9
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-z-fold-5",
@@ -2135,7 +2135,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-fold-5.json",
-      "confirmedCount": 8
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-a35-5g",
@@ -2151,7 +2151,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a35-5g.json",
-      "confirmedCount": 8
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-a55-5g",
@@ -2164,7 +2164,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a55-5g.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-s24",
@@ -2248,7 +2248,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-flip-6.json",
-      "confirmedCount": 7
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-z-fold-6",
@@ -2267,7 +2267,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-fold-6.json",
-      "confirmedCount": 9
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-a36-5g",
@@ -2350,7 +2350,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s25-fe.json",
-      "confirmedCount": 9
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-s25-ultra",
@@ -2384,7 +2384,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s25-plus.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-z-flip-7",
@@ -2402,7 +2402,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-flip-7.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-z-flip-7-fe",
@@ -2419,7 +2419,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-flip-7-fe.json",
-      "confirmedCount": 8
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-z-fold-7",
@@ -2437,7 +2437,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-fold-7.json",
-      "confirmedCount": 9
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-z-trifold",
@@ -2448,7 +2448,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-trifold.json",
-      "confirmedCount": 6
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-a37-5g",
@@ -2459,7 +2459,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a37-5g.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-a57-5g",
@@ -2470,7 +2470,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a57-5g.json",
-      "confirmedCount": 8
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-s26",
@@ -2481,7 +2481,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s26.json",
-      "confirmedCount": 7
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-s26-fe",
@@ -2492,7 +2492,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s26-fe.json",
-      "confirmedCount": 7
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-s26-ultra",
@@ -2507,7 +2507,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s26-ultra.json",
-      "confirmedCount": 7
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-s26-plus",
@@ -2518,7 +2518,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s26-plus.json",
-      "confirmedCount": 7
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-z-flip-8",
@@ -2529,7 +2529,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-flip-8.json",
-      "confirmedCount": 7
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-z-fold-8",
@@ -2540,7 +2540,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-fold-8.json",
-      "confirmedCount": 6
+      "confirmedCount": 11
     },
     {
       "id": "samsung/galaxy-z-fold-8-ultra",
@@ -2551,7 +2551,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-fold-8-ultra.json",
-      "confirmedCount": 3
+      "confirmedCount": 11
     }
   ]
 }

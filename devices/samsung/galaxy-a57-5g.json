@@ -15,9 +15,9 @@
   "battery": "5000 mAh",
   "charging": "45 W Kabel",
   "androidVersion": "Android 16 → Android 17",
-  "dimensions": null,
+  "dimensions": "161.5 × 76.8 × 6.9 mm",
   "weight": "179 g",
-  "ipRating": null,
+  "ipRating": "IP68",
   "connectivity": "Wi-Fi 6 · Bluetooth 5.3 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
@@ -29,9 +29,31 @@
     "weight",
     "display",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "dimensions",
+    "ipRating"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI",
+    "dimensions": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a57-5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/galaxy-a57.json",
