@@ -18,7 +18,7 @@
   "ram": "12 GB",
   "storage": "256 GB / 512 GB",
   "camera": "12 + 12 + 12 MP",
-  "battery": null,
+  "battery": "4500 mAh",
   "charging": "25 W Kabel · 11 W kabellos",
   "androidVersion": "Android 10 → Android 13",
   "dimensions": "zugeklappt 159.2 × 68 × 16.8 mm · aufgeklappt 159.2 × 128.2 × 6.9 mm",
@@ -34,22 +34,29 @@
     "weight",
     "dimensions",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "battery"
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
-    "weight": "TechAPI + Wikipedia",
-    "dimensions": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
     "display": "Wikipedia + TechAPI",
     "processor": "TechAPI + Wikipedia",
-    "androidVersion": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "connectivity": "TechAPI"
+    "connectivity": "TechAPI",
+    "battery": "Samsung (offiziell)"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_z_fold2?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-z-fold-2.json",

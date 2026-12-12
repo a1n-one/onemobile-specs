@@ -38,9 +38,9 @@
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
     "weight": "TechAPI + Wikipedia",
     "dimensions": "TechAPI + Wikipedia",
     "display": "TechAPI + Wikipedia",
@@ -51,6 +51,11 @@
     "connectivity": "TechAPI"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a31?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-a315g-ds-galaxy-a31-2020-standard-edition-global-dual-sim-td-lte-64gb.json",

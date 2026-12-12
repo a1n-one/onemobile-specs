@@ -239,6 +239,24 @@
     "hersteller": "Snapdragon 8 Elite Gen 5 for Galaxy"
   },
   {
+    "id": "samsung/galaxy-note-20-ultra",
+    "field": "ram",
+    "vorher": "12 GB",
+    "hersteller": "8 GB / 12 GB"
+  },
+  {
+    "id": "samsung/galaxy-fold",
+    "field": "dimensions",
+    "vorher": "zugeklappt 160.9 × 62.9 × 17.1 mm · aufgeklappt 160.9 × 117.9 × 6.9 mm",
+    "hersteller": "zugeklappt 160.9 × 62.8 × 17.1 mm · aufgeklappt 160.9 × 117.9 × 6.9 mm"
+  },
+  {
+    "id": "samsung/galaxy-fold",
+    "field": "battery",
+    "vorher": "4380 mAh (Variante: 4235 mAh)",
+    "hersteller": "4380 mAh"
+  },
+  {
     "id": "samsung/galaxy-z-fold-4",
     "field": "display",
     "vorher": "7.6\" AMOLED, 2176 × 1812 · aussen 6.19\"",
@@ -334,6 +352,12 @@
     "field": "processor",
     "vorher": "Snapdragon 8 Elite Gen 5",
     "hersteller": "Snapdragon 8 Elite Gen 5 for Galaxy"
+  },
+  {
+    "id": "samsung/galaxy-z-flip",
+    "field": "dimensions",
+    "vorher": "aufgeklappt 167.3 × 73.6 × 7.2 mm",
+    "hersteller": "zugeklappt 87.4 × 73.6 × 17.3 mm · aufgeklappt 167.3 × 73.6 × 7.2 mm"
   },
   {
     "id": "samsung/galaxy-z-flip-4",

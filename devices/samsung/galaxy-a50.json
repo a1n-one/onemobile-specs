@@ -41,19 +41,24 @@
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
     "battery": "TechAPI + Wikipedia",
     "weight": "TechAPI + Wikipedia",
     "dimensions": "TechAPI + Wikipedia",
     "display": "TechAPI",
     "processor": "TechAPI + Wikipedia",
-    "androidVersion": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
     "camera": "TechAPI",
     "charging": "TechAPI",
     "connectivity": "TechAPI"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a50?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a505fn-ds-galaxy-a50-2019-global-dual-sim-td-lte-128gb.json",

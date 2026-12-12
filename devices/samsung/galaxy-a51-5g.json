@@ -37,9 +37,9 @@
   ],
   "fieldSources": {
     "releaseYear": "TechAPI",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
     "weight": "TechAPI + Wikipedia",
     "dimensions": "TechAPI + Wikipedia",
     "display": "TechAPI + Wikipedia",
@@ -50,6 +50,11 @@
     "connectivity": "TechAPI"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a51_5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-a516b-ds-galaxy-a51-5g-global-dual-sim-td-lte-128gb.json",

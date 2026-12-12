@@ -19,11 +19,11 @@
   "ram": "12 GB",
   "storage": "512 GB",
   "camera": "16 + 12 + 12 MP",
-  "battery": "4380 mAh (Variante: 4235 mAh)",
+  "battery": "4380 mAh",
   "charging": "15 W Kabel · 9 W kabellos",
   "androidVersion": "Android 9 → Android 12",
-  "dimensions": "zugeklappt 160.9 × 62.9 × 17.1 mm · aufgeklappt 160.9 × 117.9 × 6.9 mm",
-  "weight": null,
+  "dimensions": "zugeklappt 160.9 × 62.8 × 17.1 mm · aufgeklappt 160.9 × 117.9 × 6.9 mm",
+  "weight": "276 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac/6 · Bluetooth 5.0 · NFC · 3.1, Type-C 1.0 reversible connector",
   "availableColors": [],
@@ -35,22 +35,29 @@
     "battery",
     "dimensions",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "weight"
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
-    "dimensions": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
     "display": "Wikipedia + TechAPI",
     "processor": "TechAPI + Wikipedia",
-    "androidVersion": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "connectivity": "TechAPI"
+    "connectivity": "TechAPI",
+    "weight": "Samsung (offiziell)"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_fold?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/galaxy-fold.json",

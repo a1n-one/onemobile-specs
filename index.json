@@ -1442,7 +1442,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-fold.json",
-      "confirmedCount": 7
+      "confirmedCount": 8
     },
     {
       "id": "samsung/galaxy-note-10",
@@ -1602,7 +1602,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-note-20.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-note-20-ultra",
@@ -1620,7 +1620,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-note-20-ultra.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-s20",
@@ -1724,7 +1724,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-fold-2.json",
-      "confirmedCount": 7
+      "confirmedCount": 8
     },
     {
       "id": "samsung/galaxy-a32",
@@ -1739,7 +1739,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a32.json",
-      "confirmedCount": 8
+      "confirmedCount": 9
     },
     {
       "id": "samsung/galaxy-a32-5g",
@@ -1754,7 +1754,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a32-5g.json",
-      "confirmedCount": 9
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-a52",
@@ -1784,7 +1784,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a52-5g.json",
-      "confirmedCount": 8
+      "confirmedCount": 10
     },
     {
       "id": "samsung/galaxy-a52s-5g",
@@ -1798,7 +1798,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a52s-5g.json",
-      "confirmedCount": 6
+      "confirmedCount": 8
     },
     {
       "id": "samsung/galaxy-s21",

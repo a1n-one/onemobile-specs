@@ -39,20 +39,25 @@
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
     "weight": "TechAPI + Wikipedia",
     "dimensions": "Wikipedia",
-    "display": "TechAPI + Wikipedia",
+    "display": "Samsung (offiziell)",
     "processor": "TechAPI + Wikipedia",
-    "androidVersion": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
     "ipRating": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "charging": "TechAPI",
     "connectivity": "TechAPI"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_s10_5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-g977n-galaxy-s10-5g-td-lte-kr-256gb.json",

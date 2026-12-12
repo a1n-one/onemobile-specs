@@ -16,8 +16,8 @@
   "variant": null,
   "display": "6.9\" AMOLED, 3088 × 1440",
   "processor": "Exynos 990 / Snapdragon 865+",
-  "ram": "12 GB",
-  "storage": null,
+  "ram": "8 GB / 12 GB",
+  "storage": "128 GB / 256 GB / 512 GB",
   "camera": "108 + 12 + 12 MP",
   "battery": "4500 mAh",
   "charging": "25 W Kabel · 15 W kabellos",
@@ -37,23 +37,30 @@
     "display",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "storage"
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
-    "weight": "TechAPI + Wikipedia",
-    "dimensions": "TechAPI + Wikipedia",
-    "display": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
     "processor": "TechAPI + Wikipedia",
-    "androidVersion": "TechAPI + Wikipedia",
-    "ipRating": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "connectivity": "TechAPI"
+    "connectivity": "TechAPI",
+    "storage": "Samsung (offiziell)"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_note20_ultra?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-n986w-galaxy-note-20-ultra-5g-td-lte-ca-128gb.json",

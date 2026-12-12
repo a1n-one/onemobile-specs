@@ -17,7 +17,7 @@
   "display": "6.7\" AMOLED, 2400 × 1080",
   "processor": "Exynos 990 / Snapdragon 865+",
   "ram": "8 GB",
-  "storage": null,
+  "storage": "128 GB / 256 GB",
   "camera": "64 + 12 + 12 MP",
   "battery": "4300 mAh",
   "charging": "25 W Kabel · 15 W kabellos",
@@ -37,23 +37,30 @@
     "display",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "storage"
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
-    "weight": "TechAPI + Wikipedia",
-    "dimensions": "TechAPI + Wikipedia",
-    "display": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
     "processor": "TechAPI + Wikipedia",
-    "androidVersion": "TechAPI + Wikipedia",
-    "ipRating": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "connectivity": "TechAPI"
+    "connectivity": "TechAPI",
+    "storage": "Samsung (offiziell)"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_note20?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-note-20.json",

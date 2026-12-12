@@ -69,18 +69,6 @@
     "techapi": 2012
   },
   {
-    "id": "samsung/galaxy-fold",
-    "field": "weight",
-    "wikipedia": 263,
-    "techapi": 276.0
-  },
-  {
-    "id": "samsung/galaxy-z-fold-2",
-    "field": "battery",
-    "wikipedia": 4400,
-    "techapi": 4500
-  },
-  {
     "id": "samsung/galaxy-z-fold-3",
     "field": "battery",
     "wikipedia": 4400,

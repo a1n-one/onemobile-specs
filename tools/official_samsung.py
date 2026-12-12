@@ -3,7 +3,8 @@
 # Gewicht: bei Angaben "mmWave / Sub6" gilt Sub6 (europäische Modelle).
 # Nicht übernommen: Galaxy Note II (Samsungs Seite zeigt dort die Werte des Note 3),
 # Masse des S26+ (Tippfehler auf Samsungs Seite: "775.8 mm").
-# Modelle 2018–2021 (S9–S21, Note 9–20, Fold 1–3, Flip 1–3, A30–A52) haben dort keine Spec-Tabelle.
+# Ältere Modelle liegen dort unter Adressen mit Unterstrich (z. B. galaxy_note20).
+# Keine Tabelle gefunden: S6 edge+ (Werte stammen aus der Note5-Tabelle), S8+ (aus der S8-Tabelle), S21 FE, Z Fold 3, Z Flip 3.
 URL = "https://www.samsungmobilepress.com/media-assets/{}?tab=specs"
 
 def o(slug, dims=None, weight=None, display=None, res=None, ram=None, storage=None, battery=None, os=None,
@@ -91,4 +92,35 @@ OFFICIAL = {
  "galaxy-a55-5g":   o("galaxy-a55-5g", (161.1,77.4,8.2), 213, 6.6, None, [8,12], [128,256], 5000, "14"),
  "galaxy-a56-5g":   o("galaxy-a56-5g", (162.2,77.5,7.4), 198, 6.7, None, [8,12], [128,256], 5000, "15", "IP67"),
  "galaxy-a57-5g":   o("galaxy-a57-5g", (161.5,76.8,6.9), 179, 6.7, None, [8,12], [128,256,512], 5000, "16", "IP68"),
+ # ---- ältere Modelle (Adressen mit Unterstrich) ----
+ "galaxy-s9":       o("galaxy_s9", None, None, 5.8, "2960x1440", [4], [64,128,256], 3000, "8.0"),
+ "galaxy-s9-plus":  o("galaxy_s9", None, None, 6.2, "2960x1440", [6], [64,128,256], 3500, "8.0"),
+ "galaxy-s10e":     o("galaxy_s10e", None, None, 5.8, "2280x1080", [6,8], [128,256], None, "9"),
+ "galaxy-s10":      o("galaxy_s10", None, None, 6.1, "3040x1440", [8], [128,512], None, "9"),
+ "galaxy-s10-plus": o("galaxy_s10_plus", None, None, 6.4, "3040x1440", [8,12], [128,512,1024], None, "9"),
+ "galaxy-s10-5g":   o("galaxy_s10_5g", None, None, 6.7, "3040x1440", [8], [256,512], 4500, "9"),
+ "galaxy-s20":      o("galaxy_s20", None, None, 6.2, "3200x1440", [8,12], [128], 4000, "10"),
+ "galaxy-s20-plus": o("galaxy_s20_plus", None, None, 6.7, "3200x1440", [8,12], [128,256,512], 4500, "10"),
+ "galaxy-s20-ultra": o("galaxy_s20_ultra", None, None, 6.9, "3200x1440", [12,16], [128,256,512], 5000, "10"),
+ "galaxy-s20-fe":   o("galaxy_s20_fe", (159.8,74.5,8.4), 190, 6.5, "2400x1080", [6,8], [128,256], 4500, "10", "IP68"),
+ "galaxy-s21":      o("galaxy_s21", (151.7,71.2,7.9), 169, 6.2, "2400x1080", [8], [128,256], 4000, "11", "IP68"),
+ "galaxy-s21-plus": o("galaxy_s21_plus", (161.5,75.6,7.8), 200, 6.7, "2400x1080", [8], [128,256], 4800, "11", "IP68"),
+ "galaxy-note-9":   o("galaxy_note9", None, None, 6.4, "2960x1440", [6,8], [128,512], 4000, "8.1"),
+ "galaxy-note-10":  o("galaxy_note10", None, None, 6.3, "2280x1080", [8,12], [256], None, "9"),
+ "galaxy-note-10-plus": o("galaxy_note10_plus", None, None, 6.8, "3040x1440", [12], [256,512], None, "9"),
+ "galaxy-note-20":  o("galaxy_note20", (161.6,75.2,8.3), 192, 6.7, "2400x1080", [8], [128,256], 4300, "10", "IP68"),
+ "galaxy-note-20-ultra": o("galaxy_note20_ultra", (164.8,77.2,8.1), 208, 6.9, "3088x1440", [8,12], [128,256,512], 4500, "10", "IP68"),
+ "galaxy-fold":     o("galaxy_fold", (160.9,62.8,17.1), 276, None, None, [12], [512], 4380, "9", open=(160.9,117.9,6.9)),
+ "galaxy-z-fold-2": o("galaxy_z_fold2", (159.2,68.0,16.8), 282, None, None, [12], [512], 4500, "10", open=(159.2,128.2,6.9)),
+ "galaxy-z-flip":   o("galaxy_z_flip", (87.4,73.6,17.3), 183, 6.7, "2636x1080", [8], [256], 3300, "10", open=(167.3,73.6,7.2)),
+ "galaxy-a30":      o("galaxy_a30", None, None, None, None, [3,4], [32,64], None, "9"),
+ "galaxy-a31":      o("galaxy_a31", None, None, None, None, [4,6], [64,128], 5000),
+ "galaxy-a32":      o("galaxy_a32", None, None, 6.4, None, [4,6,8], [64,128], 5000, colors=["Awesome Violet","Awesome Black","Awesome White","Awesome Blue"]),
+ "galaxy-a32-5g":   o("galaxy_a32_5g", None, None, 6.5, None, [4,6,8], [128], 5000, colors=["Awesome Black","Awesome White","Awesome Blue","Awesome Violet"]),
+ "galaxy-a50":      o("galaxy_a50", None, None, None, None, [4,6], [64,128], None, "9"),
+ "galaxy-a51":      o("galaxy_a51", None, None, None, None, [4,6,8], [64,128], 4000),
+ "galaxy-a51-5g":   o("galaxy_a51_5g", None, None, None, None, [6,8], [128], 4500),
+ "galaxy-a52":      o("galaxy_a52", (159.9,75.1,8.4), 189, 6.5, "2400x1080", [4,6,8], [128,256], 4500, "11", "IP67"),
+ "galaxy-a52-5g":   o("galaxy_a52_5g", (159.9,75.1,8.4), 189, 6.5, "2400x1080", [6,8], [128,256], 4500, "11", "IP67"),
+ "galaxy-a52s-5g":  o("galaxy_a52s_5g", (159.9,75.1,8.4), 189, 6.5, None, [6,8], [128,256], 4500),
 }

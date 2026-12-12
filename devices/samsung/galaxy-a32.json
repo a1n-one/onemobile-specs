@@ -23,7 +23,12 @@
   "weight": "184 g",
   "ipRating": null,
   "connectivity": null,
-  "availableColors": [],
+  "availableColors": [
+    "Awesome Violet",
+    "Awesome Black",
+    "Awesome White",
+    "Awesome Blue"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -33,22 +38,29 @@
     "weight",
     "display",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "availableColors"
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
     "weight": "TechAPI + Wikipedia",
     "dimensions": "Wikipedia",
-    "display": "TechAPI + Wikipedia",
+    "display": "Samsung (offiziell)",
     "processor": "TechAPI + Wikipedia",
     "androidVersion": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "charging": "TechAPI"
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a32?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-a325m-ds-galaxy-a32-4g-2021-standard-edition-dual-sim-td-lte-latam-128gb.json",

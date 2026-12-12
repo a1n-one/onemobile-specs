@@ -40,20 +40,25 @@
   ],
   "fieldSources": {
     "releaseYear": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
     "battery": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "dimensions": "TechAPI + Wikipedia",
-    "display": "TechAPI + Wikipedia",
+    "display": "Samsung (offiziell)",
     "processor": "TechAPI + Wikipedia",
-    "androidVersion": "TechAPI + Wikipedia",
+    "androidVersion": "Samsung (offiziell)",
     "ipRating": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "charging": "TechAPI",
     "connectivity": "TechAPI"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_note10?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-n970u1-galaxy-note-10-td-lte-us-256gb.json",

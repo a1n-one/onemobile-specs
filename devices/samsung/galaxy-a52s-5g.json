@@ -18,7 +18,7 @@
   "battery": "4500 mAh",
   "charging": "25 W Kabel",
   "androidVersion": "Android 11 → Android 14",
-  "dimensions": null,
+  "dimensions": "159.9 × 75.1 × 8.4 mm",
   "weight": "189 g",
   "ipRating": "IP67",
   "connectivity": "Yes · Bluetooth Yes · Yes, USB-C v2.0",
@@ -30,23 +30,31 @@
     "battery",
     "display",
     "processor",
-    "ipRating"
+    "ipRating",
+    "dimensions",
+    "weight"
   ],
   "fieldSources": {
     "releaseYear": "TechAPI",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
-    "weight": "TechAPI",
-    "display": "TechAPI + Wikipedia",
+    "ram": "Samsung (offiziell)",
+    "storage": "Samsung (offiziell)",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "display": "Samsung (offiziell)",
     "processor": "TechAPI + Wikipedia",
     "androidVersion": "TechAPI",
     "ipRating": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "connectivity": "TechAPI"
+    "connectivity": "TechAPI",
+    "dimensions": "Samsung (offiziell)"
   },
   "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a52s_5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/galaxy-a52s-5g/samsung-galaxy-a52s-5g-8gb-128gb-5g.json",
