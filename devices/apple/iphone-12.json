@@ -22,10 +22,17 @@
   "charging": "20 W Kabel · 15 W kabellos",
   "androidVersion": "iOS 14 → aktuell",
   "dimensions": "146.7 × 71.5 × 7.4 mm",
-  "weight": "162 g",
+  "weight": "164 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
-  "availableColors": [],
+  "availableColors": [
+    "Black",
+    "White",
+    "(PRODUCT)RED",
+    "Green",
+    "Blue",
+    "Purple"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -38,9 +45,31 @@
     "processor",
     "androidVersion",
     "ipRating",
-    "camera"
+    "camera",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "camera": "TechAPI + Wikipedia",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/111876",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2020/iphone-12.json",
@@ -54,5 +83,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

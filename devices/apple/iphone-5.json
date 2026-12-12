@@ -22,8 +22,11 @@
   "dimensions": "123.8 × 58.6 × 7.6 mm",
   "weight": "112 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 4 · Bluetooth 4.0 · Lightning",
-  "availableColors": [],
+  "connectivity": "Bluetooth 4.0 · Lightning",
+  "availableColors": [
+    "Black & Slate",
+    "White & Silver"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -35,9 +38,30 @@
     "display",
     "processor",
     "androidVersion",
-    "camera"
+    "camera",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "TechAPI + Wikipedia",
+    "camera": "TechAPI + Wikipedia",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/112016",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2012/iphone-5.json",
@@ -51,5 +75,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

@@ -23,12 +23,12 @@
   "dimensions": "156.2 × 74.7 × 5.64 mm",
   "weight": "165 g",
   "ipRating": "IP68",
-  "connectivity": "Wi-Fi 7 · Bluetooth 6.0 · NFC · USB-C 2.0",
+  "connectivity": "Wi-Fi 7 · Bluetooth 6 · NFC · USB-C 2.0",
   "availableColors": [
-    "Sky Blue",
-    "Light Gold",
+    "Space Black",
     "Cloud White",
-    "Space Black"
+    "Light Gold",
+    "Sky Blue"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -42,9 +42,31 @@
     "processor",
     "androidVersion",
     "ipRating",
-    "camera"
+    "camera",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "camera": "TechAPI + Wikipedia",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/125092",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2025/iphone-air.json",
@@ -58,5 +80,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

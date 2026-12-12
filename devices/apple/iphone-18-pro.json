@@ -10,20 +10,20 @@
   "display": "6.3\" OLED, 2622 × 1206",
   "processor": "Apple A20 Pro",
   "ram": "12 GB",
-  "storage": null,
+  "storage": "256 GB / 512 GB / 1 TB / 2 TB",
   "camera": null,
   "battery": "4056 mAh (nur eSIM: 4288 mAh)",
   "charging": null,
   "androidVersion": "iOS 27 → aktuell",
-  "dimensions": null,
+  "dimensions": "150 × 71.9 × 8.75 mm",
   "weight": "211 g",
   "ipRating": "IP68",
-  "connectivity": null,
+  "connectivity": "Wi-Fi 7 · Bluetooth 6",
   "availableColors": [
-    "Burgundy",
-    "Glacier",
+    "Black",
     "Silver",
-    "Black"
+    "Glacier",
+    "Burgundy"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -31,9 +31,33 @@
     "ram",
     "battery",
     "weight",
-    "processor"
+    "processor",
+    "storage",
+    "dimensions",
+    "display",
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "availableColors": "Apple (offiziell)",
+    "storage": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "connectivity": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/148590",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2026/iphone-18-pro.json",
@@ -47,5 +71,5 @@
     }
   ],
   "note": "Akku: 4056 mAh mit physischer SIM, 4288 mAh bei eSIM-only. Masse in der Infobox identisch mit 17 Pro (vermutlich Kopierfehler) – nicht übernommen.",
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

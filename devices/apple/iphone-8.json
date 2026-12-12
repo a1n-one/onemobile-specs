@@ -23,8 +23,13 @@
   "dimensions": "138.4 × 67.3 × 7.3 mm",
   "weight": "148 g",
   "ipRating": "IP67",
-  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · Lightning",
-  "availableColors": [],
+  "connectivity": "Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [
+    "Gold",
+    "Silver",
+    "Space Gray",
+    "(PRODUCT)RED"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -37,9 +42,31 @@
     "processor",
     "androidVersion",
     "ipRating",
-    "camera"
+    "camera",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "camera": "TechAPI + Wikipedia",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/111976",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2017/iphone-8.json",
@@ -53,5 +80,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

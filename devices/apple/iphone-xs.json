@@ -13,7 +13,7 @@
   "deviceType": "PHONE",
   "os": "IOS",
   "variant": null,
-  "display": "5.85\" OLED, 2436 × 1125",
+  "display": "5.8\" OLED, 2436 × 1125",
   "processor": "Apple A12 Bionic",
   "ram": "4 GB",
   "storage": "64 GB / 256 GB / 512 GB",
@@ -24,8 +24,12 @@
   "dimensions": "143.6 × 70.9 × 7.7 mm",
   "weight": "177 g",
   "ipRating": "IP68",
-  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · Lightning",
-  "availableColors": [],
+  "connectivity": "Bluetooth 5.0 · NFC · Lightning",
+  "availableColors": [
+    "Gold",
+    "Space Gray",
+    "Silver"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -37,9 +41,31 @@
     "display",
     "processor",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/111881",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2018/iphone-xs.json",
@@ -53,5 +79,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

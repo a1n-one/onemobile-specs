@@ -24,12 +24,12 @@
   "dimensions": "147.5 × 71.5 × 7.85 mm",
   "weight": "206 g",
   "ipRating": "IP68",
-  "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · Lightning",
+  "connectivity": "Wi-Fi 6 · Bluetooth 5.3 · NFC · Lightning",
   "availableColors": [
-    "Deep Purple",
-    "Gold",
+    "Space Black",
     "Silver",
-    "Space Black"
+    "Gold",
+    "Deep Purple"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -43,9 +43,31 @@
     "processor",
     "androidVersion",
     "ipRating",
-    "camera"
+    "camera",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "camera": "TechAPI + Wikipedia",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/111849",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2022/iphone-14-pro.json",
@@ -59,5 +81,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

@@ -13,6 +13,8 @@ import datetime, glob, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from wiki_apple import APPLE
+from official_apple import load as load_official_apple
+OFFICIAL = load_official_apple()
 
 TECHAPI_REPO = "https://github.com/GetTechAPI/TechAPI"
 SCHEMA_VERSION = 1
@@ -130,6 +132,7 @@ def model_codes(variants, models):
 def compare(m, t, codes):
     conf, conflicts = [], []
     out = {}
+    src = {}
 
     def decide(field, w, tv, same, show, tv_alt=None):
         w, tv = (w if w not in ([], "") else None), (tv if tv not in ([], "") else None)
@@ -138,6 +141,7 @@ def compare(m, t, codes):
         if w is not None and tv is not None:
             if same(w, tv) or (tv_alt is not None and same(w, tv_alt)):
                 conf.append(field)
+                src[field] = "TechAPI + Wikipedia"
                 out[field] = show(w)
             else:
                 out[field] = None
@@ -145,6 +149,8 @@ def compare(m, t, codes):
                                   "techapiVariants": tv_alt})
         else:
             out[field] = show(w if w is not None else tv) if (w is not None or tv is not None) else None
+            if out[field] is not None:
+                src[field] = "Wikipedia" if w is not None else "TechAPI"
         return out[field]
 
     dtype = "PHONE"
@@ -234,9 +240,55 @@ def compare(m, t, codes):
     if con.get("usb"):
         parts.append(str(con["usb"]).split("|")[0].strip())
     out["connectivity"] = " · ".join(parts) or None
+    if out.get("charging"): src["charging"] = "TechAPI"
+    if out.get("connectivity"): src["connectivity"] = "TechAPI"
+    if m["colors"]: src["availableColors"] = "Wikipedia"
     out["availableColors"] = m["colors"]
     out["modelCodes"] = codes
+    out["_src"] = src
     return out, conf, conflicts
+
+
+OFFICIAL_CHANGES = []
+
+def overlay_official(key, vals, conf, off, maker, m=None):
+    """Herstellerangaben sind massgeblich: sie ersetzen den abgeglichenen Wert."""
+    src = vals["_src"]
+    def put(field, value, old_cmp=None):
+        if value in (None, [], ""):
+            return
+        old = vals.get(field)
+        same = (sorted(old) == sorted(value)) if isinstance(old, list) and isinstance(value, list) else old == value
+        if old is not None and old != [] and not same:
+            OFFICIAL_CHANGES.append({"id": key, "field": field, "vorher": old, "hersteller": value})
+        vals[field] = value
+        src[field] = maker
+        if field not in conf:
+            conf.append(field)
+    if off.get("storage"):
+        # Ein Apple-Datenblatt beschreibt teils nur eine Ausführung (z. B. ohne 8-GB-Version)
+        # -> Herstellerwerte plus die übrigen, von Wikipedia genannten Grössen
+        extra = (m or {}).get("storage_gb") or []
+        put("storage", fmt_storage(sorted(set(off["storage"]) | set(extra))))
+    if off.get("dims"):
+        put("dimensions", fmt_dims(off["dims"]))
+    if off.get("weight"):
+        put("weight", f"{off['weight']:g} g")
+    if off.get("display"):
+        r = res_key(off.get("res"))
+        panel = off.get("panel") or (m or {}).get("panel") or ""
+        put("display", f"{off['display']:g}\" {panel}".rstrip() + (f", {r[1]} × {r[0]}" if r else ""))
+    if off.get("chip"):
+        put("processor", off["chip"])
+    if off.get("ip"):
+        put("ipRating", off["ip"])
+    if off.get("colors"):
+        put("availableColors", off["colors"])
+    parts = [x for x in [off.get("wifi"), off.get("bt")] if x]
+    if parts:
+        rest = [p for p in (vals.get("connectivity") or "").split(" · ") if p and not p.lower().startswith(("wi-fi", "wifi", "wlan", "bluetooth", "802.11"))]
+        vals["connectivity"] = " · ".join(parts + rest)
+        src["connectivity"] = maker + (" + TechAPI" if rest else "")
 
 
 def build(tech_root, out_root):
@@ -249,6 +301,9 @@ def build(tech_root, out_root):
         tslug = TECH_SLUG.get(m["key"], m["key"])
         t = base.get(tslug, {})
         vals, conf, conflicts = compare(m, t, codes[m["key"]])
+        off = OFFICIAL.get(m["key"])
+        if off:
+            overlay_official(f"apple/{m['key']}", vals, conf, off, "Apple (offiziell)", m)
         dev = {
             "id": f"apple/{m['key']}",
             "manufacturer": "Apple",
@@ -273,7 +328,9 @@ def build(tech_root, out_root):
             "availableColors": vals["availableColors"],
             "updatesUntil": None,
             "confirmed": conf,
+            "fieldSources": vals["_src"],
             "sources": [s for s in [
+                {"name": "Apple", "url": off["url"], "license": "Herstellerangaben (Fakten)"} if off else None,
                 {"name": "TechAPI", "url": f"{TECHAPI_REPO}/blob/main/data/smartphone/apple/{t['release_date'][:4]}/{tslug}.json",
                  "license": "CC BY-SA 4.0", "attribution": "Data from TechAPI"} if t else None,
                 {"name": "Wikipedia", "url": m["url"], "license": "CC BY-SA 4.0"},
@@ -306,6 +363,9 @@ def build(tech_root, out_root):
         json.dump(idx, f, ensure_ascii=False, indent=2)
         f.write("\n")
     os.makedirs(os.path.join(out_root, "review"), exist_ok=True)
+    with open(os.path.join(out_root, "review/official_changes.json"), "w", encoding="utf-8") as f:
+        json.dump(OFFICIAL_CHANGES, f, ensure_ascii=False, indent=2)
+        f.write("\n")
     with open(os.path.join(out_root, "review/conflicts.json"), "w", encoding="utf-8") as f:
         json.dump(all_conflicts, f, ensure_ascii=False, indent=2)
         f.write("\n")

@@ -21,7 +21,7 @@
   "dimensions": "115.2 × 58.6 × 9.3 mm",
   "weight": "137 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · 2.0",
+  "connectivity": "Bluetooth 2.1 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
@@ -31,9 +31,27 @@
     "weight",
     "display",
     "processor",
-    "camera"
+    "camera",
+    "dimensions"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "TechAPI + Wikipedia",
+    "androidVersion": "Wikipedia",
+    "camera": "TechAPI + Wikipedia",
+    "connectivity": "Apple (offiziell) + TechAPI"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/112562",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2010/iphone-4.json",
@@ -47,5 +65,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

@@ -58,7 +58,8 @@ https://raw.githubusercontent.com/a1n-one/onemobile-specs/main/devices/apple/iph
 | `connectivity` | `Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2` | |
 | `availableColors[]` | `Natural Titanium …` | englische Originalnamen |
 | `updatesUntil` | `null` | Apple nennt kein festes Datum |
-| `confirmed[]` | `["ram", "battery", …]` | Felder, bei denen beide Quellen übereinstimmen |
+| `confirmed[]` | `["ram", "battery", …]` | Felder vom Hersteller oder von zwei übereinstimmenden Quellen |
+| `fieldSources{}` | `{"weight": "Apple (offiziell)"}` | Quelle pro Feld |
 | `sources[]` | TechAPI, Wikipedia | mit Link und Lizenz |
 | `note` | | Hinweise, z. B. zwei Akkuwerte (SIM/eSIM) |
 
@@ -66,7 +67,8 @@ Ein fehlender Wert ist `null` (bzw. `[]`). **Lieber leer als falsch.**
 
 ## Regeln
 
-1. **Quellen:** nur [TechAPI](https://github.com/GetTechAPI/TechAPI) (CC BY-SA 4.0) und Wikipedia (CC BY-SA 4.0). Kein Auslesen von GSMArena, XDA oder Herstellerseiten.
+0. **Hersteller zuerst:** Steht ein Wert im offiziellen Datenblatt des Herstellers (z. B. support.apple.com Tech Specs), gilt dieser Wert. Welche Quelle ein Feld hat, steht pro Gerät in `fieldSources`. Änderungen gegenüber dem Abgleich stehen in `review/official_changes.json`.
+1. **Weitere Quellen:** [TechAPI](https://github.com/GetTechAPI/TechAPI) (CC BY-SA 4.0) und Wikipedia (CC BY-SA 4.0) für alles, was der Hersteller nicht veröffentlicht (z. B. RAM und Akku-mAh bei Apple). Keine Übernahme aus GSMArena, XDA o. Ä.
 2. **Abgleich:** Stimmen TechAPI und Wikipedia überein → Feld kommt in `confirmed[]`.
    Toleranzen: Gewicht ±1.5 g, Masse ±0.15 mm, Display ±0.06", Akku ±0.5 % (mind. 10 mAh).
 3. **Widerspruch:** Zuerst werden die TechAPI-Einzeldatensätze (pro Modellnummer) als Zweitmeinung geprüft. Bleibt der Widerspruch, bleibt das Feld **leer** und landet in `review/conflicts.json`.

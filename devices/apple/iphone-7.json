@@ -20,8 +20,15 @@
   "dimensions": "138.3 × 67.1 × 7.1 mm",
   "weight": "138 g",
   "ipRating": "IP67",
-  "connectivity": "Wi-Fi 5 · Bluetooth 4.2 · NFC · Lightning",
-  "availableColors": [],
+  "connectivity": "Bluetooth 4.2 · NFC · Lightning",
+  "availableColors": [
+    "Rose Gold",
+    "Gold",
+    "Silver",
+    "Black",
+    "Jet Black",
+    "(PRODUCT)RED"
+  ],
   "updatesUntil": null,
   "confirmed": [
     "releaseYear",
@@ -34,9 +41,31 @@
     "processor",
     "androidVersion",
     "ipRating",
-    "camera"
+    "camera",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "camera": "TechAPI + Wikipedia",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/111943",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2016/iphone-7.json",
@@ -50,5 +79,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

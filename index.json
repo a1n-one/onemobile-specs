@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.05",
-  "updated": "2026-12-05",
+  "version": "2026.12.12",
+  "updated": "2026-12-12",
   "license": "CC BY-SA 4.0",
   "attribution": "Data from TechAPI (github.com/GetTechAPI/TechAPI) and Wikipedia",
   "count": 152,
@@ -17,7 +17,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone.json",
-      "confirmedCount": 7
+      "confirmedCount": 8
     },
     {
       "id": "apple/iphone-3g",
@@ -31,7 +31,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-3g.json",
-      "confirmedCount": 6
+      "confirmedCount": 7
     },
     {
       "id": "apple/iphone-3gs",
@@ -45,7 +45,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-3gs.json",
-      "confirmedCount": 6
+      "confirmedCount": 7
     },
     {
       "id": "apple/iphone-4",
@@ -59,7 +59,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-4.json",
-      "confirmedCount": 7
+      "confirmedCount": 8
     },
     {
       "id": "apple/iphone-4s",
@@ -73,7 +73,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-4s.json",
-      "confirmedCount": 7
+      "confirmedCount": 9
     },
     {
       "id": "apple/iphone-5",
@@ -88,7 +88,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-5.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-5c",
@@ -106,7 +106,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-5c.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-5s",
@@ -124,7 +124,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-5s.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-6",
@@ -139,7 +139,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-6.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-6-plus",
@@ -154,7 +154,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-6-plus.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-6s",
@@ -170,7 +170,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-6s.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-6s-plus",
@@ -186,7 +186,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-6s-plus.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-7",
@@ -199,7 +199,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-7.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-7-plus",
@@ -212,7 +212,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-7-plus.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-se-1st-gen",
@@ -227,7 +227,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-se-1st-gen.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-8",
@@ -243,7 +243,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-8.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-8-plus",
@@ -259,7 +259,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-8-plus.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-x",
@@ -270,7 +270,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-x.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-xr",
@@ -287,7 +287,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-xr.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-xs",
@@ -304,7 +304,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-xs.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-xs-max",
@@ -321,7 +321,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-xs-max.json",
-      "confirmedCount": 10
+      "confirmedCount": 11
     },
     {
       "id": "apple/iphone-11",
@@ -336,7 +336,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-11.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-11-pro",
@@ -351,7 +351,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-11-pro.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-11-pro-max",
@@ -366,7 +366,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-11-pro-max.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-12",
@@ -383,7 +383,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-12.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-12-pro",
@@ -400,7 +400,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-12-pro.json",
-      "confirmedCount": 10
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-12-pro-max",
@@ -417,7 +417,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-12-pro-max.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-12-mini",
@@ -434,7 +434,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-12-mini.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-se-2nd-gen",
@@ -450,7 +450,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-se-2nd-gen.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-13",
@@ -467,7 +467,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-13.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-13-pro",
@@ -484,7 +484,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-13-pro.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-13-pro-max",
@@ -501,7 +501,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-13-pro-max.json",
-      "confirmedCount": 10
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-13-mini",
@@ -518,7 +518,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-13-mini.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-14",
@@ -535,7 +535,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-14.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-14-plus",
@@ -552,7 +552,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-14-plus.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-14-pro",
@@ -569,7 +569,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-14-pro.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-14-pro-max",
@@ -586,7 +586,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-14-pro-max.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-se-3rd-gen",
@@ -603,7 +603,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-se-3rd-gen.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-15",
@@ -619,7 +619,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-15.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-15-plus",
@@ -635,7 +635,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-15-plus.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-15-pro",
@@ -650,7 +650,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-15-pro.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-15-pro-max",
@@ -665,7 +665,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-15-pro-max.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-16",
@@ -680,7 +680,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-16.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-16-plus",
@@ -695,7 +695,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-16-plus.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-16-pro",
@@ -711,7 +711,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-16-pro.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-16-pro-max",
@@ -727,7 +727,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-16-pro-max.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-16e",
@@ -743,7 +743,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-16e.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-17",
@@ -759,7 +759,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-17.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-17-pro",
@@ -775,7 +775,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-17-pro.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-17-pro-max",
@@ -791,7 +791,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-17-pro-max.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-air",
@@ -807,7 +807,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-air.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-17e",
@@ -818,7 +818,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-17e.json",
-      "confirmedCount": 11
+      "confirmedCount": 12
     },
     {
       "id": "apple/iphone-18-pro",
@@ -829,7 +829,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-18-pro.json",
-      "confirmedCount": 5
+      "confirmedCount": 10
     },
     {
       "id": "apple/iphone-18-pro-max",
@@ -840,7 +840,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-18-pro-max.json",
-      "confirmedCount": 5
+      "confirmedCount": 10
     },
     {
       "id": "apple/iphone-duo",
@@ -851,7 +851,7 @@
       "deviceType": "PHONE",
       "os": "IOS",
       "path": "devices/apple/iphone-duo.json",
-      "confirmedCount": 6
+      "confirmedCount": 9
     },
     {
       "id": "samsung/galaxy-a51",

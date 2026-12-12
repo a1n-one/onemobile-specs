@@ -22,12 +22,12 @@
   "dimensions": "123.8 × 58.6 × 7.6 mm",
   "weight": "113 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 5 · Bluetooth 4.2 · NFC · Lightning",
+  "connectivity": "Bluetooth 4.2 · NFC · Lightning",
   "availableColors": [
-    "Space Grey",
     "Silver",
-    "Rose Gold",
-    "Gold"
+    "Gold",
+    "Space Gray",
+    "Rose Gold"
   ],
   "updatesUntil": null,
   "confirmed": [
@@ -40,9 +40,30 @@
     "display",
     "processor",
     "androidVersion",
-    "camera"
+    "camera",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "camera": "TechAPI + Wikipedia",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/112005",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2016/iphone-se-1st-gen.json",
@@ -56,5 +77,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

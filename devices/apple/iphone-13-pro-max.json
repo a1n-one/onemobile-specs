@@ -22,14 +22,14 @@
   "charging": "27 W Kabel · 15 W kabellos",
   "androidVersion": "iOS 15 → aktuell",
   "dimensions": "160.8 × 78.1 × 7.65 mm",
-  "weight": null,
+  "weight": "240 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6 · Bluetooth 5.0 · NFC · Lightning",
   "availableColors": [
-    "Sierra Blue",
     "Graphite",
     "Gold",
     "Silver",
+    "Sierra Blue",
     "Alpine Green"
   ],
   "updatesUntil": null,
@@ -43,9 +43,32 @@
     "processor",
     "androidVersion",
     "ipRating",
-    "camera"
+    "camera",
+    "weight",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "camera": "TechAPI + Wikipedia",
+    "charging": "TechAPI",
+    "connectivity": "Apple (offiziell) + TechAPI",
+    "availableColors": "Apple (offiziell)",
+    "weight": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/111870",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2021/iphone-13-pro-max.json",
@@ -59,5 +82,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

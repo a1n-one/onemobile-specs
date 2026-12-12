@@ -1,0 +1,110 @@
+[
+  {
+    "id": "apple/iphone-6s",
+    "field": "availableColors",
+    "vorher": [
+      "Space Grey",
+      "Silver",
+      "Rose Gold",
+      "Gold"
+    ],
+    "hersteller": [
+      "Rose Gold",
+      "Gold",
+      "Silver",
+      "Space Gray"
+    ]
+  },
+  {
+    "id": "apple/iphone-6s-plus",
+    "field": "availableColors",
+    "vorher": [
+      "Space Grey",
+      "Silver",
+      "Rose Gold",
+      "Gold"
+    ],
+    "hersteller": [
+      "Rose Gold",
+      "Gold",
+      "Silver",
+      "Space Gray"
+    ]
+  },
+  {
+    "id": "apple/iphone-se-1st-gen",
+    "field": "availableColors",
+    "vorher": [
+      "Space Grey",
+      "Silver",
+      "Rose Gold",
+      "Gold"
+    ],
+    "hersteller": [
+      "Silver",
+      "Gold",
+      "Space Gray",
+      "Rose Gold"
+    ]
+  },
+  {
+    "id": "apple/iphone-x",
+    "field": "display",
+    "vorher": "5.85\" OLED, 2436 × 1125",
+    "hersteller": "5.8\" OLED, 2436 × 1125"
+  },
+  {
+    "id": "apple/iphone-xs",
+    "field": "display",
+    "vorher": "5.85\" OLED, 2436 × 1125",
+    "hersteller": "5.8\" OLED, 2436 × 1125"
+  },
+  {
+    "id": "apple/iphone-xs-max",
+    "field": "display",
+    "vorher": "6.46\" OLED, 2688 × 1242",
+    "hersteller": "6.5\" OLED, 2688 × 1242"
+  },
+  {
+    "id": "apple/iphone-11-pro",
+    "field": "display",
+    "vorher": "5.85\" OLED, 2436 × 1125",
+    "hersteller": "5.8\" OLED, 2436 × 1125"
+  },
+  {
+    "id": "apple/iphone-11-pro-max",
+    "field": "display",
+    "vorher": "6.46\" OLED, 2688 × 1242",
+    "hersteller": "6.5\" OLED, 2688 × 1242"
+  },
+  {
+    "id": "apple/iphone-12",
+    "field": "weight",
+    "vorher": "162 g",
+    "hersteller": "164 g"
+  },
+  {
+    "id": "apple/iphone-12-mini",
+    "field": "weight",
+    "vorher": "133 g",
+    "hersteller": "135 g"
+  },
+  {
+    "id": "apple/iphone-13",
+    "field": "weight",
+    "vorher": "173 g",
+    "hersteller": "174 g"
+  },
+  {
+    "id": "apple/iphone-13-mini",
+    "field": "weight",
+    "vorher": "140 g",
+    "hersteller": "141 g"
+  },
+  {
+    "id": "apple/iphone-duo",
+    "field": "display",
+    "vorher": "7.6\" OLED",
+    "hersteller": "7.6\" OLED, 2670 × 1878"
+  }
+]

@@ -20,7 +20,7 @@
   "dimensions": "115 × 61 × 11.6 mm",
   "weight": "135 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.0 (headset support only) · 2.0",
+  "connectivity": "Bluetooth 2.0 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
@@ -30,9 +30,27 @@
     "battery",
     "weight",
     "display",
-    "camera"
+    "camera",
+    "dimensions"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Apple (offiziell)",
+    "display": "Apple (offiziell)",
+    "androidVersion": "Wikipedia",
+    "camera": "TechAPI + Wikipedia",
+    "connectivity": "Apple (offiziell) + TechAPI"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/112445",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2007/iphone.json",
@@ -46,5 +64,5 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

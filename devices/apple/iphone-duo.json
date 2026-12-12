@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "IOS",
   "variant": null,
-  "display": "7.6\" OLED",
+  "display": "7.6\" OLED, 2670 × 1878",
   "processor": "Apple A20 Pro",
   "ram": "12 GB",
   "storage": "256 GB / 512 GB / 1 TB / 2 TB",
@@ -18,7 +18,7 @@
   "dimensions": "117.8 × 84.1 × 11.3 mm",
   "weight": "254 g",
   "ipRating": "IP68",
-  "connectivity": null,
+  "connectivity": "Wi-Fi 7 · Bluetooth 6",
   "availableColors": [
     "Night Sky",
     "Star White"
@@ -30,9 +30,31 @@
     "storage",
     "weight",
     "processor",
-    "androidVersion"
+    "androidVersion",
+    "display",
+    "ipRating",
+    "availableColors"
   ],
+  "fieldSources": {
+    "releaseYear": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "Apple (offiziell)",
+    "weight": "Apple (offiziell)",
+    "dimensions": "Wikipedia",
+    "display": "Apple (offiziell)",
+    "processor": "Apple (offiziell)",
+    "androidVersion": "TechAPI + Wikipedia",
+    "ipRating": "Apple (offiziell)",
+    "camera": "Wikipedia",
+    "availableColors": "Apple (offiziell)",
+    "connectivity": "Apple (offiziell)"
+  },
   "sources": [
+    {
+      "name": "Apple",
+      "url": "https://support.apple.com/en-us/148588",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/apple/2026/iphone-duo.json",
@@ -46,5 +68,5 @@
     }
   ],
   "note": "Faltbar: innen 7.6\", aussen 5.4\". Masse zusammengeklappt; aufgeklappt 117.8 × 164.6 × 5.2 mm.",
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }
