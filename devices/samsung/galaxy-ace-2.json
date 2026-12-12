@@ -54,5 +54,67 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I8160, GT-I8160L, GT-I8160P",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-05-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "118.3 × 62.2 × 10.5 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "122 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.8\", 800 × 480",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color PLS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "247 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.3",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I8160",
+          "GT-I8160L",
+          "GT-I8160P"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

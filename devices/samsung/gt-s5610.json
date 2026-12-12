@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S5610",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S5610"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -43,5 +43,60 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I8510, GT-I8510C, GT-I8510L, GT-I8510M",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2008,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2008-10-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "136 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.8\", 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "143 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "chipset": {
+        "value": "Ti Omap 2430",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1200 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I8510",
+          "GT-I8510C",
+          "GT-I8510L",
+          "GT-I8510M"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

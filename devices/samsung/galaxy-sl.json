@@ -41,5 +41,62 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I9003, GT-I9003L",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2011-02-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "131 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.97\", 800 × 480",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color PVA TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "235 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Ti Omap 3630",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1650 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I9003",
+          "GT-I9003L"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -53,5 +53,69 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I9103",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2011-08-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "125.7 × 66.7 × 9.55 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "131 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.19\", 800 × 480",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color PVA TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "223 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.3",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Nvidia Tegra 2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1650 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I9103"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

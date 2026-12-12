@@ -72,5 +72,115 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2019-03-18",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "158.5 × 74.7 × 7.7 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "166 g",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.38\" AMOLED, 2340 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "404 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9 → Android 11",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 9610",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "24.8 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "24.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "TechAPI + Wikipedia"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A505F",
+          "SM-A505FM",
+          "SM-A505FN",
+          "SM-A505G",
+          "SM-A505N",
+          "SM-A505U1",
+          "SM-A505W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

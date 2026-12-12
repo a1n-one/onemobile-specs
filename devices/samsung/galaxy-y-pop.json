@@ -40,5 +40,61 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S6108",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-02-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "108.8 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.14\", 320 × 240",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "127 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Marvell Pxa918",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1200 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S6108"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

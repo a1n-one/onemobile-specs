@@ -38,5 +38,31 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-E700",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "87 × 45 × 23 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "94 g",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "800 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-E700"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

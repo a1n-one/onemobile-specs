@@ -54,5 +54,71 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S5670, GT-S5670B, GT-S5670L",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2011-02-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "110.2 × 61.2 × 12.6 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "113 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.31\", 320 × 240",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "121 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.2",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Qualcomm Msm7227 Snapdragon S1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1350 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S5670",
+          "GT-S5670B",
+          "GT-S5670L"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

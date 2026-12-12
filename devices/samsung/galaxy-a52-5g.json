@@ -72,5 +72,135 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2021-03-26",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "159.9 × 75.1 × 8.4 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "189 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP67",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.5\" AMOLED, 2400 × 1080",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Super AMOLED Infinity-O",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "407 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "800 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11 → Android 14",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Snapdragon 750G",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB / 8 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "64 MP, f/1.8, OIS (Haupt)",
+          "12 MP, f/2.2 (Ultraweitwinkel)",
+          "5 MP, f/2.4 (Makro)",
+          "5 MP, f/2.4 (Tiefe)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "32 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4500 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "25 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A526B",
+          "SM-A526N",
+          "SM-A526U1",
+          "SM-A526W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

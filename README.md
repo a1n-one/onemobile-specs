@@ -67,6 +67,10 @@ https://raw.githubusercontent.com/a1n-one/onemobile-specs/main/devices/apple/iph
 
 Ein fehlender Wert ist `null` (bzw. `[]`). **Lieber leer als falsch.**
 
+### Ausführliches Datenblatt (`specs`)
+
+Zusätzlich hat jedes Gerät ein ausführliches Datenblatt in Abschnitten: `launch`, `body`, `display`, `platform`, `memory`, `mainCamera`, `selfieCamera`, `comms`, `battery`, `misc`. Jedes Feld hat die Form `{"value": …, "source": …}`; leere Felder fehlen. Quelle sind die offiziellen Herstellerwerte bzw. die strukturierten TechAPI-Felder – nicht die GSMArena-Rohdaten, die TechAPI teilweise mitführt.
+
 ## Regeln
 
 0. **Hersteller zuerst:** Steht ein Wert im offiziellen Datenblatt des Herstellers (Apple: support.apple.com Tech Specs; Samsung: samsungmobilepress.com Tech Specs), gilt dieser Wert. Löst der Hersteller einen Widerspruch, ist er erledigt. Welche Quelle ein Feld hat, steht pro Gerät in `fieldSources`. Änderungen gegenüber dem Abgleich stehen in `review/official_changes.json`.

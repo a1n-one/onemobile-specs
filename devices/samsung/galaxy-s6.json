@@ -82,5 +82,144 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2015-04-10",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "143.4 × 70.5 × 6.8 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "138 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.1\" AMOLED, 2560 × 1440",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Super AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "577 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "784 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 5.0.2 → Android 7.0",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 7420",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB / 128 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "16 MP, f/1.9, OIS (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "5 MP, f/1.9"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.1",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Micro-USB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2550 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "9 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-G9200",
+          "SM-G9208",
+          "SM-G9209",
+          "SM-G920A",
+          "SM-G920F",
+          "SM-G920FD",
+          "SM-G920I",
+          "SM-G920K",
+          "SM-G920L",
+          "SM-G920P",
+          "SM-G920R4",
+          "SM-G920R7",
+          "SM-G920S",
+          "SM-G920T",
+          "SM-G920W8",
+          "SM-G920X"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -51,5 +51,80 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-A156B",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-12-16",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "200 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.45\", 2340 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "399 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Dimensity 6100 Plus",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A156A",
+          "SM-A156B",
+          "SM-A156E",
+          "SM-A156M",
+          "SM-A156R4",
+          "SM-A156T",
+          "SM-A156U",
+          "SM-A156U1",
+          "SM-A156V",
+          "SM-A156W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

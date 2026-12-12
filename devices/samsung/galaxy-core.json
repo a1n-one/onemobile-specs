@@ -57,5 +57,81 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I8260, GT-I8262, GT-I8262D",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2013,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2013-05-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "129.3 × 67.6 × 8.95 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "124 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.3\", 800 × 480",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "217 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.1",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Qualcomm Snapdragon S4",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1800 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I8260",
+          "GT-I8262",
+          "GT-I8262D"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

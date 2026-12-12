@@ -58,5 +58,83 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-J320F, SM-J320FN",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2016,
+        "source": "Samsung-Modellnummer"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "138 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.97\", 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "295 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Spreadtrum Sc9830I",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB / 16 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2600 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-J320A",
+          "SM-J320AZ",
+          "SM-J320F",
+          "SM-J320FN",
+          "SM-J320G",
+          "SM-J320H",
+          "SM-J320M",
+          "SM-J320N0",
+          "SM-J320P",
+          "SM-J320R4",
+          "SM-J320V",
+          "SM-J320VPP",
+          "SM-J320W8",
+          "SM-J320X",
+          "SM-J320Y",
+          "SM-J320YZ",
+          "SM-J320ZN"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -66,5 +66,118 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-G715FN",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "159.9 × 76.7 × 9.94 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "218 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.3\", 2340 × 1080",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "409 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10.0",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 9611",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "64 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "24.8 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "13 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4050 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-G715A",
+          "SM-G715FN",
+          "SM-G715U",
+          "SM-G715U1",
+          "SM-G715V",
+          "SM-G715W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

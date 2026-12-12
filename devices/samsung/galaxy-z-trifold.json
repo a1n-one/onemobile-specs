@@ -68,5 +68,75 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2025-12-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "zugeklappt 159.2 × 75 × 12.9 mm · aufgeklappt 159.2 × 214.1 × 3.9 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "309 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP48",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "10\" AMOLED, 2160 × 1584 · aussen 6.5\"",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 16 → Android 17",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Elite for Galaxy",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "16 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "512 GB / 1 TB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5600 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Crafted Black"
+        ],
+        "source": "Samsung (offiziell)"
+      }
+    }
+  }
 }

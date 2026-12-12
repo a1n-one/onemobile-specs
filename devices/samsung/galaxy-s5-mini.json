@@ -64,5 +64,86 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-G800F",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2014,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2014-09-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "131.1 × 64.8 × 9.1 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "120 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP67",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.5\", 1280 × 720",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "329 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.4",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Samsung Exynos 3 Quad 3470",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "storage": {
+        "value": "16 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2100 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-G800A",
+          "SM-G800F",
+          "SM-G800H",
+          "SM-G800HQ",
+          "SM-G800M",
+          "SM-G800R4",
+          "SM-G800X",
+          "SM-G800Y"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

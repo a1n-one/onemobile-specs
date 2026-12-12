@@ -54,5 +54,71 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I8150, GT-I8150B, GT-I8150T",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2011-10-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "113.5 × 65.99 × 9.97 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "112 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.7\", 800 × 480",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color PVA TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "252 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.3",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Qualcomm Snapdragon S2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1350 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I8150",
+          "GT-I8150B",
+          "GT-I8150T"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

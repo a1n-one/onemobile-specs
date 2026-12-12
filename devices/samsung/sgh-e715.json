@@ -37,5 +37,31 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-E715",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2003,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2003-09-17",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "82 g",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-E715"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-P510",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-P510"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

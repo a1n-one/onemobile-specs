@@ -46,5 +46,103 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-M022F",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2021-02-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "206 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.52\", 1600 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color PLS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "269 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "MediaTek Mt6739",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "32 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "4.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-M022F",
+          "SM-M022G",
+          "SM-M022M"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

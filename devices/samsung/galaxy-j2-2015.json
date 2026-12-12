@@ -49,5 +49,106 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-J200F",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "Samsung-Modellnummer"
+      },
+      "date": {
+        "value": "2015-12-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "130 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.7\", 960 × 540",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "234 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 5",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Samsung Exynos 3 Quad 3475",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "5 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "1.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 4.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-J200F",
+          "SM-J200G",
+          "SM-J200GU",
+          "SM-J200H",
+          "SM-J200M",
+          "SM-J200Y"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

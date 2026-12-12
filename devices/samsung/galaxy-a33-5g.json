@@ -70,5 +70,118 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2022,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2022-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "159.7 × 74 × 8.1 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "186 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP67",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.4\" AMOLED, 2400 × 1080",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "412 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 12 → Android 16",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 1280",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB / 8 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "13 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "25 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A336E",
+          "SM-A336N"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

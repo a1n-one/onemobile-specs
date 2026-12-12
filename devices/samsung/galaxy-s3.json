@@ -93,5 +93,158 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2012-05-29",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "136.6 × 70.6 × 8.6 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "133 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.8\" AMOLED, 1280 × 720",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "HD Super AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "306 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "330 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.0.4 → Android 4.3",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 4 Quad / Snapdragon S4 MSM8960",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB / 2 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "16 GB / 32 GB / 64 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2.6 (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "1.9 MP, f/2.6"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 4",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Micro-USB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2100 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "5 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "5 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Pebble Blue",
+          "Marble White",
+          "Amber Brown",
+          "Garnet Red",
+          "Sapphire Black",
+          "Titanium Grey",
+          "La Fleur White",
+          "Martian Pink",
+          "Amethyst Purple"
+        ],
+        "source": "Wikipedia"
+      },
+      "modelCodes": {
+        "value": [
+          "GT-I9300",
+          "GT-I9300T",
+          "GT-I9305T",
+          "GT-I9308",
+          "SCH-I939",
+          "SCH-I939D",
+          "SCH-R530",
+          "SCH-R530M",
+          "SGH-I747",
+          "SGH-I747M",
+          "SGH-IT999",
+          "SHV-E210K",
+          "SHV-E210L",
+          "SHV-E210S",
+          "SPH-L710",
+          "SPH-L710T"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

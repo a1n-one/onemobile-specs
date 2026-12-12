@@ -64,5 +64,102 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2009-06-19",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "115.5 × 62.1 × 12.3 mm",
+        "source": "Apple (offiziell)"
+      },
+      "weight": {
+        "value": "135 g",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.5\" LCD, 480 × 320",
+        "source": "Apple (offiziell)"
+      },
+      "type": {
+        "value": "TFT capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "165 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "iOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "iOS 3 → iOS 6.1.6",
+        "source": "Wikipedia"
+      },
+      "chipset": {
+        "value": "Samsung S5PC100",
+        "source": "Wikipedia"
+      }
+    },
+    "memory": {
+      "storage": {
+        "value": "8 GB / 16 GB / 32 GB",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "3.15 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.1, A2DP (headset support only)",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0",
+        "source": "TechAPI"
+      },
+      "summary": {
+        "value": "Bluetooth 2.1 · 2.0",
+        "source": "Apple (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1220 mAh",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "A1303",
+          "A1325"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

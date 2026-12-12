@@ -64,5 +64,135 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2021-08-27",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "zugeklappt 158.2 × 67.1 × 16 mm · aufgeklappt 158.2 × 128.1 × 6.4 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "271 g",
+        "source": "TechAPI + Wikipedia"
+      },
+      "ipRating": {
+        "value": "IPX8",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "7.6\" AMOLED, 2208 × 1768 · aussen 6.23\"",
+        "source": "Wikipedia + TechAPI"
+      },
+      "type": {
+        "value": "Dynamic AMOLED 2X",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "374 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "1200 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11 → Android 15",
+        "source": "TechAPI + Wikipedia"
+      },
+      "chipset": {
+        "value": "Snapdragon 888",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP, f/1.8, OIS (Haupt)",
+          "12 MP, f/2.2 (Ultraweitwinkel)",
+          "12 MP, f/2.4, OIS (Tele)",
+          "10 MP, f/2.2 (cover-selfie)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "4 MP, f/1.8"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6E",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.2",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "wiredCharging": {
+        "value": "25 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "11 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-F926B",
+          "SM-F926N",
+          "SM-F926U1",
+          "SM-F926W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

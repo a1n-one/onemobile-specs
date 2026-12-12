@@ -46,5 +46,75 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-G870F, SM-G870F0",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2014,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2014-09-24",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "170 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.09\", 1920 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "432 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 801",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2800 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-G870A",
+          "SM-G870D",
+          "SM-G870F",
+          "SM-G870F0",
+          "SM-G870W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

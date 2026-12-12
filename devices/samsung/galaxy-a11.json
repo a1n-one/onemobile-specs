@@ -71,5 +71,124 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-A115F",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "177 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.4\", 1560 × 720",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color PLS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "269 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 450",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 4.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Black",
+          "White",
+          "Blue",
+          "Red"
+        ],
+        "source": "Samsung (offiziell)"
+      },
+      "modelCodes": {
+        "value": [
+          "SM-A115A",
+          "SM-A115AP",
+          "SM-A115AZ",
+          "SM-A115F",
+          "SM-A115M",
+          "SM-A115R4",
+          "SM-A115T",
+          "SM-A115U",
+          "SM-A115U1",
+          "SM-A115V",
+          "SM-A115W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

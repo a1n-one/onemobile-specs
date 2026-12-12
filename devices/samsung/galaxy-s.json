@@ -71,5 +71,116 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2010,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2010-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "122.4 × 64.2 × 9.9 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "119 g",
+        "source": "Samsung (offiziell)"
+      },
+      "sim": {
+        "value": "Mini-SIM",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4\" AMOLED, 800 × 480",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Super AMOLED capacitive touchscreen  16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "233 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.1 → Android 2.3",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 3110",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "storage": {
+        "value": "8 GB / 16 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "5 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 3.0| A2DP| aptX",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "microUSB 2.0",
+        "source": "TechAPI"
+      },
+      "positioning": {
+        "value": "Yes with A-GPS",
+        "source": "TechAPI"
+      },
+      "network": {
+        "value": "GSM / HSPA",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I9000",
+          "GT-I9008",
+          "GT-I9088",
+          "GT-S7562",
+          "GT-S7566",
+          "GT-S7568",
+          "SCH-I909",
+          "SGH-T959V"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

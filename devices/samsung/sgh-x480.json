@@ -38,5 +38,31 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-X480",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "85 × 43.5 × 22 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "75 g",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "800 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-X480"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -71,5 +71,135 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2020-03-06",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "166.9 × 76 × 8.8 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.9\" AMOLED, 3200 × 1440",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Dynamic AMOLED 2X",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "511 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "1400 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10 → Android 13",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 990 / Snapdragon 865",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB / 512 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "108 MP, f/1.8, Samsung HM1, OIS (Haupt)",
+          "12 MP, f/2.2 (Ultraweitwinkel)",
+          "48 MP, f/3.5, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "40 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "45 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-G9880",
+          "SM-G988B",
+          "SM-G988N",
+          "SM-G988U1",
+          "SM-G988W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

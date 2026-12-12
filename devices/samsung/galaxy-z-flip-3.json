@@ -67,5 +67,120 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2021-08-27",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "zugeklappt 86.4 × 72.2 × 17.1 mm · aufgeklappt 166 × 72.2 × 6.9 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "183 g",
+        "source": "TechAPI + Wikipedia"
+      },
+      "ipRating": {
+        "value": "IPX8",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.7\" AMOLED, 2640 × 1080",
+        "source": "TechAPI + Wikipedia"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "425 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11 → Android 15",
+        "source": "TechAPI + Wikipedia"
+      },
+      "chipset": {
+        "value": "Snapdragon 888",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "10 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3300 mAh",
+        "source": "TechAPI + Wikipedia"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-F711B",
+          "SM-F711N",
+          "SM-F711U1",
+          "SM-F711W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

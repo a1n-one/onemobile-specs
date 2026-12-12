@@ -54,5 +54,70 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I9070, GT-I9070P",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "123.2 × 63 × 9.69 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "120 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4\", 800 × 480",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "235 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.3",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Novathor U8500",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I9070",
+          "GT-I9070P"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -40,5 +40,55 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-B9150",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2013,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "150 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Exynos 5250 Dual",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-B9150"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

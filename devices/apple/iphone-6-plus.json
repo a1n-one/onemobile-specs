@@ -76,5 +76,139 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2014,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2014-09-19",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "158.1 × 77.8 × 7.1 mm",
+        "source": "Apple (offiziell)"
+      },
+      "weight": {
+        "value": "172 g",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.5\" LCD, 1920 × 1080",
+        "source": "Apple (offiziell)"
+      },
+      "type": {
+        "value": "LED-backlit IPS LCD Retina HD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "401 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "500 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "iOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "iOS 8 → iOS 12.5.8",
+        "source": "TechAPI + Wikipedia"
+      },
+      "chipset": {
+        "value": "Apple A8",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "16 GB / 64 GB / 128 GB",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2.2, OIS (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "1.2 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Lightning",
+        "source": "TechAPI"
+      },
+      "summary": {
+        "value": "Bluetooth 4.2 · NFC · Lightning",
+        "source": "Apple (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2915 mAh",
+        "source": "TechAPI + Wikipedia"
+      },
+      "wiredCharging": {
+        "value": "5 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Silver",
+          "Gold",
+          "Space Gray"
+        ],
+        "source": "Apple (offiziell)"
+      },
+      "modelCodes": {
+        "value": [
+          "A1522",
+          "A1524",
+          "A1593"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -48,5 +48,77 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-A176B",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2026-01-07",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "192 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.66\", 2340 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "387 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Exynos 1330",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A176A",
+          "SM-A176B",
+          "SM-A176T",
+          "SM-A176U",
+          "SM-A176U1",
+          "SM-A176V",
+          "SM-A176W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -76,5 +76,140 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2012-09-26",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "151.1 × 80.5 × 9.4 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "182 g",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.55\" AMOLED, 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "HD Super AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "267 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "350 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.1.1 → Android 4.4.2",
+        "source": "TechAPI + Wikipedia"
+      },
+      "chipset": {
+        "value": "Exynos 4412 / Snapdragon 600",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "16 GB / 32 GB / 64 GB",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2.6 (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "1.9 MP, f/2.6"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 4",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Micro-USB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3100 mAh",
+        "source": "TechAPI + Wikipedia"
+      },
+      "wiredCharging": {
+        "value": "5 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-N7100",
+          "GT-N7102",
+          "GT-N7105",
+          "GT-N7105T",
+          "GT-N7108",
+          "GT-N7108D",
+          "SCH-I605",
+          "SCH-R950",
+          "SGH-I317",
+          "SGH-I317M",
+          "SGH-T889",
+          "SGH-T889V",
+          "SHV-E250K",
+          "SHV-E250L",
+          "SHV-E250S",
+          "SPH-L900"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

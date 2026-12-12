@@ -42,5 +42,63 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I5700, GT-I5700L, GT-I5700R",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2009-11-17",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "124 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.19\", 480 × 320",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "181 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Samsung S3C6410",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I5700",
+          "GT-I5700L",
+          "GT-I5700R"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

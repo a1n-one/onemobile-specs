@@ -60,5 +60,106 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-J260F",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2020,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2020-04-27",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "143.4 × 72.1 × 8.9 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "154 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5\", 960 × 540",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color PLS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "221 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 425",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB / 8 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "8 GB / 16 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "8 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "4.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 4.2",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-B (Micro-USB)",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2600 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-J260F",
+          "SM-J260FU",
+          "SM-J260G",
+          "SM-J260GU",
+          "SM-J260M",
+          "SM-J260MU"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

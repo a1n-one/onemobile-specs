@@ -68,5 +68,84 @@
     }
   ],
   "note": "Faltbar: innen 7.6\", aussen 5.4\". Masse zusammengeklappt; aufgeklappt 117.8 × 164.6 × 5.2 mm.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2026,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2026-10-23",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "117.8 × 84.1 × 11.3 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "254 g",
+        "source": "Apple (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "7.6\" OLED, 2670 × 1878",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "iOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "iOS 27 → aktuell",
+        "source": "TechAPI + Wikipedia"
+      },
+      "chipset": {
+        "value": "Apple A20 Pro",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB / 2 TB",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 + 48 MP"
+        ],
+        "source": "Wikipedia"
+      }
+    },
+    "comms": {
+      "summary": {
+        "value": "Wi-Fi 7 · Bluetooth 6",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Night Sky",
+          "Star White"
+        ],
+        "source": "Apple (offiziell)"
+      }
+    }
+  }
 }

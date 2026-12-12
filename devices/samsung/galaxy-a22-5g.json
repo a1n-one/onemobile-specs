@@ -60,5 +60,115 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-A226B",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2021-06-26",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "167.2 × 76.4 × 9 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "203 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.6\", 2408 × 1080",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "401 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Dimensity 700",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 8 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A226B",
+          "SM-A226BR",
+          "SM-A226L"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

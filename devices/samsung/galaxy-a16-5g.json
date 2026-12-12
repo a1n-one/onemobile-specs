@@ -52,5 +52,81 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-A166B",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2024-10-18",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "200 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.66\", 2340 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "387 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Exynos 1330",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A166A",
+          "SM-A166B",
+          "SM-A166E",
+          "SM-A166M",
+          "SM-A166P",
+          "SM-A166R4",
+          "SM-A166T",
+          "SM-A166U",
+          "SM-A166U1",
+          "SM-A166V",
+          "SM-A166W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

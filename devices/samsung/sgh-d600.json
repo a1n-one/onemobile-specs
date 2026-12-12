@@ -37,5 +37,31 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-D600",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2005,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2005-06-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "102.9 g",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-D600"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

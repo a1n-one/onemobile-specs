@@ -68,5 +68,126 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2021-09-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "159.9 × 75.1 × 8.4 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "189 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP67",
+        "source": "TechAPI + Wikipedia"
+      },
+      "sim": {
+        "value": "Dual SIM, GSM+GSM",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.5\" AMOLED, 2400 × 1080",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Super AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "405 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11 → Android 14",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 778G",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB / 8 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "63.7 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6 (802.11 a/b/g/n/ac/ax)",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth v5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Type-C 2.0",
+        "source": "TechAPI"
+      },
+      "positioning": {
+        "value": "Yes with A-GPS, Glonass",
+        "source": "TechAPI"
+      },
+      "network": {
+        "value": "2G, 3G, 4G, 5G",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4500 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "25 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A528B",
+          "SM-A528N"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

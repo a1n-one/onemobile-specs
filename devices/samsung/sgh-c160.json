@@ -36,5 +36,25 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-C160",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2007-02-01",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-C160"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

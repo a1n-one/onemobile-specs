@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-C3750",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-C3750"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

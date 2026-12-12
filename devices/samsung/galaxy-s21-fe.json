@@ -64,5 +64,133 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2022,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2022-01-07",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "177 g",
+        "source": "TechAPI + Wikipedia"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.4\" AMOLED, 2340 × 1080",
+        "source": "TechAPI + Wikipedia"
+      },
+      "type": {
+        "value": "Dynamic AMOLED 2X",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "403 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "1200 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 12 → Android 16",
+        "source": "TechAPI + Wikipedia"
+      },
+      "chipset": {
+        "value": "Exynos 2100 / Snapdragon 888",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB / 8 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP, f/1.8, OIS (Haupt)",
+          "12 MP, f/2.2 (Ultraweitwinkel)",
+          "8 MP, f/2.4, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "32 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4500 mAh",
+        "source": "TechAPI + Wikipedia"
+      },
+      "wiredCharging": {
+        "value": "25 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-G990B",
+          "SM-G990B2",
+          "SM-G990N"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

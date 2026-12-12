@@ -83,5 +83,153 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2025-02-07",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "162.8 × 77.6 × 8.2 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "218 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.9\" AMOLED, 3120 × 1440",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Dynamic AMOLED 2X",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "498 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "2600 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 15 → Android 17",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Elite for Galaxy",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "200 MP, f/1.7, Samsung HP2, OIS (Haupt)",
+          "50 MP, f/1.9 (Ultraweitwinkel)",
+          "50 MP, f/3.4, OIS (Tele)",
+          "10 MP, f/2.4, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "12 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 7",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.4",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "45 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Titanium Silverblue",
+          "Titanium Black",
+          "Titanium Whitesilver",
+          "Titanium Gray",
+          "Titanium Jadegreen",
+          "Titanium Jetblack",
+          "Titanium Pinkgold"
+        ],
+        "source": "Wikipedia"
+      },
+      "modelCodes": {
+        "value": [
+          "SM-S938B",
+          "SM-S938N",
+          "SM-S938Q",
+          "SM-S938U1",
+          "SM-S938W",
+          "SM-S938Z"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

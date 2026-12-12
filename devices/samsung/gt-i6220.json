@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I6220",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I6220"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

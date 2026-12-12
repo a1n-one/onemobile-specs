@@ -56,5 +56,72 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S6500, GT-S6500D, GT-S6500L, GT-S6500T",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "109.4 × 58.6 × 11.9 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "106.8 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.27\", 480 × 320",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "176 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.3",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Qualcomm Msm7227 Snapdragon S1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1300 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S6500",
+          "GT-S6500D",
+          "GT-S6500L",
+          "GT-S6500T"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -39,5 +39,41 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-X820",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2006,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2006-07-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "113 × 50 × 6.9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "69 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.8\"",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-X820"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

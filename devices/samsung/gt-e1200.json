@@ -40,5 +40,39 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-E1200, GT-E1200I, GT-E1200R",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2011-11-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "65.1 g",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "800 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-E1200",
+          "GT-E1200I",
+          "GT-E1200R"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

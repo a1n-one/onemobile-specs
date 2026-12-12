@@ -73,5 +73,121 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2021-01-29",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "161.5 × 75.6 × 7.8 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "200 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.7\" AMOLED, 2400 × 1080",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "394 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11 → Android 15",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 2100 / Snapdragon 888",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12.2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "10 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4800 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "25 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-G9960",
+          "SM-G996B",
+          "SM-G996N",
+          "SM-G996U1",
+          "SM-G996W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -68,5 +68,85 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S5830, GT-S5830B, GT-S5830C, GT-S5830D, GT-S5830F, GT-S5830G, GT-S5830I, GT-S5830L",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2014-10-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "112.4 × 59.9 × 11.5 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "113 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.5\", 480 × 320",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "233 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.2",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Qualcomm Msm7227 Snapdragon S1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1350 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S5830",
+          "GT-S5830B",
+          "GT-S5830C",
+          "GT-S5830D",
+          "GT-S5830F",
+          "GT-S5830G",
+          "GT-S5830I",
+          "GT-S5830L",
+          "GT-S5830M",
+          "GT-S5830T",
+          "GT-S5831I",
+          "GT-S5838",
+          "GT-S5839I",
+          "GT-S6352",
+          "GT-S6358",
+          "GT-S6802",
+          "GT-S6802B"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

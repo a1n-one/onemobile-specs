@@ -77,5 +77,146 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2023-10-05",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "158 × 76.5 × 8.2 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "209 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.4\" AMOLED, 2340 × 1080",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Dynamic AMOLED 2X",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "403 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "1450 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 13 → Android 17",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 2200 / Snapdragon 8 Gen 1",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP, f/1.8, OIS (Haupt)",
+          "12 MP, f/2.2 (Ultraweitwinkel)",
+          "8 MP, f/2.4, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "10 MP, f/2.4"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4500 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "25 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Graphite",
+          "Mint",
+          "Purple"
+        ],
+        "source": "Wikipedia"
+      },
+      "modelCodes": {
+        "value": [
+          "SM-S711B",
+          "SM-S711N",
+          "SM-S711U1",
+          "SM-S711W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

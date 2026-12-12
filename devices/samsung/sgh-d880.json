@@ -36,5 +36,21 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-D880",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-D880"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

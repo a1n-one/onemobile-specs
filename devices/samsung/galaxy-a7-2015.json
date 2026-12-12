@@ -63,5 +63,87 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-A700F, SM-A700FD",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "Samsung-Modellnummer"
+      },
+      "date": {
+        "value": "2015-01-27",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "151 × 76.2 × 6.3 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "141 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.5\", 1920 × 1080",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "402 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.4",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Qualcomm Snapdragon 615 Msm8939",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2600 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A700F",
+          "SM-A700FD",
+          "SM-A700FZ",
+          "SM-A700H",
+          "SM-A700K",
+          "SM-A700L",
+          "SM-A700S",
+          "SM-A700X",
+          "SM-A700YD"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

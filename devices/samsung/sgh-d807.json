@@ -37,5 +37,27 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-D807",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2006,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "93.6 g",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-D807"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

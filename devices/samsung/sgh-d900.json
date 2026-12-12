@@ -39,5 +39,36 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-D900, SGH-D900I",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2006,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2006-06-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "103.5 × 51 × 12.9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "83 g",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-D900",
+          "SGH-D900I"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

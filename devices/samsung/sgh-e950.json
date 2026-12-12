@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-E950",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-E950"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

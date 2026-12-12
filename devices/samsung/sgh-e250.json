@@ -39,5 +39,38 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-E250, SGH-E250I",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2006,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2006-10-18",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "85 g",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "750 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-E250",
+          "SGH-E250I"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

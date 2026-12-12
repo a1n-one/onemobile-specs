@@ -74,5 +74,124 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2021-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "158.9 × 73.6 × 8.4 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "184 g",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.4\" AMOLED, 2400 × 1080",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "412 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11 → Android 13",
+        "source": "TechAPI + Wikipedia"
+      },
+      "chipset": {
+        "value": "Helio G80",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB / 8 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "57.9 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "19.7 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Awesome Violet",
+          "Awesome Black",
+          "Awesome White",
+          "Awesome Blue"
+        ],
+        "source": "Samsung (offiziell)"
+      },
+      "modelCodes": {
+        "value": [
+          "SM-A325F",
+          "SM-A325M",
+          "SM-A325N"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

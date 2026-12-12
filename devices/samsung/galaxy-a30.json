@@ -70,5 +70,108 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2019-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "158.5 × 74.7 × 7.7 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "165 g",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.4\" AMOLED, 2340 × 1080",
+        "source": "TechAPI + Wikipedia"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "404 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9 → Android 11",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 7904",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB / 4 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A305F",
+          "SM-A305FN",
+          "SM-A305G",
+          "SM-A305N"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

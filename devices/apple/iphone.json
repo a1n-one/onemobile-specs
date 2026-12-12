@@ -64,5 +64,101 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2007-06-29",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "115 × 61 × 11.6 mm",
+        "source": "Apple (offiziell)"
+      },
+      "weight": {
+        "value": "135 g",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.5\" LCD, 480 × 320",
+        "source": "Apple (offiziell)"
+      },
+      "type": {
+        "value": "TFT capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "165 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "iOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "iOS 1 → iOS 3.1.3",
+        "source": "Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "128 MB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "4 GB / 8 GB / 16 GB",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "2 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11b/g",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 2.0 (headset support only)",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0",
+        "source": "TechAPI"
+      },
+      "summary": {
+        "value": "Bluetooth 2.0 · 2.0",
+        "source": "Apple (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1400 mAh",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "A1203"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

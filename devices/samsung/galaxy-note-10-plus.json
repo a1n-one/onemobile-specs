@@ -77,5 +77,145 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2019-08-23",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "162.3 × 77.2 × 7.9 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "196 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.8\" AMOLED, 3040 × 1440",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Dynamic AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "498 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "1200 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9 → Android 12",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 9825 / Snapdragon 855",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP, f/1.5, OIS (Haupt)",
+          "12 MP, f/2.1, OIS (Tele)",
+          "16 MP, f/2.2 (Ultraweitwinkel)",
+          "0.3 MP, f/1.4 (Tiefe)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "10 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4300 mAh",
+        "source": "TechAPI + Wikipedia"
+      },
+      "wiredCharging": {
+        "value": "45 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-N9750",
+          "SM-N975C",
+          "SM-N975F",
+          "SM-N975U",
+          "SM-N975U1",
+          "SM-N975W",
+          "SM-N9760",
+          "SM-N976B",
+          "SM-N976N",
+          "SM-N976Q"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

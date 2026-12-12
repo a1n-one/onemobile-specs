@@ -76,5 +76,120 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2019-03-09",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "157.6 × 74.1 × 7.8 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "175 g",
+        "source": "TechAPI + Wikipedia"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.4\" AMOLED, 3040 × 1440",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "523 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9 → Android 12",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 9820 / Snapdragon 855",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB / 512 GB / 1 TB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12.1 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "10 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4100 mAh",
+        "source": "TechAPI + Wikipedia"
+      },
+      "wiredCharging": {
+        "value": "22 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-G9738",
+          "SM-G9750",
+          "SM-G9758",
+          "SM-G975F",
+          "SM-G975N",
+          "SM-G975U",
+          "SM-G975U1",
+          "SM-G975W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -36,5 +36,21 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S3500I",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S3500I"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -367,6 +367,8 @@ def build(tech_root, out_root):
     index += eu_index
     all_conflicts += eu_conf
     all_conflicts += s_conf
+    from details import add_details
+    add_details(tech_root, out_root)  # ausführliches Datenblatt pro Gerät
     index.sort(key=lambda x: (x["manufacturer"], x["releaseYear"] or 0, x["model"]))
     idx = {"schemaVersion": SCHEMA_VERSION, "version": today.replace("-", "."), "updated": today,
            "license": "CC BY-SA 4.0", "attribution": "Data from TechAPI (github.com/GetTechAPI/TechAPI) and Wikipedia",

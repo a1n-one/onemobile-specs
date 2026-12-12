@@ -75,5 +75,131 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "date": {
+        "value": "2011-10-29",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "146.85 × 82.95 × 9.65 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "178 g",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.3\" AMOLED, 1280 × 800",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Super AMOLED HD",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "285 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "300 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.3.5 → Android 4.1.2",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 4210 / Snapdragon S3 APQ8060",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "1 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "16 GB / 32 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2.6 (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "2 MP, f/2.6"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 4",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 3.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Nein",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Micro-USB 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2500 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "5 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I9220",
+          "GT-I9228",
+          "GT-N7000",
+          "GT-N7005",
+          "SCH-I889",
+          "SGH-I717",
+          "SGH-I717D",
+          "SGH-T879",
+          "SHV-E160K",
+          "SHV-E160L",
+          "SHV-E160S"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

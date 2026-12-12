@@ -84,5 +84,151 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2018-03-16",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "147.7 × 68.7 × 8.5 mm",
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "163 g",
+        "source": "TechAPI + Wikipedia"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.8\" AMOLED, 2960 × 1440",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Super AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "570 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "864 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8.0 → Android 10",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 9810 / Snapdragon 845",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB / 256 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12 MP, f/1.5, OIS (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/1.7"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3000 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "10 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Midnight Black",
+          "Coral Blue",
+          "Titanium Gray",
+          "Lilac Purple",
+          "Burgundy Red",
+          "Sunrise Gold",
+          "Ice Blue",
+          "Polaris Blue"
+        ],
+        "source": "Wikipedia"
+      },
+      "modelCodes": {
+        "value": [
+          "SM-G9600",
+          "SM-G960F",
+          "SM-G960N",
+          "SM-G960U",
+          "SM-G960U1",
+          "SM-G960W"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

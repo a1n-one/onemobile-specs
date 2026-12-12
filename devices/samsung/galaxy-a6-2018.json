@@ -67,5 +67,115 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-A600F, SM-A600FN",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2018-11-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "149.9 × 70.8 × 7.7 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "162 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.6\", 1480 × 720",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "293 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8.0",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Samsung Exynos 7 Octa 7870",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3000 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A600A",
+          "SM-A600AZ",
+          "SM-A600F",
+          "SM-A600FN",
+          "SM-A600FZ",
+          "SM-A600G",
+          "SM-A600N",
+          "SM-A600P",
+          "SM-A600T",
+          "SM-A600U",
+          "SM-A600X"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

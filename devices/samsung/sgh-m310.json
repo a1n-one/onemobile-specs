@@ -38,5 +38,31 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-M310",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2008,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "87 × 45 × 19 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "87 g",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-M310"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -58,5 +58,78 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-A076B",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2026,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2026-02-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "167.4 × 77.4 × 8.2 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "199 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.7\", 1600 × 720",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color PLS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "260 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Dimensity 6300",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB / 8 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB / 256 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "6000 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-A076B",
+          "SM-A076E",
+          "SM-A076M",
+          "SM-A076X"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -56,5 +56,76 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I9250, GT-I9250M",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "135.5 × 67.94 × 8.94 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "135 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "4.65\", 1280 × 720",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "316 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.0",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Ti Omap 4460",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "storage": {
+        "value": "16 GB / 32 GB",
+        "source": "Samsung (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1750 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I9250",
+          "GT-I9250M"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

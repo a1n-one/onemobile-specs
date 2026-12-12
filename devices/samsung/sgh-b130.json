@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-B130",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-B130"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

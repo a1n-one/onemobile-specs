@@ -54,5 +54,58 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-B5512, GT-S5512",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "110.8 × 63.5 × 11.5 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "108.6 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.6\", 320 × 240",
+        "source": "Samsung (offiziell) + TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.3",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Broadcom Bcm21553",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1200 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-B5512",
+          "GT-S5512"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

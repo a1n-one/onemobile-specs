@@ -36,5 +36,21 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-X450",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2003,
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-X450"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

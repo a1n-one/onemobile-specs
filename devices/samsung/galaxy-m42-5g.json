@@ -44,5 +44,89 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-M426B",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2021-04-28",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "190 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.6\", 1600 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color Super AMOLED Screen (16M Colors)",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 750G",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "128 GB",
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Yes, with wifi-hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth Yes, v5.0, A2DP, LE",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Yes",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Yes, USB-C v2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-M426B"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

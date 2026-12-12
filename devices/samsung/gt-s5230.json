@@ -39,5 +39,41 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S5230",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2009,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2009-05-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "104 × 53 × 11.9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "93.5 g",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1000 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S5230"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

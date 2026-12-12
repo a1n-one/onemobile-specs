@@ -38,5 +38,37 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-X427M",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2004,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2004-08-13",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "79 g",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "700 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-X427M"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

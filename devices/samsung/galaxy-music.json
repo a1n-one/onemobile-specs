@@ -54,5 +54,68 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S6010, GT-S6010L, GT-S6012, GT-S6012B",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-11-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "110.1 × 59 × 12.25 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "106.9 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3\", 320 × 240",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "134 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Broadcom Bcm21654",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1300 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S6010",
+          "GT-S6010L",
+          "GT-S6012",
+          "GT-S6012B"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -38,5 +38,35 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-F210",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2007-11-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "87.8 × 31 × 20.5 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "72 g",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-F210"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

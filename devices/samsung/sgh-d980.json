@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-D980",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-D980"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -62,5 +62,74 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-S5360, GT-S5360B, GT-S5360L, GT-S5360T, GT-S5363, GT-S5368, GT-S5369, GT-S6102",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "104 × 58 × 11.5 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "97.5 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3\", 320 × 240",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "127 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2.3",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Broadcom Bcm21553",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1200 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-S5360",
+          "GT-S5360B",
+          "GT-S5360L",
+          "GT-S5360T",
+          "GT-S5363",
+          "GT-S5368",
+          "GT-S5369",
+          "GT-S6102",
+          "GT-S6102B",
+          "GT-S6102E"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

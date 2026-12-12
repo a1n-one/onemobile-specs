@@ -81,5 +81,131 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2015,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2015-08-13",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "153.2 × 76.1 × 7.6 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "171 g",
+        "source": "Samsung (offiziell)"
+      },
+      "sim": {
+        "value": "Dual SIM, GSM+GSM",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.7\" AMOLED, 2560 × 1440",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Super AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "515 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 5.1.1 → Android 7.0",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 7420",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "32 GB / 64 GB / 128 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "16 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5 (802.11 a/b/g/n/ac) 5GHz",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth v4.2",
+        "source": "TechAPI"
+      },
+      "positioning": {
+        "value": "Yes with A-GPS, Glonass",
+        "source": "TechAPI"
+      },
+      "network": {
+        "value": "2G, 3G, 4G",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3000 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "15 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-N9200",
+          "SM-N9208",
+          "SM-N920A",
+          "SM-N920C",
+          "SM-N920F",
+          "SM-N920G",
+          "SM-N920I",
+          "SM-N920K",
+          "SM-N920L",
+          "SM-N920P",
+          "SM-N920R4",
+          "SM-N920S",
+          "SM-N920T",
+          "SM-N920V",
+          "SM-N920W8"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

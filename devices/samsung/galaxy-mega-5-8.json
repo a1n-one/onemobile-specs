@@ -54,5 +54,75 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-I9150",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2013,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2013-05-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "162.6 × 82.4 × 9 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "182 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.8\", 960 × 540",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "190 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.2",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Broadcom Bcm28155",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2600 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-I9150"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -37,5 +37,27 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-P310",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2007,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "79 g",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-P310"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

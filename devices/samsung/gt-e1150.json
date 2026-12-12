@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-E1150I",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-E1150I"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

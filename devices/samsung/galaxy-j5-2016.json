@@ -52,5 +52,81 @@
     }
   ],
   "note": "Europäische Modellnummern: SM-J510F, SM-J510FN",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2016,
+        "source": "Samsung-Modellnummer"
+      },
+      "date": {
+        "value": "2016-04-29",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "155.4 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.19\", 1280 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "283 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Snapdragon 410",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3100 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-J510F",
+          "SM-J510FN",
+          "SM-J510FQ",
+          "SM-J510G",
+          "SM-J510GN",
+          "SM-J510H",
+          "SM-J510K",
+          "SM-J510L",
+          "SM-J510MN",
+          "SM-J510S",
+          "SM-J510UN"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

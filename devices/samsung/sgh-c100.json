@@ -34,5 +34,15 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-C100",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-C100"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

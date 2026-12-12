@@ -70,5 +70,109 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2011,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2011-10-14",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "115.2 × 58.6 × 9.3 mm",
+        "source": "Apple (offiziell)"
+      },
+      "weight": {
+        "value": "140 g",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.5\" LCD, 960 × 640",
+        "source": "Apple (offiziell)"
+      },
+      "type": {
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "330 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "iOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "iOS 5 → iOS 9.3.6",
+        "source": "Wikipedia"
+      },
+      "chipset": {
+        "value": "Apple A5",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "storage": {
+        "value": "8 GB / 16 GB / 32 GB / 64 GB",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "8 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 802.11 b/g/n, hotspot",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0, A2DP, LE",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "2.0",
+        "source": "TechAPI"
+      },
+      "summary": {
+        "value": "Bluetooth 4.0 · 2.0",
+        "source": "Apple (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1430 mAh",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "White",
+          "Black"
+        ],
+        "source": "Apple (offiziell)"
+      },
+      "modelCodes": {
+        "value": [
+          "A1387",
+          "A1431"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -76,5 +76,94 @@
     }
   ],
   "note": null,
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2025-07-26",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "zugeklappt 85.1 × 71.9 × 14.9 mm · aufgeklappt 165.1 × 71.9 × 6.9 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "187 g",
+        "source": "Samsung (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP48",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.7\" AMOLED, 2640 × 1080 · aussen 3.4\"",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "425 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 16 → Android 17",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 2400",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Black",
+          "White"
+        ],
+        "source": "Samsung (offiziell)"
+      },
+      "modelCodes": {
+        "value": [
+          "SM-F7610",
+          "SM-F761B",
+          "SM-F761N",
+          "SM-F761U1",
+          "SM-F761Z"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -55,5 +55,71 @@
     }
   ],
   "note": "Europäische Modellnummern: GT-B5330, GT-B5330B, GT-B5330L",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2012,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2012-07-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "118.9 × 59.3 × 11.7 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "112 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3\", 320 × 240",
+        "source": "Samsung (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "Color TN-TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "134 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.0",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Broadcom Bcm21654",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1200 mAh",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GT-B5330",
+          "GT-B5330B",
+          "GT-B5330L"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

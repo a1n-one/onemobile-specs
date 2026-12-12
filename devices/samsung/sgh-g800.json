@@ -36,5 +36,21 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-G800",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "102 × 53 × 17 mm",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-G800"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

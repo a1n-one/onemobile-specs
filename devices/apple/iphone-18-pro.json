@@ -71,5 +71,84 @@
     }
   ],
   "note": "Akku: 4056 mAh mit physischer SIM, 4288 mAh bei eSIM-only. Masse in der Infobox identisch mit 17 Pro (vermutlich Kopierfehler) – nicht übernommen.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2026,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2026-09-18",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "150 × 71.9 × 8.75 mm",
+        "source": "Apple (offiziell)"
+      },
+      "weight": {
+        "value": "211 g",
+        "source": "Apple (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.3\" OLED, 2622 × 1206",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "iOS",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "iOS 27 → aktuell",
+        "source": "Wikipedia"
+      },
+      "chipset": {
+        "value": "Apple A20 Pro",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "TechAPI + Wikipedia"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB / 2 TB",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "comms": {
+      "summary": {
+        "value": "Wi-Fi 7 · Bluetooth 6",
+        "source": "Apple (offiziell)"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4056 mAh (nur eSIM: 4288 mAh)",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "misc": {
+      "colors": {
+        "value": [
+          "Black",
+          "Silver",
+          "Glacier",
+          "Burgundy"
+        ],
+        "source": "Apple (offiziell)"
+      }
+    }
+  }
 }

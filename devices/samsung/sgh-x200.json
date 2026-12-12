@@ -37,5 +37,27 @@
     }
   ],
   "note": "Europäische Modellnummern: SGH-X200",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "body": {
+      "weight": {
+        "value": "77 g",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "800 mAh",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SGH-X200"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }

@@ -84,5 +84,142 @@
     }
   ],
   "note": "Prozessor je nach Region bzw. Ausführung.",
-  "updated": "2026-12-12"
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2013,
+        "source": "TechAPI + Wikipedia"
+      },
+      "date": {
+        "value": "2013-09-25",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "151.2 × 79.2 × 8.3 mm",
+        "source": "Samsung (offiziell)"
+      },
+      "weight": {
+        "value": "168 g",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.7\" AMOLED, 1920 × 1080",
+        "source": "Samsung (offiziell)"
+      },
+      "type": {
+        "value": "Full HD Super AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "386 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "460 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4.3 → Android 5.0",
+        "source": "Samsung (offiziell)"
+      },
+      "chipset": {
+        "value": "Exynos 5420 / Snapdragon 800",
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "3 GB",
+        "source": "Samsung (offiziell)"
+      },
+      "storage": {
+        "value": "16 GB / 32 GB / 64 GB",
+        "source": "Samsung (offiziell)"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "13 MP, f/2.2 (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "2 MP, f/2.4"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 4.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "Micro-USB 3.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3200 mAh",
+        "source": "Samsung (offiziell)"
+      },
+      "wiredCharging": {
+        "value": "9 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "SM-N900",
+          "SM-N9000Q",
+          "SM-N9002",
+          "SM-N9005",
+          "SM-N9006",
+          "SM-N9007",
+          "SM-N9008S",
+          "SM-N9008V",
+          "SM-N9009V",
+          "SM-N900A",
+          "SM-N900K",
+          "SM-N900P",
+          "SM-N900R4",
+          "SM-N900S",
+          "SM-N900T",
+          "SM-N900U",
+          "SM-N900V",
+          "SM-N900W8"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
 }
