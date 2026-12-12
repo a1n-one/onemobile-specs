@@ -7,28 +7,32 @@
   "deviceType": "PHONE",
   "os": "SYMBIAN",
   "variant": null,
-  "display": "2.9\" TFT, 16M colors, 320 × 240",
+  "display": null,
   "processor": "Texas Instruments Omap 1710",
-  "ram": null,
+  "ram": "64 MB",
   "storage": null,
   "camera": null,
   "battery": "1500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "117 × 69.7 × 14 mm",
   "weight": "144 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · miniUSB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/e62.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_E61",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,16 +57,16 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "117 × 69.7 × 14 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "144 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
-      "summary": {
-        "value": "2.9\" TFT, 16M colors, 320 × 240",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "TFT, 16M colors",
         "source": "TechAPI"
@@ -77,6 +86,12 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "64 MB",
+        "source": "Wikipedia"
+      }
+    },
     "comms": {
       "bluetooth": {
         "value": "Bluetooth 2.0",
@@ -90,7 +105,7 @@
     "battery": {
       "capacity": {
         "value": "1500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

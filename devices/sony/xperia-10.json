@@ -20,24 +20,29 @@
   "battery": "2870 mAh",
   "charging": null,
   "androidVersion": "Android 9",
-  "dimensions": null,
+  "dimensions": "156 × 68 × 8.4 mm",
   "weight": "162 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 5.0 · NFC · 2.0, Type-C 1.0 reversible connector; USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
     "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -56,6 +61,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2019/xperia-10.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_10",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -71,9 +81,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "156 × 68 × 8.4 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "162 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -101,13 +115,13 @@
       },
       "chipset": {
         "value": "Snapdragon 630",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB",

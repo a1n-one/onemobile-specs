@@ -12,22 +12,28 @@
   "ram": "1 GB / 2 GB",
   "storage": "8 GB / 16 GB",
   "camera": null,
-  "battery": null,
+  "battery": "2500 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": "142 × 71 × 8.65 mm",
-  "weight": null,
+  "weight": "134 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "dimensions": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "battery": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/bq/2014/bq-aquaris-e5.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BQ_Aquaris_E5",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -54,12 +65,16 @@
       "dimensions": {
         "value": "142 × 71 × 8.65 mm",
         "source": "TechAPI"
+      },
+      "weight": {
+        "value": "134 g",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5\" Color IPS TFT LCD, 1280 × 720",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "platform": {
@@ -71,11 +86,17 @@
     "memory": {
       "ram": {
         "value": "1 GB / 2 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "8 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2500 mAh",
+        "source": "Wikipedia"
       }
     }
   }

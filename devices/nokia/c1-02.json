@@ -12,22 +12,25 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": "1020 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "108 × 45 × 13.8 mm",
   "weight": "77.5 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.1 · microUSB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2010/c1-02.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_C1-02",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -47,15 +55,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "108 × 45 × 13.8 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "77.5 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "1.8\" TFT, 65K colors, 160 × 128",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 65K colors",
@@ -73,12 +85,6 @@
       },
       "usb": {
         "value": "microUSB",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1020 mAh",
         "source": "TechAPI"
       }
     }

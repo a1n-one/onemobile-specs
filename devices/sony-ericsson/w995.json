@@ -15,20 +15,24 @@
   "battery": "930 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "97 × 49 × 15 mm",
   "weight": "113 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2009/w995.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_W995",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,15 +57,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "97 × 49 × 15 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "113 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.6\" TFT, 256K colors, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 256K colors",

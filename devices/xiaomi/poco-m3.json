@@ -18,25 +18,31 @@
   "battery": "6000 mAh",
   "charging": "18 W Kabel",
   "androidVersion": "Android 10",
-  "dimensions": null,
+  "dimensions": "162.3 × 77.3 × 9.6 mm",
   "weight": "198 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -57,6 +63,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2020/m3.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_9T",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -68,9 +79,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "162.3 × 77.3 × 9.6 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "198 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -86,7 +101,7 @@
       },
       "osVersions": {
         "value": "Android 10",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 662",
@@ -100,7 +115,7 @@
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -122,7 +137,7 @@
     "battery": {
       "capacity": {
         "value": "6000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

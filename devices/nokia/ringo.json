@@ -21,11 +21,15 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions",
+    "battery"
+  ],
   "fieldSources": {
-    "battery": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "releaseYear": "TechAPI"
   },
   "markets": null,
@@ -35,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/1995/nokia-ringo.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_rinGo",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,17 +57,17 @@
     "body": {
       "dimensions": {
         "value": "152 × 55 × 33 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "235 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "900 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

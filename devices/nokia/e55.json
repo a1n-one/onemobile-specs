@@ -9,25 +9,30 @@
   "variant": null,
   "display": "2.4\" TFT, 16M colors, 320 × 240",
   "processor": null,
-  "ram": null,
+  "ram": "60 MB",
   "storage": null,
   "camera": "3.2 MP",
   "battery": "1500 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": null,
+  "weight": "98 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2009/e55.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_E52/E55",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -46,10 +56,16 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "weight": {
+        "value": "98 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "2.4\" TFT, 16M colors, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 16M colors",
@@ -64,6 +80,12 @@
       "os": {
         "value": "Symbian",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "60 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -91,7 +113,7 @@
     "battery": {
       "capacity": {
         "value": "1500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

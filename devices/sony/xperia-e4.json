@@ -3,6 +3,8 @@
   "manufacturer": "Sony",
   "model": "Xperia E4",
   "modelCodes": [
+    "E2104",
+    "E2105",
     "E2114",
     "E2115",
     "E2124"
@@ -16,24 +18,30 @@
   "ram": "1 GB",
   "storage": "8 GB",
   "camera": "5 MP",
-  "battery": null,
+  "battery": "2300 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 4",
   "dimensions": null,
   "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -42,6 +50,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2015/xperia-e4.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_E4",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,7 +68,7 @@
     "display": {
       "summary": {
         "value": "5\" Color IPS TFT LCD, 960 × 540",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -71,6 +84,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Mediatek Mt6582",
         "source": "TechAPI"
@@ -79,11 +96,11 @@
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -116,9 +133,17 @@
         "source": "TechAPI"
       }
     },
+    "battery": {
+      "capacity": {
+        "value": "2300 mAh",
+        "source": "Wikipedia"
+      }
+    },
     "misc": {
       "modelCodes": {
         "value": [
+          "E2104",
+          "E2105",
           "E2114",
           "E2115",
           "E2124"

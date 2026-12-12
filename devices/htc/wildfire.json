@@ -16,21 +16,27 @@
   "charging": null,
   "androidVersion": "Android 2",
   "dimensions": null,
-  "weight": null,
+  "weight": "118 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "androidVersion": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "androidVersion": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +45,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2010/wildfire.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Wildfire",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,10 +60,16 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "weight": {
+        "value": "118 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "3.2\" TFT capacitive touchscreen, 256K colors, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 16M colors",
@@ -70,7 +87,7 @@
       },
       "osVersions": {
         "value": "Android 2",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Qualcomm Msm7227 Snapdragon S1",
@@ -80,7 +97,7 @@
     "memory": {
       "ram": {
         "value": "384 MB / 1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -108,7 +125,7 @@
     "battery": {
       "capacity": {
         "value": "1300 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

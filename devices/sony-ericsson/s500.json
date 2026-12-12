@@ -21,11 +21,15 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "battery": "TechAPI",
-    "dimensions": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -36,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2007/sony-ericsson-s500.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_S500",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,7 +62,7 @@
     "body": {
       "dimensions": {
         "value": "99 × 47 × 14 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "93.6 g",
@@ -63,13 +72,13 @@
     "display": {
       "summary": {
         "value": "2\", 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "900 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

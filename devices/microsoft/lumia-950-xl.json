@@ -15,23 +15,31 @@
   "battery": "3340 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "151.9 × 78.4 × 8.1 mm",
   "weight": "165 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · 3.1, Type-C 1.0 reversible connector",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Eastern Europe",
@@ -45,6 +53,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/microsoft/2015/lumia-950-xl.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Lumia_950_XL",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -60,15 +73,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "151.9 × 78.4 × 8.1 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "165 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5.71\" AM-OLED, 2560 × 1440",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED capacitive touchscreen, 16M colors",
@@ -86,17 +103,17 @@
       },
       "chipset": {
         "value": "Snapdragon 810",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -136,7 +153,7 @@
     "battery": {
       "capacity": {
         "value": "3340 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

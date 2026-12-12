@@ -7,7 +7,7 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "2.4\", 480 × 360",
   "processor": null,
   "ram": null,
   "storage": null,
@@ -16,14 +16,16 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": null,
+  "weight": "130 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +34,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2009/blackberry-9630.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Tour",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -44,6 +51,18 @@
       "date": {
         "value": "2009-07-11",
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "130 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\", 480 × 360",
+        "source": "Wikipedia"
       }
     }
   }

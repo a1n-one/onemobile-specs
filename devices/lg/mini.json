@@ -11,7 +11,7 @@
   "variant": null,
   "display": "3.2\" TFT capacitive touchscreen, 256K colors, 854 × 480",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1000 mAh",
@@ -26,7 +26,6 @@
   "confirmed": [],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -67,12 +66,6 @@
       },
       "density": {
         "value": "306 ppi",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

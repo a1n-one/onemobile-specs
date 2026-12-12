@@ -18,7 +18,7 @@
   "ram": "8 GB",
   "storage": "128 GB / 256 GB",
   "camera": "15.9 MP",
-  "battery": null,
+  "battery": "3730 mAh",
   "charging": "50 W Kabel",
   "androidVersion": "Android 8",
   "dimensions": null,
@@ -27,18 +27,25 @@
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram",
+    "storage",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -56,6 +63,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2018/find-x.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oppo_Find_X",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -73,7 +85,7 @@
     "body": {
       "weight": {
         "value": "186 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -97,21 +109,21 @@
       },
       "osVersions": {
         "value": "Android 8",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 845",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -142,6 +154,12 @@
       "usb": {
         "value": "2.0, Type-C 1.0 reversible connector, USB On-The-Go",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3730 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

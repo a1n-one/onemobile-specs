@@ -9,7 +9,7 @@
   "variant": null,
   "display": "3.2\" TFT touchscreen, 256K colors, 480 × 320",
   "processor": "Mediatek Mt6516",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "2100 mAh",
@@ -25,7 +25,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -76,12 +75,6 @@
       },
       "chipset": {
         "value": "Mediatek Mt6516",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

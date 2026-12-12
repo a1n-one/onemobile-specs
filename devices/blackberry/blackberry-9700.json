@@ -7,23 +7,27 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "2.4\", 480 × 360",
   "processor": null,
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "1500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "109 × 60 × 14 mm",
+  "weight": "122 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +36,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2009/blackberry-9700.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Bold_9700",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -44,6 +53,28 @@
       "date": {
         "value": "2009-11-01",
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "109 × 60 × 14 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "122 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\", 480 × 360",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "Wikipedia"
       }
     }
   }

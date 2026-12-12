@@ -9,27 +9,32 @@
   "variant": null,
   "display": "3.2\" TFT capacitive touchscreen, 256K colors, 480 × 320",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "3.15 MP",
-  "battery": null,
+  "battery": "1500 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 4",
+  "dimensions": "103 × 57 × 13 mm",
   "weight": "99.4 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2012/xperia-tipo.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_Tipo",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,15 +59,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "103 × 57 × 13 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "99.4 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.2\" TFT capacitive touchscreen, 256K colors, 480 × 320",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 256K colors",
@@ -73,14 +87,12 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Msm7227 Snapdragon S1",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },
@@ -104,6 +116,12 @@
       "usb": {
         "value": "microUSB 2.0",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1500 mAh",
+        "source": "Wikipedia"
       }
     }
   }

@@ -11,28 +11,31 @@
   "variant": null,
   "display": "4\" IPS LCD capacitive touchscreen, 16M colors, 800 × 480",
   "processor": "Nvidia Tegra 2",
-  "ram": "1 GB",
+  "ram": "128 MB / 512 MB",
   "storage": null,
   "camera": "8 MP",
   "battery": "1500 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "139 g",
+  "androidVersion": "Android 2",
+  "dimensions": "123.9 × 63.2 × 10.9 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -41,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2010/optimus-2x.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_Optimus_2X",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,15 +60,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "139 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "123.9 × 63.2 × 10.9 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "4\" IPS LCD capacitive touchscreen, 16M colors, 800 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -76,6 +84,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Nvidia Tegra 2",
         "source": "TechAPI"
@@ -83,8 +95,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "128 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

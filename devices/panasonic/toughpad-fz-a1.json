@@ -9,7 +9,7 @@
   "variant": null,
   "display": null,
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "4590 mAh",
@@ -23,7 +23,6 @@
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -67,12 +66,6 @@
       "os": {
         "value": "Android",
         "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
       }
     },
     "mainCamera": {

@@ -17,7 +17,7 @@
   "camera": "20 + 16 MP",
   "battery": "3300 mAh",
   "charging": "20 W Kabel",
-  "androidVersion": "Android 8",
+  "androidVersion": null,
   "dimensions": "155.7 × 75.4 × 7.75 mm",
   "weight": "177 g",
   "ipRating": null,
@@ -27,19 +27,22 @@
   "confirmed": [
     "dimensions",
     "battery",
-    "display"
+    "display",
+    "weight",
+    "ram",
+    "storage",
+    "processor"
   ],
   "fieldSources": {
     "display": "OnePlus (offiziell) + TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "OnePlus (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
     "dimensions": "OnePlus (offiziell) + TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -63,6 +66,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2018/oneplus-6.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OnePlus_6",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -84,7 +92,7 @@
       },
       "weight": {
         "value": "177 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -114,23 +122,19 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 8",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Snapdragon 845",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB / 128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {

@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2.8\" TFT resistive touchscreen, 65K colors, 320 × 240",
   "processor": "Texas Instruments Omap 850",
-  "ram": null,
+  "ram": "64 MB / 128 MB",
   "storage": null,
   "camera": "2 MP",
   "battery": "1130 mAh",
@@ -28,7 +28,8 @@
     "camera": "TechAPI",
     "battery": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +38,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2006/p4350.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_P4350",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -69,6 +75,12 @@
       "chipset": {
         "value": "Texas Instruments Omap 850",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "64 MB / 128 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

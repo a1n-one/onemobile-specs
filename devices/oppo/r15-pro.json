@@ -18,25 +18,30 @@
   "battery": "3430 mAh",
   "charging": "25 W Kabel",
   "androidVersion": "Android 8",
-  "dimensions": null,
-  "weight": "180 g",
+  "dimensions": "155.1 × 75.2 × 7.4 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -52,6 +57,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2018/r15-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oppo_R15",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -67,15 +77,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "180 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "155.1 × 75.2 × 7.4 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "6.28\" AM-OLED, 2280 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED capacitive touchscreen, 16M colors",
@@ -93,7 +103,7 @@
       },
       "osVersions": {
         "value": "Android 8",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 660",
@@ -103,11 +113,11 @@
     "memory": {
       "ram": {
         "value": "6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {

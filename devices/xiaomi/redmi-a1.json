@@ -72,6 +72,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-a1-premium-edition.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_A1",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",

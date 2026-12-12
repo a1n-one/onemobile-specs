@@ -22,22 +22,29 @@
   "battery": null,
   "charging": null,
   "androidVersion": "Android 9",
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "167 × 72 × 8.2 mm",
+  "weight": "178 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
     "storage": "TechAPI",
     "camera": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -55,6 +62,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2019/xperia-1.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_1",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -69,10 +81,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "167 × 72 × 8.2 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "178 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.5\" AM-OLED, 3840 × 1644",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "OLED capacitive touchscreen, 16M colors",
@@ -90,17 +112,17 @@
       },
       "osVersions": {
         "value": "Android 9",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 855",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB / 128 GB",

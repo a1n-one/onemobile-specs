@@ -9,7 +9,7 @@
   "variant": null,
   "display": "3.2\" TFT capacitive touchscreen, 16M colors, 480 × 320",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1200 mAh",
@@ -24,7 +24,6 @@
   "confirmed": [],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -72,12 +71,6 @@
       "os": {
         "value": "Android",
         "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
       }
     },
     "mainCamera": {

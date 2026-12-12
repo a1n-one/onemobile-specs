@@ -28,25 +28,33 @@
   "battery": "4000 mAh",
   "charging": "10 W Kabel",
   "androidVersion": "Android 9",
-  "dimensions": null,
+  "dimensions": "146.3 × 70.4 × 9.6 mm",
   "weight": "165 g",
   "ipRating": null,
   "connectivity": "Bluetooth 4.2 · USB Micro-B (Micro-USB)",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -62,6 +70,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2019/redmi-7a.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_7A",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -77,15 +90,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "146.3 × 70.4 × 9.6 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "165 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5.45\" Color IPS TFT LCD, 1440 × 720",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -103,21 +120,21 @@
       },
       "osVersions": {
         "value": "Android 9",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 439",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "2 GB / 3 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "16 GB / 32 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {

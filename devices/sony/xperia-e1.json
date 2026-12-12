@@ -3,6 +3,8 @@
   "manufacturer": "Sony",
   "model": "Xperia E1",
   "modelCodes": [
+    "D2004",
+    "D2005",
     "D2104",
     "D2105"
   ],
@@ -12,27 +14,31 @@
   "variant": null,
   "display": "3.98\" Color TN-TFT LCD, 800 × 480",
   "processor": "Snapdragon 200",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "3.15 MP",
-  "battery": null,
+  "battery": "1750 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 4",
   "dimensions": null,
-  "weight": "121 g",
+  "weight": "120 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "battery": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -41,6 +47,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2014/xperia-e1.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_E1",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -57,14 +68,14 @@
     },
     "body": {
       "weight": {
-        "value": "121 g",
-        "source": "TechAPI"
+        "value": "120 g",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.98\" Color TN-TFT LCD, 800 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 16M colors",
@@ -80,15 +91,13 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 200",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -113,9 +122,17 @@
         "source": "TechAPI"
       }
     },
+    "battery": {
+      "capacity": {
+        "value": "1750 mAh",
+        "source": "Wikipedia"
+      }
+    },
     "misc": {
       "modelCodes": {
         "value": [
+          "D2004",
+          "D2005",
           "D2104",
           "D2105"
         ],

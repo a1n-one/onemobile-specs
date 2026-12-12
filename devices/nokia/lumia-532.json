@@ -21,14 +21,19 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "releaseYear": "TechAPI"
   },
   "markets": null,
@@ -38,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2015/nokia-lumia-532.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Lumia_532",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,7 +65,7 @@
     "body": {
       "weight": {
         "value": "136.3 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -85,17 +95,17 @@
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1560 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

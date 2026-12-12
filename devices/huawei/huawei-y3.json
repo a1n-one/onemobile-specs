@@ -16,25 +16,27 @@
   "variant": null,
   "display": "3.98\" Color TN-TFT LCD, 800 × 480",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1730 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "120 g",
+  "androidVersion": "Android 4",
+  "dimensions": "122.6 × 63.8 × 10.9 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Eastern Europe",
@@ -47,6 +49,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2015/huawei-y3-y360-u42.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_Y3",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -62,9 +69,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "120 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "122.6 × 63.8 × 10.9 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -85,18 +92,16 @@
       "os": {
         "value": "Android",
         "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+      },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1730 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

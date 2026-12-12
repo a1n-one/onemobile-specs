@@ -21,11 +21,13 @@
   "connectivity": "Bluetooth 2.0 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -37,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2009/yari.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_Yari",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -88,7 +95,7 @@
     "battery": {
       "capacity": {
         "value": "1000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

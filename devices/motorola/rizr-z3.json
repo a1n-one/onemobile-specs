@@ -15,20 +15,22 @@
   "battery": "720 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "115 g",
+  "dimensions": "105 × 45 × 17 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · 1.1",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2006/rizr-z3.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Rizr_Z3",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,15 +55,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "115 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "105 × 45 × 17 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "1.9\" TFT, 256K colors, 220 × 176",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 256K colors",

@@ -7,16 +7,16 @@
   "deviceType": "PHONE",
   "os": "SYMBIAN",
   "variant": null,
-  "display": null,
+  "display": "2.6\", 320 × 240",
   "processor": "Texas Instruments Omap 2420",
-  "ram": null,
+  "ram": "160 MB",
   "storage": null,
   "camera": "5 MP",
-  "battery": null,
+  "battery": "950 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "99 × 53 × 21 mm",
+  "weight": "120 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · miniUSB 2.0",
   "availableColors": [],
@@ -26,7 +26,12 @@
     "processor": "TechAPI",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -35,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/n95.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_N95",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -45,7 +55,21 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "99 × 53 × 21 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "120 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
+      "summary": {
+        "value": "2.6\", 320 × 240",
+        "source": "Wikipedia"
+      },
       "type": {
         "value": "TFT, 16M colors",
         "source": "TechAPI"
@@ -63,6 +87,12 @@
       "chipset": {
         "value": "Texas Instruments Omap 2420",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "160 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -85,6 +115,12 @@
       "usb": {
         "value": "miniUSB 2.0",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "950 mAh",
+        "source": "Wikipedia"
       }
     }
   }

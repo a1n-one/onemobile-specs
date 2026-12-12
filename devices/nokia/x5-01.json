@@ -9,27 +9,29 @@
   "variant": null,
   "display": "2.36\" TFT, 256K colors, 320 × 240",
   "processor": null,
-  "ram": "1 GB",
+  "ram": "200 MB / 256 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "950 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "129 g",
+  "dimensions": "113 × 49.8 × 14.7 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2010/x5-01.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_X5",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,9 +56,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "129 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "113 × 49.8 × 14.7 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -76,8 +83,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "200 MB / 256 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -105,7 +112,7 @@
     "battery": {
       "capacity": {
         "value": "950 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

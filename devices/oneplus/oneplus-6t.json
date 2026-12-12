@@ -17,7 +17,7 @@
   "camera": "20 + 16 MP",
   "battery": "3700 mAh",
   "charging": "20 W Kabel",
-  "androidVersion": "Android 9",
+  "androidVersion": null,
   "dimensions": "157.5 × 74.8 × 8.2 mm",
   "weight": "185 g",
   "ipRating": null,
@@ -27,19 +27,21 @@
   "confirmed": [
     "dimensions",
     "battery",
-    "display"
+    "display",
+    "weight",
+    "storage",
+    "processor"
   ],
   "fieldSources": {
     "display": "OnePlus (offiziell) + TechAPI",
-    "processor": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "OnePlus (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
     "dimensions": "OnePlus (offiziell) + TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -63,6 +65,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2018/6t.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OnePlus_6T",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -84,7 +91,7 @@
       },
       "weight": {
         "value": "185 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -106,13 +113,9 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 9",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Snapdragon 845",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
@@ -122,7 +125,7 @@
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {

@@ -27,25 +27,32 @@
   "battery": "4000 mAh",
   "charging": "10 W Kabel",
   "androidVersion": "Android 9",
-  "dimensions": null,
+  "dimensions": "159.2 × 75.2 × 8.1 mm",
   "weight": "186 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -63,6 +70,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2019/redmi-note-7.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_Note_7",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -78,6 +90,10 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "159.2 × 75.2 × 8.1 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "186 g",
         "source": "TechAPI"
@@ -86,7 +102,7 @@
     "display": {
       "summary": {
         "value": "6.3\" Color IPS TFT LCD, 2340 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -104,7 +120,7 @@
       },
       "osVersions": {
         "value": "Android 9",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 660",
@@ -114,11 +130,11 @@
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB / 64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -154,7 +170,7 @@
     "battery": {
       "capacity": {
         "value": "4000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

@@ -11,31 +11,34 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" AM-OLED, 1920 × 1080",
+  "display": null,
   "processor": "Kirin 955",
   "ram": "4 GB",
   "storage": "64 GB",
   "camera": "12 MP",
-  "battery": "3400 mAh",
+  "battery": null,
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "162 g",
+  "androidVersion": "Android 6",
+  "dimensions": "145 × 70.9 × 7 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC · Type-C 1.0 reversible connector",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -50,6 +53,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2016/p9-plus.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_P9",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -61,16 +69,12 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "162 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "145 × 70.9 × 7 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
-      "summary": {
-        "value": "5.5\" AM-OLED, 1920 × 1080",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "Super AMOLED capacitive touchscreen, 16M colors",
         "source": "TechAPI"
@@ -85,19 +89,23 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 6",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Kirin 955",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -131,12 +139,6 @@
       },
       "usb": {
         "value": "Type-C 1.0 reversible connector",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "3400 mAh",
         "source": "TechAPI"
       }
     },

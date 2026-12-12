@@ -15,19 +15,22 @@
   "battery": "1100 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "104 × 55 × 12.8 mm",
   "weight": "108 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2010/htc-smart-htc-rome.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Smart",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,9 +59,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "104 × 55 × 12.8 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "108 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {

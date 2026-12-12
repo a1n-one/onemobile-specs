@@ -15,15 +15,17 @@
   "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "103 × 53 × 13.3 mm",
+  "weight": "117 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +34,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2007/motorola-razr2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Razr2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -44,6 +51,16 @@
       "date": {
         "value": "2007-06-29",
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "103 × 53 × 13.3 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "117 g",
+        "source": "Wikipedia"
       }
     }
   }

@@ -21,9 +21,11 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "releaseYear": "TechAPI"
   },
   "markets": null,
@@ -33,6 +35,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/benq/2006/benq-s500.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BenQ_S500",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -46,7 +53,7 @@
     "battery": {
       "capacity": {
         "value": "840 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

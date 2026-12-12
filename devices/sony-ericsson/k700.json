@@ -21,12 +21,14 @@
   "connectivity": "Bluetooth 1.1 · Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -37,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2004/k700.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_K700",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,7 +57,7 @@
     "body": {
       "weight": {
         "value": "93 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {

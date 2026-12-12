@@ -17,7 +17,7 @@
   "ram": "6 GB / 8 GB",
   "storage": "128 GB",
   "camera": "63.7 MP",
-  "battery": "4200 mAh",
+  "battery": null,
   "charging": "40 W Kabel",
   "androidVersion": "Android 10",
   "dimensions": "163.5 × 76.5 × 8.95 mm",
@@ -26,18 +26,23 @@
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -55,6 +60,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2020/y9a.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_Y9a",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -72,17 +82,17 @@
     "body": {
       "dimensions": {
         "value": "163.5 × 76.5 × 8.95 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "197 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "6.63\" Color IPS TFT LCD, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -114,11 +124,11 @@
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -148,10 +158,6 @@
       }
     },
     "battery": {
-      "capacity": {
-        "value": "4200 mAh",
-        "source": "TechAPI"
-      },
       "wiredCharging": {
         "value": "40 W",
         "source": "TechAPI"

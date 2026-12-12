@@ -9,7 +9,7 @@
   "variant": null,
   "display": null,
   "processor": "Samsung K5W4G2Gaca Al54 Asic",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1500 mAh",
@@ -24,7 +24,6 @@
   "confirmed": [],
   "fieldSources": {
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
@@ -65,12 +64,6 @@
       },
       "chipset": {
         "value": "Samsung K5W4G2Gaca Al54 Asic",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

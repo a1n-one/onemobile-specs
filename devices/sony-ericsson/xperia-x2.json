@@ -9,27 +9,33 @@
   "variant": null,
   "display": "3.2\" TFT resistive touchscreen, 65K colors, 800 × 480",
   "processor": "Qualcomm Msm7200A",
-  "ram": null,
+  "ram": "256 MB / 512 MB",
   "storage": null,
   "camera": "8 MP",
   "battery": "1500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "110 × 54 × 16 mm",
   "weight": "155 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2009/xperia-x2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_Xperia_X2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,9 +60,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "110 × 54 × 16 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "155 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -75,7 +90,13 @@
       },
       "chipset": {
         "value": "Qualcomm Msm7200A",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "256 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -103,7 +124,7 @@
     "battery": {
       "capacity": {
         "value": "1500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

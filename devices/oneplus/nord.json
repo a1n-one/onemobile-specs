@@ -15,7 +15,7 @@
   "ram": "6 GB / 8 GB / 12 GB",
   "storage": "64 GB / 128 GB / 256 GB",
   "camera": "48 MP",
-  "battery": null,
+  "battery": "4115 mAh",
   "charging": "30 W Kabel",
   "androidVersion": "Android 10",
   "dimensions": "158.3 × 73.3 × 8.2 mm",
@@ -24,18 +24,24 @@
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -50,6 +56,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2020/nord.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OnePlus_Nord",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -71,7 +82,7 @@
       },
       "weight": {
         "value": "184 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -99,17 +110,17 @@
       },
       "osVersions": {
         "value": "Android 10",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB / 128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -139,6 +150,10 @@
       }
     },
     "battery": {
+      "capacity": {
+        "value": "4115 mAh",
+        "source": "Wikipedia"
+      },
       "wiredCharging": {
         "value": "30 W",
         "source": "TechAPI"

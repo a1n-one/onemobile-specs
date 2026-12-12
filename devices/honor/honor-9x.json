@@ -23,23 +23,31 @@
   "battery": "4000 mAh",
   "charging": "10 W Kabel",
   "androidVersion": "Android 9",
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "163.5 × 77.3 × 8.8 mm",
+  "weight": "196.8 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -58,6 +66,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/honor/2019/9x.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honor_9X",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -72,10 +85,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "163.5 × 77.3 × 8.8 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "196.8 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.59\" Color IPS TFT LCD, 2340 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "LTPS IPS LCD capacitive touchscreen, 16M colors",
@@ -93,17 +116,17 @@
       },
       "osVersions": {
         "value": "Android 9",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -139,7 +162,7 @@
     "battery": {
       "capacity": {
         "value": "4000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

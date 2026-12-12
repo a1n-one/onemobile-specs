@@ -15,21 +15,27 @@
   "battery": "2000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "130.3 × 70.8 × 10.7 mm",
   "weight": "185 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 4.0 · NFC · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2012/lumia-920.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_Lumia_920",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,15 +64,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "130.3 × 70.8 × 10.7 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "185 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "4.49\" Color IPS TFT LCD, 1280 × 768",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -81,7 +96,7 @@
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -121,7 +136,7 @@
     "battery": {
       "capacity": {
         "value": "2000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

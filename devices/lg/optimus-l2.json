@@ -21,14 +21,19 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions",
+    "battery",
+    "ram"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "releaseYear": "TechAPI"
   },
   "markets": null,
@@ -38,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2012/lg-optimus-l2-e405.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_Optimus_L2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,11 +65,11 @@
     "body": {
       "dimensions": {
         "value": "102.6 × 61.6 × 11.9 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "119 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -81,13 +91,13 @@
     "memory": {
       "ram": {
         "value": "384 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

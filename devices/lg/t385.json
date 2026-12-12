@@ -9,27 +9,29 @@
   "variant": null,
   "display": "3.2\" TFT capacitive touchscreen, 256K colors, 320 × 240",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "2 MP",
   "battery": "950 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "150 g",
+  "dimensions": "103 × 59.5 × 10.7 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2012/t385.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_T385",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,15 +56,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "150 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "103 × 59.5 × 10.7 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.2\" TFT capacitive touchscreen, 256K colors, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 256K colors",
@@ -65,12 +72,6 @@
       },
       "density": {
         "value": "125 ppi",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },
@@ -99,7 +100,7 @@
     "battery": {
       "capacity": {
         "value": "950 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

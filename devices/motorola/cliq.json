@@ -9,9 +9,9 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "3.11\" Color TN-TFT LCD, 480 × 320",
+  "display": null,
   "processor": "Qualcomm Msm7201A",
-  "ram": null,
+  "ram": "256 MB / 512 MB",
   "storage": null,
   "camera": null,
   "battery": "1420 mAh",
@@ -23,13 +23,16 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2009/motorola-cliq-mb200-motorola-morrison.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Cliq",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,14 +63,10 @@
     "body": {
       "weight": {
         "value": "163 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
-      "summary": {
-        "value": "3.11\" Color TN-TFT LCD, 480 × 320",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "Color TN-TFT LCD display",
         "source": "TechAPI"
@@ -82,10 +86,16 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "256 MB / 512 MB",
+        "source": "Wikipedia"
+      }
+    },
     "battery": {
       "capacity": {
         "value": "1420 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

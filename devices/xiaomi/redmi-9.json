@@ -20,23 +20,30 @@
   "charging": "18 W Kabel",
   "androidVersion": "Android 10",
   "dimensions": "163.32 × 77.01 × 9.1 mm",
-  "weight": null,
+  "weight": "198 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -54,6 +61,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2020/redmi-9.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_9",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -72,12 +84,16 @@
       "dimensions": {
         "value": "163.32 × 77.01 × 9.1 mm",
         "source": "TechAPI"
+      },
+      "weight": {
+        "value": "198 g",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "6.53\" Color IPS TFT LCD",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -95,17 +111,17 @@
       },
       "osVersions": {
         "value": "Android 10",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB / 64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -137,7 +153,7 @@
     "battery": {
       "capacity": {
         "value": "5020 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "18 W",

@@ -16,7 +16,7 @@
   "camera": "50.3 MP",
   "battery": "5000 mAh",
   "charging": "18 W Kabel",
-  "androidVersion": "Android 12",
+  "androidVersion": null,
   "dimensions": "161.95 × 75.53 × 8.92 mm",
   "weight": "181 g",
   "ipRating": null,
@@ -25,17 +25,17 @@
   "updatesUntil": null,
   "confirmed": [
     "battery",
-    "storage"
+    "storage",
+    "ram"
   ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
     "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
     "dimensions": "Xiaomi (offiziell)",
     "weight": "Xiaomi (offiziell)",
     "connectivity": "TechAPI",
@@ -62,6 +62,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-10.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_10",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -109,10 +114,6 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 12",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Dimensity 700",
         "source": "TechAPI"
@@ -121,7 +122,7 @@
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB / 128 GB",

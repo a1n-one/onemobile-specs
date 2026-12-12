@@ -9,28 +9,32 @@
   "variant": null,
   "display": "3.8\" S-LCD capacitive touchscreen, 16M colors, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "1 GB",
+  "ram": "576 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1300 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "118.5 × 65.5 × 11.96 mm",
   "weight": "140 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2010/7-trophy.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_7_Trophy",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,9 +59,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "118.5 × 65.5 × 11.96 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "140 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -81,8 +94,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "576 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -110,7 +123,7 @@
     "battery": {
       "capacity": {
         "value": "1300 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

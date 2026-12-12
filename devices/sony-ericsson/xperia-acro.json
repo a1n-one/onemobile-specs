@@ -21,14 +21,21 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions",
+    "battery",
+    "display",
+    "ram",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "androidVersion": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "releaseYear": "TechAPI"
   },
   "markets": null,
@@ -38,6 +45,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2011/sony-ericsson-xperia-acro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_Xperia_Acro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,17 +67,17 @@
     "body": {
       "dimensions": {
         "value": "127 × 63 × 11.8 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "135 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "4.2\", 854 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "density": {
         "value": "233 ppi",
@@ -79,19 +91,19 @@
       },
       "osVersions": {
         "value": "Android 2",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "512 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

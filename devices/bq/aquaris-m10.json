@@ -21,14 +21,19 @@
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0, USB On-The-Go",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -39,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/bq/2015/aquaris-m10.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BQ_Aquaris_M10",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,7 +62,7 @@
     "body": {
       "weight": {
         "value": "470 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -78,11 +88,11 @@
     "memory": {
       "ram": {
         "value": "2 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "16 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -118,7 +128,7 @@
     "battery": {
       "capacity": {
         "value": "7280 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

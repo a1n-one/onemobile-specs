@@ -9,28 +9,35 @@
   "variant": null,
   "display": "4.3\" S-LCD capacitive touchscreen, 16M colors, 960 × 540",
   "processor": "Qualcomm Snapdragon S3",
-  "ram": "1 GB",
+  "ram": "768 MB",
   "storage": null,
   "camera": "8 MP",
   "battery": "1520 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 2",
+  "dimensions": "126.1 × 65.4 × 11.3 mm",
   "weight": "148 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · microUSB 2.0 (MHL TV-out)",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +46,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2011/sensation-4g.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Sensation",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,15 +62,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "126.1 × 65.4 × 11.3 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "148 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "4.3\" S-LCD capacitive touchscreen, 16M colors, 960 × 540",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "S-LCD capacitive touchscreen, 16M colors",
@@ -74,15 +90,19 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Snapdragon S3",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "768 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -110,7 +130,7 @@
     "battery": {
       "capacity": {
         "value": "1520 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

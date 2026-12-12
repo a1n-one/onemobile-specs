@@ -9,28 +9,34 @@
   "variant": null,
   "display": "3.7\" LED-backlit LCD, capacitive touchscreen, 16M colors, 854 × 480",
   "processor": "Novathor U8500",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1320 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 2",
+  "dimensions": "116 × 59 × 9.9 mm",
   "weight": "107 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · NFC · microUSB 2.0, USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +45,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2012/xperia-sola.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_Sola",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,15 +61,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "116 × 59 × 9.9 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "107 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.7\" LED-backlit LCD, capacitive touchscreen, 16M colors, 854 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "LED-backlit LCD, capacitive touchscreen, 16M colors",
@@ -74,15 +89,13 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Novathor U8500",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -114,7 +127,7 @@
     "battery": {
       "capacity": {
         "value": "1320 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

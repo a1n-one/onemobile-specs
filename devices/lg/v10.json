@@ -24,25 +24,33 @@
   "ram": "4 GB",
   "storage": "32 GB / 64 GB",
   "camera": "16 MP",
-  "battery": null,
+  "battery": "3000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 5",
+  "dimensions": "159.6 × 79.3 × 8.6 mm",
   "weight": "192 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · microUSB 2.0 (SlimPort 4K), USB On-The-Go",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -59,6 +67,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2015/v10.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_V10",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -74,9 +87,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "159.6 × 79.3 × 8.6 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "192 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -98,19 +115,23 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 5",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 808",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -145,6 +166,12 @@
       "usb": {
         "value": "microUSB 2.0 (SlimPort 4K), USB On-The-Go",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3000 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

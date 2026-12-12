@@ -24,13 +24,16 @@
   "connectivity": "Bluetooth 4.2 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
@@ -53,6 +56,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/realme/2019/realme-3.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Realme_3",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -108,7 +116,7 @@
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -140,7 +148,7 @@
     "battery": {
       "capacity": {
         "value": "4230 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "10 W",

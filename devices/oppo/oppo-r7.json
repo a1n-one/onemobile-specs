@@ -7,29 +7,37 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "5\", 1920 × 1080",
   "processor": "Qualcomm Snapdragon 615 Msm8939",
   "ram": "3 GB",
   "storage": "16 GB",
   "camera": "13 MP",
   "battery": "2320 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "androidVersion": "Android 4",
+  "dimensions": "143 × 71 × 6.3 mm",
+  "weight": "147 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0, USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "display": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -42,6 +50,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2015/r7.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oppo_R7",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -56,7 +69,21 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "143 × 71 × 6.3 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "147 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
+      "summary": {
+        "value": "5\", 1920 × 1080",
+        "source": "Wikipedia"
+      },
       "type": {
         "value": "AMOLED capacitive touchscreen, 16M colors",
         "source": "TechAPI"
@@ -71,6 +98,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Snapdragon 615 Msm8939",
         "source": "TechAPI"
@@ -79,11 +110,11 @@
     "memory": {
       "ram": {
         "value": "3 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "16 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -119,7 +150,7 @@
     "battery": {
       "capacity": {
         "value": "2320 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

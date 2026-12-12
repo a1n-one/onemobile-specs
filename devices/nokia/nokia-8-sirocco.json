@@ -14,24 +14,33 @@
   "camera": "12 MP",
   "battery": "3260 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 8",
+  "dimensions": "140.9 × 73 × 7.5 mm",
   "weight": "177 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -46,6 +55,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2018/8-sirocco.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_8_Sirocco",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -61,15 +75,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "140.9 × 73 × 7.5 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "177 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5.47\" AM-OLED, 2560 × 1440",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "P-OLED capacitive touchscreen, 16M colors",
@@ -85,19 +103,23 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 835",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -137,7 +159,7 @@
     "battery": {
       "capacity": {
         "value": "3260 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

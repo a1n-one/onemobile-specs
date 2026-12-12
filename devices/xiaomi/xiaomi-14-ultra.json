@@ -29,7 +29,8 @@
     "display",
     "ram",
     "storage",
-    "processor"
+    "processor",
+    "androidVersion"
   ],
   "fieldSources": {
     "display": "Xiaomi (offiziell) + TechAPI",
@@ -38,7 +39,7 @@
     "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "Xiaomi (offiziell) + TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
@@ -69,6 +70,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-14-ultra.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_14",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -126,7 +132,7 @@
       },
       "osVersions": {
         "value": "Android 14",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 3",

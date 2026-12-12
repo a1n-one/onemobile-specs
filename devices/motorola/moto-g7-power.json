@@ -13,12 +13,12 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.2\" Color IPS TFT LCD, 1570 × 720",
+  "display": null,
   "processor": "Snapdragon 632",
   "ram": "3 GB / 4 GB",
   "storage": "32 GB / 64 GB",
   "camera": "12 MP",
-  "battery": "5000 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": "Android 9",
   "dimensions": null,
@@ -27,15 +27,18 @@
   "connectivity": "Bluetooth 4.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -56,6 +59,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2019/moto-g7-power.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moto_G7",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -67,10 +75,6 @@
       }
     },
     "display": {
-      "summary": {
-        "value": "6.2\" Color IPS TFT LCD, 1570 × 720",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "LTPS IPS LCD capacitive touchscreen, 16M colors",
         "source": "TechAPI"
@@ -87,21 +91,21 @@
       },
       "osVersions": {
         "value": "Android 9",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 632",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -135,12 +139,6 @@
       },
       "usb": {
         "value": "2.0, Type-C 1.0 reversible connector, USB On-The-Go",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "5000 mAh",
         "source": "TechAPI"
       }
     },

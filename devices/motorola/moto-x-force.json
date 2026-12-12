@@ -17,24 +17,32 @@
   "camera": "21 MP",
   "battery": "3760 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 5",
   "dimensions": null,
   "weight": "169 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -43,6 +51,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2015/moto-x-force.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Droid_Turbo_2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -56,13 +69,13 @@
     "body": {
       "weight": {
         "value": "169 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5.43\" AM-OLED, 2560 × 1440",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED capacitive touchscreen, 16M colors",
@@ -78,19 +91,23 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 5",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 810",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -130,7 +147,7 @@
     "battery": {
       "capacity": {
         "value": "3760 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

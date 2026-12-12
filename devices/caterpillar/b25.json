@@ -21,12 +21,15 @@
   "connectivity": "Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -38,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/caterpillar/2013/b25.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cat_B25",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -57,7 +65,7 @@
     "display": {
       "summary": {
         "value": "2\" TFT, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT",
@@ -95,7 +103,7 @@
     "battery": {
       "capacity": {
         "value": "1300 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

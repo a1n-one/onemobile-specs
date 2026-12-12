@@ -16,26 +16,32 @@
   "camera": "12.2 MP",
   "battery": "5000 mAh",
   "charging": "10 W Kabel",
-  "androidVersion": "Android 9",
-  "dimensions": null,
+  "androidVersion": null,
+  "dimensions": "164.4 × 75.6 × 9.3 mm",
   "weight": "198 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -53,6 +59,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2019/realme-5-standard-edition-dual-sim-td-lte-v2-my-32gb-rmx1911.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Realme_5",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -68,15 +79,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "164.4 × 75.6 × 9.3 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "198 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "6.5\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -92,13 +107,9 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 9",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Snapdragon 665",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
@@ -108,7 +119,7 @@
       },
       "storage": {
         "value": "32 GB / 64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -140,7 +151,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "10 W",

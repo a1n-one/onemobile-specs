@@ -9,27 +9,35 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "5.2\", 1920 × 1080",
   "processor": null,
   "ram": "3 GB / 4 GB",
   "storage": "32 GB / 64 GB",
   "camera": "19 MP",
-  "battery": null,
+  "battery": "2900 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "androidVersion": "Android 6",
+  "dimensions": "146 × 72 × 8.1 mm",
+  "weight": "161 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 5.0 · NFC · 3.1, Type-C 1.0 reversible connector; USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -44,6 +52,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2016/xperia-xz.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_XZ",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -58,7 +71,21 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "146 × 72 × 8.1 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "161 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
+      "summary": {
+        "value": "5.2\", 1920 × 1080",
+        "source": "Wikipedia"
+      },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
         "source": "TechAPI"
@@ -72,16 +99,20 @@
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 6",
+        "source": "Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -116,6 +147,12 @@
       "usb": {
         "value": "2.0, Type-C 1.0 reversible connector; USB Host",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2900 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

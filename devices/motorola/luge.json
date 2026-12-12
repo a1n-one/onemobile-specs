@@ -14,24 +14,31 @@
   "camera": "8 MP",
   "battery": "2000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 4",
+  "dimensions": "122.5 × 60.9 × 8.3 mm",
   "weight": "125.9 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 4.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -40,6 +47,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2014/luge.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Droid_Razr_M",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,6 +63,10 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "122.5 × 60.9 × 8.3 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "125.9 g",
         "source": "TechAPI"
@@ -59,7 +75,7 @@
     "display": {
       "summary": {
         "value": "4.3\" Super AMOLED Advanced capacitive touchscreen, 16M colors, 960 × 540",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Super AMOLED Advanced capacitive touchscreen, 16M colors",
@@ -75,6 +91,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Msm8960 Snapdragon S4 Plus",
         "source": "TechAPI"
@@ -83,11 +103,11 @@
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -115,7 +135,7 @@
     "battery": {
       "capacity": {
         "value": "2000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

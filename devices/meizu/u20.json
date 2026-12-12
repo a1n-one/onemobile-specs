@@ -12,27 +12,29 @@
   "variant": null,
   "display": "5.5\" Color IPS TFT LCD, 1920 × 1080",
   "processor": "Mediatek Helio P10 Mt6755",
-  "ram": "2 GB",
-  "storage": "16 GB",
+  "ram": null,
+  "storage": null,
   "camera": null,
   "battery": "3260 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "153 × 75.4 × 7.7 mm",
   "weight": "158 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Eastern Europe",
@@ -46,6 +48,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/meizu/2016/meizu-u20-dual-sim-td-lte-16gb-u685m-meizu-miai.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Meizu_U20",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -61,9 +68,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "153 × 75.4 × 7.7 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "158 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -86,20 +97,10 @@
         "source": "TechAPI"
       }
     },
-    "memory": {
-      "ram": {
-        "value": "2 GB",
-        "source": "TechAPI"
-      },
-      "storage": {
-        "value": "16 GB",
-        "source": "TechAPI"
-      }
-    },
     "battery": {
       "capacity": {
         "value": "3260 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

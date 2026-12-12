@@ -17,24 +17,31 @@
   "battery": "4700 mAh",
   "charging": "45 W Kabel · 15 W kabellos",
   "androidVersion": "Android 13",
-  "dimensions": "162.1 × 76.4 × 8.6 mm",
+  "dimensions": null,
   "weight": "202.1 g",
   "ipRating": "IP54",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -57,6 +64,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nothing/2023/nothing-phone-2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nothing_Phone_2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -72,13 +84,9 @@
       }
     },
     "body": {
-      "dimensions": {
-        "value": "162.1 × 76.4 × 8.6 mm",
-        "source": "TechAPI"
-      },
       "weight": {
         "value": "202.1 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "ipRating": {
         "value": "IP54",
@@ -88,7 +96,7 @@
     "display": {
       "summary": {
         "value": "6.69\" AM-OLED, 2412 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "LTPO OLED",
@@ -114,21 +122,21 @@
       },
       "osVersions": {
         "value": "Android 13",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 8 Plus Gen 1",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -169,7 +177,7 @@
     "battery": {
       "capacity": {
         "value": "4700 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "45 W",

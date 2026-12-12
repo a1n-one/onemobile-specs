@@ -15,17 +15,21 @@
   "battery": "500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "82 × 45 × 22 mm",
   "weight": "79 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -34,6 +38,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/siemens/2003/sl55.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Siemens_SL55",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -45,9 +54,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "82 × 45 × 22 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "79 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -59,7 +72,7 @@
     "battery": {
       "capacity": {
         "value": "500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

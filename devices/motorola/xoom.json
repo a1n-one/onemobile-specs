@@ -13,7 +13,7 @@
   "variant": null,
   "display": null,
   "processor": "Nvidia Tegra 2",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1500 mAh",
@@ -28,7 +28,6 @@
   "confirmed": [],
   "fieldSources": {
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -75,12 +74,6 @@
       },
       "chipset": {
         "value": "Nvidia Tegra 2",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

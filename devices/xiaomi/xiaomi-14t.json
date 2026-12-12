@@ -12,7 +12,7 @@
   "variant": null,
   "display": "6.67\" AM-OLED, 2712 × 1220",
   "processor": "Dimensity 8300-Ultra",
-  "ram": "12 GB",
+  "ram": null,
   "storage": "256 GB / 512 GB",
   "camera": "50 + 50 + 12 MP",
   "battery": "5000 mAh",
@@ -27,16 +27,19 @@
   "confirmed": [
     "dimensions",
     "weight",
-    "ipRating"
+    "ipRating",
+    "battery",
+    "display",
+    "storage",
+    "androidVersion"
   ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "Xiaomi (offiziell) + TechAPI",
     "weight": "Xiaomi (offiziell) + TechAPI",
     "ipRating": "Xiaomi (offiziell) + TechAPI",
@@ -67,6 +70,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-14t.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_14T",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -98,7 +106,7 @@
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2712 × 1220",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED CrystalRes",
@@ -124,7 +132,7 @@
       },
       "osVersions": {
         "value": "Android 14",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Dimensity 8300-Ultra",
@@ -132,13 +140,9 @@
       }
     },
     "memory": {
-      "ram": {
-        "value": "12 GB",
-        "source": "TechAPI"
-      },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -180,7 +184,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "67 W",

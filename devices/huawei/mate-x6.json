@@ -17,21 +17,27 @@
   "ram": "12 GB",
   "storage": "256 GB / 512 GB",
   "camera": "50 MP",
-  "battery": null,
+  "battery": "5200 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "156.6 × 144.1 × 4.6 mm",
+  "weight": "239 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -51,6 +57,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2024/mate-x6.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_Mate_X6",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -65,6 +76,16 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "156.6 × 144.1 × 4.6 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "239 g",
+        "source": "Wikipedia"
+      }
+    },
     "platform": {
       "os": {
         "value": "HarmonyOS",
@@ -74,11 +95,11 @@
     "memory": {
       "ram": {
         "value": "12 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -95,6 +116,12 @@
           "8 MP"
         ],
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5200 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

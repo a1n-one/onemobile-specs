@@ -21,26 +21,32 @@
   "battery": "4500 mAh",
   "charging": "30 W Kabel · 11 W kabellos",
   "androidVersion": "Android 11",
-  "dimensions": null,
+  "dimensions": "165 × 71 × 8.2 mm",
   "weight": "187 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6 · Bluetooth 5.2 · NFC · USB-C 3.2",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -57,6 +63,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2021/xperia-1-iii.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_1_III",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -72,9 +83,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "165 × 71 × 8.2 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "187 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "ipRating": {
         "value": "IP68",
@@ -84,7 +99,7 @@
     "display": {
       "summary": {
         "value": "6.5\" AM-OLED, 3840 × 1644",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AM-OLED",
@@ -106,11 +121,11 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 888",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {

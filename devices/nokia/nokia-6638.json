@@ -7,23 +7,27 @@
   "deviceType": "PHONE",
   "os": "SYMBIAN",
   "variant": null,
-  "display": null,
+  "display": "2.1\", 208 × 176",
   "processor": null,
-  "ram": null,
+  "ram": "10 MB",
   "storage": null,
   "camera": null,
   "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "110 × 60 × 20.6 mm",
+  "weight": "127 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "display": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +36,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2004/nokia-6638.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_6630",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -42,10 +51,32 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "110 × 60 × 20.6 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "127 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.1\", 208 × 176",
+        "source": "Wikipedia"
+      }
+    },
     "platform": {
       "os": {
         "value": "Symbian",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "10 MB",
+        "source": "Wikipedia"
       }
     }
   }

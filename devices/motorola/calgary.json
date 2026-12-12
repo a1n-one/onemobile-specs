@@ -15,18 +15,24 @@
   "battery": "1400 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "115.8 × 60 × 13.7 mm",
   "weight": "169 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI"
+    "display": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -35,20 +41,29 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/unknown/motorola-calgary.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Calgary",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
   "specs": {
     "body": {
+      "dimensions": {
+        "value": "115.8 × 60 × 13.7 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "169 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.2\", 854 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "density": {
         "value": "265 ppi",
@@ -64,13 +79,13 @@
     "memory": {
       "ram": {
         "value": "256 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1400 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

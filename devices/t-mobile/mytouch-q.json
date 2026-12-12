@@ -9,28 +9,31 @@
   "variant": null,
   "display": "3.5\" TFT capacitive touchscreen, 16M colors, 480 × 320",
   "processor": "Qualcomm Snapdragon S2",
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1500 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 2",
   "dimensions": null,
   "weight": "160 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2011/mytouch-q.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/T-Mobile_myTouch_by_LG",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -58,7 +66,7 @@
     "display": {
       "summary": {
         "value": "3.5\" TFT capacitive touchscreen, 16M colors, 480 × 320",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 16M colors",
@@ -74,6 +82,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Snapdragon S2",
         "source": "TechAPI"
@@ -81,8 +93,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

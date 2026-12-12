@@ -21,13 +21,19 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "androidVersion": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "androidVersion": "TechAPI + Wikipedia",
     "releaseYear": "TechAPI"
   },
   "markets": null,
@@ -37,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/myphone/2013/myphone-agua-rain-2g.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/MyPhone_Agua_Rain_2G",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -54,7 +65,7 @@
     "display": {
       "summary": {
         "value": "3.5\"",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "density": {
         "value": "170 ppi",
@@ -68,23 +79,23 @@
       },
       "osVersions": {
         "value": "Android 4",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Mediatek Mt6572M",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "256 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1300 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

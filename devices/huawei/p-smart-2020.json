@@ -18,24 +18,32 @@
   "battery": "3400 mAh",
   "charging": "10 W Kabel",
   "androidVersion": "Android 9",
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "155.2 × 73.4 × 8 mm",
+  "weight": "160 g",
   "ipRating": null,
   "connectivity": "Bluetooth 4.2 · USB Micro-B (Micro-USB)",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Eastern Europe",
@@ -49,6 +57,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2020/p-smart-2020.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_P_Smart_2020",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -63,10 +76,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "155.2 × 73.4 × 8 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "160 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.21\" Color IPS TFT LCD, 2340 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "LTPS IPS LCD capacitive touchscreen, 16M colors",
@@ -84,7 +107,7 @@
       },
       "osVersions": {
         "value": "Android 9",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Kirin 710",
@@ -94,11 +117,11 @@
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -138,7 +161,7 @@
     "battery": {
       "capacity": {
         "value": "3400 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

@@ -9,26 +9,29 @@
   "variant": null,
   "display": "3.17\" Color TN-TFT LCD, 640 × 480",
   "processor": "Qualcomm Snapdragon S2",
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": null,
   "battery": "1270 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "111 × 62 × 14.6 mm",
   "weight": "161.1 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2011/t-mobile-blackberry-torch-9810-rim-jennings.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Torch",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,9 +60,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "111 × 62 × 14.6 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "161.1 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -83,8 +95,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {

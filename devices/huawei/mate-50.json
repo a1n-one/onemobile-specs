@@ -13,7 +13,7 @@
   "variant": null,
   "display": "6.69\" AM-OLED, 2700 × 1224",
   "processor": "Snapdragon 8 Plus Gen 1",
-  "ram": "8 GB",
+  "ram": null,
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "50.3 MP",
   "battery": "4460 mAh",
@@ -25,12 +25,14 @@
   "connectivity": "Bluetooth 5.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "charging": "TechAPI",
@@ -56,6 +58,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/mate-50.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_Mate_50",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -109,17 +116,13 @@
       },
       "chipset": {
         "value": "Snapdragon 8 Plus Gen 1",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
-      "ram": {
-        "value": "8 GB",
-        "source": "TechAPI"
-      },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {

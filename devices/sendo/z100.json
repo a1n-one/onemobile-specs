@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2.2\"",
   "processor": null,
-  "ram": null,
+  "ram": "16 MB",
   "storage": null,
   "camera": null,
   "battery": null,
@@ -21,11 +21,16 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI"
+    "display": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -34,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sendo/unknown/sendo-z100.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sendo_Z100",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -41,23 +51,29 @@
     "body": {
       "dimensions": {
         "value": "126 × 48 × 17 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "99 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.2\"",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "platform": {
       "os": {
         "value": "Windows Mobile/Phone",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "16 MB",
+        "source": "Wikipedia"
       }
     }
   }

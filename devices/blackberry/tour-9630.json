@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2.4\" 65K colors, 480 × 360",
   "processor": null,
-  "ram": null,
+  "ram": "128 MB",
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1400 mAh",
@@ -21,14 +21,18 @@
   "connectivity": "Bluetooth 2.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2009/tour-9630.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Tour",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,13 +59,13 @@
     "body": {
       "weight": {
         "value": "130 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.4\" 65K colors, 480 × 360",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "65K colors",
@@ -71,6 +80,12 @@
       "os": {
         "value": "BlackBerry OS",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "128 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

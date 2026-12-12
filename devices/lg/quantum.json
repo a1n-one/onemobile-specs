@@ -9,7 +9,7 @@
   "variant": null,
   "display": "3.5\" TFT capacitive touchscreen, 16M colors, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1500 mAh",
@@ -25,12 +25,12 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2010/quantum.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_Quantum",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -81,8 +86,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

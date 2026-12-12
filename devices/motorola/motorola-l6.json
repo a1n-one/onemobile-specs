@@ -15,7 +15,7 @@
   "battery": "820 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "113 × 49 × 11.5 mm",
   "weight": "86 g",
   "ipRating": null,
   "connectivity": "Bluetooth 1.2 · miniUSB",
@@ -27,7 +27,8 @@
     "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2005/l6.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Slvr",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -47,6 +53,10 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "113 × 49 × 11.5 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "86 g",
         "source": "TechAPI"

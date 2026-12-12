@@ -14,24 +14,32 @@
   "camera": "13 MP",
   "battery": "2150 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 6",
+  "dimensions": "145.75 × 70.8 × 7.26 mm",
   "weight": "143 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · microUSB 2.0, USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -47,6 +55,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2015/one-a9.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_One_A9",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -58,15 +71,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "145.75 × 70.8 × 7.26 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "143 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5\" AM-OLED, 1920 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED capacitive touchscreen, 16M colors",
@@ -82,6 +99,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 6",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Msm8952 Snapdragon 617",
         "source": "TechAPI"
@@ -90,11 +111,11 @@
     "memory": {
       "ram": {
         "value": "2 GB / 3 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "16 GB / 32 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -134,7 +155,7 @@
     "battery": {
       "capacity": {
         "value": "2150 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

@@ -9,25 +9,31 @@
   "variant": null,
   "display": "3.7\" TFT capacitive touchscreen, 16M colors, 854 × 480",
   "processor": null,
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": "5 MP",
-  "battery": null,
+  "battery": "1400 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "androidVersion": "Android 2",
+  "dimensions": "116.3 × 60.5 × 13.7 mm",
+  "weight": "169 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Europe",
@@ -39,6 +45,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2010/droid-2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Droid_2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,10 +60,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "116.3 × 60.5 × 13.7 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "169 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "3.7\" TFT capacitive touchscreen, 16M colors, 854 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 16M colors",
@@ -67,12 +88,16 @@
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
       }
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -95,6 +120,12 @@
       "usb": {
         "value": "microUSB 2.0",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1400 mAh",
+        "source": "Wikipedia"
       }
     }
   }

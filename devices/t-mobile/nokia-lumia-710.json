@@ -9,26 +9,31 @@
   "variant": null,
   "display": "3.7\" Color IPS TFT LCD, 800 × 480",
   "processor": "Qualcomm Snapdragon S2",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1300 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "119 × 62.4 × 12.5 mm",
   "weight": "125.5 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2012/t-mobile-nokia-lumia-710-nokia-sabre.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_Lumia_710",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,15 +62,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "119 × 62.4 × 12.5 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "125.5 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.7\" Color IPS TFT LCD, 800 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -78,19 +92,13 @@
       },
       "chipset": {
         "value": "Qualcomm Snapdragon S2",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1300 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

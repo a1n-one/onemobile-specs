@@ -14,22 +14,29 @@
   "camera": null,
   "battery": "2420 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 5",
+  "dimensions": "142.7 × 71.7 × 7.6 mm",
   "weight": "141 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -42,6 +49,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2015/oppo-neo-7-lte-in-dual-sim.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oppo_Neo_7",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -57,9 +69,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "142.7 × 71.7 × 7.6 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "141 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -81,6 +97,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 5",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 410",
         "source": "TechAPI"
@@ -89,17 +109,17 @@
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "16 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "2420 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

@@ -9,27 +9,32 @@
   "variant": null,
   "display": "3.8\" Capacitive touchscreen, 16M colors, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": null,
+  "ram": "448 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1230 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "119.7 × 61.5 × 12.97 mm",
   "weight": "165 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2010/7-surround.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_7_Surround",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,9 +63,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "119.7 × 61.5 × 12.97 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "165 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -80,6 +94,12 @@
       "chipset": {
         "value": "Qualcomm Msm7227 Snapdragon S1",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "448 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -107,7 +127,7 @@
     "battery": {
       "capacity": {
         "value": "1230 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

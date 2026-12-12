@@ -23,7 +23,9 @@
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
@@ -34,7 +36,7 @@
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -55,6 +57,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/realme/2020/realme-7-pro-premium-edition.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Realme_7_Pro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -76,7 +83,7 @@
       },
       "weight": {
         "value": "182 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {

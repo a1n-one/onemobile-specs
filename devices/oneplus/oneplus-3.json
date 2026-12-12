@@ -19,23 +19,29 @@
   "charging": "20 W Kabel",
   "androidVersion": "Android 6",
   "dimensions": "152.7 × 74.7 × 7.4 mm",
-  "weight": "158 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 5 · Bluetooth 4.2 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -51,6 +57,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2016/oneplus-3.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OnePlus_3",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -68,17 +79,13 @@
     "body": {
       "dimensions": {
         "value": "152.7 × 74.7 × 7.4 mm",
-        "source": "TechAPI"
-      },
-      "weight": {
-        "value": "158 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5.5\" AM-OLED, 1920 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED",
@@ -108,17 +115,17 @@
       },
       "chipset": {
         "value": "Snapdragon 820",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -158,7 +165,7 @@
     "battery": {
       "capacity": {
         "value": "3000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "20 W",

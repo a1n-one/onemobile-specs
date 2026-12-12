@@ -11,28 +11,29 @@
   "variant": null,
   "display": "3.7\" Color TN-TFT LCD, 854 × 480",
   "processor": "Texas Instruments Omap 3620",
-  "ram": "1 GB",
+  "ram": "256 MB / 512 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1420 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "175 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -41,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2011/cliq-2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Cliq",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,12 +54,6 @@
     "launch": {
       "year": {
         "value": 2011,
-        "source": "TechAPI"
-      }
-    },
-    "body": {
-      "weight": {
-        "value": "175 g",
         "source": "TechAPI"
       }
     },
@@ -83,8 +83,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "256 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -112,7 +112,7 @@
     "battery": {
       "capacity": {
         "value": "1420 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

@@ -12,23 +12,25 @@
   "ram": null,
   "storage": null,
   "camera": "3.15 MP",
-  "battery": "950 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "106 × 48 × 17 mm",
   "weight": "103 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2007/k810.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_K810i",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,9 +55,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "106 × 48 × 17 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "103 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -82,12 +93,6 @@
       },
       "usb": {
         "value": "2.0",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "950 mAh",
         "source": "TechAPI"
       }
     }

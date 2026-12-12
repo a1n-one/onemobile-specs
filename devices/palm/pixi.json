@@ -15,21 +15,24 @@
   "battery": "1150 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "99.5 g",
+  "dimensions": "111 × 55 × 10.85 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2009/pixi.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palm_Pixi",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,15 +61,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "99.5 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "111 × 55 × 10.85 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.63\" Color TN-TFT LCD, 400 × 320",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 256K colors",
@@ -99,7 +107,7 @@
     "battery": {
       "capacity": {
         "value": "1150 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

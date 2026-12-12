@@ -7,12 +7,12 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "1.8\", 160 × 128",
   "processor": null,
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "860 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
@@ -23,7 +23,9 @@
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +34,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/nokia-6102i.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_6101",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -40,6 +47,18 @@
       "year": {
         "value": 2006,
         "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.8\", 160 × 128",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "860 mAh",
+        "source": "Wikipedia"
       }
     }
   }

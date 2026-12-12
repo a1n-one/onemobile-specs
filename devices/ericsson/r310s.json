@@ -15,17 +15,20 @@
   "battery": "1500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "131 × 53 × 25 mm",
   "weight": "173 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -34,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/ericsson/2000/r310s.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ericsson_R310s",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -45,9 +53,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "131 × 53 × 25 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "173 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {

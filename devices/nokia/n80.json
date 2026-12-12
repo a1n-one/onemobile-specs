@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2.1\" TFT, 256K colors, 416 × 352",
   "processor": "Texas Instruments Omap 1710",
-  "ram": null,
+  "ram": "40 MB",
   "storage": null,
   "camera": "3.15 MP",
   "battery": "820 mAh",
@@ -21,15 +21,18 @@
   "connectivity": "Wi-Fi 802.11g · Bluetooth 1.2 · Pop-Port 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2005/n80.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_N80",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -78,6 +86,12 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "40 MB",
+        "source": "Wikipedia"
+      }
+    },
     "mainCamera": {
       "modules": {
         "value": [
@@ -103,7 +117,7 @@
     "battery": {
       "capacity": {
         "value": "820 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

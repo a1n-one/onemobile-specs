@@ -9,7 +9,7 @@
   "variant": null,
   "display": "3.8\" Color PVA TFT LCD, 800 × 480",
   "processor": "Qualcomm Snapdragon S2",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1500 mAh",
@@ -25,7 +25,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
@@ -74,12 +73,6 @@
       },
       "chipset": {
         "value": "Qualcomm Snapdragon S2",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

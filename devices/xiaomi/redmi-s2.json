@@ -18,26 +18,32 @@
   "ram": "3 GB / 4 GB",
   "storage": "32 GB / 64 GB",
   "camera": "12.2 MP",
-  "battery": null,
+  "battery": "3080 mAh",
   "charging": null,
-  "androidVersion": "Android 7",
+  "androidVersion": null,
   "dimensions": null,
   "weight": "170 g",
   "ipRating": null,
   "connectivity": "Bluetooth 4.2 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -55,6 +61,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2018/redmi-s2-redmi-y2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_S2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -68,13 +79,13 @@
     "body": {
       "weight": {
         "value": "170 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5.99\" Color IPS TFT LCD, 1440 × 720",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -90,23 +101,19 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 7",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Snapdragon 625",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -137,6 +144,12 @@
       "usb": {
         "value": "microUSB 2.0",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3080 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

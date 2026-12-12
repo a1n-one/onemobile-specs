@@ -9,14 +9,14 @@
   "variant": null,
   "display": "2.76\" Color TN-TFT LCD, 640 × 480",
   "processor": "Qualcomm Msm7201A",
-  "ram": null,
+  "ram": "192 MB / 256 MB",
   "storage": null,
   "camera": "3.15 MP",
   "battery": "900 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "98 g",
+  "dimensions": "102 × 51 × 11.5 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · miniUSB",
   "availableColors": [],
@@ -27,9 +27,10 @@
     "processor": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "Western Europe"
@@ -40,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2008/mda-compact-iv.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Touch_Diamond",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,9 +57,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "98 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "102 × 51 × 11.5 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -78,6 +84,12 @@
       "chipset": {
         "value": "Qualcomm Msm7201A",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "192 MB / 256 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

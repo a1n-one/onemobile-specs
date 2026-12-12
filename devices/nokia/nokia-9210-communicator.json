@@ -9,24 +9,29 @@
   "variant": null,
   "display": "4.5\" TFT, 4096 colors, 640 × 200",
   "processor": null,
-  "ram": null,
+  "ram": "2 MB / 14 MB",
   "storage": null,
   "camera": null,
   "battery": "1300 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "158 × 56 × 27 mm",
   "weight": "244 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -35,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2000/9210-communicator.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_9210_Communicator",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -46,9 +56,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "158 × 56 × 27 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "244 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -71,10 +85,16 @@
         "source": ""
       }
     },
+    "memory": {
+      "ram": {
+        "value": "2 MB / 14 MB",
+        "source": "Wikipedia"
+      }
+    },
     "battery": {
       "capacity": {
         "value": "1300 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

@@ -9,25 +9,29 @@
   "variant": null,
   "display": "2.76\" Color TN-TFT LCD, 320 × 240",
   "processor": "Texas Instruments Omap 850",
-  "ram": null,
+  "ram": "64 MB / 128 MB",
   "storage": null,
   "camera": null,
   "battery": "1250 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "169 g",
+  "dimensions": "108 × 58 × 23.7 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "Eastern Europe",
@@ -40,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2006/t-mobile-mda-vario-htc-wizard-200.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Wizard",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,15 +64,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "169 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "108 × 58 × 23.7 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.76\" Color TN-TFT LCD, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -84,10 +93,16 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "64 MB / 128 MB",
+        "source": "Wikipedia"
+      }
+    },
     "battery": {
       "capacity": {
         "value": "1250 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

@@ -9,25 +9,30 @@
   "variant": null,
   "display": "3.19\" Color TN-TFT LCD, 640 × 360",
   "processor": null,
-  "ram": "1 GB",
+  "ram": "256 MB",
   "storage": null,
   "camera": null,
   "battery": "1100 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "111.3 × 53.8 × 14.1 mm",
   "weight": "93 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2011/nokia-500-nokia-fate.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_500",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,15 +61,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "111.3 × 53.8 × 14.1 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "93 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.19\" Color TN-TFT LCD, 640 × 360",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -78,14 +92,14 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "256 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1100 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

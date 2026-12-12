@@ -16,22 +16,27 @@
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "190 g",
+  "androidVersion": "Android 10",
+  "dimensions": "164.4 × 75.9 × 9.1 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -44,6 +49,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2021/oppo-realme-c11-2021-global-dual-sim-td-lte-v1-32gb-rmx3231-bbk-r3231.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Realme_C11",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -59,9 +69,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "190 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "164.4 × 75.9 × 9.1 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -83,6 +93,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Unisoc Sc9863A",
         "source": "TechAPI"
@@ -91,17 +105,17 @@
     "memory": {
       "ram": {
         "value": "2 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

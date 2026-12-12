@@ -9,26 +9,32 @@
   "variant": null,
   "display": "4.29\" Color TN-TFT LCD, 800 × 480",
   "processor": "Qualcomm Snapdragon S2",
-  "ram": "1 GB",
+  "ram": "768 MB",
   "storage": null,
   "camera": null,
   "battery": "1230 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 2",
+  "dimensions": "123 × 68 × 11.8 mm",
   "weight": "164 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2010/htc-desire-hd-a9191-htc-ace.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Desire_HD",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,15 +63,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "123 × 68 × 11.8 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "164 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "4.29\" Color TN-TFT LCD, 800 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -76,6 +91,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Snapdragon S2",
         "source": "TechAPI"
@@ -83,14 +102,14 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "768 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1230 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

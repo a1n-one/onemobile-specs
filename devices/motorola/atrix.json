@@ -9,7 +9,7 @@
   "variant": null,
   "display": "4\" TFT capacitive touchscreen, 16M colors, 960 × 540",
   "processor": "Nvidia Tegra 2",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1930 mAh",
@@ -25,7 +25,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -78,12 +77,6 @@
       },
       "chipset": {
         "value": "Nvidia Tegra 2",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

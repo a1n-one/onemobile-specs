@@ -13,26 +13,28 @@
   "display": null,
   "processor": null,
   "ram": "6 GB / 8 GB / 10 GB",
-  "storage": "128 GB",
+  "storage": null,
   "camera": "12 MP",
-  "battery": null,
+  "battery": "4000 mAh",
   "charging": null,
-  "androidVersion": "Android 9",
+  "androidVersion": null,
   "dimensions": null,
   "weight": "199.2 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -47,6 +49,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2018/nex-dual-display.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vivo_NEX",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -60,7 +67,7 @@
     "body": {
       "weight": {
         "value": "199.2 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -77,20 +84,12 @@
       "os": {
         "value": "Android",
         "source": ""
-      },
-      "osVersions": {
-        "value": "Android 9",
-        "source": "TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB / 10 GB",
-        "source": "TechAPI"
-      },
-      "storage": {
-        "value": "128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -113,6 +112,12 @@
       "usb": {
         "value": "2.0, Type-C 1.0 reversible connector, USB On-The-Go",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4000 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

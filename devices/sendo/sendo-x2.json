@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2.22\" Color TN-TFT LCD, 220 × 176",
   "processor": "Texas Instruments Omap 5910",
-  "ram": null,
+  "ram": "32 MB",
   "storage": null,
   "camera": null,
   "battery": "1500 mAh",
@@ -27,7 +27,8 @@
     "processor": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sendo/2008/sendo-x2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sendo_X2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -74,6 +80,12 @@
       "chipset": {
         "value": "Texas Instruments Omap 5910",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "32 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {

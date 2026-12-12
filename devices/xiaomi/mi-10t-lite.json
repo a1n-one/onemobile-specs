@@ -14,7 +14,7 @@
   "ram": "6 GB",
   "storage": "64 GB / 128 GB",
   "camera": "63.7 MP",
-  "battery": "4820 mAh",
+  "battery": null,
   "charging": "33 W Kabel",
   "androidVersion": "Android 10",
   "dimensions": "165.38 × 76.8 × 9 mm",
@@ -23,16 +23,18 @@
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
@@ -52,6 +54,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2020/mi-10t-lite.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_Mi_10T",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -101,11 +108,11 @@
       },
       "osVersions": {
         "value": "Android 10",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 750G",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
@@ -145,10 +152,6 @@
       }
     },
     "battery": {
-      "capacity": {
-        "value": "4820 mAh",
-        "source": "TechAPI"
-      },
       "wiredCharging": {
         "value": "33 W",
         "source": "TechAPI"

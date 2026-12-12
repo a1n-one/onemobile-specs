@@ -9,27 +9,31 @@
   "variant": null,
   "display": "3.2\" TFT capacitive touchscreen, 16M colors, 480 × 360",
   "processor": null,
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1300 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "111 × 62 × 14.6 mm",
   "weight": "161 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2010/torch-9800.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Torch_9800",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,15 +62,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "111 × 62 × 14.6 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "161 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.2\" TFT capacitive touchscreen, 16M colors, 480 × 360",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 16M colors",
@@ -80,8 +93,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

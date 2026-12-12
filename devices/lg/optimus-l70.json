@@ -12,7 +12,7 @@
   "ram": "1 GB",
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "2100 mAh",
   "charging": null,
   "androidVersion": "Android 4",
   "dimensions": "127.2 × 66.8 × 9.5 mm",
@@ -21,15 +21,23 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions",
+    "display",
+    "ram",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "androidVersion": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +46,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2014/lg-optimus-l70.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_Optimus_L70",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,17 +64,17 @@
     "body": {
       "dimensions": {
         "value": "127.2 × 66.8 × 9.5 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "124 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "4.5\", 800 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "density": {
         "value": "207 ppi",
@@ -75,17 +88,23 @@
       },
       "osVersions": {
         "value": "Android 4",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 200",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2100 mAh",
+        "source": "Wikipedia"
       }
     }
   }

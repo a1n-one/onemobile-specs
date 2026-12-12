@@ -9,28 +9,29 @@
   "variant": null,
   "display": "3.5\" TFT capacitive touchscreen, 16M colors, 854 × 480",
   "processor": "Novathor U8500",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
-  "battery": "1320 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "112 × 54 × 12 mm",
   "weight": "110 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0, USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2012/xperia-u.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_U",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -54,9 +60,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "112 × 54 × 12 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "110 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -83,12 +93,6 @@
         "source": "TechAPI"
       }
     },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
-      }
-    },
     "mainCamera": {
       "modules": {
         "value": [
@@ -108,12 +112,6 @@
       },
       "usb": {
         "value": "microUSB 2.0, USB Host",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1320 mAh",
         "source": "TechAPI"
       }
     }

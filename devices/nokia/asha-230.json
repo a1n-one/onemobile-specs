@@ -7,12 +7,12 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": "2.8\" TFT capacitive touchscreen, 256K colors, 320 × 240",
+  "display": null,
   "processor": null,
   "ram": null,
   "storage": null,
   "camera": "1.3 MP",
-  "battery": "1500 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
@@ -23,9 +23,7 @@
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "display": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -37,6 +35,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2014/asha-230.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_Asha_series",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -58,10 +61,6 @@
       }
     },
     "display": {
-      "summary": {
-        "value": "2.8\" TFT capacitive touchscreen, 256K colors, 320 × 240",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "TFT capacitive touchscreen, 256K colors",
         "source": "TechAPI"
@@ -86,12 +85,6 @@
       },
       "usb": {
         "value": "microUSB 2.0",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1500 mAh",
         "source": "TechAPI"
       }
     }

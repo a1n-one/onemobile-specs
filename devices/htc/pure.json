@@ -9,27 +9,32 @@
   "variant": null,
   "display": "3.2\" TFT resistive touchscreen, 65K colors, 800 × 480",
   "processor": "Qualcomm Msm7201A",
-  "ram": null,
+  "ram": "288 MB / 512 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1100 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "107.85 × 53.1 × 13.7 mm",
   "weight": "117.5 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · miniUSB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2009/pure.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Touch_Diamond2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,9 +59,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "107.85 × 53.1 × 13.7 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "117.5 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -76,6 +90,12 @@
       "chipset": {
         "value": "Qualcomm Msm7201A",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "288 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -103,7 +123,7 @@
     "battery": {
       "capacity": {
         "value": "1100 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

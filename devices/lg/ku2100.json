@@ -9,7 +9,7 @@
   "variant": null,
   "display": "3\" TFT resistive touchscreen, 256K colors, 400 × 240",
   "processor": "Qualcomm Msm7201A",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1500 mAh",
@@ -25,7 +25,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -76,12 +75,6 @@
       },
       "chipset": {
         "value": "Qualcomm Msm7201A",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

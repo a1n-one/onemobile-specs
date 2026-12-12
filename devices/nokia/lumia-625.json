@@ -9,29 +9,34 @@
   "variant": null,
   "display": "4.7\" IPS LCD capacitive touchscreen, 16M colors, 800 × 480",
   "processor": "Snapdragon 400",
-  "ram": "1 GB",
+  "ram": null,
   "storage": "8 GB",
   "camera": "5 MP",
   "battery": "2000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "133.25 × 72.25 × 9.15 mm",
   "weight": "159 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -45,6 +50,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2013/lumia-625.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_Lumia_625",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -60,15 +70,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "133.25 × 72.25 × 9.15 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "159 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "4.7\" IPS LCD capacitive touchscreen, 16M colors, 800 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -90,13 +104,9 @@
       }
     },
     "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
-      },
       "storage": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -124,7 +134,7 @@
     "battery": {
       "capacity": {
         "value": "2000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

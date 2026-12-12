@@ -15,8 +15,8 @@
   "battery": "1500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "124 g",
+  "dimensions": "88 × 48 × 24 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 1.1 · Proprietary",
   "availableColors": [],
@@ -26,9 +26,9 @@
     "display": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2004/v635.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_V600",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,9 +53,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "124 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "88 × 48 × 24 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {

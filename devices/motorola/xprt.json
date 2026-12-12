@@ -14,24 +14,27 @@
   "ram": "1 GB / 2 GB",
   "storage": null,
   "camera": "5 MP",
-  "battery": "1860 mAh",
+  "battery": null,
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 2",
   "dimensions": null,
   "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -40,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2011/xprt-mb612.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Droid_Pro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,7 +61,7 @@
     "display": {
       "summary": {
         "value": "3.11\" Color TN-TFT LCD, 480 × 320",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 16M colors",
@@ -69,6 +77,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Texas Instruments Omap 3620",
         "source": "TechAPI"
@@ -77,7 +89,7 @@
     "memory": {
       "ram": {
         "value": "1 GB / 2 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -99,12 +111,6 @@
       },
       "usb": {
         "value": "microUSB 2.0",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1860 mAh",
         "source": "TechAPI"
       }
     },

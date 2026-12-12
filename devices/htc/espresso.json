@@ -7,23 +7,28 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "3.4\", 480 × 320",
   "processor": null,
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "1300 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "115.6 × 60.2 × 15.2 mm",
   "weight": "164.4 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
-    "weight": "TechAPI"
+    "weight": "TechAPI + Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,14 +37,35 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/unknown/htc-espresso.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/T-Mobile_myTouch_3G_Slide",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
   "specs": {
     "body": {
+      "dimensions": {
+        "value": "115.6 × 60.2 × 15.2 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "164.4 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.4\", 480 × 320",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1300 mAh",
+        "source": "Wikipedia"
       }
     }
   }

@@ -20,24 +20,28 @@
   "camera": "39.9 MP",
   "battery": "4500 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 10",
   "dimensions": null,
   "weight": "198 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -58,6 +62,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2019/mate-30-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_Mate_30",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -97,6 +106,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Kirin 990 4G",
         "source": "TechAPI"
@@ -105,11 +118,11 @@
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {

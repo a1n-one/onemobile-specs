@@ -9,24 +9,28 @@
   "variant": null,
   "display": null,
   "processor": null,
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": "8 MP",
-  "battery": null,
+  "battery": "1300 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "androidVersion": "Android 2",
+  "dimensions": "117.5 × 58.5 × 11.9 mm",
+  "weight": "130 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 4.0 · NFC · microUSB 2.0 (MHL TV-out)",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -35,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2010/droid-incredible.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Droid_Incredible",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -43,6 +52,16 @@
       "year": {
         "value": 2010,
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "117.5 × 58.5 × 11.9 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "130 g",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -59,12 +78,16 @@
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
       }
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -87,6 +110,12 @@
       "usb": {
         "value": "microUSB 2.0",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1300 mAh",
+        "source": "Wikipedia"
       }
     }
   }

@@ -17,25 +17,31 @@
   "camera": "48 MP",
   "battery": "4000 mAh",
   "charging": "10 W Kabel",
-  "androidVersion": "Android 9",
-  "dimensions": null,
+  "androidVersion": null,
+  "dimensions": "159.8 × 76.1 × 8.1 mm",
   "weight": "176 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -50,6 +56,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/honor/2020/9c.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honor_9C",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -65,15 +76,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "159.8 × 76.1 × 8.1 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "176 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "6.4\" Color IPS TFT LCD, 1560 × 720",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -88,20 +103,16 @@
       "os": {
         "value": "Android",
         "source": ""
-      },
-      "osVersions": {
-        "value": "Android 9",
-        "source": "TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -137,7 +148,7 @@
     "battery": {
       "capacity": {
         "value": "4000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

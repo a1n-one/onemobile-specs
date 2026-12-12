@@ -15,25 +15,27 @@
   "ram": "6 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB",
   "camera": "64 MP",
-  "battery": "4500 mAh",
+  "battery": null,
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 10",
   "dimensions": null,
-  "weight": "170 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -48,6 +50,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2021/nord-ce-5g.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OnePlus_Nord",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,12 +62,6 @@
     "launch": {
       "year": {
         "value": 2021,
-        "source": "TechAPI"
-      }
-    },
-    "body": {
-      "weight": {
-        "value": "170 g",
         "source": "TechAPI"
       }
     },
@@ -75,6 +76,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 750G",
         "source": "TechAPI"
@@ -83,11 +88,11 @@
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -103,12 +108,6 @@
         "value": [
           "16 MP"
         ],
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "4500 mAh",
         "source": "TechAPI"
       }
     },

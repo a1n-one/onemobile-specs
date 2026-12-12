@@ -20,25 +20,32 @@
   "charging": "120 W Kabel",
   "androidVersion": "Android 13",
   "dimensions": "162.2 × 75.7 × 8.49 mm",
-  "weight": null,
+  "weight": "200 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.4 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -58,6 +65,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/xiaomi-13t-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_13T_Pro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -77,6 +89,10 @@
         "value": "162.2 × 75.7 × 8.49 mm",
         "source": "TechAPI"
       },
+      "weight": {
+        "value": "200 g",
+        "source": "Wikipedia"
+      },
       "ipRating": {
         "value": "IP68",
         "source": "TechAPI"
@@ -85,7 +101,7 @@
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2712 × 1220",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED",
@@ -111,21 +127,21 @@
       },
       "osVersions": {
         "value": "Android 13",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Dimensity 9200 Plus",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "256 GB / 512 GB / 1 TB / 1 TB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {

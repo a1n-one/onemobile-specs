@@ -11,7 +11,7 @@
   "variant": null,
   "display": "3\" TFT capacitive touchscreen, 16M colors, 320 × 240",
   "processor": "Qualcomm Msm7625",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1150 mAh",
@@ -27,7 +27,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -78,12 +77,6 @@
       },
       "chipset": {
         "value": "Qualcomm Msm7625",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

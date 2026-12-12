@@ -21,9 +21,11 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "dimensions": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
@@ -35,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2008/motorola-hint-qa30.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Hint_QA30",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -58,7 +65,7 @@
     "display": {
       "summary": {
         "value": "2.5\", 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

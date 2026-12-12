@@ -25,7 +25,7 @@
   "variant": null,
   "display": null,
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": null,
@@ -39,7 +39,6 @@
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "ram": "TechAPI",
     "releaseYear": "TechAPI"
   },
   "markets": [
@@ -82,12 +81,6 @@
       "os": {
         "value": "Android",
         "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
       }
     },
     "misc": {

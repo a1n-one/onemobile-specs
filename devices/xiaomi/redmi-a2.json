@@ -31,7 +31,8 @@
     "display",
     "ram",
     "storage",
-    "processor"
+    "processor",
+    "androidVersion"
   ],
   "fieldSources": {
     "display": "Xiaomi (offiziell) + TechAPI",
@@ -39,7 +40,7 @@
     "ram": "Xiaomi (offiziell) + TechAPI",
     "storage": "Xiaomi (offiziell) + TechAPI",
     "battery": "Xiaomi (offiziell) + TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "weight": "Xiaomi (offiziell) + TechAPI",
     "releaseYear": "TechAPI",
     "dimensions": "Xiaomi (offiziell)"
@@ -64,6 +65,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/xiaomi-redmi-a2-4g-top-edition-dual-sim-td-lte-in-64gb-23028rn4dh-xiaomi-water-cloud.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_A2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -109,7 +115,7 @@
       },
       "osVersions": {
         "value": "Android 13",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Helio G36",

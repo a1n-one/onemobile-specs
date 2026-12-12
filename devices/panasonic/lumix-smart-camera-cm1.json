@@ -14,24 +14,28 @@
   "camera": "20.1 MP",
   "battery": "2600 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 5",
   "dimensions": null,
   "weight": "204 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.0 · NFC · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "storage": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -40,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/panasonic/2014/lumix-smart-camera-cm1.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Panasonic_Lumix_DMC-CM1",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -75,6 +84,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 5",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 801",
         "source": "TechAPI"
@@ -83,7 +96,7 @@
     "memory": {
       "ram": {
         "value": "2 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "16 GB",
@@ -127,7 +140,7 @@
     "battery": {
       "capacity": {
         "value": "2600 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

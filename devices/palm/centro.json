@@ -16,18 +16,19 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "124 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 1.2 · Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -38,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2008/centro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palm_Centro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -45,12 +51,6 @@
     "launch": {
       "year": {
         "value": 2008,
-        "source": "TechAPI"
-      }
-    },
-    "body": {
-      "weight": {
-        "value": "124 g",
         "source": "TechAPI"
       }
     },
@@ -95,7 +95,7 @@
     "battery": {
       "capacity": {
         "value": "1150 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

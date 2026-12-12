@@ -11,7 +11,7 @@
   "variant": null,
   "display": "3.7\" Color TN-TFT LCD, 854 × 480",
   "processor": "Texas Instruments Omap 3610",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1540 mAh",
@@ -27,7 +27,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "androidVersion": "TechAPI",
@@ -76,12 +75,6 @@
       },
       "chipset": {
         "value": "Texas Instruments Omap 3610",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

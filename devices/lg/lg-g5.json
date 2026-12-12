@@ -23,23 +23,31 @@
   "camera": "16 MP",
   "battery": "2800 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "androidVersion": "Android 6",
+  "dimensions": "149.4 × 73.9 × 7.7 mm",
+  "weight": "159 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC · 3.0, Type-C 1.0 reversible connector, USB On-The-Go",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -55,6 +63,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2016/g5.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_G5",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -69,10 +82,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "149.4 × 73.9 × 7.7 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "159 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "5.28\" Color IPS TFT LCD, 2560 × 1440",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -88,19 +111,23 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 6",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 820",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {

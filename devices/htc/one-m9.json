@@ -14,24 +14,30 @@
   "camera": "20 MP",
   "battery": "2840 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "168 g",
+  "androidVersion": "Android 5",
+  "dimensions": "150.99 × 71.99 × 9.61 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · microUSB 2.0 (MHL 2 TV-out), USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -40,6 +46,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2015/one-m9-plus.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_One_M9+",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,15 +62,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "168 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "150.99 × 71.99 × 9.61 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5.2\" Super LCD3 capacitive touchscreen, 16M colors, 2560 × 1440",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Super LCD3 capacitive touchscreen, 16M colors",
@@ -75,6 +86,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 5",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Mediatek Helio X10 Mt6795M",
         "source": "TechAPI"
@@ -83,11 +98,11 @@
     "memory": {
       "ram": {
         "value": "3 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -127,7 +142,7 @@
     "battery": {
       "capacity": {
         "value": "2840 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

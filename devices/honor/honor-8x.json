@@ -23,26 +23,33 @@
   "camera": "19.7 MP",
   "battery": "3750 mAh",
   "charging": "10 W Kabel",
-  "androidVersion": "Android 8",
-  "dimensions": null,
+  "androidVersion": null,
+  "dimensions": "160.4 × 76.6 × 7.8 mm",
   "weight": "175 g",
   "ipRating": null,
   "connectivity": "Bluetooth 4.2 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -61,6 +68,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/honor/2018/8x.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honor_8X",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -76,15 +88,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "160.4 × 76.6 × 7.8 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "175 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "6.5\" Color IPS TFT LCD, 2340 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "LTPS IPS LCD capacitive touchscreen, 16M colors",
@@ -100,23 +116,19 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 8",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Kirin 710",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -156,7 +168,7 @@
     "battery": {
       "capacity": {
         "value": "3750 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

@@ -9,28 +9,33 @@
   "variant": null,
   "display": "4.09\" AM-OLED, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": "8 MP",
   "battery": "1400 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 2",
+  "dimensions": "121 × 64 × 12.9 mm",
   "weight": "164 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth Yes · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "North America",
@@ -42,6 +47,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/dell/2010/venue.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dell_Venue",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,6 +63,10 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "121 × 64 × 12.9 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "164 g",
         "source": "TechAPI"
@@ -61,7 +75,7 @@
     "display": {
       "summary": {
         "value": "4.09\" AM-OLED, 800 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED capacitive touchscreen, 16M colors",
@@ -77,6 +91,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Msm7227 Snapdragon S1",
         "source": "TechAPI"
@@ -84,8 +102,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -113,7 +131,7 @@
     "battery": {
       "capacity": {
         "value": "1400 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

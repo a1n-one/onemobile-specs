@@ -15,23 +15,31 @@
   "battery": "4500 mAh",
   "charging": "33 W Kabel",
   "androidVersion": "Android 10",
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "159.6 × 75 × 8.5 mm",
+  "weight": "186.5 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -47,6 +55,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2020/v19.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vivo_V19",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -57,10 +70,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "159.6 × 75 × 8.5 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "186.5 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.44\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "platform": {
@@ -70,17 +93,17 @@
       },
       "osVersions": {
         "value": "Android 10",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -102,7 +125,7 @@
     "battery": {
       "capacity": {
         "value": "4500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

@@ -12,24 +12,27 @@
   "ram": null,
   "storage": null,
   "camera": "5 MP",
-  "battery": "1500 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "100.7 × 59.6 × 16.9 mm",
   "weight": "145 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Europe",
@@ -41,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2010/pre-2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palm_Pre_2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,15 +60,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "100.7 × 59.6 × 16.9 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "145 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.1\" TFT capacitive touchscreen, 16M colors, 480 × 320",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 16M colors",
@@ -96,12 +108,6 @@
       },
       "usb": {
         "value": "microUSB 2.0",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1500 mAh",
         "source": "TechAPI"
       }
     }

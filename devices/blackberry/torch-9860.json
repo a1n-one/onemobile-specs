@@ -9,14 +9,14 @@
   "variant": null,
   "display": "3.7\" TFT capacitive touchscreen, 16M colors, 800 × 480",
   "processor": "1 2 Ghz Qc 8655",
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1230 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "135 g",
+  "dimensions": "111 × 62 × 14.6 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
@@ -25,12 +25,12 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2011/torch-9860.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Torch",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,9 +55,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "135 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "111 × 62 × 14.6 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -81,8 +86,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

@@ -15,20 +15,24 @@
   "battery": "1250 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "168 g",
+  "dimensions": "108 × 58 × 23.7 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2006/htc-p4300-htc-wizard-110.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Wizard",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,15 +57,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "168 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "108 × 58 × 23.7 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.76\" Color TN-TFT LCD, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -80,13 +89,13 @@
     "memory": {
       "ram": {
         "value": "64 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1250 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

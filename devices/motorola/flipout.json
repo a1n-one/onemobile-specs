@@ -11,7 +11,7 @@
   "variant": null,
   "display": "2.8\" Color TN-TFT LCD, 320 × 240",
   "processor": "Ti Omap 3410",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "3.15 MP",
   "battery": null,
@@ -27,7 +27,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
@@ -77,12 +76,6 @@
       },
       "chipset": {
         "value": "Ti Omap 3410",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

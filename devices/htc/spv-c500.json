@@ -7,26 +7,28 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": null,
+  "display": "2.2\", 220 × 176",
   "processor": null,
-  "ram": "32 MB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1050 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "103 g",
+  "dimensions": "108 × 46 × 18 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -35,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2004/htc-spv-c500.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Typhoon",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,9 +57,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "103 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "108 × 46 × 18 mm",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.2\", 220 × 176",
+        "source": "Wikipedia"
       }
     },
     "platform": {
@@ -61,16 +74,10 @@
         "source": ""
       }
     },
-    "memory": {
-      "ram": {
-        "value": "32 MB",
-        "source": "TechAPI"
-      }
-    },
     "battery": {
       "capacity": {
         "value": "1050 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

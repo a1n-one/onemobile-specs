@@ -12,7 +12,7 @@
   "ram": null,
   "storage": null,
   "camera": "2 MP",
-  "battery": "900 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
@@ -21,12 +21,13 @@
   "connectivity": "Bluetooth 2.0 · Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -37,6 +38,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2006/w830.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_W850i",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,7 +56,7 @@
     "body": {
       "weight": {
         "value": "116 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -82,12 +88,6 @@
       },
       "usb": {
         "value": "Proprietary",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "900 mAh",
         "source": "TechAPI"
       }
     }

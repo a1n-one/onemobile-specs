@@ -11,7 +11,7 @@
   "variant": null,
   "display": "3.19\" Color TN-TFT LCD, 320 × 240",
   "processor": "Qualcomm Msm7625",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1300 mAh",
@@ -27,7 +27,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
@@ -80,12 +79,6 @@
       },
       "chipset": {
         "value": "Qualcomm Msm7625",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

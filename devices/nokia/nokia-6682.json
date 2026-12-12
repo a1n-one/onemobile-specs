@@ -9,14 +9,14 @@
   "variant": null,
   "display": "2.15\" Color TN-TFT LCD, 208 × 176",
   "processor": "Texas Instruments Omap 1710",
-  "ram": null,
+  "ram": "8 MB / 20 MB",
   "storage": null,
   "camera": null,
   "battery": "900 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "131 g",
+  "dimensions": "108.4 × 55.2 × 20.5 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
@@ -26,8 +26,9 @@
     "display": "TechAPI",
     "processor": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2005/nokia-6682.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_6680",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,9 +57,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "131 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "108.4 × 55.2 × 20.5 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -78,6 +84,12 @@
       "chipset": {
         "value": "Texas Instruments Omap 1710",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 MB / 20 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {

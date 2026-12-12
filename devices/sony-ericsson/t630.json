@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "92 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 1.0b · Proprietary",
   "availableColors": [],
@@ -25,7 +25,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -36,6 +35,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2003/t630.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_T610",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -43,12 +47,6 @@
     "launch": {
       "year": {
         "value": 2003,
-        "source": "TechAPI"
-      }
-    },
-    "body": {
-      "weight": {
-        "value": "92 g",
         "source": "TechAPI"
       }
     },

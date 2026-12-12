@@ -19,23 +19,25 @@
   "charging": "18 W Kabel",
   "androidVersion": "Android 10",
   "dimensions": "162.3 × 77.2 × 8.9 mm",
-  "weight": "199 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -54,6 +56,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2020/redmi-note-9.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_Note_9",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -71,10 +78,6 @@
     "body": {
       "dimensions": {
         "value": "162.3 × 77.2 × 8.9 mm",
-        "source": "TechAPI"
-      },
-      "weight": {
-        "value": "199 g",
         "source": "TechAPI"
       }
     },
@@ -107,7 +110,7 @@
       },
       "chipset": {
         "value": "Helio G85",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
@@ -149,7 +152,7 @@
     "battery": {
       "capacity": {
         "value": "5020 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "18 W",

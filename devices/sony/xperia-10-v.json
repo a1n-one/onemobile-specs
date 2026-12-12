@@ -21,22 +21,28 @@
   "camera": "48 MP",
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "androidVersion": "Android 13",
+  "dimensions": "155 × 68 × 8.3 mm",
+  "weight": "159 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -54,6 +60,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2023/xperia-10-v.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_V",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -68,10 +79,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "155 × 68 × 8.3 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "159 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.1\" AM-OLED, 2520 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "platform": {
@@ -79,9 +100,13 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Snapdragon 695",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {

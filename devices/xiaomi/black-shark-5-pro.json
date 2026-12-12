@@ -15,27 +15,31 @@
   "ram": "8 GB / 12 GB / 16 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "108 MP",
-  "battery": "4650 mAh",
+  "battery": null,
   "charging": "120 W Kabel",
   "androidVersion": "Android 12",
   "dimensions": "163.83 × 76.35 × 9.9 mm",
-  "weight": "220 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 5.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -56,6 +60,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/black-shark-5-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black_Shark_5",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -73,17 +82,13 @@
     "body": {
       "dimensions": {
         "value": "163.83 × 76.35 × 9.9 mm",
-        "source": "TechAPI"
-      },
-      "weight": {
-        "value": "220 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AM-OLED",
@@ -105,7 +110,7 @@
       },
       "osVersions": {
         "value": "Android 12",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 1",
@@ -115,11 +120,11 @@
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -149,10 +154,6 @@
       }
     },
     "battery": {
-      "capacity": {
-        "value": "4650 mAh",
-        "source": "TechAPI"
-      },
       "wiredCharging": {
         "value": "120 W",
         "source": "TechAPI"

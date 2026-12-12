@@ -9,27 +9,32 @@
   "variant": null,
   "display": "2.2\" 65K colors, 260 × 240",
   "processor": "Intel Xscale Pxa272",
-  "ram": null,
+  "ram": "64 MB",
   "storage": null,
   "camera": "2 MP",
   "battery": "900 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "107 × 51 × 15 mm",
   "weight": "91 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · miniUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2008/pearl-8110.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Pearl",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,15 +59,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "107 × 51 × 15 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "91 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.2\" 65K colors, 260 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "65K colors",
@@ -76,6 +90,12 @@
       "chipset": {
         "value": "Intel Xscale Pxa272",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "64 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

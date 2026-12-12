@@ -15,26 +15,29 @@
   "ram": "8 GB",
   "storage": "128 GB / 256 GB",
   "camera": "48 MP",
-  "battery": "4000 mAh",
+  "battery": null,
   "charging": "22 W Kabel",
   "androidVersion": "Android 9",
   "dimensions": null,
-  "weight": "182 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -52,6 +55,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/honor/2019/20-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honor_20",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -62,16 +70,10 @@
         "source": "TechAPI"
       }
     },
-    "body": {
-      "weight": {
-        "value": "182 g",
-        "source": "TechAPI"
-      }
-    },
     "display": {
       "summary": {
         "value": "6.26\" Color IPS TFT LCD, 2340 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
@@ -93,17 +95,17 @@
       },
       "chipset": {
         "value": "Kirin 980",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -137,12 +139,6 @@
       },
       "usb": {
         "value": "2.0, Type-C 1.0 reversible connector, USB On-The-Go",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "4000 mAh",
         "source": "TechAPI"
       }
     },

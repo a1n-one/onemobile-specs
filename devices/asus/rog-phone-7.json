@@ -23,18 +23,27 @@
   "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -56,6 +65,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2023/rog-phone-7.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ROG_Phone_7",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -73,11 +87,11 @@
     "body": {
       "dimensions": {
         "value": "173 × 77 × 10.3 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "239 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "ipRating": {
         "value": "IPX4",
@@ -87,7 +101,7 @@
     "display": {
       "summary": {
         "value": "6.78\" AM-OLED, 2448 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AM-OLED",
@@ -109,21 +123,21 @@
       },
       "osVersions": {
         "value": "Android 13",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 2",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -155,7 +169,7 @@
     "battery": {
       "capacity": {
         "value": "6000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "65 W",

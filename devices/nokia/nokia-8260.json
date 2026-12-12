@@ -12,18 +12,20 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "650 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": null,
+  "weight": "79 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "battery": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +34,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2000/nokia-8260.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_8210",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -40,6 +47,18 @@
       "year": {
         "value": 2000,
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "79 g",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "650 mAh",
+        "source": "Wikipedia"
       }
     }
   }

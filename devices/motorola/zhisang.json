@@ -11,7 +11,7 @@
   "variant": null,
   "display": "3.67\" Color TN-TFT LCD, 854 × 480",
   "processor": "Texas Instruments Omap 3430",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1390 mAh",
@@ -27,7 +27,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
@@ -76,12 +75,6 @@
       },
       "chipset": {
         "value": "Texas Instruments Omap 3430",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

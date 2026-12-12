@@ -9,7 +9,7 @@
   "variant": null,
   "display": "3.6\" TFT capacitive touchscreen, 65K colors, 800 × 480",
   "processor": "Qualcomm Snapdragon S2",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1500 mAh",
@@ -25,7 +25,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -80,12 +79,6 @@
       },
       "chipset": {
         "value": "Qualcomm Snapdragon S2",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

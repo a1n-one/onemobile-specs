@@ -9,26 +9,31 @@
   "variant": null,
   "display": "2.9\" TFT resistive touchscreen, 16M colors, 640 × 360",
   "processor": null,
-  "ram": null,
+  "ram": "128 MB",
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "104 × 49 × 13 mm",
   "weight": "107 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2009/5530-xpressmusic.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_5530_XpressMusic",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,9 +58,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "104 × 49 × 13 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "107 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -71,6 +85,12 @@
       "os": {
         "value": "Symbian",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "128 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -98,7 +118,7 @@
     "battery": {
       "capacity": {
         "value": "1000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

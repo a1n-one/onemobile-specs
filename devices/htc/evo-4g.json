@@ -12,25 +12,27 @@
   "ram": "1 GB",
   "storage": null,
   "camera": "8 MP",
-  "battery": "2000 mAh",
+  "battery": null,
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "134 g",
+  "androidVersion": "Android 2",
+  "dimensions": "122 × 66 × 12.7 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 4.0 · NFC · microUSB 2.0 (MHL TV-out)",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2012/evo-4g-lte.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Evo_4G",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,9 +57,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "134 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "122 × 66 × 12.7 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -74,6 +81,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Msm8960 Snapdragon S4 Plus",
         "source": "TechAPI"
@@ -82,7 +93,7 @@
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -116,12 +127,6 @@
       },
       "usb": {
         "value": "microUSB 2.0 (MHL TV-out)",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "2000 mAh",
         "source": "TechAPI"
       }
     }

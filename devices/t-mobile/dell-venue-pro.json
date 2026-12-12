@@ -9,26 +9,28 @@
   "variant": null,
   "display": "4.09\" AM-OLED, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": null,
   "battery": "1400 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "180 g",
+  "dimensions": "122 × 63.5 × 15.2 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "North America",
@@ -40,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2010/t-mobile-dell-venue-pro-8gb-dell-lightning.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dell_Venue_Pro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,9 +62,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "180 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "122 × 63.5 × 15.2 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -86,14 +93,14 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1400 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

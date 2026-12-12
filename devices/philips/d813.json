@@ -9,7 +9,7 @@
   "variant": null,
   "display": "3.2\" TFT resistive touchscreen, 65K colors, 400 × 240",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1300 mAh",
@@ -24,7 +24,6 @@
   "confirmed": [],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -65,12 +64,6 @@
       },
       "density": {
         "value": "146 ppi",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

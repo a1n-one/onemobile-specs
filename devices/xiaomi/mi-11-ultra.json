@@ -31,11 +31,12 @@
     "ram",
     "storage",
     "androidVersion",
-    "ipRating"
+    "ipRating",
+    "processor"
   ],
   "fieldSources": {
     "display": "Xiaomi (offiziell) + TechAPI",
-    "processor": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
     "ram": "Xiaomi (offiziell) + TechAPI",
     "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
@@ -67,6 +68,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/mi-11-ultra.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_Mi_11_Ultra",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -124,7 +130,7 @@
       },
       "chipset": {
         "value": "Snapdragon 888",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {

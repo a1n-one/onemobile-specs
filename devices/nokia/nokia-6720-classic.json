@@ -9,26 +9,30 @@
   "variant": null,
   "display": "2.2\" TFT, 16M colors, 320 × 240",
   "processor": null,
-  "ram": null,
+  "ram": "128 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1050 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "110 × 45 × 14 mm",
   "weight": "110 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2009/6720-classic.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_6720_classic",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,9 +61,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "110 × 45 × 14 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "110 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -75,6 +88,12 @@
       "os": {
         "value": "Symbian",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "128 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

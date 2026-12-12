@@ -12,7 +12,7 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": "1500 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
@@ -21,11 +21,12 @@
   "connectivity": "Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -37,6 +38,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/palm/2003/treo-600.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Treo_600",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -56,7 +62,7 @@
     "display": {
       "summary": {
         "value": "2.5\" CSTN resistive touchscreen, 4096 colors, 160 × 160",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "CSTN resistive touchscreen, 4096 colors",
@@ -76,12 +82,6 @@
     "comms": {
       "usb": {
         "value": "Proprietary",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1500 mAh",
         "source": "TechAPI"
       }
     }

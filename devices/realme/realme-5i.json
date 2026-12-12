@@ -16,26 +16,30 @@
   "camera": "12 MP",
   "battery": "5000 mAh",
   "charging": "10 W Kabel",
-  "androidVersion": "Android 9",
-  "dimensions": null,
-  "weight": "195 g",
+  "androidVersion": null,
+  "dimensions": "164.4 × 75.6 × 9.3 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -52,6 +56,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2020/realme-5i-global-dual-sim-td-lte-v3-64gb-rmx2030.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Realme_5",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -67,15 +76,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "195 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "164.4 × 75.6 × 9.3 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "6.5\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -95,13 +104,9 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 9",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Snapdragon 665",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
@@ -111,7 +116,7 @@
       },
       "storage": {
         "value": "32 GB / 64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -143,7 +148,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "wiredCharging": {
         "value": "10 W",

@@ -11,7 +11,7 @@
   "variant": null,
   "display": "3.5\" TFT capacitive touchscreen, 480 × 320",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1540 mAh",
@@ -27,7 +27,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "connectivity": "TechAPI",
@@ -71,12 +70,6 @@
       },
       "chipset": {
         "value": "Qualcomm Msm7227 Snapdragon S1",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

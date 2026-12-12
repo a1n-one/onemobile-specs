@@ -9,26 +9,30 @@
   "variant": null,
   "display": "1.7\" TFT, 256K colors, 208 × 208",
   "processor": null,
-  "ram": null,
+  "ram": "8 MB",
   "storage": null,
   "camera": "2 MP",
   "battery": "860 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "107 × 45 × 18 mm",
   "weight": "103 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · Pop-Port 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/5500-sport.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_5500_Sport",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,9 +57,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "107 × 45 × 18 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "103 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -71,6 +84,12 @@
       "os": {
         "value": "Symbian",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

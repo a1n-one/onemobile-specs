@@ -12,18 +12,20 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "1150 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": null,
+  "weight": "131 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "battery": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +34,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2010/blackberry-9670.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Style",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -44,6 +51,18 @@
       "date": {
         "value": "2010-10-30",
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "131 g",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1150 mAh",
+        "source": "Wikipedia"
       }
     }
   }

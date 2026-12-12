@@ -7,9 +7,9 @@
   "deviceType": "PHONE",
   "os": "BLACKBERRY",
   "variant": null,
-  "display": null,
+  "display": "2.25\", 260 × 240",
   "processor": null,
-  "ram": null,
+  "ram": "64 MB",
   "storage": null,
   "camera": null,
   "battery": null,
@@ -21,11 +21,16 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions"
+  ],
   "fieldSources": {
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "display": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -34,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2006/blackberry-pearl.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Pearl",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,17 +61,29 @@
     "body": {
       "dimensions": {
         "value": "107 × 51 × 15 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "90.7 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.25\", 260 × 240",
+        "source": "Wikipedia"
       }
     },
     "platform": {
       "os": {
         "value": "BlackBerry OS",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "64 MB",
+        "source": "Wikipedia"
       }
     }
   }

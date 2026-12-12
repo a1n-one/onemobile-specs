@@ -9,27 +9,31 @@
   "variant": null,
   "display": "4.09\" AM-OLED, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "1 GB",
+  "ram": "512 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1400 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "122 × 63.5 × 15.2 mm",
+  "weight": "192.78 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "North America",
@@ -41,6 +45,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/dell/2010/venue-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dell_Venue_Pro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,6 +58,16 @@
       "year": {
         "value": 2010,
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "122 × 63.5 × 15.2 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "192.78 g",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -77,8 +96,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -106,7 +125,7 @@
     "battery": {
       "capacity": {
         "value": "1400 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

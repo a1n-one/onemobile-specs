@@ -21,10 +21,13 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "dimensions": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -35,6 +38,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2005/motorola-slvr.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Slvr",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,7 +56,7 @@
     "body": {
       "dimensions": {
         "value": "113 × 49 × 11.5 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "95.8 g",
@@ -58,7 +66,7 @@
     "display": {
       "summary": {
         "value": "1.9\", 220 × 176",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

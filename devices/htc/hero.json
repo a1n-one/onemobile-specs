@@ -9,27 +9,30 @@
   "variant": null,
   "display": "3.2\" TFT capacitive touchscreen, 65K colors, 480 × 320",
   "processor": "Qualcomm Msm7200A",
-  "ram": null,
+  "ram": "288 MB",
   "storage": null,
   "camera": "5 MP",
-  "battery": "1500 mAh",
+  "battery": null,
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "128 g",
+  "androidVersion": "Android 1",
+  "dimensions": "112 × 56.2 × 14.35 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · miniUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2009/hero-cdma.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Hero",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,15 +57,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "128 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "112 × 56.2 × 14.35 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.2\" TFT capacitive touchscreen, 65K colors, 480 × 320",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT capacitive touchscreen, 65K colors",
@@ -73,9 +81,19 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 1",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Msm7200A",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "288 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -97,12 +115,6 @@
       },
       "usb": {
         "value": "miniUSB 2.0",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1500 mAh",
         "source": "TechAPI"
       }
     }

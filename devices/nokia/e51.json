@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2\" TFT, 16M colors, 320 × 240",
   "processor": "Nokia Rapido Yawe",
-  "ram": null,
+  "ram": "70 MB / 130 MB",
   "storage": null,
   "camera": "2 MP",
   "battery": "1050 mAh",
@@ -21,15 +21,20 @@
   "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.0 · miniUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2007/e51.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_E51",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,13 +61,13 @@
     "body": {
       "weight": {
         "value": "100 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2\" TFT, 16M colors, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 16M colors",
@@ -76,6 +86,12 @@
       "chipset": {
         "value": "Nokia Rapido Yawe",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "70 MB / 130 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -103,7 +119,7 @@
     "battery": {
       "capacity": {
         "value": "1050 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

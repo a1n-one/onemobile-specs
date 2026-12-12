@@ -19,24 +19,28 @@
   "battery": "5000 mAh",
   "charging": "30 W Kabel · 15 W kabellos",
   "androidVersion": "Android 14",
-  "dimensions": "162 × 73.3 × 8.2 mm",
+  "dimensions": null,
   "weight": "192 g",
   "ipRating": "IP65/IP68",
   "connectivity": "Wi-Fi 7 · Bluetooth 5.4 · NFC · USB-C 3.2",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -57,6 +61,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2024/xperia-1-vi.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Xperia_1_VI",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -72,13 +81,9 @@
       }
     },
     "body": {
-      "dimensions": {
-        "value": "162 × 73.3 × 8.2 mm",
-        "source": "TechAPI"
-      },
       "weight": {
         "value": "192 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "ipRating": {
         "value": "IP65/IP68",
@@ -88,7 +93,7 @@
     "display": {
       "summary": {
         "value": "6.5\" AM-OLED, 2340 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "OLED",
@@ -114,11 +119,11 @@
       },
       "osVersions": {
         "value": "Android 14",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 3",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {

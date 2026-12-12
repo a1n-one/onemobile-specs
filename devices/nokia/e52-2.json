@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2.4\" Color TN-TFT LCD, 320 × 240",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1500 mAh",
@@ -24,7 +24,6 @@
   "confirmed": [],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
@@ -70,12 +69,6 @@
       "os": {
         "value": "Symbian",
         "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
       }
     },
     "battery": {

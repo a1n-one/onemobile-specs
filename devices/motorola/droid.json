@@ -7,25 +7,32 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "3.7\", 854 × 480",
   "processor": null,
   "ram": "256 MB",
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "1390 mAh",
   "charging": null,
   "androidVersion": "Android 2",
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "115.8 × 60 × 13.7 mm",
+  "weight": "169 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "androidVersion": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "TechAPI + Wikipedia",
+    "androidVersion": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -34,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2009/motorola-droid.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Droid",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,6 +60,22 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "115.8 × 60 × 13.7 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "169 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.7\", 854 × 480",
+        "source": "Wikipedia"
+      }
+    },
     "platform": {
       "os": {
         "value": "Android",
@@ -55,13 +83,19 @@
       },
       "osVersions": {
         "value": "Android 2",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "256 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1390 mAh",
+        "source": "Wikipedia"
       }
     }
   }

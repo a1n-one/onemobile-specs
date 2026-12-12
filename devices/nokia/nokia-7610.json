@@ -9,25 +9,30 @@
   "variant": null,
   "display": "2.15\" Color TN-TFT LCD, 208 × 176",
   "processor": "Ti Omap 1510",
-  "ram": null,
+  "ram": "8 MB / 32 MB",
   "storage": null,
   "camera": null,
   "battery": "900 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "109 × 53 × 19 mm",
   "weight": "118 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2004/nokia-7610-nokia-catalina.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_7610",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,9 +61,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "109 × 53 × 19 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "118 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -80,10 +94,16 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "8 MB / 32 MB",
+        "source": "Wikipedia"
+      }
+    },
     "battery": {
       "capacity": {
         "value": "900 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

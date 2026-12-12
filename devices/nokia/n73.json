@@ -12,25 +12,28 @@
   "ram": "64 MB",
   "storage": null,
   "camera": "3.15 MP",
-  "battery": "1100 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "110 × 49 × 19 mm",
   "weight": "116 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · Pop-Port 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/n73.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_N73",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -54,9 +62,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "110 × 49 × 19 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "116 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -86,7 +98,7 @@
     "memory": {
       "ram": {
         "value": "64 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -104,12 +116,6 @@
       },
       "usb": {
         "value": "Pop-Port 2.0",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1100 mAh",
         "source": "TechAPI"
       }
     }

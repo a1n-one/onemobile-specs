@@ -9,32 +9,29 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.43\" AM-OLED, 2400 × 1080",
+  "display": null,
   "processor": "Dimensity 900",
-  "ram": "8 GB",
+  "ram": null,
   "storage": "256 GB",
   "camera": "63.7 MP",
-  "battery": "4500 mAh",
+  "battery": null,
   "charging": "65 W Kabel",
-  "androidVersion": "Android 11",
+  "androidVersion": null,
   "dimensions": "160.6 × 73.2 × 7.81 mm",
-  "weight": "173 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 5.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -52,6 +49,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/find-x5-lite.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oppo_Find_X5",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -70,17 +72,9 @@
       "dimensions": {
         "value": "160.6 × 73.2 × 7.81 mm",
         "source": "TechAPI"
-      },
-      "weight": {
-        "value": "173 g",
-        "source": "TechAPI"
       }
     },
     "display": {
-      "summary": {
-        "value": "6.43\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "AM-OLED",
         "source": "TechAPI"
@@ -99,23 +93,15 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 11",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Dimensity 900",
         "source": "TechAPI"
       }
     },
     "memory": {
-      "ram": {
-        "value": "8 GB",
-        "source": "TechAPI"
-      },
       "storage": {
         "value": "256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -145,10 +131,6 @@
       }
     },
     "battery": {
-      "capacity": {
-        "value": "4500 mAh",
-        "source": "TechAPI"
-      },
       "wiredCharging": {
         "value": "65 W",
         "source": "TechAPI"

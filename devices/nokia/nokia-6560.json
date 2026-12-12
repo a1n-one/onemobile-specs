@@ -7,7 +7,7 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "1.5\", 128 × 128",
   "processor": null,
   "ram": null,
   "storage": null,
@@ -15,15 +15,18 @@
   "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "106 × 45 × 17.5 mm",
+  "weight": "83 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +35,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2003/nokia-6560.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_6610",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -40,6 +48,22 @@
       "year": {
         "value": 2003,
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "106 × 45 × 17.5 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "83 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "1.5\", 128 × 128",
+        "source": "Wikipedia"
       }
     }
   }

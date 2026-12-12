@@ -16,7 +16,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "5.7\"",
   "processor": "Snapdragon 845",
   "ram": "4 GB / 6 GB",
   "storage": "64 GB",
@@ -25,23 +25,30 @@
   "charging": "18 W Kabel · 9 W kabellos",
   "androidVersion": "Android 8",
   "dimensions": "153 × 72 × 11.1 mm",
-  "weight": null,
+  "weight": "198 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 3.1",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "ram",
+    "androidVersion",
+    "processor"
+  ],
   "fieldSources": {
-    "processor": "TechAPI",
-    "ram": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
     "storage": "TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -58,6 +65,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2018/xperia-xz2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xperia_XZ2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -75,7 +87,11 @@
     "body": {
       "dimensions": {
         "value": "153 × 72 × 11.1 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "198 g",
+        "source": "Wikipedia"
       },
       "ipRating": {
         "value": "IP68",
@@ -83,6 +99,10 @@
       }
     },
     "display": {
+      "summary": {
+        "value": "5.7\"",
+        "source": "Wikipedia"
+      },
       "type": {
         "value": "IPS LCD capacitive touchscreen, 16M colors",
         "source": "TechAPI"
@@ -99,17 +119,17 @@
       },
       "osVersions": {
         "value": "Android 8",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 845",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB",

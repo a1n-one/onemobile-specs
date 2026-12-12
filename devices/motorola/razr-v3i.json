@@ -15,20 +15,23 @@
   "battery": "710 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "53 × 98 × 13 mm",
   "weight": "100 g",
   "ipRating": null,
   "connectivity": "Bluetooth 1.2 · miniUSB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2005/razr-v3i.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Razr_V3",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,6 +56,10 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "53 × 98 × 13 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "100 g",
         "source": "TechAPI"
@@ -56,7 +68,7 @@
     "display": {
       "summary": {
         "value": "2.2\" TFT, 256K colors, 220 × 176",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 256K colors",

@@ -15,21 +15,23 @@
   "battery": "1050 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "120 g",
+  "dimensions": "101.5 × 50 × 18.6 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.0 · Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2007/s710.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_S710",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,15 +56,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "120 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "101.5 × 50 × 18.6 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.4\" TFT, 65K colors, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 65K colors",

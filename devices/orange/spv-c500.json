@@ -9,25 +9,29 @@
   "variant": null,
   "display": "2.2\" Color TN-TFT LCD, 220 × 176",
   "processor": "Texas Instruments Omap 730",
-  "ram": null,
+  "ram": "32 MB",
   "storage": null,
   "camera": null,
   "battery": "1050 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "103 g",
+  "dimensions": "108 × 46 × 18 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "Europe",
@@ -39,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/orange/2004/orange-spv-c500-htc-typhoon.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Typhoon",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -54,15 +63,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "103 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "108 × 46 × 18 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.2\" Color TN-TFT LCD, 220 × 176",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -83,10 +92,16 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "32 MB",
+        "source": "Wikipedia"
+      }
+    },
     "battery": {
       "capacity": {
         "value": "1050 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

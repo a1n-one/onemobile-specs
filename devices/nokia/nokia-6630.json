@@ -9,25 +9,30 @@
   "variant": null,
   "display": "2.15\" Color TN-TFT LCD, 208 × 176",
   "processor": "Texas Instruments Omap 1710",
-  "ram": null,
+  "ram": "10 MB",
   "storage": null,
   "camera": null,
   "battery": "900 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "110 × 60 × 20.6 mm",
   "weight": "127 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2004/nokia-6630-nokia-charlie.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_6630",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,15 +61,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "110 × 60 × 20.6 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "127 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.15\" Color TN-TFT LCD, 208 × 176",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -78,6 +92,12 @@
       "chipset": {
         "value": "Texas Instruments Omap 1710",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "10 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {

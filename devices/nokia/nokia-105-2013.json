@@ -12,20 +12,25 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "800 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "107 × 44.8 × 14.3 mm",
   "weight": "70 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -34,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2013/nokia-105-2013.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_105_(2013)",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,15 +59,25 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "107 × 44.8 × 14.3 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "70 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "1.45\", 128 × 128",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "800 mAh",
+        "source": "Wikipedia"
       }
     }
   }

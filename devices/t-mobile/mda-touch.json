@@ -9,25 +9,31 @@
   "variant": null,
   "display": "2.76\" Color TN-TFT LCD, 320 × 240",
   "processor": "Texas Instruments Omap 850",
-  "ram": null,
+  "ram": "64 MB / 128 MB / 256 MB",
   "storage": null,
   "camera": null,
   "battery": "1100 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "99.9 × 58 × 13.9 mm",
   "weight": "112 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "Western Europe"
@@ -38,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2007/t-mobile-mda-touch-htc-elf-300.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Touch",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,15 +64,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "99.9 × 58 × 13.9 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "112 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.76\" Color TN-TFT LCD, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -82,10 +97,16 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "64 MB / 128 MB / 256 MB",
+        "source": "Wikipedia"
+      }
+    },
     "battery": {
       "capacity": {
         "value": "1100 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

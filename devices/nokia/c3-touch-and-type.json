@@ -7,22 +7,27 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "2.4\"",
   "processor": null,
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "1050 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "111 × 47.5 × 11 mm",
+  "weight": "100 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
-  "fieldSources": {},
+  "fieldSources": {
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
+  },
   "markets": null,
   "sources": [
     {
@@ -30,8 +35,36 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/unknown/nokia-c3-touch-and-type.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_C3_Touch_and_Type",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
-  "specs": {}
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "111 × 47.5 × 11 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "100 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\"",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1050 mAh",
+        "source": "Wikipedia"
+      }
+    }
+  }
 }

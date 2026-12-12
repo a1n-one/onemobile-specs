@@ -15,13 +15,16 @@
   "battery": "6000 mAh",
   "charging": null,
   "androidVersion": "Android 9",
-  "dimensions": null,
+  "dimensions": "146.8 × 67.6 × 12.7 mm",
   "weight": "303 g",
   "ipRating": null,
   "connectivity": "Bluetooth 4.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "androidVersion"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
@@ -29,10 +32,11 @@
     "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -55,6 +59,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/unihertz/2020/titan-global-dual-sim-td-lte.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Unihertz_Titan",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -66,9 +75,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "146.8 × 67.6 × 12.7 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "303 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -92,7 +105,7 @@
       },
       "osVersions": {
         "value": "Android 9",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Helio P60",

@@ -9,28 +9,32 @@
   "variant": null,
   "display": "3.5\" AMOLED or LCD capacitive touchscreen, 256K colors, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "1 GB",
+  "ram": "256 MB / 512 MB",
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1250 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "110 g",
+  "androidVersion": "Android 2",
+  "dimensions": "116 × 56.5 × 11.8 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -49,6 +53,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/zte/2010/blade.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ZTE_Blade_V880",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -60,15 +69,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "110 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "116 × 56.5 × 11.8 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.5\" AMOLED or LCD capacitive touchscreen, 256K colors, 800 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "AMOLED or LCD capacitive touchscreen, 256K colors",
@@ -84,6 +93,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Msm7227 Snapdragon S1",
         "source": "TechAPI"
@@ -91,8 +104,8 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "256 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -120,7 +133,7 @@
     "battery": {
       "capacity": {
         "value": "1250 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

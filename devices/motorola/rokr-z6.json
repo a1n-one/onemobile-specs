@@ -7,16 +7,16 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "2.1\", 320 × 240",
   "processor": "Freescale Mxc275 30",
   "ram": null,
   "storage": null,
   "camera": "2 MP",
-  "battery": null,
+  "battery": "750 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "105.5 × 45.5 × 16 mm",
+  "weight": "115 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · miniUSB 2.0",
   "availableColors": [],
@@ -26,7 +26,11 @@
     "processor": "TechAPI",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -35,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2007/rokr-z6.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Z6",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -45,7 +54,21 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "105.5 × 45.5 × 16 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "115 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
+      "summary": {
+        "value": "2.1\", 320 × 240",
+        "source": "Wikipedia"
+      },
       "type": {
         "value": "TFT, 256K colors",
         "source": "TechAPI"
@@ -77,6 +100,12 @@
       "usb": {
         "value": "miniUSB 2.0",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "750 mAh",
+        "source": "Wikipedia"
       }
     }
   }

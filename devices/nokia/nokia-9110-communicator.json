@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "253 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
@@ -26,7 +26,6 @@
     "display": "TechAPI",
     "processor": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "releaseYear": "TechAPI"
   },
   "markets": [
@@ -40,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/1998/nokia-9110-communicator.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_9000_Communicator",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,12 +55,6 @@
       },
       "date": {
         "value": "1998-09-01",
-        "source": "TechAPI"
-      }
-    },
-    "body": {
-      "weight": {
-        "value": "253 g",
         "source": "TechAPI"
       }
     },

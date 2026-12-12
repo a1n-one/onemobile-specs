@@ -15,7 +15,7 @@
   "battery": "540 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "105 × 46 × 17 mm",
   "weight": "88 g",
   "ipRating": null,
   "connectivity": null,
@@ -26,7 +26,8 @@
     "display": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -35,6 +36,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/siemens/2001/sl45i.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Siemens_SL45",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -46,6 +52,10 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "105 × 46 × 17 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "88 g",
         "source": "TechAPI"

@@ -21,10 +21,13 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions"
+  ],
   "fieldSources": {
-    "dimensions": "TechAPI",
-    "weight": "TechAPI"
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -33,6 +36,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/ericsson/unknown/ericsson-r290.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ericsson_R290",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -40,11 +48,11 @@
     "body": {
       "dimensions": {
         "value": "162 × 62 × 39 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "350 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

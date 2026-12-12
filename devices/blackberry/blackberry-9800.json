@@ -7,7 +7,7 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "3.2\", 480 × 360",
   "processor": null,
   "ram": null,
   "storage": null,
@@ -15,15 +15,18 @@
   "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "111 × 62 × 14.6 mm",
+  "weight": "161.1 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +35,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2010/blackberry-9800.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Torch_9800",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -44,6 +52,22 @@
       "date": {
         "value": "2010-08-11",
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "111 × 62 × 14.6 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "161.1 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.2\", 480 × 360",
+        "source": "Wikipedia"
       }
     }
   }

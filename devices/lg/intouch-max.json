@@ -11,7 +11,7 @@
   "variant": null,
   "display": "2.99\" Color TN-TFT LCD, 480 × 320",
   "processor": "Qualcomm Msm7200A",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1500 mAh",
@@ -27,7 +27,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
@@ -80,12 +79,6 @@
       },
       "chipset": {
         "value": "Qualcomm Msm7200A",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

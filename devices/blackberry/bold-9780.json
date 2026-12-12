@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2.44\" TFT, 65K colors, 480 × 360",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1500 mAh",
@@ -24,7 +24,6 @@
   "confirmed": [],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -72,12 +71,6 @@
       "os": {
         "value": "BlackBerry OS",
         "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
       }
     },
     "mainCamera": {

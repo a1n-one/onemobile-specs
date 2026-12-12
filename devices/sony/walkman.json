@@ -16,7 +16,7 @@
   "variant": null,
   "display": null,
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1500 mAh",
@@ -30,7 +30,6 @@
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "ram": "TechAPI",
     "battery": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -73,12 +72,6 @@
       "os": {
         "value": "Android",
         "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
       }
     },
     "battery": {

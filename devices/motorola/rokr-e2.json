@@ -15,8 +15,8 @@
   "battery": "850 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "106 × 49.5 × 18 mm",
+  "weight": "115 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · miniUSB 2.0",
   "availableColors": [],
@@ -28,7 +28,9 @@
     "camera": "TechAPI",
     "battery": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2006/rokr-e2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Rokr_E2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -45,6 +52,16 @@
       "year": {
         "value": 2006,
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "106 × 49.5 × 18 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "115 g",
+        "source": "Wikipedia"
       }
     },
     "display": {

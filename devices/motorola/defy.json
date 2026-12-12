@@ -11,7 +11,7 @@
   "variant": null,
   "display": "3.67\" Color TN-TFT LCD, 854 × 480",
   "processor": "Texas Instruments Omap 3620",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1700 mAh",
@@ -27,7 +27,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -78,12 +77,6 @@
       },
       "chipset": {
         "value": "Texas Instruments Omap 3620",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

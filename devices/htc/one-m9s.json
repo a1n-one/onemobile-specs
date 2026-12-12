@@ -9,29 +9,33 @@
   "variant": null,
   "display": "5\" Super LCD3 capacitive touchscreen, 16M colors, 1920 × 1080",
   "processor": "Mediatek Helio X10 Mt6795M",
-  "ram": "2 GB",
-  "storage": "16 GB",
+  "ram": null,
+  "storage": null,
   "camera": "13 MP",
   "battery": "2840 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 5",
+  "dimensions": "144.6 × 69.7 × 9.61 mm",
   "weight": "158 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.1 · NFC · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -40,6 +44,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2015/one-m9s.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_One_M9",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,15 +60,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "144.6 × 69.7 × 9.61 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "158 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "5\" Super LCD3 capacitive touchscreen, 16M colors, 1920 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Super LCD3 capacitive touchscreen, 16M colors",
@@ -75,18 +88,12 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 5",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Mediatek Helio X10 Mt6795M",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "2 GB",
-        "source": "TechAPI"
-      },
-      "storage": {
-        "value": "16 GB",
         "source": "TechAPI"
       }
     },
@@ -127,7 +134,7 @@
     "battery": {
       "capacity": {
         "value": "2840 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

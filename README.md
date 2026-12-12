@@ -7,74 +7,74 @@ Die App lädt die Daten automatisch, damit niemand Specs eintippen muss.
 
 ## Inhalt
 
-Stand 2026-12-12: **6878 Geräte** von 92 Herstellern (4004 Smartphones, 2874 Tastenhandys).
+Stand 2026-12-12: **6880 Geräte** von 92 Herstellern (4005 Smartphones, 2875 Tastenhandys), davon 1248 mit bestätigten Werten.
 
-Apple, Samsung und Google Pixel: Werte aus den offiziellen Herstellerdatenblättern. Alle übrigen Marken: vorerst nur TechAPI (nicht bestätigt, siehe Regel 10).
+Herstellerdatenblätter: Apple, Samsung, Google Pixel, Xiaomi/Redmi/POCO, OnePlus. Übrige Marken: TechAPI, abgeglichen mit Wikipedia (Regel 11).
 
-| Hersteller | Geräte | davon mit Herstellerwerten bzw. bestätigt |
+| Hersteller | Geräte | davon mit bestätigten Werten |
 |---|---|---|
-| LG | 852 | 0 |
-| Motorola | 796 | 0 |
-| Nokia | 705 | 0 |
+| LG | 852 | 68 |
+| Motorola | 795 | 71 |
+| Nokia | 708 | 212 |
 | Samsung | 456 | 189 |
-| Alcatel | 454 | 0 |
-| HTC | 338 | 0 |
-| Sony Ericsson | 307 | 0 |
-| Philips | 185 | 0 |
-| Sony | 183 | 0 |
-| Xiaomi | 160 | 0 |
-| BlackBerry | 144 | 0 |
-| Huawei | 134 | 0 |
-| Sagem | 115 | 0 |
-| Panasonic | 111 | 0 |
-| Siemens | 104 | 0 |
-| Oppo | 101 | 0 |
+| Alcatel | 454 | 5 |
+| HTC | 339 | 96 |
+| Sony Ericsson | 307 | 78 |
+| Philips | 185 | 1 |
+| Sony | 167 | 64 |
+| Xiaomi | 157 | 119 |
+| BlackBerry | 144 | 29 |
+| Huawei | 133 | 31 |
+| Sagem | 115 | 2 |
+| Panasonic | 111 | 1 |
+| Siemens | 104 | 8 |
+| Oppo | 101 | 22 |
 | Allview | 95 | 0 |
-| T-Mobile | 93 | 0 |
+| T-Mobile | 93 | 22 |
+| ZTE | 82 | 2 |
 | Prestigio | 70 | 0 |
-| Vivo | 70 | 0 |
+| Vivo | 70 | 5 |
 | Wiko | 70 | 0 |
 | Archos | 63 | 0 |
-| Orange | 61 | 0 |
-| ZTE | 61 | 0 |
-| O2 | 58 | 0 |
-| Asus | 57 | 0 |
-| realme | 57 | 0 |
-| Vodafone | 56 | 0 |
+| Orange | 61 | 7 |
+| O2 | 58 | 4 |
+| realme | 57 | 11 |
+| Vodafone | 56 | 4 |
 | Apple | 55 | 55 |
-| Ericsson | 48 | 0 |
-| Honor | 44 | 0 |
-| Google | 43 | 34 |
-| Palm | 43 | 0 |
-| Ulefone | 37 | 0 |
-| Mitsubishi | 36 | 0 |
-| BenQ | 35 | 0 |
+| Asus | 55 | 10 |
+| Ericsson | 48 | 3 |
+| Honor | 44 | 11 |
+| Google | 43 | 35 |
+| Palm | 43 | 6 |
+| Ulefone | 37 | 1 |
+| Mitsubishi | 36 | 1 |
+| BenQ | 35 | 1 |
 | Doogee | 34 | 0 |
-| OnePlus | 34 | 0 |
-| HP | 29 | 0 |
-| Vertu | 25 | 0 |
+| OnePlus | 34 | 25 |
+| HP | 29 | 1 |
+| Vertu | 25 | 1 |
 | BenQ-Siemens | 24 | 0 |
-| Microsoft | 24 | 0 |
+| Microsoft | 24 | 11 |
 | Blackview | 23 | 0 |
 | Fujitsu Siemens | 23 | 0 |
-| Qtek | 23 | 0 |
-| Cat | 22 | 0 |
-| TCL | 20 | 0 |
-| BQ | 18 | 0 |
-| Sendo | 18 | 0 |
-| Lenovo | 16 | 0 |
-| Meizu | 16 | 0 |
-| Dell | 15 | 0 |
+| Qtek | 23 | 3 |
+| Cat | 22 | 1 |
+| TCL | 20 | 2 |
+| BQ | 18 | 4 |
+| Sendo | 18 | 3 |
+| Lenovo | 16 | 1 |
+| Meizu | 16 | 7 |
+| Dell | 15 | 2 |
 | Haier | 15 | 0 |
 | Sonim | 15 | 0 |
 | Emporia | 14 | 0 |
 | Energizer | 12 | 0 |
 | Infinix | 10 | 0 |
-| i-mate | 10 | 0 |
+| i-mate | 10 | 1 |
 | Benefon | 9 | 0 |
-| Nothing | 9 | 0 |
-| myPhone | 9 | 0 |
-| Fairphone | 8 | 0 |
+| Nothing | 9 | 3 |
+| myPhone | 9 | 1 |
+| Fairphone | 8 | 3 |
 | Ibm | 8 | 0 |
 | Mobira | 8 | 0 |
 | Toshiba | 8 | 0 |
@@ -83,7 +83,7 @@ Apple, Samsung und Google Pixel: Werte aus den offiziellen Herstellerdatenblätt
 | General Mobile | 6 | 0 |
 | Yota | 6 | 0 |
 | Fly | 5 | 0 |
-| INQ | 5 | 0 |
+| INQ | 5 | 4 |
 | Maxcom | 5 | 0 |
 | Acer | 4 | 0 |
 | HMD | 3 | 0 |
@@ -92,7 +92,7 @@ Apple, Samsung und Google Pixel: Werte aus den offiziellen Herstellerdatenblätt
 | NGM | 3 | 0 |
 | Neffos | 3 | 0 |
 | Tecno | 3 | 0 |
-| Unihertz | 3 | 0 |
+| Unihertz | 3 | 1 |
 | Coolpad | 2 | 0 |
 | Hagenuk | 2 | 0 |
 | Kruger&Matz | 2 | 0 |
@@ -178,6 +178,7 @@ Zusätzlich hat jedes Gerät ein ausführliches Datenblatt in Abschnitten: `laun
 7. **Samsung:** TechAPI hat pro Modell viele Datensätze (Speicher, Region, Importquelle). Verglichen wird der häufigste TechAPI-Wert. RAM/Speicher gelten als bestätigt, wenn der TechAPI-Wert eine der Wikipedia-Ausführungen ist. Bei mehreren Prozessoren (Exynos/Snapdragon) steht ein Hinweis in `note`.
 9. **Weitere Samsung-Modelle (Europa):** Ein Modell = eine Samsung-Modellnummern-Familie mit mindestens einer europäischen Variante (SM-…F/FN/B, GT-, SGH-). Werte aus Samsungs Spec-Tabellen, sonst TechAPI (dann als «TechAPI» markiert, nicht bestätigt). RAM/Speicher aus automatisch gelesenen Herstellertabellen nur, wenn TechAPI denselben Wert kennt. Vor 2013 bleiben RAM/Speicher leer, wenn nur TechAPI sie nennt.
 10. **Übrige Marken (alle ausser Apple, Samsung, Google Pixel):** Ein Modell = alle TechAPI-Datensätze mit gleichem bereinigtem Namen (ohne Region, Speicher, Edition, Modellcode). Aufgenommen wird ein Modell, wenn mindestens ein Datensatz den Markt «Europe» nennt; ohne Marktangabe nur bei Marken, die in Europa verkauft werden, und nur vor 2016. Modelle mit Betreiber-/Ländercodes ausserhalb Europas (z. B. Verizon, docomo, CN, US) und Tablets (ab 7") fallen weg. Widersprechen sich die Datensätze bei Akku, Gewicht, Display, Massen oder Chip, bleibt das Feld leer. Vor 2013 kein Speicher, RAM nur plausibel zum Jahr (vor 2010 ≤ 512 MB). Die Märkte stehen in `markets`. Herstellerwerte kommen Marke für Marke dazu (`tools/official_raw/<marke>.txt`, gelesen von den offiziellen Spec-Seiten): Stimmt der Herstellerwert mit TechAPI überein → `confirmed`. Fehlt TechAPI → Herstellerwert. Widerspruch: Masse, Gewicht, Akku und Displaygrösse nimmt der Hersteller; bei Chip, Auflösung, Speicher und Android bleibt TechAPI (mögliche Lesefehler). Jeder Widerspruch steht in `review/official_mismatch.json`.
+11. **Wikipedia-Abgleich (übrige Marken):** Für jedes Modell wird der passende englische Wikipedia-Artikel gesucht (Infobox, Erscheinungsjahr ±1). Gleiche Werte → `confirmed`. Widerspruch → Feld leer, Eintrag in `review/conflicts.json`. Nur Wikipedia → übernommen. Felder mit Herstellerwert bleiben unberührt. Bei Handys vor 2012 gilt «1 GB RAM» aus TechAPI als Platzhalter und wird weggelassen.
 8. **Faltbare:** Masse zugeklappt und aufgeklappt; nennt TechAPI nur das Aussendisplay, wird es zusätzlich angezeigt.
 
 ## Aktualisieren (monatlich)

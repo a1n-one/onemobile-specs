@@ -9,25 +9,28 @@
   "variant": null,
   "display": "3.2\" Color TN-TFT LCD, 640 × 360",
   "processor": null,
-  "ram": "1 GB",
+  "ram": "80 MB / 128 MB / 256 MB / 320 MB / 512 MB",
   "storage": null,
   "camera": null,
   "battery": "1320 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "113 g",
+  "dimensions": "111 × 51.7 × 15.5 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "Western Europe"
@@ -38,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2010/nokia-5228.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_5230",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,15 +61,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "113 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "111 × 51.7 × 15.5 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.2\" Color TN-TFT LCD, 640 × 360",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -80,14 +88,14 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "80 MB / 128 MB / 256 MB / 320 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1320 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

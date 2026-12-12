@@ -1,0 +1,168 @@
+{
+  "id": "lg/k-series-k40-2019",
+  "manufacturer": "LG",
+  "model": "K Series K40 2019",
+  "modelCodes": [
+    "LMX420AS",
+    "LMX420EM",
+    "LMX420HM",
+    "LMX420MM",
+    "LMX420PR",
+    "LMX420QM",
+    "LMX420QN",
+    "LMX420TM",
+    "X420AS",
+    "X420HM",
+    "X420MM",
+    "X420PR",
+    "X420QM",
+    "X420QN",
+    "X420TM"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.67\" Color IPS TFT LCD, 1440 × 720",
+  "processor": null,
+  "ram": "2 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": "13 MP",
+  "battery": null,
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "145 g",
+  "ipRating": null,
+  "connectivity": "Bluetooth 4.0 · USB Micro-AB",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "display": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "camera": "TechAPI",
+    "androidVersion": "TechAPI",
+    "weight": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Central America",
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "South America",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2019/lmx420em-k-series-k40-2019-td-lte-emea.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2019-03-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "145 g",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.67\" Color IPS TFT LCD, 1440 × 720",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "Color IPS TFT LCD display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "284 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "2 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "16 GB / 32 GB",
+        "source": "TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "15.9 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB Micro-AB",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "LMX420AS",
+          "LMX420EM",
+          "LMX420HM",
+          "LMX420MM",
+          "LMX420PR",
+          "LMX420QM",
+          "LMX420QN",
+          "LMX420TM",
+          "X420AS",
+          "X420HM",
+          "X420MM",
+          "X420PR",
+          "X420QM",
+          "X420QN",
+          "X420TM"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

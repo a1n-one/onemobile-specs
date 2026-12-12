@@ -20,27 +20,30 @@
   "ram": "6 GB / 8 GB",
   "storage": "128 GB / 256 GB",
   "camera": "40 + 20 + 8 MP",
-  "battery": "4200 mAh",
+  "battery": null,
   "charging": "40 W Kabel · 15 W kabellos",
-  "androidVersion": "Android 9",
+  "androidVersion": null,
   "dimensions": "157.8 × 72.3 × 8.6 mm",
   "weight": "189 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 3.1",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -62,6 +65,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2018/mate-20-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_Mate_20",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -79,7 +87,7 @@
       },
       "weight": {
         "value": "189 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "ipRating": {
         "value": "IP68",
@@ -105,23 +113,19 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 9",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Kirin 980",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -155,12 +159,6 @@
       },
       "usb": {
         "value": "3.1, Type-C 1.0 reversible connector, USB On-The-Go",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "4200 mAh",
         "source": "TechAPI"
       }
     },

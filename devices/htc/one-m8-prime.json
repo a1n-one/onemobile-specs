@@ -9,28 +9,29 @@
   "variant": null,
   "display": "5.5\" Super LCD3 capacitive touchscreen, 16M colors, 2560 × 1440",
   "processor": null,
-  "ram": "3 GB",
+  "ram": null,
   "storage": "32 GB",
   "camera": "4 MP",
-  "battery": "1500 mAh",
+  "battery": null,
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "150 g",
+  "androidVersion": "Android 4",
+  "dimensions": "146.4 × 70.6 × 9.4 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.0 · NFC · microUSB 2.0 (MHL TV-out), USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2014/one-m8-prime.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_One_(M8)",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,9 +56,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "150 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "146.4 × 70.6 × 9.4 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -73,16 +79,16 @@
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "Wikipedia"
       }
     },
     "memory": {
-      "ram": {
-        "value": "3 GB",
-        "source": "TechAPI"
-      },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -116,12 +122,6 @@
       },
       "usb": {
         "value": "microUSB 2.0 (MHL TV-out), USB Host",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1500 mAh",
         "source": "TechAPI"
       }
     }

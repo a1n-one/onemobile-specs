@@ -14,18 +14,22 @@
   "camera": null,
   "battery": "3500 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 8",
   "dimensions": null,
   "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "battery": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -34,6 +38,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/unknown/htc-exodus.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Exodus",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -41,13 +50,17 @@
     "display": {
       "summary": {
         "value": "6\"",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "platform": {
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 845",
@@ -57,7 +70,7 @@
     "battery": {
       "capacity": {
         "value": "3500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

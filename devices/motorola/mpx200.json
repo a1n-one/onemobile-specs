@@ -15,20 +15,23 @@
   "battery": "850 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "118 g",
+  "dimensions": "89 × 48 × 27 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "miniUSB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2003/mpx200.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_MPx200",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,15 +56,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "118 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "89 × 48 × 27 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.2\" Color TN-TFT LCD, 220 × 176",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 65k colors",
@@ -82,7 +90,7 @@
     "battery": {
       "capacity": {
         "value": "850 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

@@ -32,7 +32,8 @@
     "ram",
     "storage",
     "processor",
-    "ipRating"
+    "ipRating",
+    "androidVersion"
   ],
   "fieldSources": {
     "display": "Xiaomi (offiziell) + TechAPI",
@@ -41,7 +42,7 @@
     "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "Xiaomi (offiziell) + TechAPI",
     "weight": "Xiaomi (offiziell) + TechAPI",
     "ipRating": "Xiaomi (offiziell) + TechAPI",
@@ -72,6 +73,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2025/xiaomi-17.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_17",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -129,7 +135,7 @@
       },
       "osVersions": {
         "value": "Android 16",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 8 Elite Gen 5",

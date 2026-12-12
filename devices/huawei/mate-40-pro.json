@@ -13,32 +13,31 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.76\" AM-OLED, 2772 × 1344",
+  "display": null,
   "processor": "Kirin 9000",
   "ram": "8 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "50 + 20 + 12 MP",
-  "battery": "4400 mAh",
+  "battery": null,
   "charging": "66 W Kabel · 50 W kabellos",
-  "androidVersion": "Android 10",
-  "dimensions": "162.9 × 75.5 × 9.1 mm",
-  "weight": "212 g",
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.1",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -58,6 +57,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2020/huawei-mate-40-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_Mate_40",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -73,24 +77,12 @@
       }
     },
     "body": {
-      "dimensions": {
-        "value": "162.9 × 75.5 × 9.1 mm",
-        "source": "TechAPI"
-      },
-      "weight": {
-        "value": "212 g",
-        "source": "TechAPI"
-      },
       "ipRating": {
         "value": "IP68",
         "source": "TechAPI"
       }
     },
     "display": {
-      "summary": {
-        "value": "6.76\" AM-OLED, 2772 × 1344",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "OLED",
         "source": "TechAPI"
@@ -113,23 +105,19 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 10",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Kirin 9000",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -169,10 +157,6 @@
       }
     },
     "battery": {
-      "capacity": {
-        "value": "4400 mAh",
-        "source": "TechAPI"
-      },
       "wiredCharging": {
         "value": "66 W",
         "source": "TechAPI"

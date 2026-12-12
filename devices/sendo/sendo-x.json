@@ -9,7 +9,7 @@
   "variant": null,
   "display": "2.22\" Color TN-TFT LCD, 220 × 176",
   "processor": "Texas Instruments Omap 5910",
-  "ram": null,
+  "ram": "32 MB",
   "storage": null,
   "camera": null,
   "battery": "1050 mAh",
@@ -21,13 +21,17 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sendo/2003/sendo-x.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sendo_X",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,13 +62,13 @@
     "body": {
       "weight": {
         "value": "120 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.22\" Color TN-TFT LCD, 220 × 176",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -78,6 +87,12 @@
       "chipset": {
         "value": "Texas Instruments Omap 5910",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "32 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {

@@ -9,27 +9,31 @@
   "variant": null,
   "display": "2.1\" TFT, 65K colors, 208 × 176",
   "processor": "Ti Omap 1510",
-  "ram": null,
+  "ram": "8 MB",
   "storage": null,
   "camera": "1 MP",
   "battery": "900 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "108.6 × 53 × 20.9 mm",
   "weight": "120 g",
   "ipRating": null,
   "connectivity": "Bluetooth 1.1 · Pop-Port",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2004/6670.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_6670",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,9 +58,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "108.6 × 53 × 20.9 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "120 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -76,6 +89,12 @@
       "chipset": {
         "value": "Ti Omap 1510",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

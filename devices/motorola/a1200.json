@@ -9,26 +9,32 @@
   "variant": null,
   "display": "2.4\" TFT resistive touchscreen, 256K colors, 320 × 240",
   "processor": null,
-  "ram": null,
+  "ram": "8 MB",
   "storage": null,
   "camera": "2 MP",
   "battery": "850 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "95.7 × 51.7 × 21.5 mm",
   "weight": "122 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · miniUSB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2005/a1200.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Ming",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,15 +59,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "95.7 × 51.7 × 21.5 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "122 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.4\" TFT resistive touchscreen, 256K colors, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT resistive touchscreen, 256K colors",
@@ -71,6 +86,12 @@
       "os": {
         "value": "MOTOMAGX",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -94,7 +115,7 @@
     "battery": {
       "capacity": {
         "value": "850 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

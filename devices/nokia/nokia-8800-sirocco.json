@@ -12,11 +12,11 @@
   "ram": null,
   "storage": null,
   "camera": "2 MP",
-  "battery": "700 mAh",
+  "battery": null,
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "138 g",
+  "dimensions": "107 × 45 × 16.5 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 2.0",
   "availableColors": [],
@@ -25,10 +25,9 @@
   "fieldSources": {
     "display": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +36,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/8800-sirocco.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_8800",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,9 +52,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "138 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "107 × 45 × 16.5 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -78,12 +82,6 @@
     "comms": {
       "bluetooth": {
         "value": "Bluetooth 2.0, A2DP",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "700 mAh",
         "source": "TechAPI"
       }
     }

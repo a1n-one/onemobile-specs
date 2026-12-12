@@ -9,27 +9,30 @@
   "variant": null,
   "display": "2.2\" TFT, 65K colors, 260 × 240",
   "processor": "Intel Xscale Pxa272",
-  "ram": null,
+  "ram": "64 MB",
   "storage": null,
   "camera": "2 MP",
   "battery": "900 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "96 g",
+  "dimensions": "107 × 51 × 15 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · miniUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/blackberry/2007/pearl-8130.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Pearl",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,15 +57,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "96 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "107 × 51 × 15 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.2\" TFT, 65K colors, 260 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT, 65K colors",
@@ -76,6 +84,12 @@
       "chipset": {
         "value": "Intel Xscale Pxa272",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "64 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {

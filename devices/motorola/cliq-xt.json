@@ -9,28 +9,28 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "3.11\" Color TN-TFT LCD, 480 × 320",
+  "display": null,
   "processor": "Qualcomm Msm7200A",
-  "ram": "1 GB",
+  "ram": "256 MB / 512 MB",
   "storage": null,
   "camera": null,
   "battery": "1420 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "130 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -39,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2010/motorola-cliq-xt-mb501.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Cliq",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,17 +58,7 @@
         "source": "TechAPI"
       }
     },
-    "body": {
-      "weight": {
-        "value": "130 g",
-        "source": "TechAPI"
-      }
-    },
     "display": {
-      "summary": {
-        "value": "3.11\" Color TN-TFT LCD, 480 × 320",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "Color TN-TFT LCD display",
         "source": "TechAPI"
@@ -85,14 +80,14 @@
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "256 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {
       "capacity": {
         "value": "1420 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

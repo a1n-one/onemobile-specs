@@ -7,28 +7,36 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "5.5\", 1920 × 1080",
   "processor": "Qualcomm Snapdragon S4 Pro",
   "ram": "2 GB",
   "storage": "32 GB",
   "camera": "13 MP",
-  "battery": null,
+  "battery": "3140 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "androidVersion": "Android 4",
+  "dimensions": "150.2 × 76.1 × 9.4 mm",
+  "weight": "172 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.0 · NFC · microUSB 2.0 (SlimPort), USB Host",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +45,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2013/optimus-g-pro-e985.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_Optimus_G_Pro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -47,7 +60,21 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "150.2 × 76.1 × 9.4 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "172 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
+      "summary": {
+        "value": "5.5\", 1920 × 1080",
+        "source": "Wikipedia"
+      },
       "type": {
         "value": "True Full HD IPS Plus LCD capacitive touchscreen, 16M colors",
         "source": "TechAPI"
@@ -62,6 +89,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 4",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Snapdragon S4 Pro",
         "source": "TechAPI"
@@ -70,11 +101,11 @@
     "memory": {
       "ram": {
         "value": "2 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -109,6 +140,12 @@
       "usb": {
         "value": "microUSB 2.0 (SlimPort), USB Host",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3140 mAh",
+        "source": "Wikipedia"
       }
     }
   }

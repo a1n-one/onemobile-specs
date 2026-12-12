@@ -12,7 +12,7 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "400 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": "141 × 48 × 25 mm",
@@ -21,11 +21,15 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "dimensions"
+  ],
   "fieldSources": {
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "dimensions": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -34,6 +38,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/1996/nokia-8110-1996.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_8110",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -47,11 +56,17 @@
     "body": {
       "dimensions": {
         "value": "141 × 48 × 25 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "145 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "400 mAh",
+        "source": "Wikipedia"
       }
     }
   }

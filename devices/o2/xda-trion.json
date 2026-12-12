@@ -9,26 +9,32 @@
   "variant": null,
   "display": "2.76\" Color TN-TFT LCD, 320 × 240",
   "processor": "Samsung Sc32442",
-  "ram": null,
+  "ram": "64 MB / 128 MB",
   "storage": null,
   "camera": "2 MP",
   "battery": "1350 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "112.5 × 58 × 21.95 mm",
+  "weight": "176 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.0 · Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "Europe",
@@ -40,6 +46,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/o2/2006/xda-trion.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_TyTN",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -50,10 +61,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "112.5 × 58 × 21.95 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "176 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "2.76\" Color TN-TFT LCD, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT resistive touchscreen, 65K colors",
@@ -72,6 +93,12 @@
       "chipset": {
         "value": "Samsung Sc32442",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "64 MB / 128 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -99,7 +126,7 @@
     "battery": {
       "capacity": {
         "value": "1350 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

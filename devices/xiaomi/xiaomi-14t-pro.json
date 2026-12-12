@@ -13,12 +13,12 @@
   "variant": null,
   "display": "6.67\" AM-OLED, 2712 × 1220",
   "processor": "Dimensity 9300+",
-  "ram": "12 GB",
+  "ram": null,
   "storage": "256 GB / 512 GB / 1 TB / 1 TB",
   "camera": "50 MP",
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 14",
   "dimensions": "160.4 × 75.1 × 8.39 mm",
   "weight": "209 g",
   "ipRating": "IP68",
@@ -27,19 +27,22 @@
   "updatesUntil": null,
   "confirmed": [
     "weight",
-    "processor"
+    "processor",
+    "battery",
+    "display",
+    "storage"
   ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "Xiaomi (offiziell) + TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "weight": "Xiaomi (offiziell) + TechAPI",
     "releaseYear": "TechAPI",
     "dimensions": "Xiaomi (offiziell)",
-    "ipRating": "Xiaomi (offiziell)"
+    "ipRating": "Xiaomi (offiziell)",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -64,6 +67,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/14t-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_14T",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -95,7 +103,7 @@
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2712 × 1220",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "platform": {
@@ -103,19 +111,19 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 14",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Dimensity 9300+",
         "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
-      "ram": {
-        "value": "12 GB",
-        "source": "TechAPI"
-      },
       "storage": {
         "value": "256 GB / 512 GB / 1 TB / 1 TB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -137,7 +145,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

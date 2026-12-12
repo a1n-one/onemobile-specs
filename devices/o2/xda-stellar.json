@@ -9,27 +9,33 @@
   "variant": null,
   "display": "2.8\" TFT resistive touchscreen, 65K colors, 320 × 240",
   "processor": "Qualcomm Msm7200",
-  "ram": null,
+  "ram": "128 MB / 256 MB",
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1350 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "112 × 59 × 19 mm",
   "weight": "190 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11b/g · Bluetooth 2.0 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "Europe",
@@ -41,6 +47,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/o2/2007/xda-stellar.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_TyTN_II",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,15 +63,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "112 × 59 × 19 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "190 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "2.8\" TFT resistive touchscreen, 65K colors, 320 × 240",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT resistive touchscreen, 65K colors",
@@ -79,6 +94,12 @@
       "chipset": {
         "value": "Qualcomm Msm7200",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "128 MB / 256 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -106,7 +127,7 @@
     "battery": {
       "capacity": {
         "value": "1350 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

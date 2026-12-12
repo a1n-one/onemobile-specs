@@ -12,26 +12,31 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "2.2\", 320 × 240",
   "processor": null,
   "ram": null,
   "storage": null,
   "camera": "2 MP",
-  "battery": null,
+  "battery": "800 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": "99.8 × 50.6 × 13.8 mm",
-  "weight": null,
+  "weight": "118 g",
   "ipRating": null,
   "connectivity": "Bluetooth 1.2 · Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions"
+  ],
   "fieldSources": {
     "camera": "TechAPI",
-    "dimensions": "TechAPI",
+    "dimensions": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -40,6 +45,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2007/ke770-shine.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_Shine",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,10 +63,18 @@
     "body": {
       "dimensions": {
         "value": "99.8 × 50.6 × 13.8 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      },
+      "weight": {
+        "value": "118 g",
+        "source": "Wikipedia"
       }
     },
     "display": {
+      "summary": {
+        "value": "2.2\", 320 × 240",
+        "source": "Wikipedia"
+      },
       "type": {
         "value": "TFT, 256K colors",
         "source": "TechAPI"
@@ -82,6 +100,12 @@
       "usb": {
         "value": "Proprietary",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "800 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

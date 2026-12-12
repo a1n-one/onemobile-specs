@@ -9,25 +9,26 @@
   "variant": null,
   "display": "3.19\" Color TN-TFT LCD, 640 × 360",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1200 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "93 g",
+  "dimensions": "111 × 53 × 13 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": [
     "Europe",
@@ -40,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2011/nokia-600-nokia-cindy.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_600",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -55,9 +61,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "93 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "111 × 53 × 13 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -80,16 +86,10 @@
         "source": ""
       }
     },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
-      }
-    },
     "battery": {
       "capacity": {
         "value": "1200 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

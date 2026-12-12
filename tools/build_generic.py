@@ -37,7 +37,7 @@ NON_EU = re.compile(r"\b(verizon|sprint|at&t|at&amp;t|boost|cricket|metropcs|met
                     r"cn|us|jp|kr|in|latam|br|mx|na|tw|hk)\b", re.I)
 JP_KR_US_CODE = re.compile(r"^([A-Z]{1,2}\d{3}i[A-Z]*|[A-Z]{1,2}-\d{2}[A-Z]|\d{3}[A-Z]{1,2}|F\d{3}[LKS]|"
                            r"(VS|LS|MS|AS|US|VM|VN|LN|UN|AX|UX|CX|LX|MN|SCH|SPH|KX|SC|SH|SO|SHV|VX)\d{2,4}[A-Z]?)$")
-NOT_PHONE = re.compile(r"\b(tab|tablet|pad|mediapad|matepad|book|transformer|watch|band|glass|tv|router|hotspot|modem|dongle|"
+NOT_PHONE = re.compile(r"\b(tab|tablet|pad|mediapad|matepad|book|transformer|watch|smartwatch|band|glass|tv|router|hotspot|modem|dongle|"
                        r"mifi|pc|laptop|notebook|kids watch)\b", re.I)
 # Untermarken -> Hersteller
 PARENT = {"redmi": "xiaomi", "poco": "xiaomi"}
@@ -78,9 +78,9 @@ def clean_name(name, brand):
             n = n[len(pre) + 1:]
     if brand in ("redmi", "poco") and not n.lower().startswith(brand):
         n = f"{brand_label(brand) if brand == 'poco' else 'Redmi'} {n}"
-    if brand in ("lg", "motorola", "zte", "alcatel"):
+    if brand in ("lg", "motorola", "zte", "alcatel", "sony"):
         t = n.split()
-        cp = re.compile(r"[A-Z]{1,2}\d{3,4}[A-Z]{0,2}")
+        cp = re.compile(r"[A-Z]{1,3}\d{3,4}[A-Z]{0,2}")
         if len(t) > 1 and cp.fullmatch(t[0]) and not cp.fullmatch(t[1]):
             t = t[1:]
         if len(t) > 1 and cp.fullmatch(t[-1]) and not cp.fullmatch(t[0]):
@@ -224,6 +224,8 @@ def build_generic(tech_root, out_root, skip_names):
         rams = sorted({d["ram_gb"] for d in ds if plausible("ram", d.get("ram_gb"), dtype)})
         ram_max = 0.5 if (y or 0) < 2010 else 2 if (y or 0) < 2013 else 32
         rams = [x for x in rams if x <= ram_max]
+        if (y or 0) < 2012 and rams == [1]:
+            rams = []  # TechAPI-Platzhalter "1 GB" bei alten Handys
         if dtype == "FEATURE":
             rams = []
         stos = sorted({x for d in ds for x in (d.get("storage_options_gb") or []) if 0 < x <= 2048})
@@ -299,12 +301,15 @@ def build_generic(tech_root, out_root, skip_names):
         dev["sources"] = [{"name": "TechAPI", "url": f"{TECHAPI_REPO}/blob/main/{main['_path']}",
                            "license": "CC BY-SA 4.0", "attribution": "Data from TechAPI"}]
         dev["updated"] = today
+        tvals = dict(dims=dm if not cd else None, weight=wt, size=size if not c_size else None,
+                                    res=res if not cr else None, ram=rams, sto=stos, bat=bat, soc=soc if not cs else None,
+                                    android=osv[0][0] if osv else None, ip=dev["ipRating"], panel=pn if size else "")
         raw = load_raw(maker).get(canon(did.split("/", 1)[1]))
         if raw:
-            apply_raw(dev, raw, dict(dims=dm if not cd else None, weight=wt, size=size if not c_size else None,
-                                    res=res if not cr else None, ram=rams, sto=stos, bat=bat, soc=soc if not cs else None,
-                                    android=osv[0][0] if osv else None, ip=dev["ipRating"], panel=pn if size else ""),
-                      MISMATCH)
+            apply_raw(dev, raw, tvals, MISMATCH)
+        w = WIKI.get(did)
+        if w:
+            apply_wiki(dev, w, tvals, conflicts)
         path = f"devices/{did}.json"
         os.makedirs(os.path.join(out_root, "devices", maker), exist_ok=True)
         with open(os.path.join(out_root, path), "w", encoding="utf-8") as f:
@@ -398,6 +403,63 @@ def apply_raw(dev, o, t, mismatch):
     take("ipRating", o["ip"], t["ip"], lambda a, b: a == b, lambda v: v)
     if used:
         dev["sources"].insert(0, {"name": dev["manufacturer"], "url": o["url"], "license": "Herstellerangaben (Fakten)"})
+
+
+WIKI = json.load(open(os.path.join(os.path.dirname(__file__), "wiki_generic.json"), encoding="utf-8"))
+
+
+def apply_wiki(dev, w, t, conflicts):
+    """Wikipedia-Infobox gegen TechAPI: gleich -> confirmed; Widerspruch -> leer + review/conflicts.json;
+    nur Wikipedia -> übernehmen. Felder mit Herstellerwert bleiben unberührt."""
+    used = False
+    y = dev["releaseYear"] or 0
+
+    def chk(field, wv, tv, same, show):
+        nonlocal used
+        if wv in (None, [], ()) or "offiziell" in dev["fieldSources"].get(field, ""):
+            return
+        if tv in (None, [], ()):
+            dev[field] = show(wv); dev["fieldSources"][field] = "Wikipedia"; used = True
+        elif same(wv, tv):
+            if field not in dev["confirmed"]:
+                dev["confirmed"].append(field)
+            dev["fieldSources"][field] = "TechAPI + Wikipedia"; used = True
+        else:
+            dev[field] = None; dev["fieldSources"].pop(field, None); used = True
+            conflicts.append({"id": dev["id"], "field": field, "wikipedia": wv, "techapi": tv})
+
+    feat = dev["deviceType"] == "FEATURE"
+    chk("weight", plausible("weight", w.get("weight")), t["weight"], lambda a, b: abs(a - b) <= 1.5, lambda v: f"{v:g} g")
+    wd = w.get("dims")
+    chk("dimensions", plausible("dims", tuple(wd)) if wd and len(wd) == 3 else None, t["dims"],
+        lambda a, b: all(abs(p - q) <= .3 for p, q in zip(sorted(a), sorted(b))), fmt_dims)
+    chk("battery", plausible("battery", w.get("bat")), t["bat"], lambda a, b: abs(a - b) <= max(10, a * .01),
+        lambda v: f"{int(v)} mAh")
+    ws, wr = plausible("display", w.get("size")), w.get("res")
+    if ws and not (wr and t["res"] and tuple(sorted(wr)) != tuple(sorted(t["res"]))):
+        r = tuple(sorted(wr)) if wr else t["res"]
+        chk("display", ws, t["size"], lambda a, b: abs(a - b) <= .06,
+            lambda v: f"{v:g}\"" + (f" {t['panel']}" if t["panel"] else "") + (f", {r[1]} × {r[0]}" if r else ""))
+    ram_max = 0.5 if y < 2010 else 2 if y < 2013 else 32
+    wram = [x for x in (w.get("ram") or []) if 0 < x <= ram_max] if not feat else []
+    chk("ram", wram, t["ram"], lambda a, b: bool(set(a) & set(b)),
+        lambda v: " / ".join(fmt_gb(x) for x in sorted(v)))
+    if y >= 2013 and not feat:
+        wsto = [x for x in (w.get("sto") or []) if 8 <= x <= 2048]
+        chk("storage", wsto, t["sto"], lambda a, b: bool(set(a) & set(b)), fmt_storage)
+    if w.get("android") and dev["os"] == "ANDROID":
+        chk("androidVersion", str(w["android"]), t["android"], lambda a, b: a == b, lambda v: f"Android {v}")
+    if w.get("soc") and t["soc"]:
+        a, b = _n(w["soc"]), _n(t["soc"]).replace("qualcomm", "").replace("mediatek", "")
+        if b and b in a:
+            if "processor" not in dev["confirmed"]:
+                dev["confirmed"].append("processor")
+            if "offiziell" not in dev["fieldSources"].get("processor", ""):
+                dev["fieldSources"]["processor"] = "TechAPI + Wikipedia"
+            used = True
+    if used:
+        dev["sources"].append({"name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/" + w["t"].replace(" ", "_"),
+                               "license": "CC BY-SA 4.0"})
 
 
 def apply_official(dev, off):

@@ -15,7 +15,7 @@
   "variant": null,
   "display": null,
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "8 MP",
   "battery": null,
@@ -29,7 +29,6 @@
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -70,12 +69,6 @@
       "os": {
         "value": "Android",
         "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
       }
     },
     "mainCamera": {

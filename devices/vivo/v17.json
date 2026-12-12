@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "6.38\", 2340 × 1080",
   "processor": null,
   "ram": "8 GB",
   "storage": "128 GB / 256 GB",
@@ -15,22 +15,30 @@
   "battery": "4500 mAh",
   "charging": "18 W Kabel",
   "androidVersion": "Android 9",
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "159.3 × 75.2 × 8.7 mm",
+  "weight": "186.7 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": [
     "Asia",
@@ -45,6 +53,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2019/v17.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vivo_V17",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -59,7 +72,21 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "159.3 × 75.2 × 8.7 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "186.7 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
+      "summary": {
+        "value": "6.38\", 2340 × 1080",
+        "source": "Wikipedia"
+      },
       "type": {
         "value": "Super AMOLED capacitive touchscreen, 16M colors",
         "source": "TechAPI"
@@ -76,17 +103,17 @@
       },
       "osVersions": {
         "value": "Android 9",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -122,7 +149,7 @@
     "battery": {
       "capacity": {
         "value": "4500 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

@@ -9,7 +9,7 @@
   "variant": null,
   "display": "3.2\" TFT resistive touchscreen, 16M colors, 854 × 480",
   "processor": "Texas Instruments Omap 3430",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "5 MP",
   "battery": "1500 mAh",
@@ -25,7 +25,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
@@ -76,12 +75,6 @@
       },
       "chipset": {
         "value": "Texas Instruments Omap 3430",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

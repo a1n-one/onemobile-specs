@@ -9,25 +9,32 @@
   "variant": null,
   "display": "3.19\" Color TN-TFT LCD, 480 × 320",
   "processor": "Qualcomm Msm7200A",
-  "ram": null,
+  "ram": "192 MB / 288 MB",
   "storage": null,
   "camera": null,
   "battery": "1340 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 1",
+  "dimensions": "113 × 55.56 × 13.65 mm",
   "weight": "116 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2009/htc-magic-htc-sapphire-100.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Magic",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -51,15 +63,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "113 × 55.56 × 13.65 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "116 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "3.19\" Color TN-TFT LCD, 480 × 320",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color TN-TFT LCD display",
@@ -75,15 +91,25 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 1",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Qualcomm Msm7200A",
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "192 MB / 288 MB",
+        "source": "Wikipedia"
+      }
+    },
     "battery": {
       "capacity": {
         "value": "1340 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

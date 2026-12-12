@@ -9,25 +9,29 @@
   "variant": null,
   "display": "2.83\" Color TN-TFT LCD, 320 × 240",
   "processor": null,
-  "ram": null,
+  "ram": "64 MB",
   "storage": null,
   "camera": "1.3 MP",
   "battery": "1200 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": null,
+  "weight": "150 g",
   "ipRating": null,
   "connectivity": "Bluetooth Yes · Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/qtek/2004/s100.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Magician",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -44,6 +53,12 @@
       "year": {
         "value": 2004,
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "weight": {
+        "value": "150 g",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -64,6 +79,12 @@
       "os": {
         "value": "Windows Mobile/Phone",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "64 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -87,7 +108,7 @@
     "battery": {
       "capacity": {
         "value": "1200 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

@@ -34,11 +34,12 @@
     "display",
     "ram",
     "storage",
-    "androidVersion"
+    "androidVersion",
+    "processor"
   ],
   "fieldSources": {
     "display": "Xiaomi (offiziell) + TechAPI",
-    "processor": "TechAPI",
+    "processor": "TechAPI + Wikipedia",
     "ram": "Xiaomi (offiziell) + TechAPI",
     "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
@@ -69,6 +70,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/redmi-12c-top-edition.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_12C",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -114,7 +120,7 @@
       },
       "chipset": {
         "value": "Helio G85",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {

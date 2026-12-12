@@ -18,23 +18,27 @@
   "camera": "12 + 12 MP",
   "battery": "3400 mAh",
   "charging": "18 W Kabel",
-  "androidVersion": "Android 8",
+  "androidVersion": null,
   "dimensions": "154.9 × 74.8 × 7.6 mm",
   "weight": "175 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
+    "display": "TechAPI + Wikipedia",
+    "processor": "TechAPI + Wikipedia",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
@@ -52,6 +56,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2018/mi-8.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_Mi_8",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -75,7 +84,7 @@
     "display": {
       "summary": {
         "value": "6.21\" AM-OLED, 2248 × 1080",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Super AMOLED capacitive touchscreen, 16M colors",
@@ -91,13 +100,9 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 8",
-        "source": "TechAPI"
-      },
       "chipset": {
         "value": "Snapdragon 845",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "memory": {
@@ -107,7 +112,7 @@
       },
       "storage": {
         "value": "64 GB / 128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -147,7 +152,7 @@
     "battery": {
       "capacity": {
         "value": "3400 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

@@ -7,23 +7,27 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "2\", 320 × 240",
   "processor": null,
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "1230 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "106 × 47 × 20 mm",
+  "weight": "115 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -32,6 +36,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2006/sony-ericsson-k800.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_K800i",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -40,6 +49,28 @@
       "year": {
         "value": 2006,
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "106 × 47 × 20 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "115 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2\", 320 × 240",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1230 mAh",
+        "source": "Wikipedia"
       }
     }
   }

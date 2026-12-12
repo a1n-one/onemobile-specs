@@ -10,32 +10,33 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.7\" AM-OLED, 3216 × 1440",
+  "display": null,
   "processor": "Snapdragon 8 Gen 1",
   "ram": "8 GB / 12 GB / 16 GB",
   "storage": "256 GB / 512 GB",
   "camera": "50 + 50 + 13 MP",
-  "battery": "5000 mAh",
+  "battery": null,
   "charging": "80 W Kabel · 50 W kabellos",
   "androidVersion": "Android 12",
   "dimensions": "163.7 × 73.9 × 8.5 mm",
-  "weight": "218 g",
+  "weight": null,
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "TechAPI",
-    "weight": "TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -58,6 +59,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/find-x5-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oppo_Find_X5",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -73,18 +79,8 @@
         "value": "163.7 × 73.9 × 8.5 mm",
         "source": "TechAPI"
       },
-      "weight": {
-        "value": "218 g",
-        "source": "TechAPI"
-      },
       "ipRating": {
         "value": "IP68",
-        "source": "TechAPI"
-      }
-    },
-    "display": {
-      "summary": {
-        "value": "6.7\" AM-OLED, 3216 × 1440",
         "source": "TechAPI"
       }
     },
@@ -95,7 +91,7 @@
       },
       "osVersions": {
         "value": "Android 12",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 1",
@@ -105,11 +101,11 @@
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -125,12 +121,6 @@
         "value": [
           "32 MP"
         ],
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "5000 mAh",
         "source": "TechAPI"
       }
     },

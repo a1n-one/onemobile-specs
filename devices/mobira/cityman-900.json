@@ -12,7 +12,7 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "1000 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
@@ -22,7 +22,9 @@
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
-  "fieldSources": {},
+  "fieldSources": {
+    "battery": "Wikipedia"
+  },
   "markets": null,
   "sources": [
     {
@@ -30,8 +32,20 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/mobira/1987/mobira-cityman-900.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mobira_Cityman_900",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
-  "specs": {}
+  "specs": {
+    "battery": {
+      "capacity": {
+        "value": "1000 mAh",
+        "source": "Wikipedia"
+      }
+    }
+  }
 }

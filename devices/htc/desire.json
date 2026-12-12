@@ -11,24 +11,28 @@
   "variant": null,
   "display": null,
   "processor": null,
-  "ram": "1 GB",
+  "ram": "576 MB",
   "storage": null,
   "camera": "5 MP",
-  "battery": null,
+  "battery": "1400 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "androidVersion": "Android 2",
+  "dimensions": "119 × 60 × 11.9 mm",
+  "weight": "135 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +41,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2010/desire.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Desire",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,6 +58,16 @@
       "date": {
         "value": "2010-02-16",
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "119 × 60 × 11.9 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "135 g",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -65,12 +84,16 @@
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
       }
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
+        "value": "576 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -93,6 +116,12 @@
       "usb": {
         "value": "microUSB 2.0",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1400 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

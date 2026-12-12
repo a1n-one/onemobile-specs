@@ -7,7 +7,7 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": "3\" TFT capacitive touchscreen, 256K colors, 320 × 240",
+  "display": null,
   "processor": null,
   "ram": null,
   "storage": null,
@@ -21,11 +21,12 @@
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "dimensions": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
@@ -38,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2013/asha-502-dual-sim.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_Asha_series",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -59,10 +65,6 @@
       }
     },
     "display": {
-      "summary": {
-        "value": "3\" TFT capacitive touchscreen, 256K colors, 320 × 240",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "TFT capacitive touchscreen, 256K colors",
         "source": "TechAPI"
@@ -97,7 +99,7 @@
     "battery": {
       "capacity": {
         "value": "1010 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

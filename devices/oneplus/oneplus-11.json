@@ -72,6 +72,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2023/oneplus-11.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OnePlus_11",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",

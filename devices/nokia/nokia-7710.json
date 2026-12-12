@@ -9,27 +9,32 @@
   "variant": null,
   "display": "3.5\" TFT resistive touchscreen, 65K colors, 640 × 320",
   "processor": "Ti Omap 1510",
-  "ram": null,
+  "ram": "90 MB",
   "storage": null,
   "camera": "1 MP",
   "battery": "1300 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "128 × 69.5 × 19 mm",
   "weight": "189 g",
   "ipRating": null,
   "connectivity": "Bluetooth 1.2 · Pop-Port",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2004/7710.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_7710",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -49,9 +59,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "128 × 69.5 × 19 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "189 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -78,6 +92,12 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "90 MB",
+        "source": "Wikipedia"
+      }
+    },
     "mainCamera": {
       "modules": {
         "value": [
@@ -99,7 +119,7 @@
     "battery": {
       "capacity": {
         "value": "1300 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

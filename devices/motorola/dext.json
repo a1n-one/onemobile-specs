@@ -9,9 +9,9 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "3.1\" TFT capacitive touchscreen, 256K colors (65K effective), 480 × 320",
+  "display": null,
   "processor": "Qualcomm Msm7201A",
-  "ram": null,
+  "ram": "256 MB / 512 MB",
   "storage": null,
   "camera": "5 MP",
   "battery": "1420 mAh",
@@ -23,15 +23,18 @@
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
     "processor": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -40,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2009/dext-mb220.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_Cliq",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,14 +61,10 @@
     "body": {
       "weight": {
         "value": "163 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
-      "summary": {
-        "value": "3.1\" TFT capacitive touchscreen, 256K colors (65K effective), 480 × 320",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "TFT capacitive touchscreen, 256K colors (65K effective)",
         "source": "TechAPI"
@@ -78,6 +82,12 @@
       "chipset": {
         "value": "Qualcomm Msm7201A",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "256 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -105,7 +115,7 @@
     "battery": {
       "capacity": {
         "value": "1420 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

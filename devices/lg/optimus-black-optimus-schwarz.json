@@ -9,7 +9,7 @@
   "variant": null,
   "display": "4\" Color IPS TFT LCD, 800 × 480",
   "processor": "Ti Omap 3630",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1500 mAh",
@@ -25,7 +25,6 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
@@ -78,12 +77,6 @@
       },
       "chipset": {
         "value": "Ti Omap 3630",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },

@@ -7,24 +7,31 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "3.7\", 854 × 480",
   "processor": null,
-  "ram": null,
+  "ram": "512 MB",
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "1400 mAh",
   "charging": null,
   "androidVersion": "Android 2",
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "116.3 × 60.5 × 13.7 mm",
+  "weight": "169 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "androidVersion"
+  ],
   "fieldSources": {
-    "androidVersion": "TechAPI",
-    "releaseYear": "TechAPI"
+    "androidVersion": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -33,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2010/motorola-a955.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Droid_2",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -43,6 +55,22 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "116.3 × 60.5 × 13.7 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "169 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "3.7\", 854 × 480",
+        "source": "Wikipedia"
+      }
+    },
     "platform": {
       "os": {
         "value": "Android",
@@ -50,7 +78,19 @@
       },
       "osVersions": {
         "value": "Android 2",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "512 MB",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "1400 mAh",
+        "source": "Wikipedia"
       }
     }
   }

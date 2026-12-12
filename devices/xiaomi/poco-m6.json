@@ -17,7 +17,7 @@
   "camera": "50 MP",
   "battery": "5030 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 14",
   "dimensions": "168.6 × 76.28 × 8.3 mm",
   "weight": "205 g",
   "ipRating": null,
@@ -38,7 +38,8 @@
     "dimensions": "Xiaomi (offiziell)",
     "weight": "Xiaomi (offiziell)",
     "display": "Xiaomi (offiziell)",
-    "processor": "Xiaomi (offiziell)"
+    "processor": "Xiaomi (offiziell)",
+    "androidVersion": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -61,6 +62,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2023/m6.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_13",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -91,6 +97,10 @@
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 14",
+        "source": "Wikipedia"
       },
       "chipset": {
         "value": "Helio G91-Ultra",

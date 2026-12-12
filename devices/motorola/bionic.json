@@ -12,11 +12,11 @@
   "ram": "1 GB",
   "storage": null,
   "camera": null,
-  "battery": "1500 mAh",
+  "battery": null,
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
-  "weight": "160 g",
+  "androidVersion": "Android 2",
+  "dimensions": "127.5 × 66.9 × 10.9 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
@@ -25,10 +25,10 @@
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2011/motorola-bionic.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Droid_Bionic",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,9 +57,9 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "160 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "127.5 × 66.9 × 10.9 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
@@ -76,6 +81,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
+      },
       "chipset": {
         "value": "Ti Omap 4430",
         "source": "TechAPI"
@@ -84,13 +93,7 @@
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "1500 mAh",
-        "source": "TechAPI"
+        "source": "Wikipedia"
       }
     }
   }

@@ -9,26 +9,31 @@
   "variant": null,
   "display": "2.2\" TFD, 65K colors, 220 × 176",
   "processor": "Texas Instruments Omap 310",
-  "ram": null,
+  "ram": "4 MB",
   "storage": null,
   "camera": null,
   "battery": "1000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "109 × 56 × 19 mm",
   "weight": "116 g",
   "ipRating": null,
   "connectivity": "Bluetooth 1.1 · Proprietary",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/siemens/2003/sx1.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Siemens_SX1",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,9 +58,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "109 × 56 × 19 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "116 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -77,6 +91,12 @@
         "source": "TechAPI"
       }
     },
+    "memory": {
+      "ram": {
+        "value": "4 MB",
+        "source": "Wikipedia"
+      }
+    },
     "comms": {
       "bluetooth": {
         "value": "Bluetooth 1.1",
@@ -90,7 +110,7 @@
     "battery": {
       "capacity": {
         "value": "1000 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

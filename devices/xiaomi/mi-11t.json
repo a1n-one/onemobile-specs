@@ -30,7 +30,8 @@
     "display",
     "ram",
     "storage",
-    "processor"
+    "processor",
+    "androidVersion"
   ],
   "fieldSources": {
     "display": "Xiaomi (offiziell) + TechAPI",
@@ -40,7 +41,7 @@
     "camera": "TechAPI",
     "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "dimensions": "Xiaomi (offiziell) + TechAPI",
     "weight": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
@@ -65,6 +66,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/mi-11t.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_11T",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -114,7 +120,7 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Dimensity 1200-Ultra",

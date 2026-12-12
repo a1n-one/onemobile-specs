@@ -7,7 +7,7 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": "2.2\" TFT, 256K colors, 320 × 240",
+  "display": null,
   "processor": null,
   "ram": null,
   "storage": null,
@@ -15,20 +15,22 @@
   "battery": "930 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "92 × 46 × 17 mm",
   "weight": "100 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +39,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2008/w980.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_W980",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -52,16 +59,16 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "92 × 46 × 17 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "100 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
-      "summary": {
-        "value": "2.2\" TFT, 256K colors, 320 × 240",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "TFT, 256K colors",
         "source": "TechAPI"

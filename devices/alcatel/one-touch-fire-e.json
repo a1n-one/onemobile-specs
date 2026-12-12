@@ -11,25 +11,27 @@
   "variant": null,
   "display": "4.5\" Color IPS TFT LCD, 960 × 540",
   "processor": null,
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": null,
   "battery": "1700 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "150 g",
+  "dimensions": "129 × 63.5 × 8.2 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "TechAPI + Wikipedia",
+    "battery": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -38,6 +40,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-fire-e-ot-6015x.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alcatel_One_Touch_Fire_E",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -53,15 +60,15 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "150 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "129 × 63.5 × 8.2 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
       "summary": {
         "value": "4.5\" Color IPS TFT LCD, 960 × 540",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -72,16 +79,10 @@
         "source": "TechAPI"
       }
     },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
-        "source": "TechAPI"
-      }
-    },
     "battery": {
       "capacity": {
         "value": "1700 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "misc": {

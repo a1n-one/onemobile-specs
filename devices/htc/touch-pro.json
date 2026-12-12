@@ -9,25 +9,31 @@
   "variant": null,
   "display": "2.8\" TFT resistive touchscreen, 65K colors, 640 × 480",
   "processor": null,
-  "ram": null,
+  "ram": "288 MB / 512 MB",
   "storage": null,
   "camera": "3.15 MP",
   "battery": "1340 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "102 × 51 × 18 mm",
+  "weight": "158.9 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · miniUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -36,6 +42,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2008/touch-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Touch_Pro",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -46,10 +57,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "102 × 51 × 18 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "158.9 g",
+        "source": "Wikipedia"
+      }
+    },
     "display": {
       "summary": {
         "value": "2.8\" TFT resistive touchscreen, 65K colors, 640 × 480",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "type": {
         "value": "TFT resistive touchscreen, 65K colors",
@@ -64,6 +85,12 @@
       "os": {
         "value": "Windows Mobile/Phone",
         "source": ""
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "288 MB / 512 MB",
+        "source": "Wikipedia"
       }
     },
     "mainCamera": {
@@ -91,7 +118,7 @@
     "battery": {
       "capacity": {
         "value": "1340 mAh",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

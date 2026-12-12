@@ -16,13 +16,15 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": null,
+  "weight": "95 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
-  "fieldSources": {},
+  "fieldSources": {
+    "weight": "Wikipedia"
+  },
   "markets": null,
   "sources": [
     {
@@ -30,8 +32,20 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/unknown/sony-ericsson-t616.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sony_Ericsson_T610",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
-  "specs": {}
+  "specs": {
+    "body": {
+      "weight": {
+        "value": "95 g",
+        "source": "Wikipedia"
+      }
+    }
+  }
 }

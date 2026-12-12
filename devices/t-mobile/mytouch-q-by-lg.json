@@ -7,24 +7,28 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "3.5\", 480 × 320",
   "processor": null,
   "ram": "512 MB",
   "storage": null,
   "camera": null,
   "battery": null,
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 2",
   "dimensions": null,
   "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "display": "Wikipedia",
+    "androidVersion": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -33,6 +37,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/t-mobile/2010/t-mobile-mytouch-q-by-lg.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/T-Mobile_myTouch_by_LG",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -43,16 +52,26 @@
         "source": "TechAPI"
       }
     },
+    "display": {
+      "summary": {
+        "value": "3.5\", 480 × 320",
+        "source": "Wikipedia"
+      }
+    },
     "platform": {
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 2",
+        "source": "Wikipedia"
       }
     },
     "memory": {
       "ram": {
         "value": "512 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     }
   }

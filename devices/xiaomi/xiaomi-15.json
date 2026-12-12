@@ -32,7 +32,9 @@
     "ram",
     "storage",
     "processor",
-    "ipRating"
+    "ipRating",
+    "dimensions",
+    "androidVersion"
   ],
   "fieldSources": {
     "display": "Xiaomi (offiziell) + TechAPI",
@@ -42,8 +44,8 @@
     "camera": "TechAPI",
     "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
+    "dimensions": "TechAPI + Wikipedia",
     "weight": "Xiaomi (offiziell) + TechAPI",
     "ipRating": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
@@ -72,6 +74,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-15.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xiaomi_15",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -89,7 +96,7 @@
     "body": {
       "dimensions": {
         "value": "152.3 × 71.2 × 8.08 mm",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "weight": {
         "value": "192 g",
@@ -129,7 +136,7 @@
       },
       "osVersions": {
         "value": "Android 15",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 8 Elite",

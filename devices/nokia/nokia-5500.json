@@ -9,25 +9,29 @@
   "variant": null,
   "display": "1.73\" Color TN-TFT LCD, 208 × 208",
   "processor": "Texas Instruments Omap 1710",
-  "ram": null,
+  "ram": "8 MB",
   "storage": null,
   "camera": null,
   "battery": "860 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "107 × 45 × 18 mm",
   "weight": "103 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "TechAPI + Wikipedia",
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia",
+    "ram": "Wikipedia"
   },
   "markets": [
     "Europe",
@@ -39,6 +43,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2006/nokia-5500.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_5500_Sport",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -54,9 +63,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "107 × 45 × 18 mm",
+        "source": "Wikipedia"
+      },
       "weight": {
         "value": "103 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -81,6 +94,12 @@
       "chipset": {
         "value": "Texas Instruments Omap 1710",
         "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 MB",
+        "source": "Wikipedia"
       }
     },
     "battery": {

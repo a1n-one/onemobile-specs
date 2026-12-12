@@ -7,7 +7,7 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": "2.4\" TFT, 256K colors, 320 × 240",
+  "display": null,
   "processor": null,
   "ram": null,
   "storage": null,
@@ -15,20 +15,19 @@
   "battery": "800 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "111.5 g",
+  "dimensions": "101.5 × 51 × 16.8 mm",
+  "weight": null,
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
   "fieldSources": {
-    "display": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -37,6 +36,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2008/ks360.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LG_KS360",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -48,16 +52,12 @@
       }
     },
     "body": {
-      "weight": {
-        "value": "111.5 g",
-        "source": "TechAPI"
+      "dimensions": {
+        "value": "101.5 × 51 × 16.8 mm",
+        "source": "Wikipedia"
       }
     },
     "display": {
-      "summary": {
-        "value": "2.4\" TFT, 256K colors, 320 × 240",
-        "source": "TechAPI"
-      },
       "type": {
         "value": "TFT, 256K colors",
         "source": "TechAPI"

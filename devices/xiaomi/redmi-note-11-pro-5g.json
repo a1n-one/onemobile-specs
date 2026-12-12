@@ -28,11 +28,12 @@
   "confirmed": [
     "display",
     "storage",
-    "androidVersion"
+    "androidVersion",
+    "ram"
   ],
   "fieldSources": {
     "display": "Xiaomi (offiziell) + TechAPI",
-    "ram": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
@@ -64,6 +65,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-note-11-pro-5g-standard-edition-dual-sim-td-lte-jp-128gb-2201116sr.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Redmi_Note_11",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -123,7 +129,7 @@
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "64 GB / 128 GB / 256 GB",

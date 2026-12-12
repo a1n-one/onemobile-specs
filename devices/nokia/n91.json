@@ -12,7 +12,7 @@
   "ram": "64 MB",
   "storage": null,
   "camera": "2 MP",
-  "battery": null,
+  "battery": "970 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
@@ -21,15 +21,19 @@
   "connectivity": "Wi-Fi 802.11b/g · Bluetooth 1.2 (A2DP - 8 GB version only) · miniUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia"
   },
   "markets": [
     "Eastern Europe",
@@ -43,6 +47,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2005/n91.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_N91",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -56,7 +65,7 @@
     "body": {
       "weight": {
         "value": "164 g",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
@@ -86,7 +95,7 @@
     "memory": {
       "ram": {
         "value": "64 MB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -109,6 +118,12 @@
       "usb": {
         "value": "miniUSB 2.0",
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "970 mAh",
+        "source": "Wikipedia"
       }
     }
   }

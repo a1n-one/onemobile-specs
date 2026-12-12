@@ -15,7 +15,7 @@
   "ram": "4 GB / 6 GB",
   "storage": "64 GB / 128 GB",
   "camera": "16.3 MP",
-  "battery": "4045 mAh",
+  "battery": null,
   "charging": "20 W Kabel",
   "androidVersion": "Android 9",
   "dimensions": null,
@@ -24,14 +24,15 @@
   "connectivity": "Bluetooth 5.0 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
-    "battery": "TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
     "weight": "TechAPI",
@@ -52,6 +53,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/realme/2019/3-pro.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Realme_3",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -107,7 +113,7 @@
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       }
     },
     "mainCamera": {
@@ -137,12 +143,6 @@
       },
       "usb": {
         "value": "microUSB 2.0, USB On-The-Go",
-        "source": "TechAPI"
-      }
-    },
-    "battery": {
-      "capacity": {
-        "value": "4045 mAh",
         "source": "TechAPI"
       }
     },

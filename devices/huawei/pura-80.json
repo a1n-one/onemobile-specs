@@ -17,7 +17,7 @@
   "ram": "12 GB",
   "storage": "256 GB / 512 GB / 1 TB",
   "camera": null,
-  "battery": null,
+  "battery": "5600 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
@@ -26,14 +26,18 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "TechAPI + Wikipedia",
+    "storage": "TechAPI + Wikipedia",
     "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Wikipedia"
   },
   "markets": [
     "Africa",
@@ -53,6 +57,11 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2025/huawei-pura-80-dual-sim-td-lte-cn-1tb-hed-al00-huawei-hedy.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Huawei_Pura_80",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -100,11 +109,17 @@
     "memory": {
       "ram": {
         "value": "12 GB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
       },
       "storage": {
         "value": "256 GB / 512 GB / 1 TB",
-        "source": "TechAPI"
+        "source": "TechAPI + Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5600 mAh",
+        "source": "Wikipedia"
       }
     },
     "misc": {

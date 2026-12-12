@@ -7,22 +7,27 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": null,
+  "display": "2.4\", 320 × 240",
   "processor": null,
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": null,
+  "battery": "860 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "106.2 × 48.4 × 9.6 mm",
+  "weight": "77.4 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
-  "fieldSources": {},
+  "fieldSources": {
+    "weight": "Wikipedia",
+    "dimensions": "Wikipedia",
+    "battery": "Wikipedia",
+    "display": "Wikipedia"
+  },
   "markets": null,
   "sources": [
     {
@@ -30,8 +35,36 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/unknown/nokia-x3-touch-and-type.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nokia_X3_Touch_and_Type",
+      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
-  "specs": {}
+  "specs": {
+    "body": {
+      "dimensions": {
+        "value": "106.2 × 48.4 × 9.6 mm",
+        "source": "Wikipedia"
+      },
+      "weight": {
+        "value": "77.4 g",
+        "source": "Wikipedia"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "2.4\", 320 × 240",
+        "source": "Wikipedia"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "860 mAh",
+        "source": "Wikipedia"
+      }
+    }
+  }
 }

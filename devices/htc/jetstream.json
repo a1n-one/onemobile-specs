@@ -9,7 +9,7 @@
   "variant": null,
   "display": null,
   "processor": "Qualcomm Snapdragon S3",
-  "ram": "1 GB",
+  "ram": null,
   "storage": null,
   "camera": "8 MP",
   "battery": "7300 mAh",
@@ -24,7 +24,6 @@
   "confirmed": [],
   "fieldSources": {
     "processor": "TechAPI",
-    "ram": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "connectivity": "TechAPI",
@@ -64,12 +63,6 @@
       },
       "chipset": {
         "value": "Qualcomm Snapdragon S3",
-        "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "1 GB",
         "source": "TechAPI"
       }
     },
