@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.2\" IPS LCD capacitive touchscreen, 16M colors, 2246 × 1080",
+  "display": "6.2\" Color IPS TFT LCD, 2246 × 1080",
   "processor": "Helio P70",
   "ram": "4 GB",
   "storage": "64 GB",
@@ -67,7 +67,7 @@
     },
     "display": {
       "summary": {
-        "value": "6.2\" IPS LCD capacitive touchscreen, 16M colors, 2246 × 1080",
+        "value": "6.2\" Color IPS TFT LCD, 2246 × 1080",
         "source": "TechAPI"
       },
       "type": {

@@ -6,19 +6,19 @@
     "VN270"
   ],
   "releaseYear": 2010,
-  "deviceType": "PHONE",
-  "os": "ANDROID",
+  "deviceType": "FEATURE",
+  "os": null,
   "variant": null,
-  "display": "2.8\" Color TN-TFT LCD, 400 × 240",
+  "display": "2.8\" TFT touchscreen, 256K colors, 400 × 240",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
-  "ram": "19 MB",
+  "ram": null,
   "storage": null,
   "camera": "1.3 MP",
   "battery": "1000 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "125 g",
+  "weight": "123.9 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.1 · microUSB 2.0",
   "availableColors": [],
@@ -31,8 +31,7 @@
     "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI",
-    "ram": "Wikipedia"
+    "releaseYear": "TechAPI"
   },
   "markets": null,
   "sources": [
@@ -41,11 +40,6 @@
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2010/cosmos-touch-vn270.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
-    },
-    {
-      "name": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/LG_Cosmos",
-      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -58,13 +52,13 @@
     },
     "body": {
       "weight": {
-        "value": "125 g",
+        "value": "123.9 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "2.8\" Color TN-TFT LCD, 400 × 240",
+        "value": "2.8\" TFT touchscreen, 256K colors, 400 × 240",
         "source": "TechAPI"
       },
       "type": {
@@ -77,19 +71,9 @@
       }
     },
     "platform": {
-      "os": {
-        "value": "Android",
-        "source": ""
-      },
       "chipset": {
         "value": "Qualcomm Msm7227 Snapdragon S1",
         "source": "TechAPI"
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "19 MB",
-        "source": "Wikipedia"
       }
     },
     "mainCamera": {

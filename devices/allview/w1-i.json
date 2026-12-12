@@ -1,22 +1,22 @@
 {
-  "id": "alcatel/one-touch-m-pop",
-  "manufacturer": "Alcatel",
-  "model": "One Touch M'Pop",
+  "id": "allview/w1-i",
+  "manufacturer": "Allview",
+  "model": "W1 i",
   "modelCodes": [],
-  "releaseYear": 2013,
+  "releaseYear": 2014,
   "deviceType": "PHONE",
-  "os": "ANDROID",
+  "os": "WINDOWS",
   "variant": null,
-  "display": "4\" TFT capacitive touchscreen, 16M colors, 800 × 480",
-  "processor": "Mediatek Mt6575",
+  "display": "4.69\" Color IPS TFT LCD, 1280 × 720",
+  "processor": "Snapdragon 200",
   "ram": "1 GB",
-  "storage": null,
-  "camera": "5 MP",
-  "battery": "1400 mAh",
+  "storage": "8 GB",
+  "camera": "8 MP",
+  "battery": "1750 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "136.5 g",
+  "weight": "98.9 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
   "availableColors": [],
@@ -26,17 +26,20 @@
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
+    "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
-  "markets": null,
+  "markets": [
+    "Eastern Europe"
+  ],
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2013/one-touch-m-pop.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/allview/2014/w1i.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -45,37 +48,37 @@
   "specs": {
     "launch": {
       "year": {
-        "value": 2013,
+        "value": 2014,
         "source": "TechAPI"
       }
     },
     "body": {
       "weight": {
-        "value": "136.5 g",
+        "value": "98.9 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "4\" TFT capacitive touchscreen, 16M colors, 800 × 480",
+        "value": "4.69\" Color IPS TFT LCD, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {
-        "value": "TFT capacitive touchscreen, 16M colors",
+        "value": "IPS LCD capacitive touchscreen, 16M colors",
         "source": "TechAPI"
       },
       "density": {
-        "value": "233 ppi",
+        "value": "312 ppi",
         "source": "TechAPI"
       }
     },
     "platform": {
       "os": {
-        "value": "Android",
+        "value": "Windows Mobile/Phone",
         "source": ""
       },
       "chipset": {
-        "value": "Mediatek Mt6575",
+        "value": "Snapdragon 200",
         "source": "TechAPI"
       }
     },
@@ -83,23 +86,35 @@
       "ram": {
         "value": "1 GB",
         "source": "TechAPI"
+      },
+      "storage": {
+        "value": "8 GB",
+        "source": "TechAPI"
       }
     },
     "mainCamera": {
       "modules": {
         "value": [
-          "5 MP (Haupt)"
+          "8 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "2 MP"
         ],
         "source": "TechAPI"
       }
     },
     "comms": {
       "wlan": {
-        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "value": "Wi-Fi 802.11 b/g/n, hotspot",
         "source": "TechAPI"
       },
       "bluetooth": {
-        "value": "Bluetooth 4.0, A2DP",
+        "value": "Bluetooth 4.0, A2DP, EDR",
         "source": "TechAPI"
       },
       "usb": {
@@ -109,7 +124,7 @@
     },
     "battery": {
       "capacity": {
-        "value": "1400 mAh",
+        "value": "1750 mAh",
         "source": "TechAPI"
       }
     }

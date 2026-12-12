@@ -19,21 +19,24 @@
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "163.49 × 74.53 × 7.99 mm",
   "weight": "178.8 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Motorola (offiziell) + TechAPI",
     "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)"
   },
   "markets": [
     "Africa",
@@ -46,6 +49,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/moto-g/pmipmgo36m6/pmipmgo36m6",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-g04-2024-td-lte-latam-64gb-xt2421-2-motorola-lion.json",
@@ -66,6 +74,10 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163.49 × 74.53 × 7.99 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
         "value": "178.8 g",
         "source": "TechAPI"
@@ -108,7 +120,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

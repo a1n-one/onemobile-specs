@@ -11,7 +11,7 @@
   "os": "ANDROID",
   "variant": null,
   "display": null,
-  "processor": "Snapdragon 8 Plus Gen 1",
+  "processor": "Snapdragon 8+ Gen 1",
   "ram": "8 GB / 12 GB / 16 GB",
   "storage": "256 GB / 512 GB",
   "camera": "53.9 MP",
@@ -24,13 +24,18 @@
   "connectivity": "Bluetooth 5.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "Honor (offiziell) + TechAPI",
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Honor (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
@@ -49,6 +54,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-magic-vs/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/honor/2023/magic-vs.json",
@@ -84,18 +94,18 @@
         "source": "TechAPI"
       },
       "chipset": {
-        "value": "Snapdragon 8 Plus Gen 1",
-        "source": "TechAPI"
+        "value": "Snapdragon 8+ Gen 1",
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -117,7 +127,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "misc": {

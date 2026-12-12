@@ -1,0 +1,12 @@
+# Quelle: HMD Global Spezifikationsseiten, https://www.hmd.com ; automatisch gelesen 2026-12-12
+# key|pfad|höhe|breite|tiefe|gewicht|zoll|auflösung|ram|speicher|mAh|chip|android|ip|kabel_w|kabellos_w
+pulse|/en_int/hmd-pulse/specs|163.19|75.02|8.45|187|6.56||4|64|5000|Unisoc T606||IP52|10|
+pulse-pro|/en_int/hmd-pulse-pro/specs|163.19|75.02|8.55|196|6.56||6|128|5000|Unisoc T606||IP52|20|
+pulse-plus|/en_int/hmd-pulse-plus/specs|163.19|75.02|8.45|187|6.56||4|128|5000|Unisoc T606||IP52|10|
+skyline|/en_int/hmd-skyline/specs|159.84|75.66|8.9|209.5|6.55|2400x1080|8/12|128/256|4600|Snapdragon 7s Gen 2||IP54|33|
+fusion|/en_int/hmd-fusion/specs|164.15|75.5|8.32|202.5|6.56|1612x720|6|128|5000|Snapdragon 4 Gen 2||IP54|33|
+crest|/en_int/hmd-crest/specs|163.86|76.42|8.41|205|6.67||6|128|5000|Unisoc T760||IP52|33|
+crest-max|/en_int/hmd-crest-max/specs|163.86|76.42|8.41|205|6.56||8|256|5000|Unisoc T760||IP52|33|
+xr21|/en_int/hmd-xr-21/specs|168|78.58|10.45|231|6.49|2400x1080|6|128|4800|Snapdragon 695||IP68|33|
+arc|/en_int/hmd-arc/specs|166.4|76.9|8.95|185.4|6.52|1280x576|4|64|5000|Unisoc 9863A||IP52|10|
+aura|/en_int/hmd-aura/specs|163.86|75.51|8.9|175|6.56|1612x720|4|128|5000|Unisoc 9863A|||10|

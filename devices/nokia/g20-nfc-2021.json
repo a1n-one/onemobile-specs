@@ -15,21 +15,30 @@
   "battery": "5050 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "164.9 × 76 × 9.2 mm",
   "weight": "197 g",
-  "ipRating": null,
+  "ipRating": "IPX2",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)",
+    "ipRating": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -45,6 +54,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-g-20/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2021/nokia-g20-nfc-2021-lte-a-latam-128gb-hmd-ronin.json",
@@ -65,15 +79,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "164.9 × 76 × 9.2 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "197 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IPX2",
+        "source": "Nokia (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.5\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -91,23 +113,23 @@
       },
       "chipset": {
         "value": "Helio G35",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5050 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

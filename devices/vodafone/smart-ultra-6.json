@@ -1,13 +1,13 @@
 {
   "id": "vodafone/smart-ultra-6",
   "manufacturer": "Vodafone",
-  "model": "Smart Ultra 6",
+  "model": "Smart ultra 6",
   "modelCodes": [],
   "releaseYear": 2015,
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" Color IPS TFT LCD, 1920 × 1080",
+  "display": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1920 × 1080",
   "processor": "Qualcomm Snapdragon 615 Msm8939",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.5\" Color IPS TFT LCD, 1920 × 1080",
+        "value": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1920 × 1080",
         "source": "TechAPI"
       },
       "type": {

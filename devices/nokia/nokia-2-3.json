@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.18\" Color IPS TFT LCD, 1520 × 720",
+  "display": "6.2\" Color IPS TFT LCD, 1520 × 720",
   "processor": "Helio A22",
   "ram": "2 GB",
   "storage": "32 GB",
@@ -22,26 +22,26 @@
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
-    "weight",
     "dimensions",
+    "weight",
     "battery",
     "display",
     "ram",
     "storage",
-    "androidVersion",
-    "processor"
+    "processor",
+    "androidVersion"
   ],
   "fieldSources": {
-    "display": "TechAPI + Wikipedia",
-    "processor": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI + Wikipedia",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI + Wikipedia",
-    "dimensions": "TechAPI + Wikipedia",
-    "weight": "TechAPI + Wikipedia",
+    "dimensions": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -57,6 +57,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-2-3/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2020/2-3-lte.json",
@@ -80,17 +85,17 @@
     "body": {
       "dimensions": {
         "value": "157.69 × 75.41 × 8.68 mm",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "weight": {
         "value": "183 g",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "6.18\" Color IPS TFT LCD, 1520 × 720",
-        "source": "TechAPI + Wikipedia"
+        "value": "6.2\" Color IPS TFT LCD, 1520 × 720",
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -112,17 +117,17 @@
       },
       "chipset": {
         "value": "Helio A22",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "2 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -154,7 +159,7 @@
     "battery": {
       "capacity": {
         "value": "4000 mAh",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "5 W",

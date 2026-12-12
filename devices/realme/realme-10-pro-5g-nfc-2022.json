@@ -45,7 +45,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2023/oppo-realme-10-pro-5g-nfc-2022-top-edition-dual-sim-td-lte-v1-ru-256gb-rmx3687-bbk-r3686.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-realme-10-pro-5g-nfc-2022-top-edition-dual-sim-td-lte-v3-cn-256gb-rmx3687-bbk-r3686.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -55,6 +55,10 @@
     "launch": {
       "year": {
         "value": 2022,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2022-11-24",
         "source": "TechAPI"
       }
     },

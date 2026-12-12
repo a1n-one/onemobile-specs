@@ -15,7 +15,7 @@
   "battery": "3000 mAh",
   "charging": "10 W Kabel",
   "androidVersion": "Android 9",
-  "dimensions": "149 × 71.3 × 8.4 mm",
+  "dimensions": "148.95 × 71.3 × 8.39 mm",
   "weight": "161 g",
   "ipRating": null,
   "connectivity": "Bluetooth 4.2 · USB Micro-AB",
@@ -27,22 +27,22 @@
     "display",
     "ram",
     "storage",
-    "androidVersion",
-    "processor"
+    "processor",
+    "androidVersion"
   ],
   "fieldSources": {
-    "display": "TechAPI + Wikipedia",
-    "processor": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI + Wikipedia",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI + Wikipedia",
-    "weight": "TechAPI + Wikipedia",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI",
-    "dimensions": "Wikipedia"
+    "dimensions": "Nokia (offiziell)"
   },
   "markets": [
     "Asia",
@@ -54,6 +54,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-4-2/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2019/4-2-td-lte-latam-32gb.json",
@@ -80,18 +85,18 @@
     },
     "body": {
       "dimensions": {
-        "value": "149 × 71.3 × 8.4 mm",
-        "source": "Wikipedia"
+        "value": "148.95 × 71.3 × 8.39 mm",
+        "source": "Nokia (offiziell)"
       },
       "weight": {
         "value": "161 g",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "5.71\" Color IPS TFT LCD, 1520 × 720",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -113,17 +118,17 @@
       },
       "chipset": {
         "value": "Snapdragon 439",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "2 GB / 3 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "16 GB / 32 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -155,7 +160,7 @@
     "battery": {
       "capacity": {
         "value": "3000 mAh",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "10 W",

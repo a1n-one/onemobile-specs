@@ -10,30 +10,38 @@
   "display": "6.39\" Color IPS TFT LCD, 1560 × 720",
   "processor": "Snapdragon 662",
   "ram": "4 GB",
-  "storage": "64 GB",
+  "storage": "64 GB / 128 GB",
   "camera": "48 MP",
   "battery": "4000 mAh",
   "charging": "10 W Kabel",
   "androidVersion": "Android 11",
-  "dimensions": null,
+  "dimensions": "160.97 × 75.99 × 8.7 mm",
   "weight": "181 g",
   "ipRating": null,
   "connectivity": "Bluetooth 4.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)"
   },
   "markets": [
     "Asia",
@@ -47,6 +55,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-5-4/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2021/5-4-2021-lte-latam-64gb.json",
@@ -63,15 +76,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "160.97 × 75.99 × 8.7 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "181 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.39\" Color IPS TFT LCD, 1560 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -93,17 +110,17 @@
       },
       "chipset": {
         "value": "Snapdragon 662",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
-        "value": "64 GB",
-        "source": "TechAPI"
+        "value": "64 GB / 128 GB",
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -135,7 +152,7 @@
     "battery": {
       "capacity": {
         "value": "4000 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "10 W",

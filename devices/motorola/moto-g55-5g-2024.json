@@ -12,28 +12,32 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.49\" Color IPS TFT LCD, 2400 × 1080",
-  "processor": "Mediatek Dimensity 7025 Mt6855V Atza",
+  "processor": "Dimensity 7025",
   "ram": "4 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB",
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "182 g",
+  "dimensions": "161.56 × 73.82 × 8.09 mm",
+  "weight": "179 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "Motorola (offiziell) + TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "Motorola (offiziell) + TechAPI",
+    "weight": "Motorola (offiziell)",
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)"
   },
   "markets": [
     "Africa",
@@ -49,8 +53,13 @@
   ],
   "sources": [
     {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/moto-g/55-5g/pmipmhf39mn",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-g55-5g-2024-top-edition-global-dual-sim-td-lte-256gb-xt2435-2-motorola-taipei.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-g55-5g-2024-premium-edition-dual-sim-td-lte-cn-128gb-xt2435-3-motorola-taipei.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -63,14 +72,18 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2024-09-01",
+        "value": "2024-10-01",
         "source": "TechAPI"
       }
     },
     "body": {
+      "dimensions": {
+        "value": "161.56 × 73.82 × 8.09 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
-        "value": "182 g",
-        "source": "TechAPI"
+        "value": "179 g",
+        "source": "Motorola (offiziell)"
       }
     },
     "display": {
@@ -93,8 +106,8 @@
         "source": ""
       },
       "chipset": {
-        "value": "Mediatek Dimensity 7025 Mt6855V Atza",
-        "source": "TechAPI"
+        "value": "Dimensity 7025",
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "memory": {
@@ -110,7 +123,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "3.19\" Color TN-TFT LCD, 800 × 480",
+  "display": "3.2\" TFT resistive touchscreen, 65K colors, 800 × 480",
   "processor": "Qualcomm Msm7200A",
   "ram": null,
   "storage": null,
@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "117.5 g",
+  "weight": "117 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · miniUSB",
   "availableColors": [],
@@ -52,13 +52,13 @@
     },
     "body": {
       "weight": {
-        "value": "117.5 g",
+        "value": "117 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "3.19\" Color TN-TFT LCD, 800 × 480",
+        "value": "3.2\" TFT resistive touchscreen, 65K colors, 800 × 480",
         "source": "TechAPI"
       },
       "type": {

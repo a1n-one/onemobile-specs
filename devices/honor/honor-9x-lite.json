@@ -21,7 +21,7 @@
   "dimensions": null,
   "weight": null,
   "ipRating": null,
-  "connectivity": "Bluetooth 4.2 · USB Micro-AB",
+  "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -32,7 +32,6 @@
     "camera": "TechAPI",
     "battery": "TechAPI",
     "androidVersion": "TechAPI",
-    "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
   "markets": [

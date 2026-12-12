@@ -7,18 +7,18 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6\" Super LCD6 capacitive touchscreen, 16M colors, 2880 × 1440",
+  "display": "6\" Color PVA TFT LCD, 2880 × 1440",
   "processor": "Snapdragon 845",
   "ram": "6 GB",
   "storage": "128 GB",
-  "camera": "12 MP",
+  "camera": "12.2 MP",
   "battery": "3500 mAh",
   "charging": null,
   "androidVersion": "Android 8",
   "dimensions": null,
   "weight": null,
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 5.0 · 3.1, Type-C 1.0 reversible connector",
+  "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
@@ -69,7 +69,7 @@
     },
     "display": {
       "summary": {
-        "value": "6\" Super LCD6 capacitive touchscreen, 16M colors, 2880 × 1440",
+        "value": "6\" Color PVA TFT LCD, 2880 × 1440",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

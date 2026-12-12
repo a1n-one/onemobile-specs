@@ -14,24 +14,29 @@
   "ram": "4 GB / 6 GB",
   "storage": "64 GB / 128 GB",
   "camera": null,
-  "battery": "5000 mAh",
+  "battery": "4880 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "163.8 × 75.1 × 7.99 mm",
   "weight": "190 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
+    "battery": "Oppo (offiziell)",
+    "weight": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Africa",
@@ -43,6 +48,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-a/a77-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-a77-5g-2022-premium-edition-global-dual-sim-td-lte-128gb-cph2339-bbk-2339.json",
@@ -63,9 +73,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163.8 × 75.1 × 7.99 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
         "value": "190 g",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
@@ -95,17 +109,17 @@
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
-        "source": "TechAPI"
+        "value": "4880 mAh",
+        "source": "Oppo (offiziell)"
       }
     },
     "misc": {

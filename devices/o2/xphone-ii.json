@@ -4,10 +4,10 @@
   "model": "Xphone II",
   "modelCodes": [],
   "releaseYear": 2004,
-  "deviceType": "FEATURE",
-  "os": null,
+  "deviceType": "PHONE",
+  "os": "WINDOWS",
   "variant": null,
-  "display": "2.2\" TFT, 65K colors, 220 × 176",
+  "display": "2.24\" Color TN-TFT LCD, 220 × 176",
   "processor": "Texas Instruments Omap 730",
   "ram": null,
   "storage": null,
@@ -57,7 +57,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.2\" TFT, 65K colors, 220 × 176",
+        "value": "2.24\" Color TN-TFT LCD, 220 × 176",
         "source": "TechAPI"
       },
       "type": {
@@ -70,6 +70,10 @@
       }
     },
     "platform": {
+      "os": {
+        "value": "Windows Mobile/Phone",
+        "source": ""
+      },
       "chipset": {
         "value": "Texas Instruments Omap 730",
         "source": "TechAPI"

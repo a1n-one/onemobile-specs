@@ -17,24 +17,33 @@
   "androidVersion": "Android 12",
   "dimensions": "165.99 × 75.93 × 8.61 mm",
   "weight": "190 g",
-  "ipRating": null,
+  "ipRating": "IP52",
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ipRating": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -48,6 +57,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-g-60/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2022/g60-2022.json",
@@ -70,17 +84,21 @@
     "body": {
       "dimensions": {
         "value": "165.99 × 75.93 × 8.61 mm",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "weight": {
         "value": "190 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP52",
+        "source": "Nokia (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.58\" Color IPS TFT LCD, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -106,17 +124,17 @@
       },
       "chipset": {
         "value": "Snapdragon 695",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -148,7 +166,7 @@
     "battery": {
       "capacity": {
         "value": "4500 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "20 W",

@@ -73,7 +73,7 @@ def clean_name(name, brand):
         toks.pop()
     n = " ".join(toks).strip(" -/,")
     label = brand_label(brand)
-    for pre in {label, brand.replace("-", " "), "Xiaomi", "Google"}:
+    for pre in dict.fromkeys([label, brand.replace("-", " "), "Xiaomi", "Google"]):
         if n.lower().startswith(pre.lower() + " "):
             n = n[len(pre) + 1:]
     if brand in ("redmi", "poco") and not n.lower().startswith(brand):
@@ -139,7 +139,7 @@ def load_official(brand):
 def build_generic(tech_root, out_root, skip_names):
     today = datetime.date.today().isoformat()
     groups = collections.defaultdict(list)
-    for f in glob.glob(os.path.join(tech_root, "data/smartphone/*/*/*.json")):
+    for f in sorted(glob.glob(os.path.join(tech_root, "data/smartphone/*/*/*.json"))):
         brand = f.split(os.sep)[-3]
         if brand in SKIP_BRANDS:
             continue
@@ -330,10 +330,12 @@ _RAW = {}
 
 
 def canon(slug):
-    s = re.sub(r"-(5g|4g|nfc|base|20\d\d)(?=-|$)", "", slug)
-    s = re.sub(r"-(5g|4g|nfc|base|20\d\d)(?=-|$)", "", s)
+    s = re.sub(r"-(\d+(st|nd|rd|th)-gen)(?=-|$)", "", slug)
+    for _ in range(3):
+        s = re.sub(r"-(5g|4g|nfc|base|20\d\d)(?=-|$)", "", s)
     s = re.sub(r"^mi-(1[2-9])", r"xiaomi-\1", s)
-    return s.replace("pocophone-poco-", "poco-")
+    s = s.replace("pocophone-poco-", "poco-")
+    return s.replace("-", "")
 
 
 def load_raw(maker):
@@ -348,8 +350,11 @@ def load_raw(maker):
                 f += [""] * (16 - len(f))
                 num = lambda x: float(x) if x else None
                 lst = lambda x: sorted({float(v) for v in x.split("/") if v}) if x else None
-                _RAW[maker][canon(f[0])] = dict(url=ORIGIN.get(maker, "") + f[1],
-                    dims=(num(f[2]), num(f[3]), num(f[4])) if f[2] and f[3] and f[4] else None, weight=num(f[5]),
+                k = f[0]
+                if k.startswith(maker + "-") and re.match(r"[a-z]", k[len(maker) + 1:]):
+                    k = k[len(maker) + 1:]
+                _RAW[maker][canon(k)] = dict(url=ORIGIN.get(maker, "") + f[1],
+                    dims=plausible("dims", (num(f[2]), num(f[3]), num(f[4]))) if f[2] and f[3] and f[4] else None, weight=num(f[5]),
                     size=num(f[6]), res=res_key(f[7]) if f[7] else None, ram=lst(f[8]), sto=lst(f[9]), bat=num(f[10]),
                     soc=f[11] or None, android=f[12] or None, ip=f[13] or None, wired=num(f[14]), wireless=num(f[15]))
     return _RAW[maker]
@@ -393,7 +398,7 @@ def apply_raw(dev, o, t, mismatch):
             mismatch.append({"id": dev["id"], "field": "resolution", "official": o["res"], "techapi": t["res"], "url": o["url"]})
         else:
             take("display", o["size"], t["size"], close(lambda a: .06), show, True)
-    take("ram", o["ram"], t["ram"] or None, lambda a, b: bool(set(a) & set(b)),
+    if dev["deviceType"] != "FEATURE": take("ram", o["ram"], t["ram"] or None, lambda a, b: bool(set(a) & set(b)),
          lambda v: " / ".join(fmt_gb(x) for x in sorted(set(v) | set(t["ram"] or []))))
     take("storage", o["sto"], t["sto"] or None, lambda a, b: bool(set(a) & set(b)),
          lambda v: fmt_storage(sorted(set(v) | set(t["sto"] or []))))

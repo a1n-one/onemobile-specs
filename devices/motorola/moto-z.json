@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.47\" AM-OLED, 2560 × 1440",
+  "display": "5.5\" AMOLED capacitive touchscreen, 16M colors, 2560 × 1440",
   "processor": "Snapdragon 820",
   "ram": "4 GB",
   "storage": "32 GB / 64 GB",
@@ -81,7 +81,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.47\" AM-OLED, 2560 × 1440",
+        "value": "5.5\" AMOLED capacitive touchscreen, 16M colors, 2560 × 1440",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "SYMBIAN",
   "variant": null,
-  "display": "3.5\" Color TN-TFT LCD, 640 × 360",
+  "display": "3.5\" TFT resistive touchscreen, 16M colors, 640 × 360",
   "processor": null,
   "ram": "128 MB",
   "storage": null,
@@ -70,7 +70,7 @@
     },
     "display": {
       "summary": {
-        "value": "3.5\" Color TN-TFT LCD, 640 × 360",
+        "value": "3.5\" TFT resistive touchscreen, 16M colors, 640 × 360",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

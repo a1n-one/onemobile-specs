@@ -15,24 +15,30 @@
   "ram": "4 GB / 8 GB",
   "storage": "128 GB",
   "camera": null,
-  "battery": "5000 mAh",
+  "battery": "4880 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "163.8 × 75.1 × 7.99 mm",
   "weight": "188 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
+    "battery": "Oppo (offiziell)",
+    "weight": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Africa",
@@ -45,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-a/a78-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2023/oppo-a78-5g-2022-premium-edition-dual-sim-td-lte-in-v2-128gb-cph2495-bbk-2483.json",
@@ -61,15 +72,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163.8 × 75.1 × 7.99 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
         "value": "188 g",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.56\" Color IPS TFT LCD, 1612 × 720",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -93,17 +108,17 @@
     "memory": {
       "ram": {
         "value": "4 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
-        "source": "TechAPI"
+        "value": "4880 mAh",
+        "source": "Oppo (offiziell)"
       }
     },
     "misc": {

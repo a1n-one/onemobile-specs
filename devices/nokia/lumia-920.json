@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "4.49\" Color IPS TFT LCD, 1280 × 768",
+  "display": "4.5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 768",
   "processor": null,
   "ram": "1 GB",
   "storage": null,
@@ -75,7 +75,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.49\" Color IPS TFT LCD, 1280 × 768",
+        "value": "4.5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 768",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

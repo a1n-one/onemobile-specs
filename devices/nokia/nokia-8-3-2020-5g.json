@@ -8,31 +8,39 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.81\" Color IPS TFT LCD, 2400 × 1080",
-  "processor": null,
-  "ram": "6 GB",
-  "storage": "64 GB",
+  "processor": "Snapdragon 765G",
+  "ram": "6 GB / 8 GB",
+  "storage": "64 GB / 128 GB",
   "camera": "63.7 MP",
   "battery": "4500 mAh",
   "charging": "18 W Kabel",
   "androidVersion": "Android 10",
-  "dimensions": null,
+  "dimensions": "171.9 × 78.56 × 8.99 mm",
   "weight": "227 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)",
+    "processor": "Nokia (offiziell)"
   },
   "markets": [
     "Eastern Europe",
@@ -41,6 +49,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-8-3-5g/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2020/8-3-2020-5g-standard-edition-global-td-lte-64gb.json",
@@ -61,15 +74,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "171.9 × 78.56 × 8.99 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "227 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.81\" Color IPS TFT LCD, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -92,16 +109,20 @@
       "osVersions": {
         "value": "Android 10",
         "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 765G",
+        "source": "Nokia (offiziell)"
       }
     },
     "memory": {
       "ram": {
-        "value": "6 GB",
-        "source": "TechAPI"
+        "value": "6 GB / 8 GB",
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
-        "value": "64 GB",
-        "source": "TechAPI"
+        "value": "64 GB / 128 GB",
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -133,7 +154,7 @@
     "battery": {
       "capacity": {
         "value": "4500 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "18 W",

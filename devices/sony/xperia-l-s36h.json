@@ -38,7 +38,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2013/sony-xperia-l-s36h-c2105-sony-taoshan.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony/2013/sony-xperia-l-s36h-c2104-sony-taoshan.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -51,7 +51,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2013-04-01",
+        "value": "2013-05-23",
         "source": "TechAPI"
       }
     },

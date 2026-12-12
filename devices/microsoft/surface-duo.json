@@ -52,7 +52,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/microsoft/2020/surface-duo-td-lte-us-256gb.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/microsoft/2020/surface-duo-td-lte-us-128gb.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     },

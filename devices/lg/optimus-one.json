@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "3.2\" TFT capacitive touchscreen, 256K colors, 480 × 320",
+  "display": "3.19\" Color TN-TFT LCD, 480 × 320",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
   "ram": "512 MB",
   "storage": null,
@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": "113.5 × 59 × 13.3 mm",
-  "weight": "129 g",
+  "weight": "129.8 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · microUSB",
   "availableColors": [],
@@ -65,13 +65,13 @@
         "source": "Wikipedia"
       },
       "weight": {
-        "value": "129 g",
+        "value": "129.8 g",
         "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
-        "value": "3.2\" TFT capacitive touchscreen, 256K colors, 480 × 320",
+        "value": "3.19\" Color TN-TFT LCD, 480 × 320",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

@@ -47,7 +47,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-realme-gt2-5g-2022-premium-edition-dual-sim-td-lte-in-256gb-rmx3312-bbk-r3310.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-realme-gt2-5g-2022-premium-edition-dual-sim-td-lte-cn-256gb-rmx3310-bbk-r3310.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -60,7 +60,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2022-03-01",
+        "value": "2022-01-07",
         "source": "TechAPI"
       }
     },

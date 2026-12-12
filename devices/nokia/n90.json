@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "SYMBIAN",
   "variant": null,
-  "display": "2.15\" Color TN-TFT LCD, 416 × 352",
+  "display": "2.1\" TFT, 256K colors, 416 × 352",
   "processor": "Texas Instruments Omap 1710",
   "ram": "48 MB",
   "storage": null,
@@ -73,7 +73,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.15\" Color TN-TFT LCD, 416 × 352",
+        "value": "2.1\" TFT, 256K colors, 416 × 352",
         "source": "TechAPI"
       },
       "type": {

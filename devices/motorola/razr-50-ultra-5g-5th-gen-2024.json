@@ -26,14 +26,16 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "Motorola (offiziell) + TechAPI",
     "releaseYear": "TechAPI"
   },
   "markets": [
@@ -50,6 +52,11 @@
     "Worldwide"
   ],
   "sources": [
+    {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/razr/50-ultra/pmipmgs37ms",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-razr-50-ultra-5g-5th-gen-2024-top-edition-td-lte-cn-1tb-xt2451-4-motorola-arcfox.json",
@@ -72,7 +79,7 @@
     "body": {
       "weight": {
         "value": "189 g",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "display": {

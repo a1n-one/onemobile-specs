@@ -1,13 +1,13 @@
 {
   "id": "panasonic/eluga-power",
   "manufacturer": "Panasonic",
-  "model": "ELUGA Power",
+  "model": "Eluga Power",
   "modelCodes": [],
   "releaseYear": 2012,
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5\" Color TN-TFT LCD, 1280 × 720",
+  "display": "5\" LCD capacitive touchscreen, 16M colors, 1280 × 720",
   "processor": null,
   "ram": "1 GB",
   "storage": null,
@@ -59,7 +59,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" Color TN-TFT LCD, 1280 × 720",
+        "value": "5\" LCD capacitive touchscreen, 16M colors, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

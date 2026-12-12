@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "2.52\" Color TN-TFT LCD, 320 × 320",
+  "display": "2.5\" TFT resistive touchscreen, 65K colors, 320 × 320",
   "processor": null,
   "ram": null,
   "storage": null,
@@ -55,7 +55,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.52\" Color TN-TFT LCD, 320 × 320",
+        "value": "2.5\" TFT resistive touchscreen, 65K colors, 320 × 320",
         "source": "TechAPI"
       },
       "type": {

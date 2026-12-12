@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5\" Super LCD capacitive touchscreen, 16M colors, 1920 × 1080",
+  "display": "5\" Color PVA TFT LCD, 1920 × 1080",
   "processor": "Mediatek Helio X10 Mt6795M",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -60,7 +60,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" Super LCD capacitive touchscreen, 16M colors, 1920 × 1080",
+        "value": "5\" Color PVA TFT LCD, 1920 × 1080",
         "source": "TechAPI"
       },
       "type": {

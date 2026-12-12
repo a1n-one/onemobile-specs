@@ -22,7 +22,7 @@
   "dimensions": "131.9 × 68.2 × 9.1 mm",
   "weight": "125 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 3.0 · microUSB 2.0",
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · NFC · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
@@ -48,7 +48,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2012/optimus-l9-p769.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2012/optimus-l9-p760.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     },
@@ -82,7 +82,7 @@
         "source": "TechAPI"
       },
       "density": {
-        "value": "245 ppi",
+        "value": "234 ppi",
         "source": "TechAPI"
       }
     },
@@ -116,11 +116,15 @@
     },
     "comms": {
       "wlan": {
-        "value": "Wi-Fi 802.11 a/b/g/n, dual-band, Wi-Fi Direct, hotspot, DLNA",
+        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot, DLNA",
         "source": "TechAPI"
       },
       "bluetooth": {
         "value": "Bluetooth 3.0, A2DP, EDR",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
         "source": "TechAPI"
       },
       "usb": {

@@ -33,7 +33,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2014/lg-x147-l-series-iii-l60-dual.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2014/lg-x145-l-series-iii-l60-dual.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

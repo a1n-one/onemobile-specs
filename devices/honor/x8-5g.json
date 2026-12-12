@@ -14,33 +14,32 @@
   "ram": "6 GB",
   "storage": "128 GB",
   "camera": null,
-  "battery": "5000 mAh",
+  "battery": "4000 mAh",
   "charging": null,
   "androidVersion": "Android 11",
-  "dimensions": "163.66 × 75.13 × 8.68 mm",
+  "dimensions": "163.4 × 74.7 × 7.45 mm",
   "weight": "194 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
-    "weight",
-    "battery",
-    "display",
     "ram",
     "storage",
+    "weight",
+    "display",
     "processor"
   ],
   "fieldSources": {
     "display": "TechAPI + Wikipedia",
     "processor": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
-    "battery": "TechAPI + Wikipedia",
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
+    "battery": "Honor (offiziell)",
     "weight": "TechAPI + Wikipedia",
     "releaseYear": "TechAPI",
-    "dimensions": "Wikipedia",
-    "androidVersion": "Wikipedia"
+    "dimensions": "Honor (offiziell)",
+    "androidVersion": "Honor (offiziell)"
   },
   "markets": [
     "Asia",
@@ -50,6 +49,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-x8/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/huawei-honor-x8-5g-premium-global-dual-sim-td-lte-128gb-vne-n41-huawei-vinnie-b.json",
@@ -76,8 +80,8 @@
     },
     "body": {
       "dimensions": {
-        "value": "163.66 × 75.13 × 8.68 mm",
-        "source": "Wikipedia"
+        "value": "163.4 × 74.7 × 7.45 mm",
+        "source": "Honor (offiziell)"
       },
       "weight": {
         "value": "194 g",
@@ -105,7 +109,7 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "Wikipedia"
+        "source": "Honor (offiziell)"
       },
       "chipset": {
         "value": "Snapdragon 480 Plus",
@@ -115,17 +119,17 @@
     "memory": {
       "ram": {
         "value": "6 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
-        "source": "TechAPI + Wikipedia"
+        "value": "4000 mAh",
+        "source": "Honor (offiziell)"
       }
     },
     "misc": {

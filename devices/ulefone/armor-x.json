@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1440 × 720",
+  "display": "5.5\" Color IPS TFT LCD, 1440 × 720",
   "processor": "Mediatek Mt6739",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -18,7 +18,7 @@
   "dimensions": null,
   "weight": "256 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 a/b/g/n · Bluetooth 4.1 · NFC · microUSB 2.0",
+  "connectivity": "Bluetooth 4.1 · USB Micro-B (Micro-USB)",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -63,7 +63,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1440 × 720",
+        "value": "5.5\" Color IPS TFT LCD, 1440 × 720",
         "source": "TechAPI"
       },
       "type": {

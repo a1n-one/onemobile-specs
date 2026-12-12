@@ -51,7 +51,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-pop-2-4-5-ot-5042g-lte-a.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-pop-2-4-5-ot-5042a-lte-a.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

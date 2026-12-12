@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1920 × 1080",
+  "display": "5.47\" Color IPS TFT LCD, 1920 × 1080",
   "processor": "Snapdragon 625",
   "ram": "4 GB",
   "storage": "32 GB",
@@ -20,7 +20,7 @@
   "dimensions": "155.7 × 75.4 × 8.1 mm",
   "weight": "167 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 b/g/n/ac · Bluetooth 4.2 · NFC · 2.0, Type-C 1.0 reversible connector",
+  "connectivity": "Bluetooth 4.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
@@ -88,7 +88,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1920 × 1080",
+        "value": "5.47\" Color IPS TFT LCD, 1920 × 1080",
         "source": "TechAPI"
       },
       "type": {

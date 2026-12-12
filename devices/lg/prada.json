@@ -14,14 +14,14 @@
   "processor": null,
   "ram": null,
   "storage": null,
-  "camera": "5 MP",
+  "camera": "2 MP",
   "battery": null,
   "charging": null,
   "androidVersion": null,
   "dimensions": "98.8 × 54 × 12 mm",
   "weight": "85 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.1 · 2.0",
+  "connectivity": "Bluetooth 2.0 · 2.0",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -37,7 +37,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2008/kf900-prada.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2007/ke850-prada.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     },
@@ -82,18 +82,14 @@
     "mainCamera": {
       "modules": {
         "value": [
-          "5 MP (Haupt)"
+          "2 MP (Haupt)"
         ],
         "source": "TechAPI"
       }
     },
     "comms": {
-      "wlan": {
-        "value": "Wi-Fi 802.11 b/g",
-        "source": "TechAPI"
-      },
       "bluetooth": {
-        "value": "Bluetooth 2.1, A2DP",
+        "value": "Bluetooth 2.0, A2DP",
         "source": "TechAPI"
       },
       "usb": {

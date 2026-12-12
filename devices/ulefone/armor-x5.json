@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1440 × 720",
+  "display": "5.5\" Color IPS TFT LCD, 1440 × 720",
   "processor": "Helio P23",
   "ram": "3 GB",
   "storage": "32 GB",
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1440 × 720",
+        "value": "5.5\" Color IPS TFT LCD, 1440 × 720",
         "source": "TechAPI"
       },
       "type": {

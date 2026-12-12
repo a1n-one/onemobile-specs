@@ -1,9 +1,9 @@
 {
-  "id": "sagem/myv-55",
+  "id": "sagem/my-x-2",
   "manufacturer": "Sagem",
-  "model": "myV-55",
+  "model": "MY X-2",
   "modelCodes": [],
-  "releaseYear": 2004,
+  "releaseYear": 2003,
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
@@ -12,11 +12,11 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": "920 mAh",
+  "battery": "1500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "97 g",
+  "dimensions": "98 × 42 × 19 mm",
+  "weight": "89 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
@@ -24,6 +24,7 @@
   "confirmed": [],
   "fieldSources": {
     "battery": "TechAPI",
+    "dimensions": "TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -31,7 +32,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sagem/2004/my-v-55.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sagem/2003/my-x-2.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -40,25 +41,29 @@
   "specs": {
     "launch": {
       "year": {
-        "value": 2004,
+        "value": 2003,
         "source": "TechAPI"
       }
     },
     "body": {
+      "dimensions": {
+        "value": "98 × 42 × 19 mm",
+        "source": "TechAPI"
+      },
       "weight": {
-        "value": "97 g",
+        "value": "89 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "type": {
-        "value": "CSTN, 65K colors",
+        "value": "CSTN, 256 colors",
         "source": "TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "920 mAh",
+        "value": "1500 mAh",
         "source": "TechAPI"
       }
     }

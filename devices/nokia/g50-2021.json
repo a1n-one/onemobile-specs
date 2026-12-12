@@ -15,24 +15,32 @@
   "battery": "5000 mAh",
   "charging": "18 W Kabel",
   "androidVersion": "Android 11",
-  "dimensions": "173.83 × 77.7 × 8.85 mm",
+  "dimensions": "173.83 × 77.68 × 8.85 mm",
   "weight": "220 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -48,6 +56,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-g-50/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2021/g50-2021.json",
@@ -69,18 +82,18 @@
     },
     "body": {
       "dimensions": {
-        "value": "173.83 × 77.7 × 8.85 mm",
-        "source": "TechAPI"
+        "value": "173.83 × 77.68 × 8.85 mm",
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "weight": {
         "value": "220 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.82\" Color IPS TFT LCD, 1560 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -106,17 +119,17 @@
       },
       "chipset": {
         "value": "Snapdragon 480",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -148,7 +161,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "18 W",

@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.3\" Super AMOLED Advanced capacitive touchscreen, 16M colors, 960 × 540",
+  "display": "4.29\" AM-OLED, 960 × 540",
   "processor": null,
   "ram": "1 GB",
   "storage": null,
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.3\" Super AMOLED Advanced capacitive touchscreen, 16M colors, 960 × 540",
+        "value": "4.29\" AM-OLED, 960 × 540",
         "source": "TechAPI"
       },
       "type": {

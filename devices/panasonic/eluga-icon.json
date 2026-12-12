@@ -1,13 +1,13 @@
 {
   "id": "panasonic/eluga-icon",
   "manufacturer": "Panasonic",
-  "model": "Eluga ICON",
+  "model": "Eluga Icon",
   "modelCodes": [],
   "releaseYear": 2015,
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" Color IPS TFT LCD, 1280 × 720",
+  "display": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
   "processor": "Mediatek Mt6752",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.5\" Color IPS TFT LCD, 1280 × 720",
+        "value": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

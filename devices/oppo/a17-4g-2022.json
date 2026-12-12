@@ -14,24 +14,30 @@
   "ram": "4 GB",
   "storage": "64 GB",
   "camera": null,
-  "battery": "5000 mAh",
+  "battery": "4890 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "164.2 × 75.6 × 8.3 mm",
   "weight": "189 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
+    "battery": "Oppo (offiziell)",
+    "weight": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Africa",
@@ -45,6 +51,11 @@
     "Southeast Asia"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-a/a17/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-a17-4g-2022-td-lte-v3-latam-64gb-cph2477-bbk-2477.json",
@@ -65,15 +76,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "164.2 × 75.6 × 8.3 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
         "value": "189 g",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.56\" Color IPS TFT LCD, 1612 × 720",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -97,17 +112,17 @@
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
-        "source": "TechAPI"
+        "value": "4890 mAh",
+        "source": "Oppo (offiziell)"
       }
     },
     "misc": {

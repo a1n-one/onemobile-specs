@@ -32,7 +32,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2005/sony-ericsson-a1404sii.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sony-ericsson/2004/sony-ericsson-a1402sii.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

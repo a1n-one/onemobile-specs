@@ -1,26 +1,26 @@
 {
-  "id": "wiko/view3",
-  "manufacturer": "Wiko",
-  "model": "View3",
+  "id": "alcatel/one-touch-xpop",
+  "manufacturer": "Alcatel",
+  "model": "One Touch XPOP",
   "modelCodes": [
-    "M2684"
+    "OT-5035E"
   ],
-  "releaseYear": 2019,
+  "releaseYear": 2013,
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.26\" IPS LCD capacitive touchscreen, 16M colors, 1520 × 720",
-  "processor": "Helio P22",
-  "ram": "3 GB",
-  "storage": "64 GB",
-  "camera": "12 MP",
-  "battery": "4000 mAh",
+  "display": "4.5\" Color TN-TFT LCD, 960 × 540",
+  "processor": "Mediatek Mt6577",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": "5 MP",
+  "battery": "1800 mAh",
   "charging": null,
-  "androidVersion": "Android 9",
+  "androidVersion": null,
   "dimensions": null,
-  "weight": "178 g",
+  "weight": "139 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.2 · microUSB 2.0, USB On-The-Go",
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · NFC · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -28,25 +28,17 @@
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "androidVersion": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
-  "markets": [
-    "Africa",
-    "Eastern Europe",
-    "Europe",
-    "Middle East",
-    "Western Europe"
-  ],
+  "markets": null,
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/wiko/2019/view3.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2013/one-touch-x-pop.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -55,27 +47,27 @@
   "specs": {
     "launch": {
       "year": {
-        "value": 2019,
+        "value": 2013,
         "source": "TechAPI"
       }
     },
     "body": {
       "weight": {
-        "value": "178 g",
+        "value": "139 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "6.26\" IPS LCD capacitive touchscreen, 16M colors, 1520 × 720",
+        "value": "4.5\" Color TN-TFT LCD, 960 × 540",
         "source": "TechAPI"
       },
       "type": {
-        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "value": "TFT capacitive touchscreen, 16M colors",
         "source": "TechAPI"
       },
       "density": {
-        "value": "269 ppi",
+        "value": "245 ppi",
         "source": "TechAPI"
       }
     },
@@ -84,65 +76,53 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 9",
-        "source": "TechAPI"
-      },
       "chipset": {
-        "value": "Helio P22",
+        "value": "Mediatek Mt6577",
         "source": "TechAPI"
       }
     },
     "memory": {
       "ram": {
-        "value": "3 GB",
-        "source": "TechAPI"
-      },
-      "storage": {
-        "value": "64 GB",
+        "value": "1 GB",
         "source": "TechAPI"
       }
     },
     "mainCamera": {
       "modules": {
         "value": [
-          "12 MP (Haupt)"
-        ],
-        "source": "TechAPI"
-      }
-    },
-    "selfieCamera": {
-      "modules": {
-        "value": [
-          "8 MP"
+          "5 MP (Haupt)"
         ],
         "source": "TechAPI"
       }
     },
     "comms": {
       "wlan": {
-        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
+        "value": "Wi-Fi 802.11 b/g/n, hotspot",
         "source": "TechAPI"
       },
       "bluetooth": {
-        "value": "Bluetooth 4.2, A2DP, LE",
+        "value": "Bluetooth 4.0, A2DP",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
         "source": "TechAPI"
       },
       "usb": {
-        "value": "microUSB 2.0, USB On-The-Go",
+        "value": "microUSB 2.0",
         "source": "TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "4000 mAh",
+        "value": "1800 mAh",
         "source": "TechAPI"
       }
     },
     "misc": {
       "modelCodes": {
         "value": [
-          "M2684"
+          "OT-5035E"
         ],
         "source": "TechAPI"
       }

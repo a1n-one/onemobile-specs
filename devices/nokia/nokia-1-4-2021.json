@@ -9,31 +9,39 @@
   "variant": null,
   "display": "6.52\" Color IPS TFT LCD, 1600 × 720",
   "processor": "Snapdragon 215",
-  "ram": "1 GB / 2 GB",
-  "storage": "16 GB",
+  "ram": "1 GB / 2 GB / 3 GB",
+  "storage": "16 GB / 32 GB / 64 GB",
   "camera": "8 MP",
   "battery": "4000 mAh",
   "charging": "5 W Kabel",
   "androidVersion": "Android 10",
-  "dimensions": null,
+  "dimensions": "166.42 × 76.72 × 8.7 mm",
   "weight": "178 g",
   "ipRating": null,
   "connectivity": "Bluetooth 4.2 · USB Micro-B (Micro-USB)",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)"
   },
   "markets": [
     "Eastern Europe",
@@ -45,6 +53,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-1-4/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2021/1-4-2021-premium-edition-lte-latam.json",
@@ -65,15 +78,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "166.42 × 76.72 × 8.7 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "178 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.52\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -95,17 +112,17 @@
       },
       "chipset": {
         "value": "Snapdragon 215",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
-        "value": "1 GB / 2 GB",
-        "source": "TechAPI"
+        "value": "1 GB / 2 GB / 3 GB",
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
-        "value": "16 GB",
-        "source": "TechAPI"
+        "value": "16 GB / 32 GB / 64 GB",
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -137,7 +154,7 @@
     "battery": {
       "capacity": {
         "value": "4000 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "5 W",

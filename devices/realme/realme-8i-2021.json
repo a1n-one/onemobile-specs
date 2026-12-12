@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.6\" IPS TFT LCD, 2412 × 1080",
+  "display": "6.6\" Color IPS TFT LCD, 2412 × 1080",
   "processor": "Helio G96",
   "ram": "4 GB / 6 GB",
   "storage": "64 GB / 128 GB",
@@ -78,7 +78,7 @@
     },
     "display": {
       "summary": {
-        "value": "6.6\" IPS TFT LCD, 2412 × 1080",
+        "value": "6.6\" Color IPS TFT LCD, 2412 × 1080",
         "source": "TechAPI"
       },
       "type": {

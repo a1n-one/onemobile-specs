@@ -15,21 +15,28 @@
   "battery": "4000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "164.8 × 75.9 × 8.55 mm",
   "weight": "191 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -44,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-c-21-plus/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2022/nokia-c21-plus-2022-standard-edition-lte-latam-64gb-hmd-hope.json",
@@ -64,15 +76,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "164.8 × 75.9 × 8.55 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "191 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.52\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -96,17 +112,17 @@
     "memory": {
       "ram": {
         "value": "2 GB / 3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "4000 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

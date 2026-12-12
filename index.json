@@ -3058,14 +3058,14 @@
       "confirmedCount": 0
     },
     {
-      "id": "alcatel/one-touch-m-pop",
+      "id": "alcatel/one-touch-mpop",
       "manufacturer": "Alcatel",
-      "model": "One Touch M'Pop",
+      "model": "One Touch MPOP",
       "modelCodes": [],
       "releaseYear": 2013,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/alcatel/one-touch-m-pop.json",
+      "path": "devices/alcatel/one-touch-mpop.json",
       "confirmedCount": 0
     },
     {
@@ -3211,16 +3211,16 @@
       "confirmedCount": 0
     },
     {
-      "id": "alcatel/one-touch-x-pop",
+      "id": "alcatel/one-touch-xpop",
       "manufacturer": "Alcatel",
-      "model": "One Touch X'Pop",
+      "model": "One Touch XPOP",
       "modelCodes": [
         "OT-5035E"
       ],
       "releaseYear": 2013,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/alcatel/one-touch-x-pop.json",
+      "path": "devices/alcatel/one-touch-xpop.json",
       "confirmedCount": 0
     },
     {
@@ -5654,6 +5654,17 @@
       "confirmedCount": 0
     },
     {
+      "id": "allview/impera-i",
+      "manufacturer": "Allview",
+      "model": "Impera I",
+      "modelCodes": [],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "WINDOWS",
+      "path": "devices/allview/impera-i.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "allview/impera-m",
       "manufacturer": "Allview",
       "model": "Impera M",
@@ -5673,17 +5684,6 @@
       "deviceType": "PHONE",
       "os": "WINDOWS",
       "path": "devices/allview/impera-s.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "allview/impera-i",
-      "manufacturer": "Allview",
-      "model": "Impera i",
-      "modelCodes": [],
-      "releaseYear": 2014,
-      "deviceType": "PHONE",
-      "os": "WINDOWS",
-      "path": "devices/allview/impera-i.json",
       "confirmedCount": 0
     },
     {
@@ -5852,14 +5852,14 @@
       "confirmedCount": 0
     },
     {
-      "id": "allview/w1i",
+      "id": "allview/w1-i",
       "manufacturer": "Allview",
-      "model": "W1i",
+      "model": "W1 i",
       "modelCodes": [],
       "releaseYear": 2014,
       "deviceType": "PHONE",
       "os": "WINDOWS",
-      "path": "devices/allview/w1i.json",
+      "path": "devices/allview/w1-i.json",
       "confirmedCount": 0
     },
     {
@@ -7920,14 +7920,14 @@
       "confirmedCount": 0
     },
     {
-      "id": "archos/oxygen-68xl",
+      "id": "archos/oxygen-68-xl",
       "manufacturer": "Archos",
-      "model": "Oxygen 68XL",
+      "model": "Oxygen 68 XL",
       "modelCodes": [],
       "releaseYear": 2019,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/archos/oxygen-68xl.json",
+      "path": "devices/archos/oxygen-68-xl.json",
       "confirmedCount": 0
     },
     {
@@ -8121,7 +8121,7 @@
     {
       "id": "asus/zenfone-3-ultra",
       "manufacturer": "Asus",
-      "model": "Zenfone 3 Ultra",
+      "model": "ZenFone 3 Ultra",
       "modelCodes": [
         "ZU680KL"
       ],
@@ -8754,7 +8754,7 @@
       "modelCodes": [],
       "releaseYear": 2015,
       "deviceType": "PHONE",
-      "os": "UBUNTU",
+      "os": null,
       "path": "devices/bq/aquaris-e4-5-ubuntu.json",
       "confirmedCount": 0
     },
@@ -8765,7 +8765,7 @@
       "modelCodes": [],
       "releaseYear": 2015,
       "deviceType": "PHONE",
-      "os": "UBUNTU",
+      "os": null,
       "path": "devices/bq/aquaris-e5-hd-ubuntu.json",
       "confirmedCount": 0
     },
@@ -14270,7 +14270,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/hmd/pulse-pro-2024-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "hmd/pulse-2024-nfc",
@@ -14281,7 +14281,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/hmd/pulse-2024-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "hp/ipaq-h6300",
@@ -18984,7 +18984,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/honor-50.json",
-      "confirmedCount": 3
+      "confirmedCount": 8
     },
     {
       "id": "honor/honor-70",
@@ -18998,7 +18998,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/honor-70.json",
-      "confirmedCount": 0
+      "confirmedCount": 8
     },
     {
       "id": "honor/magic-4-pro",
@@ -19014,7 +19014,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/magic-4-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "honor/magic-vs",
@@ -19028,7 +19028,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/magic-vs.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "honor/x6-4g",
@@ -19047,7 +19047,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x6-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "honor/x7-4g",
@@ -19062,7 +19062,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x7-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "honor/x8-4g",
@@ -19077,7 +19077,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x8-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "honor/x8-5g",
@@ -19090,7 +19090,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x8-5g.json",
-      "confirmedCount": 6
+      "confirmedCount": 5
     },
     {
       "id": "honor/x9-4g",
@@ -19105,7 +19105,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x9-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "honor/x9-5g",
@@ -19118,7 +19118,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x9-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "honor/honor-70-lite-5g",
@@ -19145,7 +19145,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/magic-5.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "honor/magic-5-pro",
@@ -19160,7 +19160,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/magic-5-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "honor/x5-4g",
@@ -19177,7 +19177,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x5-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "honor/x7a",
@@ -19196,7 +19196,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x7a.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "honor/x8a-4g",
@@ -19215,7 +19215,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x8a-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "honor/x9a",
@@ -19228,7 +19228,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/honor/x9a.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "huawei/ascend",
@@ -19711,7 +19711,7 @@
     {
       "id": "huawei/y3-2018",
       "manufacturer": "Huawei",
-      "model": "Y3 (2018)",
+      "model": "Y3 2018",
       "modelCodes": [
         "CAG-L22",
         "CAG-LX2"
@@ -19806,7 +19806,7 @@
     {
       "id": "huawei/y7-prime-2018",
       "manufacturer": "Huawei",
-      "model": "Y7 Prime (2018)",
+      "model": "Y7 Prime 2018",
       "modelCodes": [
         "LDN-L21",
         "LDN-LX1"
@@ -21081,7 +21081,7 @@
       ],
       "releaseYear": 2024,
       "deviceType": "PHONE",
-      "os": "ANDROID",
+      "os": "HARMONYOS",
       "path": "devices/huawei/pura-70-ultra.json",
       "confirmedCount": 0
     },
@@ -27970,8 +27970,8 @@
         "VN270"
       ],
       "releaseYear": 2010,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
+      "deviceType": "FEATURE",
+      "os": null,
       "path": "devices/lg/cosmos-touch.json",
       "confirmedCount": 0
     },
@@ -28379,7 +28379,7 @@
     {
       "id": "lg/optimus-t",
       "manufacturer": "LG",
-      "model": "Optimus T",
+      "model": "Optimus T /",
       "modelCodes": [],
       "releaseYear": 2010,
       "deviceType": "PHONE",
@@ -29308,7 +29308,7 @@
     {
       "id": "lg/optimus-l7",
       "manufacturer": "LG",
-      "model": "Optimus L7",
+      "model": "Optimus L7 /",
       "modelCodes": [],
       "releaseYear": 2012,
       "deviceType": "PHONE",
@@ -35346,8 +35346,8 @@
       "model": "MPx",
       "modelCodes": [],
       "releaseYear": 2004,
-      "deviceType": "PHONE",
-      "os": "WINDOWS",
+      "deviceType": "FEATURE",
+      "os": null,
       "path": "devices/motorola/mpx.json",
       "confirmedCount": 0
     },
@@ -35368,8 +35368,8 @@
       "model": "MPx220",
       "modelCodes": [],
       "releaseYear": 2004,
-      "deviceType": "FEATURE",
-      "os": null,
+      "deviceType": "PHONE",
+      "os": "WINDOWS",
       "path": "devices/motorola/mpx220.json",
       "confirmedCount": 0
     },
@@ -35753,8 +35753,8 @@
       "model": "A1200",
       "modelCodes": [],
       "releaseYear": 2005,
-      "deviceType": "PHONE",
-      "os": "MOTOMAGX",
+      "deviceType": "FEATURE",
+      "os": null,
       "path": "devices/motorola/a1200.json",
       "confirmedCount": 3
     },
@@ -38862,7 +38862,7 @@
     {
       "id": "motorola/droid-pro",
       "manufacturer": "Motorola",
-      "model": "DROID Pro",
+      "model": "DROID PRO",
       "modelCodes": [
         "XT610"
       ],
@@ -38985,19 +38985,6 @@
       "confirmedCount": 0
     },
     {
-      "id": "motorola/flipout",
-      "manufacturer": "Motorola",
-      "model": "FLIPOUT",
-      "modelCodes": [
-        "MB511"
-      ],
-      "releaseYear": 2010,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/motorola/flipout.json",
-      "confirmedCount": 0
-    },
-    {
       "id": "motorola/flipside",
       "manufacturer": "Motorola",
       "model": "FLIPSIDE",
@@ -39008,6 +38995,19 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/flipside.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "motorola/flipout",
+      "manufacturer": "Motorola",
+      "model": "FlipOut",
+      "modelCodes": [
+        "MB511"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/motorola/flipout.json",
       "confirmedCount": 0
     },
     {
@@ -39192,7 +39192,7 @@
     {
       "id": "motorola/spice",
       "manufacturer": "Motorola",
-      "model": "SPICE",
+      "model": "Spice",
       "modelCodes": [
         "XT300"
       ],
@@ -39422,7 +39422,7 @@
     {
       "id": "motorola/cliq-2",
       "manufacturer": "Motorola",
-      "model": "CLIQ 2",
+      "model": "Cliq 2",
       "modelCodes": [
         "MB611"
       ],
@@ -39574,6 +39574,19 @@
       "confirmedCount": 0
     },
     {
+      "id": "motorola/fire",
+      "manufacturer": "Motorola",
+      "model": "FIRE",
+      "modelCodes": [
+        "XT311"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/motorola/fire.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "motorola/fire-xt",
       "manufacturer": "Motorola",
       "model": "FIRE XT",
@@ -39584,19 +39597,6 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/fire-xt.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "motorola/fire",
-      "manufacturer": "Motorola",
-      "model": "Fire",
-      "modelCodes": [
-        "XT311"
-      ],
-      "releaseYear": 2011,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/motorola/fire.json",
       "confirmedCount": 0
     },
     {
@@ -41847,7 +41847,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-e14-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "motorola/moto-edge-50-5g-2024",
@@ -41862,7 +41862,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-edge-50-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "motorola/moto-edge-50-fusion-5g-2024",
@@ -41877,7 +41877,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-edge-50-fusion-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 1
     },
     {
       "id": "motorola/moto-edge-50-neo-5g-2024",
@@ -41892,7 +41892,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-edge-50-neo-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "motorola/moto-edge-50-pro-5g-2024",
@@ -41908,7 +41908,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-edge-50-pro-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "motorola/moto-edge-50-ultra-5g-2024",
@@ -41921,7 +41921,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-edge-50-ultra-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "motorola/moto-g04-2024",
@@ -41936,7 +41936,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-g04-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 1
     },
     {
       "id": "motorola/moto-g04s-2024",
@@ -41999,7 +41999,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-g35-5g-nfc-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "motorola/moto-g55-5g-2024",
@@ -42014,7 +42014,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-g55-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 2
     },
     {
       "id": "motorola/moto-g85-5g-2024",
@@ -42029,7 +42029,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-g85-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "motorola/razr-50-5g-2024",
@@ -42044,7 +42044,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/razr-50-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 1
     },
     {
       "id": "motorola/razr-50-ultra-5g-5th-gen-2024",
@@ -42060,7 +42060,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/razr-50-ultra-5g-5th-gen-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 1
     },
     {
       "id": "motorola/thinkphone-25-5g",
@@ -42073,7 +42073,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/thinkphone-25-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "motorola/moto-e15-2025",
@@ -42087,7 +42087,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-e15-2025.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "motorola/moto-g05-2025",
@@ -42145,7 +42145,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/motorola/moto-g56-5g-2025.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "ngm/vanity",
@@ -45954,14 +45954,14 @@
       "confirmedCount": 2
     },
     {
-      "id": "nokia/n8-00",
+      "id": "nokia/n800",
       "manufacturer": "Nokia",
-      "model": "N8-00",
+      "model": "N800",
       "modelCodes": [],
       "releaseYear": 2007,
       "deviceType": "PHONE",
       "os": null,
-      "path": "devices/nokia/n8-00.json",
+      "path": "devices/nokia/n800.json",
       "confirmedCount": 0
     },
     {
@@ -49196,7 +49196,7 @@
       "deviceType": "PHONE",
       "os": "WINDOWS",
       "path": "devices/nokia/lumia-638.json",
-      "confirmedCount": 6
+      "confirmedCount": 5
     },
     {
       "id": "nokia/lumia-730",
@@ -49526,7 +49526,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c1-2019.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/nokia-1-plus",
@@ -49548,7 +49548,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/nokia-2-2-2019.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "nokia/nokia-2-3",
@@ -49570,7 +49570,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/nokia-3-2-2019.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/nokia-4-2",
@@ -49647,7 +49647,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/nokia-1-3-2020.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/nokia-2-4",
@@ -49658,7 +49658,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/nokia-2-4.json",
-      "confirmedCount": 5
+      "confirmedCount": 7
     },
     {
       "id": "nokia/nokia-5-3-2020",
@@ -49669,7 +49669,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/nokia-5-3-2020.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/nokia-8-3-2020-5g",
@@ -49680,7 +49680,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/nokia-8-3-2020-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/c01-plus-2021",
@@ -49691,7 +49691,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c01-plus-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/c1-plus-2021",
@@ -49702,7 +49702,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c1-plus-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/c20-2021",
@@ -49724,7 +49724,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g10-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/g20-2021-globa",
@@ -49746,7 +49746,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g20-nfc-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/g50-2021",
@@ -49757,7 +49757,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g50-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "nokia/nokia-1-4-2021",
@@ -49768,7 +49768,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/nokia-1-4-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/nokia-5-4-2021",
@@ -49779,7 +49779,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/nokia-5-4-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/x10-2021",
@@ -49801,7 +49801,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/x20-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "nokia/xr20-2021-5g",
@@ -49812,7 +49812,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/xr20-2021-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/c2-2nd",
@@ -49823,7 +49823,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c2-2nd.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/c21-2022",
@@ -49834,7 +49834,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c21-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/c21-plus-2022",
@@ -49845,7 +49845,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c21-plus-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/c31-2022",
@@ -49856,7 +49856,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c31-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/g11-2022",
@@ -49867,7 +49867,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g11-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "nokia/g11-2022-nfc",
@@ -49878,7 +49878,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g11-2022-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "nokia/g11-plus-2022",
@@ -49889,7 +49889,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g11-plus-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/g21-2022-nfc",
@@ -49900,7 +49900,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g21-2022-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/g22-2023",
@@ -49911,7 +49911,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g22-2023.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/g22-2023-nfc",
@@ -49922,7 +49922,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g22-2023-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/g60-2022",
@@ -49933,7 +49933,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/g60-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "nokia/x30-2022-5g",
@@ -49944,7 +49944,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/x30-2022-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/c12-2023",
@@ -49955,7 +49955,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c12-2023.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "nokia/c22-2023",
@@ -49977,7 +49977,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/c32-2023.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "nokia/xr21-2023-5g",
@@ -49988,7 +49988,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/nokia/xr21-2023-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "nokia/xr21-2023-5g-limited",
@@ -50113,7 +50113,7 @@
       "modelCodes": [],
       "releaseYear": 2002,
       "deviceType": "PHONE",
-      "os": "WINDOWS",
+      "os": null,
       "path": "devices/o2/xda.json",
       "confirmedCount": 0
     },
@@ -50134,8 +50134,8 @@
       "model": "Xphone",
       "modelCodes": [],
       "releaseYear": 2003,
-      "deviceType": "PHONE",
-      "os": "WINDOWS",
+      "deviceType": "FEATURE",
+      "os": null,
       "path": "devices/o2/xphone.json",
       "confirmedCount": 0
     },
@@ -50200,8 +50200,8 @@
       "model": "Xphone II",
       "modelCodes": [],
       "releaseYear": 2004,
-      "deviceType": "FEATURE",
-      "os": null,
+      "deviceType": "PHONE",
+      "os": "WINDOWS",
       "path": "devices/o2/xphone-ii.json",
       "confirmedCount": 0
     },
@@ -50211,8 +50211,8 @@
       "model": "Xphone IIm",
       "modelCodes": [],
       "releaseYear": 2004,
-      "deviceType": "FEATURE",
-      "os": null,
+      "deviceType": "PHONE",
+      "os": "WINDOWS",
       "path": "devices/o2/xphone-iim.json",
       "confirmedCount": 0
     },
@@ -50272,6 +50272,17 @@
       "confirmedCount": 0
     },
     {
+      "id": "o2/xda-phone",
+      "manufacturer": "O2",
+      "model": "XDA Phone",
+      "modelCodes": [],
+      "releaseYear": 2005,
+      "deviceType": "PHONE",
+      "os": "WINDOWS",
+      "path": "devices/o2/xda-phone.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "o2/xda-mini-pro",
       "manufacturer": "O2",
       "model": "XDA mini PRO",
@@ -50291,17 +50302,6 @@
       "deviceType": "PHONE",
       "os": "WINDOWS",
       "path": "devices/o2/xda-mini-s.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "o2/xda-phone",
-      "manufacturer": "O2",
-      "model": "XDA phone",
-      "modelCodes": [],
-      "releaseYear": 2005,
-      "deviceType": "PHONE",
-      "os": "WINDOWS",
-      "path": "devices/o2/xda-phone.json",
       "confirmedCount": 0
     },
     {
@@ -51489,7 +51489,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/a5-2020.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oppo/a5s",
@@ -52034,7 +52034,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/a17-4g-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/a17k-4g-2022",
@@ -52086,7 +52086,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/a77-4g-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 2
     },
     {
       "id": "oppo/a77-5g-2022",
@@ -52099,7 +52099,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/a77-5g-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oppo/a77s-4g-2022",
@@ -52125,7 +52125,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/a96-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/f21-pro-5g-2022",
@@ -52152,7 +52152,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/find-n2-flip.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/find-x5",
@@ -52219,7 +52219,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno-8-lite-5g-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/reno6-lite-2022",
@@ -52245,7 +52245,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno8-4g-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oppo/reno8-5g",
@@ -52259,7 +52259,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno8-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/reno8-pro-5g-2022",
@@ -52272,7 +52272,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno8-pro-5g-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/reno8-z-5g-2022",
@@ -52299,7 +52299,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/a78-5g-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/a79-5g-2023",
@@ -52369,7 +52369,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno10-5g-2023.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oppo/reno10-pro-5g-2023",
@@ -52451,7 +52451,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/a60-4g-nfc-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oppo/a60-5g-2024",
@@ -52464,7 +52464,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/a60-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "oppo/find-x8-pro",
@@ -52478,7 +52478,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/find-x8-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oppo/reno11-f-5g-2024",
@@ -52505,7 +52505,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno12-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oppo/reno12-f-4g-nfc-2024",
@@ -52518,7 +52518,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno12-f-4g-nfc-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/reno12-f-5g-2024",
@@ -52531,7 +52531,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno12-f-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/reno12-pro-5g-2024",
@@ -52545,7 +52545,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno12-pro-5g-2024.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oppo/reno13-5g-2025",
@@ -52559,7 +52559,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno13-5g-2025.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/reno13-pro-5g-2025",
@@ -52573,7 +52573,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno13-pro-5g-2025.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oppo/reno13-f-4g-2025",
@@ -52586,7 +52586,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno13-f-4g-2025.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "oppo/reno13-f-5g-2025",
@@ -52599,7 +52599,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oppo/reno13-f-5g-2025.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "orange/spv",
@@ -54593,17 +54593,6 @@
       "confirmedCount": 0
     },
     {
-      "id": "panasonic/eluga-power",
-      "manufacturer": "Panasonic",
-      "model": "ELUGA Power",
-      "modelCodes": [],
-      "releaseYear": 2012,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/panasonic/eluga-power.json",
-      "confirmedCount": 0
-    },
-    {
       "id": "panasonic/eluga-dl1",
       "manufacturer": "Panasonic",
       "model": "Eluga DL1",
@@ -54612,6 +54601,17 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/panasonic/eluga-dl1.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "panasonic/eluga-power",
+      "manufacturer": "Panasonic",
+      "model": "Eluga Power",
+      "modelCodes": [],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/panasonic/eluga-power.json",
       "confirmedCount": 0
     },
     {
@@ -54804,7 +54804,7 @@
     {
       "id": "panasonic/eluga-icon",
       "manufacturer": "Panasonic",
-      "model": "Eluga ICON",
+      "model": "Eluga Icon",
       "modelCodes": [],
       "releaseYear": 2015,
       "deviceType": "PHONE",
@@ -58548,6 +58548,17 @@
       "confirmedCount": 0
     },
     {
+      "id": "sagem/my-x-2",
+      "manufacturer": "Sagem",
+      "model": "MY X-2",
+      "modelCodes": [],
+      "releaseYear": 2003,
+      "deviceType": "FEATURE",
+      "os": null,
+      "path": "devices/sagem/my-x-2.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "sagem/my-x-6",
       "manufacturer": "Sagem",
       "model": "MY X-6",
@@ -58568,17 +58579,6 @@
       "os": null,
       "path": "devices/sagem/myx-1.json",
       "confirmedCount": 0
-    },
-    {
-      "id": "sagem/myx-2",
-      "manufacturer": "Sagem",
-      "model": "myX-2",
-      "modelCodes": [],
-      "releaseYear": 2003,
-      "deviceType": "FEATURE",
-      "os": null,
-      "path": "devices/sagem/myx-2.json",
-      "confirmedCount": 1
     },
     {
       "id": "sagem/my-c-3b",
@@ -58658,6 +58658,17 @@
       "confirmedCount": 0
     },
     {
+      "id": "sagem/my-v-55",
+      "manufacturer": "Sagem",
+      "model": "MY V-55",
+      "modelCodes": [],
+      "releaseYear": 2004,
+      "deviceType": "FEATURE",
+      "os": null,
+      "path": "devices/sagem/my-v-55.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "sagem/my-v-56",
       "manufacturer": "Sagem",
       "model": "MY V-56",
@@ -58688,6 +58699,17 @@
       "deviceType": "FEATURE",
       "os": null,
       "path": "devices/sagem/my-x-4.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "sagem/my-x-7",
+      "manufacturer": "Sagem",
+      "model": "MY X-7",
+      "modelCodes": [],
+      "releaseYear": 2004,
+      "deviceType": "FEATURE",
+      "os": null,
+      "path": "devices/sagem/my-x-7.json",
       "confirmedCount": 0
     },
     {
@@ -58743,28 +58765,6 @@
       "deviceType": "FEATURE",
       "os": null,
       "path": "devices/sagem/sg-321i.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "sagem/myv-55",
-      "manufacturer": "Sagem",
-      "model": "myV-55",
-      "modelCodes": [],
-      "releaseYear": 2004,
-      "deviceType": "FEATURE",
-      "os": null,
-      "path": "devices/sagem/myv-55.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "sagem/myx-7",
-      "manufacturer": "Sagem",
-      "model": "myX-7",
-      "modelCodes": [],
-      "releaseYear": 2004,
-      "deviceType": "FEATURE",
-      "os": null,
-      "path": "devices/sagem/myx-7.json",
       "confirmedCount": 0
     },
     {
@@ -68876,6 +68876,17 @@
       "confirmedCount": 0
     },
     {
+      "id": "sony/xperia-tipo",
+      "manufacturer": "Sony",
+      "model": "Xperia Tipo",
+      "modelCodes": [],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/sony/xperia-tipo.json",
+      "confirmedCount": 2
+    },
+    {
       "id": "sony/xperia-tipo-st21-st21i",
       "manufacturer": "Sony",
       "model": "Xperia Tipo ST21 / ST21i",
@@ -69050,17 +69061,6 @@
       "os": "ANDROID",
       "path": "devices/sony/xperia-sola.json",
       "confirmedCount": 4
-    },
-    {
-      "id": "sony/xperia-tipo",
-      "manufacturer": "Sony",
-      "model": "Xperia tipo",
-      "modelCodes": [],
-      "releaseYear": 2012,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/sony/xperia-tipo.json",
-      "confirmedCount": 2
     },
     {
       "id": "sony/xperia",
@@ -77106,28 +77106,6 @@
       "confirmedCount": 0
     },
     {
-      "id": "vodafone/smart-prime-6",
-      "manufacturer": "Vodafone",
-      "model": "Smart Prime 6",
-      "modelCodes": [],
-      "releaseYear": 2015,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/vodafone/smart-prime-6.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "vodafone/smart-ultra-6",
-      "manufacturer": "Vodafone",
-      "model": "Smart Ultra 6",
-      "modelCodes": [],
-      "releaseYear": 2015,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/vodafone/smart-ultra-6.json",
-      "confirmedCount": 0
-    },
-    {
       "id": "vodafone/smart-first-6",
       "manufacturer": "Vodafone",
       "model": "Smart first 6",
@@ -77139,6 +77117,17 @@
       "confirmedCount": 0
     },
     {
+      "id": "vodafone/smart-prime-6",
+      "manufacturer": "Vodafone",
+      "model": "Smart prime 6",
+      "modelCodes": [],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/vodafone/smart-prime-6.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "vodafone/smart-speed-6",
       "manufacturer": "Vodafone",
       "model": "Smart speed 6",
@@ -77147,6 +77136,17 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/vodafone/smart-speed-6.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "vodafone/smart-ultra-6",
+      "manufacturer": "Vodafone",
+      "model": "Smart ultra 6",
+      "modelCodes": [],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/vodafone/smart-ultra-6.json",
       "confirmedCount": 0
     },
     {
@@ -77574,7 +77574,7 @@
     {
       "id": "wiko/rainbow-up-4g",
       "manufacturer": "Wiko",
-      "model": "Rainbow Up 4G",
+      "model": "Rainbow UP 4G",
       "modelCodes": [],
       "releaseYear": 2015,
       "deviceType": "PHONE",
@@ -77720,6 +77720,19 @@
       "confirmedCount": 0
     },
     {
+      "id": "wiko/sunny-3",
+      "manufacturer": "Wiko",
+      "model": "Sunny 3",
+      "modelCodes": [
+        "M2292"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/wiko/sunny-3.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "wiko/sunny-3-mini",
       "manufacturer": "Wiko",
       "model": "Sunny 3 mini",
@@ -77730,19 +77743,6 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/wiko/sunny-3-mini.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "wiko/sunny3",
-      "manufacturer": "Wiko",
-      "model": "Sunny3",
-      "modelCodes": [
-        "M2292"
-      ],
-      "releaseYear": 2018,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/wiko/sunny3.json",
       "confirmedCount": 0
     },
     {
@@ -77812,6 +77812,19 @@
       "confirmedCount": 0
     },
     {
+      "id": "wiko/view-2-pro",
+      "manufacturer": "Wiko",
+      "model": "View 2 Pro",
+      "modelCodes": [
+        "M2123"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/wiko/view-2-pro.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "wiko/view-go",
       "manufacturer": "Wiko",
       "model": "View Go",
@@ -77847,19 +77860,6 @@
       "confirmedCount": 0
     },
     {
-      "id": "wiko/view2-pro",
-      "manufacturer": "Wiko",
-      "model": "View2 Pro",
-      "modelCodes": [
-        "M2123"
-      ],
-      "releaseYear": 2018,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/wiko/view2-pro.json",
-      "confirmedCount": 0
-    },
-    {
       "id": "wiko/sunny-4",
       "manufacturer": "Wiko",
       "model": "Sunny 4",
@@ -77874,6 +77874,19 @@
       "confirmedCount": 0
     },
     {
+      "id": "wiko/view-3",
+      "manufacturer": "Wiko",
+      "model": "View 3",
+      "modelCodes": [
+        "M2684"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/wiko/view-3.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "wiko/view-3-pro",
       "manufacturer": "Wiko",
       "model": "View 3 Pro",
@@ -77884,19 +77897,6 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/wiko/view-3-pro.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "wiko/view3",
-      "manufacturer": "Wiko",
-      "model": "View3",
-      "modelCodes": [
-        "M2684"
-      ],
-      "releaseYear": 2019,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/wiko/view3.json",
       "confirmedCount": 0
     },
     {
@@ -78279,7 +78279,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-s2.json",
-      "confirmedCount": 5
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/black-shark-2",

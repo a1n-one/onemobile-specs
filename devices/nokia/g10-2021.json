@@ -16,25 +16,33 @@
   "charging": "10 W Kabel",
   "androidVersion": "Android 11",
   "dimensions": "164.9 × 76 × 9.2 mm",
-  "weight": "197 g",
-  "ipRating": null,
+  "weight": "194 g",
+  "ipRating": "IPX2",
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell)",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ipRating": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -48,6 +56,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-g-10/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2021/g10-2021.json",
@@ -70,17 +83,21 @@
     "body": {
       "dimensions": {
         "value": "164.9 × 76 × 9.2 mm",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "weight": {
-        "value": "197 g",
-        "source": "TechAPI"
+        "value": "194 g",
+        "source": "Nokia (offiziell)"
+      },
+      "ipRating": {
+        "value": "IPX2",
+        "source": "Nokia (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.5\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -102,17 +119,17 @@
       },
       "chipset": {
         "value": "Helio G25",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -144,7 +161,7 @@
     "battery": {
       "capacity": {
         "value": "5050 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "10 W",

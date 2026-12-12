@@ -17,21 +17,27 @@
   "battery": "4500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "161.2 × 74.2 × 7.34 mm",
   "weight": "183 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Africa",
@@ -43,6 +49,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-reno/reno8-pro-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-reno8-pro-5g-2022-premium-edition-global-dual-sim-td-lte-256gb-cph2357-bbk-2357.json",
@@ -63,15 +74,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "161.2 × 74.2 × 7.34 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
         "value": "183 g",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.7\" AM-OLED, 2412 × 1080",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -95,11 +110,11 @@
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {

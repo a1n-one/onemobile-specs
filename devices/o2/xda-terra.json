@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "2.7\" TFT resistive touchscreen, 65K colors, 320 × 240",
+  "display": "2.76\" Color TN-TFT LCD, 320 × 240",
   "processor": "Texas Instruments Omap 850",
   "ram": null,
   "storage": null,
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.7\" TFT resistive touchscreen, 65K colors, 320 × 240",
+        "value": "2.76\" Color TN-TFT LCD, 320 × 240",
         "source": "TechAPI"
       },
       "type": {

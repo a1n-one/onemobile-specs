@@ -14,7 +14,7 @@
   "processor": "Snapdragon 636",
   "ram": "3 GB / 6 GB",
   "storage": "32 GB / 64 GB",
-  "camera": "15.9 MP",
+  "camera": "13 MP",
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": "Android 8",
@@ -48,7 +48,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2018/zenfone-max-pro-m1-dual-sim-td-lte-in-zb601kl-64gb.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2018/zenfone-max-pro-m1-dual-sim-td-lte-in-zb601kl-32gb.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -61,7 +61,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2018-08-01",
+        "value": "2018-07-01",
         "source": "TechAPI"
       }
     },
@@ -112,7 +112,7 @@
     "mainCamera": {
       "modules": {
         "value": [
-          "15.9 MP (Haupt)"
+          "13 MP (Haupt)"
         ],
         "source": "TechAPI"
       }
@@ -120,7 +120,7 @@
     "selfieCamera": {
       "modules": {
         "value": [
-          "15.9 MP"
+          "8 MP"
         ],
         "source": "TechAPI"
       }

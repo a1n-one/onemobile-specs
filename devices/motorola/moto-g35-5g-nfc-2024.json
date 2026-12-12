@@ -19,21 +19,26 @@
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "166.07 × 75.98 × 7.79 mm",
   "weight": "192 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Motorola (offiziell) + TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "Motorola (offiziell) + TechAPI",
+    "weight": "Motorola (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)"
   },
   "markets": [
     "Africa",
@@ -47,8 +52,13 @@
   ],
   "sources": [
     {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/moto-g/35-5g/pmipmhc38m9",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2025/motorola-moto-g35-5g-nfc-2024-standard-edition-dual-sim-td-lte-br-256gb-xt2433-1-motorola-manila.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2025/motorola-moto-g35-5g-nfc-2024-standard-edition-dual-sim-td-lte-br-128gb-xt2433-1-motorola-manila.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -66,15 +76,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "166.07 × 75.98 × 7.79 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
         "value": "192 g",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.72\" Color IPS TFT LCD, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -108,7 +122,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

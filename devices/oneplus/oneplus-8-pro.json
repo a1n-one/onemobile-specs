@@ -20,7 +20,7 @@
   "battery": "4510 mAh",
   "charging": "65 W Kabel · 30 W kabellos",
   "androidVersion": "Android 10",
-  "dimensions": "165.3 × 74.35 × 8.5 mm",
+  "dimensions": "165.3 × 74.3 × 8.5 mm",
   "weight": "199 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6 · Bluetooth 5.1 · NFC · USB-C 3.1",
@@ -82,7 +82,7 @@
     },
     "body": {
       "dimensions": {
-        "value": "165.3 × 74.35 × 8.5 mm",
+        "value": "165.3 × 74.3 × 8.5 mm",
         "source": "TechAPI"
       },
       "weight": {

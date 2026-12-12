@@ -10,7 +10,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.26\" Color IPS TFT LCD, 1520 × 720",
+  "display": "6.26\" IPS LCD capacitive touchscreen, 16M colors, 1520 × 720",
   "processor": "Snapdragon 632",
   "ram": "4 GB",
   "storage": "64 GB",
@@ -19,9 +19,9 @@
   "charging": null,
   "androidVersion": "Android 8",
   "dimensions": "158.7 × 75.8 × 8 mm",
-  "weight": "167.2 g",
+  "weight": "167 g",
   "ipRating": null,
-  "connectivity": "Bluetooth 4.2 · USB Micro-AB",
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.2 · microUSB 2.0, USB On-The-Go",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
@@ -83,13 +83,13 @@
         "source": "Wikipedia"
       },
       "weight": {
-        "value": "167.2 g",
+        "value": "167 g",
         "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
-        "value": "6.26\" Color IPS TFT LCD, 1520 × 720",
+        "value": "6.26\" IPS LCD capacitive touchscreen, 16M colors, 1520 × 720",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

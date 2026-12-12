@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5\" Color PVA TFT LCD, 1280 × 720",
+  "display": "5\" Super LCD capacitive touchscreen, 16M colors, 1280 × 720",
   "processor": "Snapdragon 410",
   "ram": "1 GB",
   "storage": "8 GB",
@@ -75,7 +75,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" Color PVA TFT LCD, 1280 × 720",
+        "value": "5\" Super LCD capacitive touchscreen, 16M colors, 1280 × 720",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

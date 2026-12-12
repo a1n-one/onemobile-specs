@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" Color PVA TFT LCD, 2560 × 1440",
+  "display": "5.5\" Super LCD5, 2560 × 1440",
   "processor": "Snapdragon 835",
   "ram": "4 GB",
   "storage": "64 GB / 128 GB",
@@ -92,7 +92,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.5\" Color PVA TFT LCD, 2560 × 1440",
+        "value": "5.5\" Super LCD5, 2560 × 1440",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

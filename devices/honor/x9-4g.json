@@ -18,22 +18,30 @@
   "camera": null,
   "battery": "4800 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 11",
+  "dimensions": "166.07 × 75.78 × 8.05 mm",
   "weight": "189 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
+    "display": "Honor (offiziell) + TechAPI",
+    "processor": "Honor (offiziell) + TechAPI",
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
+    "battery": "Honor (offiziell) + TechAPI",
     "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Honor (offiziell)",
+    "androidVersion": "Honor (offiziell)"
   },
   "markets": [
     "Africa",
@@ -46,6 +54,11 @@
     "Southeast Asia"
   ],
   "sources": [
+    {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-x9/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/huawei-honor-x9-4g-premium-edition-dual-sim-td-lte-apac-128gb-any-lx2-huawei-andy-4g.json",
@@ -66,6 +79,10 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "166.07 × 75.78 × 8.05 mm",
+        "source": "Honor (offiziell)"
+      },
       "weight": {
         "value": "189 g",
         "source": "TechAPI"
@@ -74,7 +91,7 @@
     "display": {
       "summary": {
         "value": "6.81\" Color IPS TFT LCD, 2388 × 1080",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -90,25 +107,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 11",
+        "source": "Honor (offiziell)"
+      },
       "chipset": {
         "value": "Snapdragon 680",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "4800 mAh",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "misc": {

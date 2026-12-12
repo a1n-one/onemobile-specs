@@ -43,7 +43,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2015/asus-zenfone-2-laser-6-0-dual-sim-tw-lte-16gb-ze600kl.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2015/asus-zenfone-2-laser-6-0-dual-sim-td-lte-16gb-ze601kl.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -56,7 +56,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2015-11-01",
+        "value": "2015-10-01",
         "source": "TechAPI"
       }
     },
@@ -76,7 +76,7 @@
         "source": "TechAPI"
       },
       "density": {
-        "value": "245 ppi",
+        "value": "368 ppi",
         "source": "TechAPI"
       }
     },

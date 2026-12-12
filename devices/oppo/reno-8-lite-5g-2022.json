@@ -14,24 +14,30 @@
   "ram": "8 GB",
   "storage": "128 GB",
   "camera": null,
-  "battery": "4500 mAh",
+  "battery": "4385 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "159.85 × 73.17 × 7.49 mm",
   "weight": "173 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
+    "battery": "Oppo (offiziell)",
+    "weight": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Australia",
@@ -40,6 +46,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-reno/reno8-lite-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-reno-8-lite-5g-2022-global-dual-sim-td-lte-v4-128gb-cph2343-bbk-2343.json",
@@ -60,15 +71,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "159.85 × 73.17 × 7.49 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
         "value": "173 g",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.43\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -92,17 +107,17 @@
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "4500 mAh",
-        "source": "TechAPI"
+        "value": "4385 mAh",
+        "source": "Oppo (offiziell)"
       }
     },
     "misc": {

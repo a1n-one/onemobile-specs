@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.3\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
+  "display": "4.29\" Color PVA TFT LCD, 1280 × 720",
   "processor": "Snapdragon 800",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -78,7 +78,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.3\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
+        "value": "4.29\" Color PVA TFT LCD, 1280 × 720",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

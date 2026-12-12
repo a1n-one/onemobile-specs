@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "2.76\" Color TN-TFT LCD, 640 × 480",
+  "display": "2.8\" TFT resistive touchscreen, 65K colors, 640 × 480",
   "processor": "Qualcomm Msm7201A",
   "ram": "192 MB / 256 MB",
   "storage": null,
@@ -64,7 +64,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.76\" Color TN-TFT LCD, 640 × 480",
+        "value": "2.8\" TFT resistive touchscreen, 65K colors, 640 × 480",
         "source": "TechAPI"
       },
       "type": {

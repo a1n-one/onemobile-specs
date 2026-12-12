@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.5\" True HD-IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
+  "display": "4.5\" Color IPS TFT LCD, 1280 × 720",
   "processor": "Qualcomm Snapdragon S3",
   "ram": "1 GB",
   "storage": null,
@@ -57,7 +57,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.5\" True HD-IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
+        "value": "4.5\" Color IPS TFT LCD, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

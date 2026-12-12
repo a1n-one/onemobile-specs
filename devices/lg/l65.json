@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "126 g",
+  "weight": "127 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
   "availableColors": [],
@@ -51,7 +51,7 @@
     },
     "body": {
       "weight": {
-        "value": "126 g",
+        "value": "127 g",
         "source": "TechAPI"
       }
     },

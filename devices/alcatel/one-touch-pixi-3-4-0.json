@@ -38,7 +38,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2015/alcatel-one-touch-pixi-3-4-0-lte-ot-4050x.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2015/alcatel-one-touch-pixi-3-4-0-lte-ot-4050a.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

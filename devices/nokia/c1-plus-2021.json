@@ -10,26 +10,33 @@
   "display": "5.45\" Color IPS TFT LCD, 1440 × 720",
   "processor": "Unisoc Sc9832E",
   "ram": "1 GB",
-  "storage": "16 GB",
+  "storage": "16 GB / 32 GB",
   "camera": null,
   "battery": "2500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "149.1 × 71.2 × 8.75 mm",
   "weight": "146 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -44,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-c-1-plus/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2021/nokia-c1-plus-2021-global-lte-hmd-yondu.json",
@@ -60,15 +72,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "149.1 × 71.2 × 8.75 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "146 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "5.45\" Color IPS TFT LCD, 1440 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -92,17 +108,17 @@
     "memory": {
       "ram": {
         "value": "1 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
-        "value": "16 GB",
-        "source": "TechAPI"
+        "value": "16 GB / 32 GB",
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "2500 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

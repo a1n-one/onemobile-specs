@@ -41,7 +41,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2008/ke990-viewty.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2007/ku990-viewty.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     },

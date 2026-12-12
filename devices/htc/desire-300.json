@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.29\" Color TN-TFT LCD, 800 × 480",
+  "display": "4.3\" TFT capacitive touchscreen, 16M colors, 800 × 480",
   "processor": null,
   "ram": null,
   "storage": null,
@@ -70,7 +70,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.29\" Color TN-TFT LCD, 800 × 480",
+        "value": "4.3\" TFT capacitive touchscreen, 16M colors, 800 × 480",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

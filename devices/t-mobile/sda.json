@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "2.24\" Color TN-TFT LCD",
+  "display": "2.2\" Color TN-TFT LCD",
   "processor": null,
   "ram": null,
   "storage": null,
@@ -52,7 +52,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.24\" Color TN-TFT LCD",
+        "value": "2.2\" Color TN-TFT LCD",
         "source": "TechAPI"
       },
       "type": {

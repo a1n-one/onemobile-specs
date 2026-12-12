@@ -18,22 +18,31 @@
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 11",
+  "dimensions": "167.59 × 77.19 × 8.62 mm",
   "weight": "198 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Honor (offiziell) + TechAPI",
+    "processor": "Honor (offiziell) + TechAPI",
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
+    "battery": "Honor (offiziell) + TechAPI",
+    "weight": "Honor (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Honor (offiziell)",
+    "androidVersion": "Honor (offiziell)"
   },
   "markets": [
     "Asia",
@@ -47,8 +56,13 @@
   ],
   "sources": [
     {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-x7/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/huawei-honor-x7-4g-standard-edition-dual-sim-td-lte-apac-128gb-cma-lx2-huawei-carmella-4g.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/huawei-honor-x7-4g-premium-edition-dual-sim-td-lte-latam-128gb-cma-lx3-huawei-carmella-4g.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -66,15 +80,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "167.59 × 77.19 × 8.62 mm",
+        "source": "Honor (offiziell)"
+      },
       "weight": {
         "value": "198 g",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.74\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -90,25 +108,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 11",
+        "source": "Honor (offiziell)"
+      },
       "chipset": {
         "value": "Snapdragon 680",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "misc": {

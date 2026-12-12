@@ -14,7 +14,7 @@
   "ram": "6 GB / 8 GB",
   "storage": "128 GB / 256 GB",
   "camera": null,
-  "battery": "5000 mAh",
+  "battery": "4880 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
@@ -23,14 +23,19 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
+    "battery": "Oppo (offiziell)",
+    "weight": "Oppo (offiziell) + TechAPI",
     "releaseYear": "TechAPI"
   },
   "markets": [
@@ -43,6 +48,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-a/a96/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-a96-2022-premium-edition-dual-sim-td-lte-v1-kh-128gb-bbk-2333.json",
@@ -65,13 +75,13 @@
     "body": {
       "weight": {
         "value": "191 g",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.59\" Color IPS TFT LCD, 2412 × 1080",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -95,17 +105,17 @@
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
-        "source": "TechAPI"
+        "value": "4880 mAh",
+        "source": "Oppo (offiziell)"
       }
     },
     "misc": {

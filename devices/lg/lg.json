@@ -68,7 +68,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2009/lg-gt500-gt505.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2007/lg-ln550-ln555.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -81,7 +81,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2009-07-01",
+        "value": "2007-05-24",
         "source": "TechAPI"
       }
     },
@@ -91,7 +91,7 @@
         "source": "TechAPI"
       },
       "density": {
-        "value": "156 ppi",
+        "value": "114 ppi",
         "source": "TechAPI"
       }
     },

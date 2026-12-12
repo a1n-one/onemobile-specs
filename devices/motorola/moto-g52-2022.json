@@ -48,7 +48,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2022/motorola-moto-g52-2022-premium-edition-td-lte-latam-256gb-xt2221-2-motorola-rhode.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2022/motorola-moto-g52-2022-premium-edition-td-lte-latam-128gb-xt2221-2-motorola-rhode.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

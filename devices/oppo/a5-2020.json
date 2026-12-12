@@ -17,28 +17,33 @@
   "ram": "3 GB / 4 GB",
   "storage": "64 GB / 128 GB",
   "camera": "12 MP",
-  "battery": "5000 mAh",
+  "battery": "5860 mAh",
   "charging": "10 W Kabel",
   "androidVersion": "Android 9",
-  "dimensions": null,
-  "weight": "195 g",
+  "dimensions": "165.71 × 76.24 × 7.99 mm",
+  "weight": "194 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Oppo (offiziell)",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
+    "weight": "Oppo (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Africa",
@@ -51,6 +56,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-a/a5-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2019/a5-2020.json",
@@ -67,9 +77,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "165.71 × 76.24 × 7.99 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
-        "value": "195 g",
-        "source": "TechAPI"
+        "value": "194 g",
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
@@ -103,11 +117,11 @@
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -146,8 +160,8 @@
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
-        "source": "TechAPI"
+        "value": "5860 mAh",
+        "source": "Oppo (offiziell)"
       }
     },
     "misc": {

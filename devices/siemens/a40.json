@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": "118 × 46 × 27 mm",
-  "weight": "121.9 g",
+  "weight": "122 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
@@ -51,7 +51,7 @@
         "source": "TechAPI"
       },
       "weight": {
-        "value": "121.9 g",
+        "value": "122 g",
         "source": "TechAPI"
       }
     },

@@ -7,18 +7,18 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.86\" IPS LCD capacitive touchscreen, 16M colors, 1520 × 720",
+  "display": "5.86\" Color IPS TFT LCD, 1520 × 720",
   "processor": "Helio P22",
   "ram": "4 GB",
   "storage": "32 GB",
-  "camera": "16 MP",
+  "camera": "15.9 MP",
   "battery": "3000 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
   "weight": "185 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · 2.0, Type-C 1.0 reversible connector",
+  "connectivity": "Bluetooth 4.2 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -62,7 +62,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.86\" IPS LCD capacitive touchscreen, 16M colors, 1520 × 720",
+        "value": "5.86\" Color IPS TFT LCD, 1520 × 720",
         "source": "TechAPI"
       },
       "type": {

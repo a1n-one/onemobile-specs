@@ -9,18 +9,18 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 2040 × 1080",
+  "display": "5.5\" Color IPS TFT LCD, 2040 × 1080",
   "processor": "Snapdragon 630",
   "ram": "4 GB",
   "storage": "64 GB",
-  "camera": "12 MP",
+  "camera": "12.2 MP",
   "battery": "2700 mAh",
   "charging": null,
   "androidVersion": "Android 8",
   "dimensions": null,
   "weight": "140 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 5.0 · NFC · 2.0, Type-C 1.0 reversible connector, USB On-The-Go",
+  "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -65,7 +65,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 2040 × 1080",
+        "value": "5.5\" Color IPS TFT LCD, 2040 × 1080",
         "source": "TechAPI"
       },
       "type": {

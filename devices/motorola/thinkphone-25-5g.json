@@ -16,22 +16,31 @@
   "camera": null,
   "battery": "4310 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 14",
+  "dimensions": "154.1 × 71.2 × 8.1 mm",
   "weight": "171 g",
-  "ipRating": null,
+  "ipRating": "IP68",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "processor": "Motorola (offiziell) + TechAPI",
+    "ram": "Motorola (offiziell) + TechAPI",
+    "storage": "Motorola (offiziell) + TechAPI",
+    "battery": "Motorola (offiziell) + TechAPI",
+    "weight": "Motorola (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)",
+    "androidVersion": "Motorola (offiziell)",
+    "ipRating": "Motorola (offiziell)"
   },
   "markets": [
     "Asia",
@@ -43,6 +52,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/moto/moto-thinkphone/25-by-motorola/pmipmhg39mp",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-thinkphone-25-5g-standard-edition-global-dual-sim-td-lte-256gb-xt2409-6-motorola-vienna.json",
@@ -63,9 +77,17 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "154.1 × 71.2 × 8.1 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
         "value": "171 g",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Motorola (offiziell)"
       }
     },
     "display": {
@@ -87,25 +109,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 14",
+        "source": "Motorola (offiziell)"
+      },
       "chipset": {
         "value": "Dimensity 7300",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "4310 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

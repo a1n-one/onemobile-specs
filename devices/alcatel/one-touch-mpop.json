@@ -1,24 +1,24 @@
 {
-  "id": "archos/oxygen-68xl",
-  "manufacturer": "Archos",
-  "model": "Oxygen 68XL",
+  "id": "alcatel/one-touch-mpop",
+  "manufacturer": "Alcatel",
+  "model": "One Touch MPOP",
   "modelCodes": [],
-  "releaseYear": 2019,
+  "releaseYear": 2013,
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.85\" IPS LCD capacitive touchscreen, 16M colors, 1352 × 640",
-  "processor": "Helio P22",
-  "ram": "3 GB",
-  "storage": "32 GB",
-  "camera": "8 MP",
-  "battery": "5000 mAh",
+  "display": "3.98\" Color TN-TFT LCD, 800 × 480",
+  "processor": "Mediatek Mt6575",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": "5 MP",
+  "battery": "1400 mAh",
   "charging": null,
-  "androidVersion": "Android 9",
+  "androidVersion": null,
   "dimensions": null,
-  "weight": "214 g",
+  "weight": "136.5 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.2 · 2.0, Type-C 1.0 reversible connector",
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -26,21 +26,17 @@
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "androidVersion": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
-  "markets": [
-    "Europe"
-  ],
+  "markets": null,
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/archos/2019/oxygen-68xl.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2013/one-touch-m-pop.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -49,27 +45,27 @@
   "specs": {
     "launch": {
       "year": {
-        "value": 2019,
+        "value": 2013,
         "source": "TechAPI"
       }
     },
     "body": {
       "weight": {
-        "value": "214 g",
+        "value": "136.5 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "6.85\" IPS LCD capacitive touchscreen, 16M colors, 1352 × 640",
+        "value": "3.98\" Color TN-TFT LCD, 800 × 480",
         "source": "TechAPI"
       },
       "type": {
-        "value": "IPS LCD capacitive touchscreen, 16M colors",
+        "value": "TFT capacitive touchscreen, 16M colors",
         "source": "TechAPI"
       },
       "density": {
-        "value": "218 ppi",
+        "value": "233 ppi",
         "source": "TechAPI"
       }
     },
@@ -78,37 +74,21 @@
         "value": "Android",
         "source": ""
       },
-      "osVersions": {
-        "value": "Android 9",
-        "source": "TechAPI"
-      },
       "chipset": {
-        "value": "Helio P22",
+        "value": "Mediatek Mt6575",
         "source": "TechAPI"
       }
     },
     "memory": {
       "ram": {
-        "value": "3 GB",
-        "source": "TechAPI"
-      },
-      "storage": {
-        "value": "32 GB",
+        "value": "1 GB",
         "source": "TechAPI"
       }
     },
     "mainCamera": {
       "modules": {
         "value": [
-          "8 MP (Haupt)"
-        ],
-        "source": "TechAPI"
-      }
-    },
-    "selfieCamera": {
-      "modules": {
-        "value": [
-          "5 MP"
+          "5 MP (Haupt)"
         ],
         "source": "TechAPI"
       }
@@ -119,17 +99,17 @@
         "source": "TechAPI"
       },
       "bluetooth": {
-        "value": "Bluetooth 4.2, A2DP, LE",
+        "value": "Bluetooth 4.0, A2DP",
         "source": "TechAPI"
       },
       "usb": {
-        "value": "2.0, Type-C 1.0 reversible connector",
+        "value": "microUSB 2.0",
         "source": "TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
+        "value": "1400 mAh",
         "source": "TechAPI"
       }
     }

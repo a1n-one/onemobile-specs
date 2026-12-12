@@ -15,21 +15,29 @@
   "battery": "3000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "160.6 × 74.3 × 8.75 mm",
   "weight": "177.4 g",
-  "ipRating": null,
+  "ipRating": "IP52",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)",
+    "ipRating": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -45,6 +53,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-c-12/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2023/nokia-c12-2023-standard-edition-lte-latam-64gb-hmd-nova.json",
@@ -65,15 +78,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "160.6 × 74.3 × 8.75 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "177.4 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP52",
+        "source": "Nokia (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.3\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -97,17 +118,17 @@
     "memory": {
       "ram": {
         "value": "2 GB / 3 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "3000 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

@@ -1,13 +1,13 @@
 {
   "id": "allview/impera-i",
   "manufacturer": "Allview",
-  "model": "Impera i",
+  "model": "Impera I",
   "modelCodes": [],
   "releaseYear": 2014,
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "4.7\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
+  "display": "4.69\" Color IPS TFT LCD, 1280 × 720",
   "processor": "Snapdragon 200",
   "ram": "1 GB",
   "storage": "8 GB",
@@ -53,7 +53,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.7\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
+        "value": "4.69\" Color IPS TFT LCD, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

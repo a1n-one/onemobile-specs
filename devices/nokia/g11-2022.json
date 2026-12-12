@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.5\" Color IPS TFT LCD, 1600 × 720",
+  "display": "6.5\" IPS TFT LCD, 1600 × 720",
   "processor": "Unisoc T606",
   "ram": "3 GB",
   "storage": "32 GB",
@@ -21,18 +21,26 @@
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -44,6 +52,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-g-11/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2022/g11-2022.json",
@@ -66,17 +79,17 @@
     "body": {
       "dimensions": {
         "value": "164.6 × 75.9 × 8.5 mm",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "weight": {
         "value": "189 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "6.5\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "value": "6.5\" IPS TFT LCD, 1600 × 720",
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -102,17 +115,17 @@
       },
       "chipset": {
         "value": "Unisoc T606",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -144,7 +157,7 @@
     "battery": {
       "capacity": {
         "value": "5050 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "18 W",

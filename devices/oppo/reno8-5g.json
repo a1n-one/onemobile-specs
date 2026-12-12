@@ -10,7 +10,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.43\" AM-OLED, 2400 × 1080",
+  "display": "6.4\" AM-OLED, 2400 × 1080",
   "processor": "Dimensity 1300",
   "ram": "8 GB / 12 GB",
   "storage": "128 GB / 256 GB",
@@ -18,22 +18,28 @@
   "battery": "4500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "160 × 73.4 × 7.67 mm",
   "weight": "179 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Asia",
@@ -44,6 +50,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-reno/reno8-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/reno8-5g.json",
@@ -60,15 +71,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "160 × 73.4 × 7.67 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
         "value": "179 g",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "6.43\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "value": "6.4\" AM-OLED, 2400 × 1080",
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "platform": {
@@ -84,11 +99,11 @@
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "mainCamera": {

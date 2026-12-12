@@ -7,15 +7,15 @@ Die App lädt die Daten automatisch, damit niemand Specs eintippen muss.
 
 ## Inhalt
 
-Stand 2026-12-12: **6880 Geräte** von 92 Herstellern (4005 Smartphones, 2875 Tastenhandys), davon 1248 mit bestätigten Werten.
+Stand 2026-12-12: **6880 Geräte** von 92 Herstellern (4004 Smartphones, 2876 Tastenhandys), davon 1331 mit bestätigten Werten und 462 mit Herstellerwerten.
 
-Herstellerdatenblätter: Apple, Samsung, Google Pixel, Xiaomi/Redmi/POCO, OnePlus. Übrige Marken: TechAPI, abgeglichen mit Wikipedia (Regel 11).
+Herstellerdatenblätter: Apple, Samsung, Google Pixel, Xiaomi/Redmi/POCO, OnePlus, HONOR, Motorola, Nokia/HMD, OPPO. Übrige Werte: TechAPI, abgeglichen mit Wikipedia (Regel 11).
 
 | Hersteller | Geräte | davon mit bestätigten Werten |
 |---|---|---|
 | LG | 852 | 68 |
-| Motorola | 795 | 71 |
-| Nokia | 708 | 212 |
+| Motorola | 795 | 86 |
+| Nokia | 708 | 242 |
 | Samsung | 456 | 189 |
 | Alcatel | 454 | 5 |
 | HTC | 339 | 96 |
@@ -25,10 +25,10 @@ Herstellerdatenblätter: Apple, Samsung, Google Pixel, Xiaomi/Redmi/POCO, OnePlu
 | Xiaomi | 157 | 119 |
 | BlackBerry | 144 | 29 |
 | Huawei | 133 | 31 |
-| Sagem | 115 | 2 |
+| Sagem | 115 | 1 |
 | Panasonic | 111 | 1 |
 | Siemens | 104 | 8 |
-| Oppo | 101 | 22 |
+| Oppo | 101 | 45 |
 | Allview | 95 | 0 |
 | T-Mobile | 93 | 22 |
 | ZTE | 82 | 2 |
@@ -43,7 +43,7 @@ Herstellerdatenblätter: Apple, Samsung, Google Pixel, Xiaomi/Redmi/POCO, OnePlu
 | Apple | 55 | 55 |
 | Asus | 55 | 10 |
 | Ericsson | 48 | 3 |
-| Honor | 44 | 11 |
+| Honor | 44 | 25 |
 | Google | 43 | 35 |
 | Palm | 43 | 6 |
 | Ulefone | 37 | 1 |
@@ -86,7 +86,7 @@ Herstellerdatenblätter: Apple, Samsung, Google Pixel, Xiaomi/Redmi/POCO, OnePlu
 | INQ | 5 | 4 |
 | Maxcom | 5 | 0 |
 | Acer | 4 | 0 |
-| HMD | 3 | 0 |
+| HMD | 3 | 2 |
 | Hisense | 3 | 0 |
 | Medion | 3 | 0 |
 | NGM | 3 | 0 |

@@ -47,7 +47,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2022/motorola-razr-5g-3nd-gen-2022-global-td-lte-512gb-xt2251-1-motorola-oneli.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2022/motorola-razr-5g-3nd-gen-2022-global-td-lte-128gb-xt2251-1-motorola-oneli.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -60,7 +60,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2022-08-01",
+        "value": "2022-08-18",
         "source": "TechAPI"
       }
     },

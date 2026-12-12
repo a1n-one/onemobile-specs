@@ -4,10 +4,10 @@
   "model": "Xphone",
   "modelCodes": [],
   "releaseYear": 2003,
-  "deviceType": "PHONE",
-  "os": "WINDOWS",
+  "deviceType": "FEATURE",
+  "os": null,
   "variant": null,
-  "display": "2.17\" Color TN-TFT LCD, 220 × 176",
+  "display": "2.2\" TFT, 65K colors, 220 × 176",
   "processor": "Ti Omap 710",
   "ram": null,
   "storage": null,
@@ -57,7 +57,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.17\" Color TN-TFT LCD, 220 × 176",
+        "value": "2.2\" TFT, 65K colors, 220 × 176",
         "source": "TechAPI"
       },
       "type": {
@@ -70,10 +70,6 @@
       }
     },
     "platform": {
-      "os": {
-        "value": "Windows Mobile/Phone",
-        "source": ""
-      },
       "chipset": {
         "value": "Ti Omap 710",
         "source": "TechAPI"

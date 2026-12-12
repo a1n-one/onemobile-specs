@@ -7,16 +7,16 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "2.76\" Color TN-TFT LCD, 320 × 240",
+  "display": "2.8\" TFT resistive touchscreen, 65K colors, 320 × 240",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
   "ram": null,
   "storage": null,
   "camera": "3.15 MP",
-  "battery": "1100 mAh",
+  "battery": "1110 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "103 g",
+  "weight": "102 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g · Bluetooth 2.0 · miniUSB",
   "availableColors": [],
@@ -53,13 +53,13 @@
     },
     "body": {
       "weight": {
-        "value": "103 g",
+        "value": "102 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "2.76\" Color TN-TFT LCD, 320 × 240",
+        "value": "2.8\" TFT resistive touchscreen, 65K colors, 320 × 240",
         "source": "TechAPI"
       },
       "type": {
@@ -105,7 +105,7 @@
     },
     "battery": {
       "capacity": {
-        "value": "1100 mAh",
+        "value": "1110 mAh",
         "source": "TechAPI"
       }
     }

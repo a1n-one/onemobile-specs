@@ -1423,7 +1423,7 @@
       12
     ],
     "techapi": [
-      8.0
+      8
     ]
   },
   {
@@ -3088,6 +3088,12 @@
     ]
   },
   {
+    "id": "nokia/lumia-638",
+    "field": "weight",
+    "wikipedia": 134,
+    "techapi": 136.0
+  },
+  {
     "id": "nokia/lumia-720",
     "field": "ram",
     "wikipedia": [
@@ -3173,26 +3179,6 @@
     "id": "nokia/nokia-1-plus",
     "field": "processor",
     "techapi": "Datensätze widersprechen sich"
-  },
-  {
-    "id": "nokia/nokia-2-4",
-    "field": "weight",
-    "wikipedia": 195,
-    "techapi": 189.0
-  },
-  {
-    "id": "nokia/nokia-2-4",
-    "field": "dimensions",
-    "wikipedia": [
-      165.85,
-      76.3,
-      8.69
-    ],
-    "techapi": [
-      165.0,
-      76.3,
-      8.69
-    ]
   },
   {
     "id": "nokia/nokia-3110-evolve",
@@ -3967,7 +3953,7 @@
     "id": "oppo/reno-5g",
     "field": "display",
     "wikipedia": 6.4,
-    "techapi": 6.6
+    "techapi": 6.65
   },
   {
     "id": "oppo/reno-5z-5g-2021",
@@ -5183,7 +5169,7 @@
     "techapi": "Datensätze widersprechen sich"
   },
   {
-    "id": "wiko/sunny3",
+    "id": "wiko/sunny-3",
     "field": "display",
     "techapi": "Datensätze widersprechen sich"
   },
@@ -5318,7 +5304,7 @@
       12
     ],
     "techapi": [
-      6
+      6.0
     ]
   },
   {
@@ -5787,12 +5773,6 @@
     "id": "xiaomi/redmi-s2",
     "field": "battery",
     "techapi": "Datensätze widersprechen sich"
-  },
-  {
-    "id": "xiaomi/redmi-s2",
-    "field": "androidVersion",
-    "wikipedia": "8",
-    "techapi": "7"
   },
   {
     "id": "xiaomi/xiaomi-12t",

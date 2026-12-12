@@ -15,21 +15,30 @@
   "battery": "4800 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "168 × 78.58 × 10.45 mm",
   "weight": "231 g",
-  "ipRating": null,
+  "ipRating": "IP68",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)",
+    "ipRating": "Nokia (offiziell)"
   },
   "markets": [
     "Asia",
@@ -42,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-xr-21/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2023/nokia-xr21-2023-5g-global-dual-sim-td-lte-128gb-hmd-sentry.json",
@@ -62,15 +76,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "168 × 78.58 × 10.45 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "231 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Nokia (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.49\" Color IPS TFT LCD, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -88,23 +110,23 @@
       },
       "chipset": {
         "value": "Snapdragon 695",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "4800 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

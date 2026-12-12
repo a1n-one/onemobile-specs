@@ -42,7 +42,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2020/bbk-vivo-v19-dual-sim-td-lte-v1-in-256gb-1933-bbk-pd1969f.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2020/bbk-vivo-v19-dual-sim-td-lte-v1-in-128gb-1933-bbk-pd1969f.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -55,7 +55,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2020-05-12",
+        "value": "2020-05-09",
         "source": "TechAPI"
       }
     },

@@ -15,21 +15,28 @@
   "ram": "8 GB / 12 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": null,
-  "battery": null,
+  "battery": "4870 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "162.43 × 74.19 × 7.99 mm",
+  "weight": "185 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Oppo (offiziell) + TechAPI",
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)",
+    "weight": "Oppo (offiziell)",
+    "battery": "Oppo (offiziell)"
   },
   "markets": [
     "Africa",
@@ -44,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-reno/reno10/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2023/oppo-reno10-5g-2023-dual-sim-td-lte-id-v2-256gb-cph2531-bbk-2531.json",
@@ -63,10 +75,20 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "162.43 × 74.19 × 7.99 mm",
+        "source": "Oppo (offiziell)"
+      },
+      "weight": {
+        "value": "185 g",
+        "source": "Oppo (offiziell)"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.7\" AM-OLED, 2412 × 1080",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -86,11 +108,17 @@
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4870 mAh",
+        "source": "Oppo (offiziell)"
       }
     },
     "misc": {

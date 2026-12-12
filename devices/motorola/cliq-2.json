@@ -1,7 +1,7 @@
 {
   "id": "motorola/cliq-2",
   "manufacturer": "Motorola",
-  "model": "CLIQ 2",
+  "model": "Cliq 2",
   "modelCodes": [
     "MB611"
   ],
@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "3.7\" Color TN-TFT LCD, 854 × 480",
+  "display": "3.7\" TFT capacitive touchscreen, 256K colors, 854 × 480",
   "processor": "Texas Instruments Omap 3620",
   "ram": "256 MB / 512 MB",
   "storage": null,
@@ -59,7 +59,7 @@
     },
     "display": {
       "summary": {
-        "value": "3.7\" Color TN-TFT LCD, 854 × 480",
+        "value": "3.7\" TFT capacitive touchscreen, 256K colors, 854 × 480",
         "source": "TechAPI"
       },
       "type": {

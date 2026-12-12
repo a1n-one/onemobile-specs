@@ -13,7 +13,7 @@
   "variant": null,
   "display": "6.57\" AM-OLED, 2340 × 1080",
   "processor": "Snapdragon 778G",
-  "ram": "8 GB / 12 GB",
+  "ram": "6 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB",
   "camera": "108.6 MP",
   "battery": "4300 mAh",
@@ -26,21 +26,26 @@
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [
+    "dimensions",
     "weight",
     "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor",
     "androidVersion"
   ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Honor (offiziell) + TechAPI",
+    "processor": "Honor (offiziell) + TechAPI",
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI + Wikipedia",
+    "battery": "Honor (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI + Wikipedia",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI + Wikipedia",
+    "androidVersion": "Honor (offiziell) + TechAPI",
+    "dimensions": "Honor (offiziell) + TechAPI",
+    "weight": "Honor (offiziell) + TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -57,15 +62,15 @@
   ],
   "sources": [
     {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-50/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/honor/2021/honor-50.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
-    },
-    {
-      "name": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Honor_50",
-      "license": "CC BY-SA 4.0"
     }
   ],
   "updated": "2026-12-12",
@@ -83,17 +88,17 @@
     "body": {
       "dimensions": {
         "value": "159.96 × 73.76 × 7.78 mm",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "weight": {
         "value": "175 g",
-        "source": "TechAPI + Wikipedia"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.57\" AM-OLED, 2340 × 1080",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED",
@@ -115,21 +120,21 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI + Wikipedia"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Snapdragon 778G",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
-        "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "value": "6 GB / 8 GB / 12 GB",
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -161,7 +166,7 @@
     "battery": {
       "capacity": {
         "value": "4300 mAh",
-        "source": "TechAPI + Wikipedia"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "66 W",

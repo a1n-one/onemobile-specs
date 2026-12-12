@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "3.5\" AM-OLED, 800 × 480",
+  "display": "3.5\" OLED capacitive touchscreen, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
   "ram": null,
   "storage": null,
@@ -56,7 +56,7 @@
     },
     "display": {
       "summary": {
-        "value": "3.5\" AM-OLED, 800 × 480",
+        "value": "3.5\" OLED capacitive touchscreen, 800 × 480",
         "source": "TechAPI"
       },
       "type": {

@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.5\" Color IPS TFT LCD, 1280 × 720",
+  "display": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
   "processor": "Mediatek Mt6737",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -18,7 +18,7 @@
   "dimensions": null,
   "weight": "203 g",
   "ipRating": null,
-  "connectivity": "Bluetooth 4.0 · USB C reversible",
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · 2.0, Type-C 1.0 reversible connector",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -61,7 +61,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.5\" Color IPS TFT LCD, 1280 × 720",
+        "value": "5.5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

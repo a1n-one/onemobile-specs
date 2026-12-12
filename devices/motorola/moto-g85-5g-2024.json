@@ -19,21 +19,26 @@
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "161.91 × 73.06 × 7.59 mm",
   "weight": "173 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Motorola (offiziell) + TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "Motorola (offiziell) + TechAPI",
+    "weight": "Motorola (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)"
   },
   "markets": [
     "Africa",
@@ -49,6 +54,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/moto-g/85-5g/pmipmgv37m9",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-g85-5g-2024-premium-edition-dual-sim-td-lte-in-256gb-xt2427-3-motorola-malmoin.json",
@@ -69,15 +79,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "161.91 × 73.06 × 7.59 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
         "value": "173 g",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -111,7 +125,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

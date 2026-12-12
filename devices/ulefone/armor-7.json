@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.3\" IPS LCD capacitive touchscreen, 16M colors, 2340 × 1080",
+  "display": "6.3\" Color IPS TFT LCD, 2340 × 1080",
   "processor": "Helio P90",
   "ram": "8 GB",
   "storage": "128 GB",
@@ -67,7 +67,7 @@
     },
     "display": {
       "summary": {
-        "value": "6.3\" IPS LCD capacitive touchscreen, 16M colors, 2340 × 1080",
+        "value": "6.3\" Color IPS TFT LCD, 2340 × 1080",
         "source": "TechAPI"
       },
       "type": {

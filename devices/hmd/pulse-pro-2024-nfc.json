@@ -15,21 +15,30 @@
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "196.1 g",
-  "ipRating": null,
+  "dimensions": "163.19 × 75.02 × 8.55 mm",
+  "weight": "196 g",
+  "ipRating": "IP52",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "HMD (offiziell) + TechAPI",
+    "processor": "HMD (offiziell) + TechAPI",
+    "ram": "HMD (offiziell) + TechAPI",
+    "storage": "HMD (offiziell) + TechAPI",
+    "battery": "HMD (offiziell) + TechAPI",
+    "weight": "HMD (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "HMD (offiziell)",
+    "ipRating": "HMD (offiziell)"
   },
   "markets": [
     "Africa",
@@ -44,6 +53,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "HMD",
+      "url": "https://www.hmd.com/en_int/hmd-pulse-pro/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/hmd/2024/hmd-pulse-pro-2024-nfc-premium-edition-dual-sim-lte-a-latam-256gb.json",
@@ -64,15 +78,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163.19 × 75.02 × 8.55 mm",
+        "source": "HMD (offiziell)"
+      },
       "weight": {
-        "value": "196.1 g",
-        "source": "TechAPI"
+        "value": "196 g",
+        "source": "HMD (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP52",
+        "source": "HMD (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.56\" Color IPS TFT LCD, 1612 × 720",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -90,23 +112,23 @@
       },
       "chipset": {
         "value": "Unisoc T606",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       }
     }
   }

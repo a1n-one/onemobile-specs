@@ -1,24 +1,24 @@
 {
-  "id": "allview/w1i",
-  "manufacturer": "Allview",
-  "model": "W1i",
+  "id": "archos/oxygen-68-xl",
+  "manufacturer": "Archos",
+  "model": "Oxygen 68 XL",
   "modelCodes": [],
-  "releaseYear": 2014,
+  "releaseYear": 2019,
   "deviceType": "PHONE",
-  "os": "WINDOWS",
+  "os": "ANDROID",
   "variant": null,
-  "display": "4.7\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
-  "processor": "Snapdragon 200",
-  "ram": "1 GB",
-  "storage": "8 GB",
+  "display": "6.85\" Color IPS TFT LCD, 1352 × 640",
+  "processor": "Helio P22",
+  "ram": "3 GB",
+  "storage": "32 GB",
   "camera": "8 MP",
-  "battery": "1750 mAh",
+  "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 9",
   "dimensions": null,
-  "weight": "98.9 g",
+  "weight": "214 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
+  "connectivity": "Bluetooth 4.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -29,17 +29,18 @@
     "storage": "TechAPI",
     "camera": "TechAPI",
     "battery": "TechAPI",
+    "androidVersion": "TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
   "markets": [
-    "Eastern Europe"
+    "Europe"
   ],
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/allview/2014/w1i.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/archos/2019/oxygen-68xl.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -48,19 +49,19 @@
   "specs": {
     "launch": {
       "year": {
-        "value": 2014,
+        "value": 2019,
         "source": "TechAPI"
       }
     },
     "body": {
       "weight": {
-        "value": "98.9 g",
+        "value": "214 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "4.7\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
+        "value": "6.85\" Color IPS TFT LCD, 1352 × 640",
         "source": "TechAPI"
       },
       "type": {
@@ -68,27 +69,31 @@
         "source": "TechAPI"
       },
       "density": {
-        "value": "312 ppi",
+        "value": "218 ppi",
         "source": "TechAPI"
       }
     },
     "platform": {
       "os": {
-        "value": "Windows Mobile/Phone",
+        "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 9",
+        "source": "TechAPI"
+      },
       "chipset": {
-        "value": "Snapdragon 200",
+        "value": "Helio P22",
         "source": "TechAPI"
       }
     },
     "memory": {
       "ram": {
-        "value": "1 GB",
+        "value": "3 GB",
         "source": "TechAPI"
       },
       "storage": {
-        "value": "8 GB",
+        "value": "32 GB",
         "source": "TechAPI"
       }
     },
@@ -103,28 +108,28 @@
     "selfieCamera": {
       "modules": {
         "value": [
-          "2 MP"
+          "5 MP"
         ],
         "source": "TechAPI"
       }
     },
     "comms": {
       "wlan": {
-        "value": "Wi-Fi 802.11 b/g/n, hotspot",
+        "value": "Wi-Fi 802.11 b/g/n, Wi-Fi Direct, hotspot",
         "source": "TechAPI"
       },
       "bluetooth": {
-        "value": "Bluetooth 4.0, A2DP, EDR",
+        "value": "Bluetooth 4.2, A2DP, LE",
         "source": "TechAPI"
       },
       "usb": {
-        "value": "microUSB 2.0",
+        "value": "2.0, Type-C 1.0 reversible connector",
         "source": "TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "1750 mAh",
+        "value": "5000 mAh",
         "source": "TechAPI"
       }
     }

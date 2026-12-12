@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.3\" Super AMOLED Advanced capacitive touchscreen, 16M colors, 960 × 540",
+  "display": "4.29\" AM-OLED, 960 × 540",
   "processor": "Ti Omap 4430",
   "ram": null,
   "storage": null,
@@ -18,7 +18,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "127 g",
+  "weight": "126 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
   "availableColors": [],
@@ -52,13 +52,13 @@
     },
     "body": {
       "weight": {
-        "value": "127 g",
+        "value": "126 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "4.3\" Super AMOLED Advanced capacitive touchscreen, 16M colors, 960 × 540",
+        "value": "4.29\" AM-OLED, 960 × 540",
         "source": "TechAPI"
       },
       "type": {

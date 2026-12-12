@@ -52,7 +52,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2023/motorola-razr-40-ultra-5g-4th-gen-2023-td-lte-cn-512gb-xt2321-2-motorola-zeekr.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2023/motorola-razr-40-ultra-5g-4th-gen-2023-td-lte-cn-256gb-xt2321-2-motorola-zeekr.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

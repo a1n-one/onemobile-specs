@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.49\" Color TN-TFT LCD, 854 × 480",
+  "display": "4.49\" Color IPS TFT LCD, 854 × 480",
   "processor": "Mediatek Mt6735M",
   "ram": "1 GB",
   "storage": "8 GB",
@@ -67,7 +67,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.49\" Color TN-TFT LCD, 854 × 480",
+        "value": "4.49\" Color IPS TFT LCD, 854 × 480",
         "source": "TechAPI"
       },
       "type": {

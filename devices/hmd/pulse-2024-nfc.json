@@ -15,21 +15,29 @@
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "163.19 × 75.02 × 8.45 mm",
   "weight": "187 g",
-  "ipRating": null,
+  "ipRating": "IP52",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
+    "display": "HMD (offiziell) + TechAPI",
+    "processor": "HMD (offiziell) + TechAPI",
+    "ram": "HMD (offiziell) + TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "HMD (offiziell) + TechAPI",
+    "weight": "HMD (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "HMD (offiziell)",
+    "ipRating": "HMD (offiziell)"
   },
   "markets": [
     "Asia",
@@ -38,6 +46,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "HMD",
+      "url": "https://www.hmd.com/en_int/hmd-pulse/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/hmd/2024/hmd-pulse-2024-nfc-standard-edition-global-dual-sim-td-lte-128gb.json",
@@ -58,15 +71,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163.19 × 75.02 × 8.45 mm",
+        "source": "HMD (offiziell)"
+      },
       "weight": {
         "value": "187 g",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP52",
+        "source": "HMD (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.56\" Color IPS TFT LCD, 1612 × 720",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -84,13 +105,13 @@
       },
       "chipset": {
         "value": "Unisoc T606",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
@@ -100,7 +121,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "HMD (offiziell) + TechAPI"
       }
     }
   }

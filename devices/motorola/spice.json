@@ -1,7 +1,7 @@
 {
   "id": "motorola/spice",
   "manufacturer": "Motorola",
-  "model": "SPICE",
+  "model": "Spice",
   "modelCodes": [
     "XT300"
   ],
@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "3\" TFT capacitive touchscreen, 320 × 240",
+  "display": "2.99\" Color TN-TFT LCD, 320 × 240",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
   "ram": null,
   "storage": null,
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "3\" TFT capacitive touchscreen, 320 × 240",
+        "value": "2.99\" Color TN-TFT LCD, 320 × 240",
         "source": "TechAPI"
       },
       "type": {

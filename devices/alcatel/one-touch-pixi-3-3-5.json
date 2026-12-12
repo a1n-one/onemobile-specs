@@ -56,7 +56,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2015/one-touch-pixi-3-3-5-emea-ot-4022x.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2015/one-touch-pixi-3-3-5-emea-ot-4009m.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -115,17 +115,9 @@
         "source": "TechAPI"
       }
     },
-    "selfieCamera": {
-      "modules": {
-        "value": [
-          "0.3 MP"
-        ],
-        "source": "TechAPI"
-      }
-    },
     "comms": {
       "bluetooth": {
-        "value": "Bluetooth 3.0",
+        "value": "Bluetooth 4.0",
         "source": "TechAPI"
       },
       "usb": {

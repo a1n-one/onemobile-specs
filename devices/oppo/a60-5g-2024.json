@@ -17,21 +17,28 @@
   "battery": "5100 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "165.71 × 76.02 × 7.68 mm",
   "weight": "187 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
+    "battery": "Oppo (offiziell) + TechAPI",
+    "weight": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Asia",
@@ -44,8 +51,13 @@
   ],
   "sources": [
     {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-a/a60-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2024/oppo-a60-5g-2024-premium-edition-global-dual-sim-td-lte-v2-256gb-cph2683-a3-bbk-2683.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2024/oppo-a60-5g-2024-premium-edition-global-dual-sim-td-lte-v2-128gb-cph2683-a3-bbk-2683.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -63,15 +75,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "165.71 × 76.02 × 7.68 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
         "value": "187 g",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" Color IPS TFT LCD, 1604 × 720",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -95,17 +111,17 @@
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5100 mAh",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "misc": {

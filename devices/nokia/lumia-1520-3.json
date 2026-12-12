@@ -35,7 +35,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2014/nokia-lumia-1520-3-lte-a-32gb-nokia-beastie.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2013/nokia-lumia-1520-3-lte-a-16gb-nokia-beastie.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -48,7 +48,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2014-01-09",
+        "value": "2013-11-22",
         "source": "TechAPI"
       }
     },

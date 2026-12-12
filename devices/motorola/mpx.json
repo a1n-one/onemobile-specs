@@ -4,10 +4,10 @@
   "model": "MPx",
   "modelCodes": [],
   "releaseYear": 2004,
-  "deviceType": "PHONE",
-  "os": "WINDOWS",
+  "deviceType": "FEATURE",
+  "os": null,
   "variant": null,
-  "display": "2.83\" Color TN-TFT LCD, 320 × 240",
+  "display": "2.8\" TFT resistive touchscreen, 65k colors, 320 × 240",
   "processor": "Texas Instruments Omap 1710",
   "ram": null,
   "storage": null,
@@ -55,7 +55,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.83\" Color TN-TFT LCD, 320 × 240",
+        "value": "2.8\" TFT resistive touchscreen, 65k colors, 320 × 240",
         "source": "TechAPI"
       },
       "type": {
@@ -68,10 +68,6 @@
       }
     },
     "platform": {
-      "os": {
-        "value": "Windows Mobile/Phone",
-        "source": ""
-      },
       "chipset": {
         "value": "Texas Instruments Omap 1710",
         "source": "TechAPI"

@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.2\" IPS TFT LCD, 1520 × 720",
+  "display": "6.2\" Color IPS TFT LCD, 1520 × 720",
   "processor": "Helio P22",
   "ram": "3 GB",
   "storage": "32 GB",
@@ -76,7 +76,7 @@
     },
     "display": {
       "summary": {
-        "value": "6.2\" IPS TFT LCD, 1520 × 720",
+        "value": "6.2\" Color IPS TFT LCD, 1520 × 720",
         "source": "TechAPI"
       },
       "type": {

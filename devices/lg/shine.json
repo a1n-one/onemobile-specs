@@ -42,7 +42,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2007/ke770-shine.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2007/cu720-shine.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     },
@@ -80,7 +80,7 @@
         "source": "TechAPI"
       },
       "density": {
-        "value": "159 ppi",
+        "value": "182 ppi",
         "source": "TechAPI"
       }
     },

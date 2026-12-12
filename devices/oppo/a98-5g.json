@@ -46,7 +46,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2023/oppo-a98-5g-dual-sim-td-lte-tw-v4-256gb-cph2529-bbk-2527.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2023/oppo-a98-5g-dual-sim-td-lte-id-v2-256gb-cph2529-bbk-2527.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

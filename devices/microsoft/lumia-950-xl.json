@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "5.71\" AM-OLED, 2560 × 1440",
+  "display": "5.7\" AMOLED capacitive touchscreen, 16M colors, 2560 × 1440",
   "processor": "Snapdragon 810",
   "ram": "3 GB",
   "storage": "32 GB",
@@ -84,7 +84,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.71\" AM-OLED, 2560 × 1440",
+        "value": "5.7\" AMOLED capacitive touchscreen, 16M colors, 2560 × 1440",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

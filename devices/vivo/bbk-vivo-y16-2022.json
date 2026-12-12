@@ -19,7 +19,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "183 g",
+  "weight": "184 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
@@ -67,7 +67,7 @@
     },
     "body": {
       "weight": {
-        "value": "183 g",
+        "value": "184 g",
         "source": "TechAPI"
       }
     },

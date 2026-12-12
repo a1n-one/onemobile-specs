@@ -22,22 +22,31 @@
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 12",
+  "dimensions": "163.66 × 75.13 × 8.68 mm",
   "weight": "194 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Honor (offiziell) + TechAPI",
+    "processor": "Honor (offiziell) + TechAPI",
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
+    "battery": "Honor (offiziell) + TechAPI",
+    "weight": "Honor (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Honor (offiziell)",
+    "androidVersion": "Honor (offiziell)"
   },
   "markets": [
     "Africa",
@@ -51,6 +60,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-x6/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/huawei-honor-x6-4g-td-lte-latam-64gb-vne-lx3-vne-l03-huawei-vinnie-4g.json",
@@ -71,15 +85,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163.66 × 75.13 × 8.68 mm",
+        "source": "Honor (offiziell)"
+      },
       "weight": {
         "value": "194 g",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.5\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -95,25 +113,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 12",
+        "source": "Honor (offiziell)"
+      },
       "chipset": {
         "value": "Helio G25",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "misc": {

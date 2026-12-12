@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "3.7\" Color IPS TFT LCD, 800 × 480",
+  "display": "3.7\" TFT capacitive touchscreen, 16M colors, 800 × 480",
   "processor": "Qualcomm Snapdragon S2",
   "ram": "512 MB",
   "storage": null,
@@ -72,7 +72,7 @@
     },
     "display": {
       "summary": {
-        "value": "3.7\" Color IPS TFT LCD, 800 × 480",
+        "value": "3.7\" TFT capacitive touchscreen, 16M colors, 800 × 480",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

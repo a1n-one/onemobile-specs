@@ -20,23 +20,31 @@
   "ram": "4 GB / 6 GB",
   "storage": "128 GB",
   "camera": null,
-  "battery": null,
+  "battery": "6000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 12",
+  "dimensions": "167.48 × 76.85 × 8.27 mm",
   "weight": "196 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Honor (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
+    "weight": "Honor (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Honor (offiziell)",
+    "battery": "Honor (offiziell)",
+    "androidVersion": "Honor (offiziell)"
   },
   "markets": [
     "Africa",
@@ -53,6 +61,11 @@
   ],
   "sources": [
     {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-x7a/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2023/huawei-honor-x7a-premium-edition-td-lte-latam-128gb-rky-l03b1-huawei-rocky-4g.json",
       "license": "CC BY-SA 4.0",
@@ -68,15 +81,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "167.48 × 76.85 × 8.27 mm",
+        "source": "Honor (offiziell)"
+      },
       "weight": {
         "value": "196 g",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.74\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -92,6 +109,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 12",
+        "source": "Honor (offiziell)"
+      },
       "chipset": {
         "value": "Helio G37",
         "source": "TechAPI"
@@ -100,11 +121,17 @@
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "6000 mAh",
+        "source": "Honor (offiziell)"
       }
     },
     "misc": {

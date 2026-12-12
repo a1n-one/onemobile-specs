@@ -20,7 +20,7 @@
   "camera": "12.2 MP",
   "battery": "3080 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 8",
   "dimensions": null,
   "weight": "170 g",
   "ipRating": null,
@@ -32,6 +32,7 @@
     "display",
     "ram",
     "storage",
+    "androidVersion",
     "processor"
   ],
   "fieldSources": {
@@ -40,6 +41,7 @@
     "ram": "TechAPI + Wikipedia",
     "storage": "TechAPI + Wikipedia",
     "camera": "TechAPI",
+    "androidVersion": "TechAPI + Wikipedia",
     "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI",
@@ -100,6 +102,10 @@
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "osVersions": {
+        "value": "Android 8",
+        "source": "TechAPI + Wikipedia"
       },
       "chipset": {
         "value": "Snapdragon 625",

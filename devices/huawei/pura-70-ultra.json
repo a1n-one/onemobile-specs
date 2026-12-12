@@ -9,7 +9,7 @@
   ],
   "releaseYear": 2024,
   "deviceType": "PHONE",
-  "os": "ANDROID",
+  "os": "HARMONYOS",
   "variant": null,
   "display": "6.8\" AM-OLED",
   "processor": "Kirin 9010",
@@ -18,7 +18,7 @@
   "camera": "50 + 50 + 40 MP",
   "battery": "5200 mAh",
   "charging": "100 W Kabel · 80 W kabellos",
-  "androidVersion": "Android 14",
+  "androidVersion": "HarmonyOS 14",
   "dimensions": "163.5 × 75.1 × 9.5 mm",
   "weight": "226 g",
   "ipRating": "IP68",
@@ -89,11 +89,11 @@
     },
     "platform": {
       "os": {
-        "value": "Android",
+        "value": "HarmonyOS",
         "source": ""
       },
       "osVersions": {
-        "value": "Android 14",
+        "value": "HarmonyOS 14",
         "source": "TechAPI"
       },
       "chipset": {

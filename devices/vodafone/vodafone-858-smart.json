@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "2.83\" Color TN-TFT LCD, 320 × 240",
+  "display": "2.8\" TFT capacitive touchscreen, 256K colors, 320 × 240",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
   "ram": null,
   "storage": null,
@@ -55,7 +55,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.83\" Color TN-TFT LCD, 320 × 240",
+        "value": "2.8\" TFT capacitive touchscreen, 256K colors, 320 × 240",
         "source": "TechAPI"
       },
       "type": {

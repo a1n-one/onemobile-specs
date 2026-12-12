@@ -19,21 +19,27 @@
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "163.49 × 74.53 × 7.99 mm",
   "weight": "178.8 g",
-  "ipRating": null,
+  "ipRating": "IP52",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "Motorola (offiziell) + TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "Motorola (offiziell) + TechAPI",
+    "weight": "Motorola (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)",
+    "ipRating": "Motorola (offiziell)"
   },
   "markets": [
     "Asia",
@@ -45,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/moto-e/motorola-e14/pmipmhb38m2",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-e14-2024-td-lte-latam-64gb-xt2421-12-motorola-lionl.json",
@@ -65,9 +76,17 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163.49 × 74.53 × 7.99 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
         "value": "178.8 g",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP52",
+        "source": "Motorola (offiziell)"
       }
     },
     "display": {
@@ -91,7 +110,7 @@
       },
       "chipset": {
         "value": "Unisoc T606",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "memory": {
@@ -107,7 +126,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

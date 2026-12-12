@@ -1,5 +1,170 @@
 [
   {
+    "id": "hmd/pulse-2024-nfc",
+    "field": "storage",
+    "official": [
+      64.0
+    ],
+    "techapi": [
+      128
+    ],
+    "url": "https://www.hmd.com/en_int/hmd-pulse/specs",
+    "used": "techapi"
+  },
+  {
+    "id": "honor/magic-4-pro",
+    "field": "battery",
+    "official": 4500.0,
+    "techapi": 4600,
+    "url": "https://www.honor.com/global/phones/honor-magic4-pro/spec/",
+    "used": "official"
+  },
+  {
+    "id": "honor/magic-5-pro",
+    "field": "dimensions",
+    "official": [
+      162.9,
+      76.7,
+      8.77
+    ],
+    "techapi": [
+      162.9,
+      75.6,
+      8.77
+    ],
+    "url": "https://www.honor.com/global/phones/honor-magic5-pro/spec/",
+    "used": "official"
+  },
+  {
+    "id": "honor/magic-vs",
+    "field": "androidVersion",
+    "official": "13",
+    "techapi": "12",
+    "url": "https://www.honor.com/global/phones/honor-magic-vs/spec/",
+    "used": "techapi"
+  },
+  {
+    "id": "honor/x8-5g",
+    "field": "battery",
+    "official": 4000.0,
+    "techapi": 5000,
+    "url": "https://www.honor.com/global/phones/honor-x8/spec/",
+    "used": "official"
+  },
+  {
+    "id": "honor/x8-5g",
+    "field": "resolution",
+    "official": [
+      1080,
+      2388
+    ],
+    "techapi": [
+      720,
+      1600
+    ],
+    "url": "https://www.honor.com/global/phones/honor-x8/spec/"
+  },
+  {
+    "id": "honor/x8-5g",
+    "field": "processor",
+    "official": "Snapdragon 680",
+    "techapi": "snapdragon-480-plus",
+    "url": "https://www.honor.com/global/phones/honor-x8/spec/",
+    "used": "techapi"
+  },
+  {
+    "id": "honor/x9-5g",
+    "field": "processor",
+    "official": "Snapdragon 680",
+    "techapi": "snapdragon-695",
+    "url": "https://www.honor.com/global/phones/honor-x9/spec/",
+    "used": "techapi"
+  },
+  {
+    "id": "honor/x9a",
+    "field": "weight",
+    "official": 175.0,
+    "techapi": 172.0,
+    "url": "https://www.honor.com/global/phones/honor-x9a/spec/",
+    "used": "official"
+  },
+  {
+    "id": "motorola/moto-g35-5g-nfc-2024",
+    "field": "processor",
+    "official": "Unisoc T760",
+    "techapi": "unisoc-tanggula-t760-5g",
+    "url": "https://www.motorola.com/we/en/p/phones/moto-g/35-5g/pmipmhc38m9",
+    "used": "techapi"
+  },
+  {
+    "id": "motorola/moto-g55-5g-2024",
+    "field": "weight",
+    "official": 179.0,
+    "techapi": 182.0,
+    "url": "https://www.motorola.com/we/en/p/phones/moto-g/55-5g/pmipmhf39mn",
+    "used": "official"
+  },
+  {
+    "id": "nokia/c12-2023",
+    "field": "processor",
+    "official": "Unisoc 9863A",
+    "techapi": "unisoc-sc9863a",
+    "url": "https://www.hmd.com/en_int/nokia-c-12/specs",
+    "used": "techapi"
+  },
+  {
+    "id": "nokia/g10-2021",
+    "field": "weight",
+    "official": 194.0,
+    "techapi": 197.0,
+    "url": "https://www.hmd.com/en_int/nokia-g-10/specs",
+    "used": "official"
+  },
+  {
+    "id": "nokia/g21-2022-nfc",
+    "field": "dimensions",
+    "official": [
+      164.6,
+      75.9,
+      8.5
+    ],
+    "techapi": [
+      164.9,
+      75.9,
+      8.5
+    ],
+    "url": "https://www.hmd.com/en_int/nokia-g-21/specs",
+    "used": "official"
+  },
+  {
+    "id": "nokia/g22-2023",
+    "field": "storage",
+    "official": [
+      64.0
+    ],
+    "techapi": [
+      128
+    ],
+    "url": "https://www.hmd.com/en_int/nokia-g-22/specs",
+    "used": "techapi"
+  },
+  {
+    "id": "nokia/nokia-2-4",
+    "field": "dimensions",
+    "official": [
+      165.85,
+      76.3,
+      8.69
+    ],
+    "techapi": [
+      165.0,
+      76.3,
+      8.69
+    ],
+    "url": "https://www.hmd.com/en_int/nokia-2-4/specs",
+    "used": "official"
+  },
+  {
     "id": "oneplus/open-5g-2023",
     "field": "resolution",
     "official": [
@@ -11,6 +176,151 @@
       2484
     ],
     "url": "https://www.oneplus.com/global/open/specs"
+  },
+  {
+    "id": "oppo/a17-4g-2022",
+    "field": "battery",
+    "official": 4890.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a17/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/a5-2020",
+    "field": "battery",
+    "official": 5860.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a5-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/a5-2020",
+    "field": "resolution",
+    "official": [
+      720,
+      1604
+    ],
+    "techapi": [
+      720,
+      1600
+    ],
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a5-5g/specs/"
+  },
+  {
+    "id": "oppo/a60-4g-nfc-2024",
+    "field": "battery",
+    "official": 5100.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a60-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/a60-4g-nfc-2024",
+    "field": "ram",
+    "official": [
+      4.0
+    ],
+    "techapi": [
+      8
+    ],
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a60-5g/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "oppo/a77-4g-2022",
+    "field": "weight",
+    "official": 190.0,
+    "techapi": 187.0,
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a77-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/a77-4g-2022",
+    "field": "battery",
+    "official": 4880.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a77-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/a77-5g-2022",
+    "field": "battery",
+    "official": 4880.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a77-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/a78-5g-2022",
+    "field": "battery",
+    "official": 4880.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a78-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/a96-2022",
+    "field": "battery",
+    "official": 4880.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-a/a96/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/reno12-5g-2024",
+    "field": "battery",
+    "official": 4880.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-reno/reno12/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/reno12-f-4g-nfc-2024",
+    "field": "battery",
+    "official": 4870.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-reno/reno12-f-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/reno12-f-5g-2024",
+    "field": "battery",
+    "official": 4870.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-reno/reno12-f-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/reno12-pro-5g-2024",
+    "field": "battery",
+    "official": 4880.0,
+    "techapi": 5000,
+    "url": "https://www.oppo.com/uk/smartphones/series-reno/reno12-pro/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/reno13-5g-2025",
+    "field": "battery",
+    "official": 5450.0,
+    "techapi": 5600,
+    "url": "https://www.oppo.com/uk/smartphones/series-reno/reno13/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/reno8-4g-2022",
+    "field": "weight",
+    "official": 179.0,
+    "techapi": 182.0,
+    "url": "https://www.oppo.com/uk/smartphones/series-reno/reno8-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "oppo/reno-8-lite-5g-2022",
+    "field": "battery",
+    "official": 4385.0,
+    "techapi": 4500,
+    "url": "https://www.oppo.com/uk/smartphones/series-reno/reno8-lite-5g/specs/",
+    "used": "official"
   },
   {
     "id": "xiaomi/mi-11",

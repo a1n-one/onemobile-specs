@@ -5,9 +5,9 @@
   "modelCodes": [],
   "releaseYear": 2002,
   "deviceType": "PHONE",
-  "os": "WINDOWS",
+  "os": null,
   "variant": null,
-  "display": "3.5\" TFT resistive touchscreen, 4096 colors, 320 × 240",
+  "display": "3.5\" Color TN-TFT LCD, 320 × 240",
   "processor": null,
   "ram": null,
   "storage": null,
@@ -57,7 +57,7 @@
     },
     "display": {
       "summary": {
-        "value": "3.5\" TFT resistive touchscreen, 4096 colors, 320 × 240",
+        "value": "3.5\" Color TN-TFT LCD, 320 × 240",
         "source": "TechAPI"
       },
       "type": {
@@ -67,12 +67,6 @@
       "density": {
         "value": "114 ppi",
         "source": "TechAPI"
-      }
-    },
-    "platform": {
-      "os": {
-        "value": "Windows Mobile/Phone",
-        "source": ""
       }
     },
     "comms": {

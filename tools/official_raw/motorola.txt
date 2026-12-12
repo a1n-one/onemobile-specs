@@ -1,0 +1,18 @@
+# Quelle: Motorola Europa Produktseiten, https://www.motorola.com/we/en ; automatisch gelesen 2026-12-12
+# RAM weggelassen (Seiten nennen RAM Boost / virtuellen Speicher zusammen mit RAM)
+# key|pfad|höhe|breite|tiefe|gewicht|zoll|auflösung|ram|speicher|mAh|chip|android|ip|kabel_w|kabellos_w
+moto-e15|/we/en/p/phones/moto-e/15/pmipmhk40mb|165.67|75.98|8.17|188.8||1604x720|||5200|Helio G81||IP54||
+moto-e14|/we/en/p/phones/moto-e/motorola-e14/pmipmhb38m2|163.49|74.53|7.99|178.8||1612x720|||5000|Unisoc T606||IP52||
+moto-g04|/we/en/p/phones/moto-g/pmipmgo36m6/pmipmgo36m6|163.49|74.53|7.99||||||5000|||||
+moto-g35|/we/en/p/phones/moto-g/35-5g/pmipmhc38m9|166.07|75.98|7.79|192|6.72|2400x1080|||5000|Unisoc T760||||
+moto-g55|/we/en/p/phones/moto-g/55-5g/pmipmhf39mn|161.56|73.82|8.09|179||2400x1080|||5000|Dimensity 7025||||
+moto-g56|/we/en/p/phones/moto-g/56-5g/pmipmhu41mg|165.75|76.26|8.35|200||2400x1080|||5200|Dimensity 7060||IP68||
+moto-g85|/we/en/p/phones/moto-g/85-5g/pmipmgv37m9|161.91|73.06|7.59|173|6.67|2400x1080|||5000|||||
+moto-edge-50|/we/en/p/phones/motorola-edge/50/pmipmgx38ml|160.8|72.4|7.79|180||2712x1220|||5000|Snapdragon 7 Gen 1||IP68||15
+moto-edge-50-fusion|/we/en/p/phones/motorola-edge/50-fusion/pmipmgy39md|||||||||5000|||IP68|68|
+moto-edge-50-neo|/we/en/p/phones/motorola-edge/50-neo/pmipmgz38mq|154.1|71.2|8.1|171||2670x1220|||4310|Dimensity 7300||IP68|68|15
+moto-edge-50-pro|/we/en/p/phones/motorola-edge/50-pro/pmipmgq37ml|161.23|72.4|8.19|186||2712x1220|||4500|Snapdragon 7 Gen 3||IP68|125|
+moto-edge-50-ultra|/we/en/p/phones/motorola-edge/motorola-edge-50-ultra/pmipmgn36m2|161.09|72.38|8.59|197||2712x1220|||4500|Snapdragon 8s Gen 3||IP68|125|
+razr-50|/we/en/p/phones/razr/motorola-razr-50/pmipmgu37my||||||||||Dimensity 7300X||||
+razr-50-ultra|/we/en/p/phones/razr/50-ultra/pmipmgs37ms||||189|||||||||
+thinkphone-25|/we/en/p/phones/moto/moto-thinkphone/25-by-motorola/pmipmhg39mp|154.1|71.2|8.1|171||2670x1220|8|256|4310|Dimensity 7300|14|IP68|68|15

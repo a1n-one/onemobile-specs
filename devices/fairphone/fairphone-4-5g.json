@@ -38,7 +38,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/fairphone/2021/fairphone-4-5g-dual-sim-td-lte-256gb-fp4.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/fairphone/2021/fairphone-4-5g-dual-sim-td-lte-128gb-fp4.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

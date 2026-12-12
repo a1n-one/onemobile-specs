@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.43\" AM-OLED, 2400 × 1080",
+  "display": "6.4\" AM-OLED, 2400 × 1080",
   "processor": "Snapdragon 680",
   "ram": "8 GB",
   "storage": "256 GB",
@@ -17,21 +17,26 @@
   "battery": "4500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "182 g",
+  "dimensions": "160 × 73.4 × 7.67 mm",
+  "weight": "179 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Oppo (offiziell) + TechAPI",
+    "storage": "Oppo (offiziell) + TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "Oppo (offiziell)",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Africa",
@@ -40,6 +45,11 @@
     "Southeast Asia"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-reno/reno8-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-reno8-4g-2022-dual-sim-td-lte-id-v2-256gb-cph2461-bbk-2363.json",
@@ -60,15 +70,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "160 × 73.4 × 7.67 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
-        "value": "182 g",
-        "source": "TechAPI"
+        "value": "179 g",
+        "source": "Oppo (offiziell)"
       }
     },
     "display": {
       "summary": {
-        "value": "6.43\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "value": "6.4\" AM-OLED, 2400 × 1080",
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -92,11 +106,11 @@
     "memory": {
       "ram": {
         "value": "8 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {

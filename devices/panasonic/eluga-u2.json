@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5\" Color IPS TFT LCD",
+  "display": "5\" IPS LCD capacitive touchscreen, 16M colors",
   "processor": "Snapdragon 410",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" Color IPS TFT LCD",
+        "value": "5\" IPS LCD capacitive touchscreen, 16M colors",
         "source": "TechAPI"
       },
       "type": {

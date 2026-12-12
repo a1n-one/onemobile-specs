@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.34\" Color IPS TFT LCD, 960 × 480",
+  "display": "5.34\" IPS LCD capacitive touchscreen, 16M colors, 960 × 480",
   "processor": null,
   "ram": "1 GB / 2 GB",
   "storage": "8 GB / 16 GB",
@@ -61,7 +61,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.34\" Color IPS TFT LCD, 960 × 480",
+        "value": "5.34\" IPS LCD capacitive touchscreen, 16M colors, 960 × 480",
         "source": "TechAPI"
       },
       "type": {

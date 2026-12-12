@@ -16,29 +16,38 @@
   "ram": "8 GB / 12 GB / 16 GB",
   "storage": "256 GB / 512 GB",
   "camera": "50 + 50 + 50 MP",
-  "battery": null,
+  "battery": "5100 mAh",
   "charging": "66 W Kabel · 50 W kabellos",
   "androidVersion": "Android 13",
-  "dimensions": "162.9 × 75.6 × 8.77 mm",
+  "dimensions": "162.9 × 76.7 × 8.77 mm",
   "weight": "219 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.1 · NFC · USB-C 3.2",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Honor (offiziell) + TechAPI",
+    "processor": "Honor (offiziell) + TechAPI",
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
-    "ipRating": "TechAPI",
+    "androidVersion": "Honor (offiziell) + TechAPI",
+    "dimensions": "Honor (offiziell)",
+    "weight": "Honor (offiziell) + TechAPI",
+    "ipRating": "Honor (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Honor (offiziell)"
   },
   "markets": [
     "Asia",
@@ -50,6 +59,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-magic5-pro/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/honor/2023/magic5-pro.json",
@@ -67,22 +81,22 @@
     },
     "body": {
       "dimensions": {
-        "value": "162.9 × 75.6 × 8.77 mm",
-        "source": "TechAPI"
+        "value": "162.9 × 76.7 × 8.77 mm",
+        "source": "Honor (offiziell)"
       },
       "weight": {
         "value": "219 g",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "ipRating": {
         "value": "IP68",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.81\" AM-OLED, 2848 × 1312",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "platform": {
@@ -92,21 +106,21 @@
       },
       "osVersions": {
         "value": "Android 13",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 2",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -123,6 +137,12 @@
           "12 MP"
         ],
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5100 mAh",
+        "source": "Honor (offiziell)"
       }
     },
     "misc": {

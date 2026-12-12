@@ -12,7 +12,7 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.9\" AM-OLED, 2640 × 1080",
-  "processor": "Mediatek Dimensity 7300X Mt6878",
+  "processor": "Dimensity 7300X",
   "ram": "8 GB / 12 GB",
   "storage": "256 GB / 512 GB",
   "camera": null,
@@ -25,10 +25,12 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "Motorola (offiziell) + TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "battery": "TechAPI",
@@ -49,6 +51,11 @@
     "Worldwide"
   ],
   "sources": [
+    {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/razr/motorola-razr-50/pmipmgu37my",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-razr-50-5g-2024-premium-edition-td-lte-cn-512gb-xt2453-2-motorola-aito.json",
@@ -94,8 +101,8 @@
         "source": ""
       },
       "chipset": {
-        "value": "Mediatek Dimensity 7300X Mt6878",
-        "source": "TechAPI"
+        "value": "Dimensity 7300X",
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "memory": {

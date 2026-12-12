@@ -41,7 +41,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-realme-narzo-50-5g-2022-nfc-standard-edition-global-dual-sim-td-lte-v2-64gb-rmx3572-bbk-r3571.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-realme-narzo-50-5g-2022-nfc-premium-edition-global-dual-sim-td-lte-v2-128gb-rmx3572-bbk-r3571.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

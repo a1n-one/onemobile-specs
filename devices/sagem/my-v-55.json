@@ -1,7 +1,7 @@
 {
-  "id": "sagem/myx-7",
+  "id": "sagem/my-v-55",
   "manufacturer": "Sagem",
-  "model": "myX-7",
+  "model": "MY V-55",
   "modelCodes": [],
   "releaseYear": 2004,
   "deviceType": "FEATURE",
@@ -12,11 +12,11 @@
   "ram": null,
   "storage": null,
   "camera": null,
-  "battery": "1050 mAh",
+  "battery": "920 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "106 g",
+  "weight": "97 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
@@ -31,7 +31,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sagem/2004/my-x-7.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/sagem/2004/my-v-55.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -46,19 +46,19 @@
     },
     "body": {
       "weight": {
-        "value": "106 g",
+        "value": "97 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "type": {
-        "value": "TFT, 65K colors",
+        "value": "CSTN, 65K colors",
         "source": "TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "1050 mAh",
+        "value": "920 mAh",
         "source": "TechAPI"
       }
     }

@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5\" Color IPS TFT LCD, 960 × 540",
+  "display": "5\" IPS LCD capacitive touchscreen, 16M colors, 960 × 540",
   "processor": "Mediatek Mt6582",
   "ram": "1 GB",
   "storage": "8 GB",
@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "132.5 g",
+  "weight": "133 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.0 · microUSB 2.0",
   "availableColors": [],
@@ -52,13 +52,13 @@
     },
     "body": {
       "weight": {
-        "value": "132.5 g",
+        "value": "133 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "5\" Color IPS TFT LCD, 960 × 540",
+        "value": "5\" IPS LCD capacitive touchscreen, 16M colors, 960 × 540",
         "source": "TechAPI"
       },
       "type": {

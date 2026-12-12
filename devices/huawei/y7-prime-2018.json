@@ -1,7 +1,7 @@
 {
   "id": "huawei/y7-prime-2018",
   "manufacturer": "Huawei",
-  "model": "Y7 Prime (2018)",
+  "model": "Y7 Prime 2018",
   "modelCodes": [
     "LDN-L21",
     "LDN-LX1"
@@ -10,7 +10,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.99\" IPS LCD capacitive touchscreen, 16M colors, 1440 × 720",
+  "display": "5.99\" Color IPS TFT LCD, 1440 × 720",
   "processor": "Snapdragon 430",
   "ram": "3 GB",
   "storage": "32 GB",
@@ -21,7 +21,7 @@
   "dimensions": null,
   "weight": "155 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.2 · NFC · microUSB 2.0",
+  "connectivity": "Bluetooth 4.1 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -67,7 +67,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.99\" IPS LCD capacitive touchscreen, 16M colors, 1440 × 720",
+        "value": "5.99\" Color IPS TFT LCD, 1440 × 720",
         "source": "TechAPI"
       },
       "type": {

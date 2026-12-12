@@ -38,7 +38,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2013/asus-padfone-infinity-a80-64gb.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2013/asus-padfone-infinity-a80-32gb.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

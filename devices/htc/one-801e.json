@@ -35,7 +35,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2013/htc-one-801e-64gb-htc-m7.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/htc/2013/htc-one-801e-32gb-htc-m7.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

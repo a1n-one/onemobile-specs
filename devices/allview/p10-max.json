@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.99\" IPS LCD capacitive touchscreen, 16M colors, 960 × 480",
+  "display": "5.99\" Color IPS TFT LCD, 960 × 480",
   "processor": "Mediatek Mt6739",
   "ram": "1 GB",
   "storage": "8 GB",
@@ -62,7 +62,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.99\" IPS LCD capacitive touchscreen, 16M colors, 960 × 480",
+        "value": "5.99\" Color IPS TFT LCD, 960 × 480",
         "source": "TechAPI"
       },
       "type": {

@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "3.7\" Color TN-TFT LCD, 854 × 480",
+  "display": "3.7\" TFT capacitive touchscreen, 16M colors, 854 × 480",
   "processor": "Texas Instruments Omap 3610",
   "ram": null,
   "storage": null,
@@ -52,7 +52,7 @@
     },
     "display": {
       "summary": {
-        "value": "3.7\" Color TN-TFT LCD, 854 × 480",
+        "value": "3.7\" TFT capacitive touchscreen, 16M colors, 854 × 480",
         "source": "TechAPI"
       },
       "type": {

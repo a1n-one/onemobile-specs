@@ -43,7 +43,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2009/kp501-cookie.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2008/kp500-cookie.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     },

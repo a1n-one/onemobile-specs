@@ -1,13 +1,13 @@
 {
   "id": "lg/optimus-l7",
   "manufacturer": "LG",
-  "model": "Optimus L7",
+  "model": "Optimus L7 /",
   "modelCodes": [],
   "releaseYear": 2012,
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.3\" IPS LCD, capacitive touchscreen, 16M colors, 800 × 480",
+  "display": "4.29\" Color IPS TFT LCD, 800 × 480",
   "processor": "Qualcomm Msm7227 Snapdragon S1",
   "ram": null,
   "storage": null,
@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": "Android 4",
   "dimensions": "125.5 × 67.1 × 8.7 mm",
-  "weight": "122 g",
+  "weight": "121 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · NFC · microUSB 2.0",
   "availableColors": [],
@@ -64,13 +64,13 @@
         "source": "Wikipedia"
       },
       "weight": {
-        "value": "122 g",
+        "value": "121 g",
         "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
-        "value": "4.3\" IPS LCD, capacitive touchscreen, 16M colors, 800 × 480",
+        "value": "4.29\" Color IPS TFT LCD, 800 × 480",
         "source": "TechAPI"
       },
       "type": {

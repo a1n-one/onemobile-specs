@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "SYMBIAN",
   "variant": null,
-  "display": "3.19\" Color TN-TFT LCD, 640 × 360",
+  "display": "3.2\" TFT resistive touchscreen, 16M colors, 640 × 360",
   "processor": "Nokia Rapido Yii3E",
   "ram": null,
   "storage": null,
@@ -56,7 +56,7 @@
     },
     "display": {
       "summary": {
-        "value": "3.19\" Color TN-TFT LCD, 640 × 360",
+        "value": "3.2\" TFT resistive touchscreen, 16M colors, 640 × 360",
         "source": "TechAPI"
       },
       "type": {

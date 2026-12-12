@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "SYMBIAN",
   "variant": null,
-  "display": "2.4\" Color TN-TFT LCD, 320 × 240",
+  "display": "2.4\" TFT, 16M colors, 320 × 240",
   "processor": null,
   "ram": "71 MB / 110 MB / 128 MB / 256 MB",
   "storage": null,
@@ -73,7 +73,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.4\" Color TN-TFT LCD, 320 × 240",
+        "value": "2.4\" TFT, 16M colors, 320 × 240",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

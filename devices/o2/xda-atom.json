@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "2.72\" Color TN-TFT LCD, 320 × 240",
+  "display": "2.7\" TFT resistive touchscreen, 256K colors (65K effective), 320 × 240",
   "processor": "Intel Xscale Pxa272",
   "ram": null,
   "storage": null,
@@ -59,7 +59,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.72\" Color TN-TFT LCD, 320 × 240",
+        "value": "2.7\" TFT resistive touchscreen, 256K colors (65K effective), 320 × 240",
         "source": "TechAPI"
       },
       "type": {

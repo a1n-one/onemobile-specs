@@ -14,24 +14,29 @@
   "ram": "8 GB",
   "storage": "128 GB / 256 GB",
   "camera": null,
-  "battery": "5000 mAh",
+  "battery": "5100 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "186 g",
+  "dimensions": "165.71 × 76.02 × 7.68 mm",
+  "weight": "187 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Oppo (offiziell) + TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "storage": "Oppo (offiziell) + TechAPI",
+    "battery": "Oppo (offiziell)",
+    "weight": "Oppo (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Oppo (offiziell)"
   },
   "markets": [
     "Africa",
@@ -41,6 +46,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Oppo",
+      "url": "https://www.oppo.com/uk/smartphones/series-a/a60-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2024/oppo-a60-4g-nfc-2024-dual-sim-td-lte-id-v3-128gb-cph2631-bbk-2631.json",
@@ -61,15 +71,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "165.71 × 76.02 × 7.68 mm",
+        "source": "Oppo (offiziell)"
+      },
       "weight": {
-        "value": "186 g",
-        "source": "TechAPI"
+        "value": "187 g",
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" Color IPS TFT LCD, 1604 × 720",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -97,13 +111,13 @@
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Oppo (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
-        "source": "TechAPI"
+        "value": "5100 mAh",
+        "source": "Oppo (offiziell)"
       }
     },
     "misc": {

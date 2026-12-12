@@ -5,7 +5,7 @@
   "modelCodes": [],
   "releaseYear": 2015,
   "deviceType": "PHONE",
-  "os": "UBUNTU",
+  "os": null,
   "variant": null,
   "display": "4.5\" Color IPS TFT LCD, 960 × 540",
   "processor": "Mediatek Mt6582",
@@ -78,10 +78,6 @@
       }
     },
     "platform": {
-      "os": {
-        "value": "Ubuntu Touch",
-        "source": ""
-      },
       "chipset": {
         "value": "Mediatek Mt6582",
         "source": "TechAPI"

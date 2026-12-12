@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.38\" AM-OLED, 2340 × 1080",
+  "display": "6.38\" Super AMOLED capacitive touchscreen, 16M colors, 2340 × 1080",
   "processor": "Helio P65",
   "ram": "6 GB",
   "storage": "128 GB",
@@ -64,7 +64,7 @@
     },
     "display": {
       "summary": {
-        "value": "6.38\" AM-OLED, 2340 × 1080",
+        "value": "6.38\" Super AMOLED capacitive touchscreen, 16M colors, 2340 × 1080",
         "source": "TechAPI"
       },
       "type": {

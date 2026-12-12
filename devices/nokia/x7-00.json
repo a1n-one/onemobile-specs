@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "SYMBIAN",
   "variant": null,
-  "display": "4\" AMOLED capacitive touchscreen, 16M colors, 640 × 360",
+  "display": "4.02\" AM-OLED, 640 × 360",
   "processor": "Samsung K5W4G2Gaca Al54 Asic",
   "ram": "256 MB / 350 MB / 1 GB",
   "storage": null,
@@ -73,7 +73,7 @@
     },
     "display": {
       "summary": {
-        "value": "4\" AMOLED capacitive touchscreen, 16M colors, 640 × 360",
+        "value": "4.02\" AM-OLED, 640 × 360",
         "source": "TechAPI"
       },
       "type": {

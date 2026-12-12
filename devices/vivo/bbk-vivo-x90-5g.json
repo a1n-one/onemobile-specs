@@ -52,7 +52,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2022/bbk-vivo-x90-5g-premium-edition-dual-sim-td-lte-cn-512gb-v2241a-bbk-v2241a.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2022/bbk-vivo-x90-5g-premium-edition-dual-sim-td-lte-cn-256gb-v2241a-bbk-v2241a.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

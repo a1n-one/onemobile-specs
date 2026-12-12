@@ -43,7 +43,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2022/bbk-vivo-y22-2022-premium-edition-dual-sim-td-lte-v2-in-128gb-v2207-bbk-v2207.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2022/bbk-vivo-y22-2022-premium-edition-dual-sim-td-lte-v1-id-128gb-v2207-bbk-v2207.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

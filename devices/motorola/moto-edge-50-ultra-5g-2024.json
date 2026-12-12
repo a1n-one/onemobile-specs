@@ -10,28 +10,34 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2712 × 1220",
-  "processor": "Snapdragon 8S Gen 3",
+  "processor": "Snapdragon 8s Gen 3",
   "ram": "12 GB / 16 GB",
   "storage": "512 GB / 1 TB",
   "camera": null,
   "battery": "4500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "161.09 × 72.38 × 8.59 mm",
   "weight": "197 g",
-  "ipRating": null,
+  "ipRating": "IP68",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "Motorola (offiziell) + TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "Motorola (offiziell) + TechAPI",
+    "weight": "Motorola (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)",
+    "ipRating": "Motorola (offiziell)"
   },
   "markets": [
     "Asia",
@@ -45,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/motorola-edge/motorola-edge-50-ultra/pmipmgn36m2",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-edge-50-ultra-5g-2024-premium-edition-global-dual-sim-td-lte-1tb-xt2401-1-motorola-ctwo.json",
@@ -65,9 +76,17 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "161.09 × 72.38 × 8.59 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
         "value": "197 g",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Motorola (offiziell)"
       }
     },
     "display": {
@@ -90,8 +109,8 @@
         "source": ""
       },
       "chipset": {
-        "value": "Snapdragon 8S Gen 3",
-        "source": "TechAPI"
+        "value": "Snapdragon 8s Gen 3",
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "memory": {
@@ -107,7 +126,7 @@
     "battery": {
       "capacity": {
         "value": "4500 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

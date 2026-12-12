@@ -15,7 +15,7 @@
   "battery": "3060 mAh",
   "charging": null,
   "androidVersion": "Android 8",
-  "dimensions": null,
+  "dimensions": "149.7 × 71.18 × 9.14 mm",
   "weight": "160 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
@@ -27,20 +27,21 @@
     "display",
     "ram",
     "storage",
-    "androidVersion",
-    "processor"
+    "processor",
+    "androidVersion"
   ],
   "fieldSources": {
-    "display": "TechAPI + Wikipedia",
-    "processor": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
+    "display": "Nokia (offiziell) + TechAPI",
+    "processor": "Nokia (offiziell) + TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI + Wikipedia",
+    "battery": "Nokia (offiziell) + TechAPI",
     "androidVersion": "TechAPI + Wikipedia",
-    "weight": "TechAPI + Wikipedia",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -52,6 +53,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-7-1/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2018/7-1-td-lte-am-64gb.json",
@@ -77,15 +83,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "149.7 × 71.18 × 9.14 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "160 g",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "5.84\" Color IPS TFT LCD, 2280 × 1080",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -107,17 +117,17 @@
       },
       "chipset": {
         "value": "Snapdragon 636",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -149,7 +159,7 @@
     "battery": {
       "capacity": {
         "value": "3060 mAh",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

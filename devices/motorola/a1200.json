@@ -4,12 +4,12 @@
   "model": "A1200",
   "modelCodes": [],
   "releaseYear": 2005,
-  "deviceType": "PHONE",
-  "os": "MOTOMAGX",
+  "deviceType": "FEATURE",
+  "os": null,
   "variant": null,
   "display": "2.4\" TFT resistive touchscreen, 256K colors, 320 × 240",
   "processor": null,
-  "ram": "8 MB",
+  "ram": null,
   "storage": null,
   "camera": "2 MP",
   "battery": "850 mAh",
@@ -33,8 +33,7 @@
     "weight": "TechAPI + Wikipedia",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI",
-    "dimensions": "Wikipedia",
-    "ram": "Wikipedia"
+    "dimensions": "Wikipedia"
   },
   "markets": null,
   "sources": [
@@ -80,18 +79,6 @@
       "density": {
         "value": "167 ppi",
         "source": "TechAPI"
-      }
-    },
-    "platform": {
-      "os": {
-        "value": "MOTOMAGX",
-        "source": ""
-      }
-    },
-    "memory": {
-      "ram": {
-        "value": "8 MB",
-        "source": "Wikipedia"
       }
     },
     "mainCamera": {

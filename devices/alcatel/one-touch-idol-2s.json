@@ -39,7 +39,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-idol-2s-ot-6050f.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-idol-2s-ot-6050a.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -52,7 +52,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2014-07-01",
+        "value": "2014-04-01",
         "source": "TechAPI"
       }
     },

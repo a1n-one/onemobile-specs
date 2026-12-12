@@ -49,7 +49,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2018/zenfone-max-m2-dual-sim-td-lte-in-64gb-zb632kl.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2018/zenfone-max-m2-dual-sim-td-lte-in-32gb-zb632kl.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

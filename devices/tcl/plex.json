@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.53\" IPS LCD capacitive touchscreen, 16M colors, 2340 × 1080",
+  "display": "6.53\" Color IPS TFT LCD, 2340 × 1080",
   "processor": "Snapdragon 675",
   "ram": "6 GB",
   "storage": "128 GB",
@@ -20,7 +20,7 @@
   "dimensions": null,
   "weight": "192 g",
   "ipRating": null,
-  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 5.0 · NFC · 2.0, Type-C 1.0 reversible connector",
+  "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
   "confirmed": [],
@@ -67,7 +67,7 @@
     },
     "display": {
       "summary": {
-        "value": "6.53\" IPS LCD capacitive touchscreen, 16M colors, 2340 × 1080",
+        "value": "6.53\" Color IPS TFT LCD, 2340 × 1080",
         "source": "TechAPI"
       },
       "type": {

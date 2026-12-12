@@ -45,7 +45,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2016/zenfone-3-ze552kl.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/asus/2016/zenfone-3-ze520kl.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -64,7 +64,7 @@
         "source": "TechAPI"
       },
       "density": {
-        "value": "401 ppi",
+        "value": "424 ppi",
         "source": "TechAPI"
       }
     },

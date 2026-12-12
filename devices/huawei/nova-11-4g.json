@@ -50,7 +50,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2023/huawei-nova-11-4g-dual-sim-td-lte-cn-512gb-foa-al00-huawei-fiona.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2023/huawei-nova-11-4g-dual-sim-td-lte-cn-128gb-foa-al00-huawei-fiona.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

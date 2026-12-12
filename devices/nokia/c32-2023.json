@@ -12,23 +12,30 @@
   "ram": "2 GB / 3 GB / 4 GB",
   "storage": "64 GB / 128 GB",
   "camera": null,
-  "battery": "5000 mAh",
+  "battery": "5050 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "164.6 × 75.9 × 8.55 mm",
+  "weight": "199.4 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)",
+    "weight": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -41,8 +48,13 @@
   ],
   "sources": [
     {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-c-32/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2023/nokia-c32-2023-top-edition-dual-sim-td-lte-in-64gb-hmd-hawkeye.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2023/nokia-c32-2023-premium-edition-lte-latam-128gb-hmd-mockingbird.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -59,17 +71,27 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "164.6 × 75.9 × 8.55 mm",
+        "source": "Nokia (offiziell)"
+      },
+      "weight": {
+        "value": "199.4 g",
+        "source": "Nokia (offiziell)"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.52\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
         "source": "TechAPI"
       },
       "density": {
-        "value": "270 ppi",
+        "value": "269 ppi",
         "source": "TechAPI"
       }
     },
@@ -86,17 +108,17 @@
     "memory": {
       "ram": {
         "value": "2 GB / 3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5000 mAh",
-        "source": "TechAPI"
+        "value": "5050 mAh",
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

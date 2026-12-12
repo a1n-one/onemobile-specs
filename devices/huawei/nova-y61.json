@@ -47,7 +47,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/huawei-nova-y61-standard-edition-dual-sim-td-lte-latam-64gb-eve-lx3-huawei-everlyn.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2022/huawei-nova-y61-premium-edition-global-dual-sim-td-lte-64gb-eve-lx9-huawei-everlyn.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

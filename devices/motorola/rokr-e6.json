@@ -7,7 +7,7 @@
   "deviceType": "FEATURE",
   "os": null,
   "variant": null,
-  "display": "2.4\" TFT resistive touchscreen, 256K colors, 320 × 240",
+  "display": "2.4\" Color TN-TFT LCD, 320 × 240",
   "processor": "Intel Xscale Pxa270",
   "ram": null,
   "storage": null,
@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": null,
   "dimensions": "111 × 51.5 × 14 mm",
-  "weight": "121 g",
+  "weight": "122 g",
   "ipRating": null,
   "connectivity": "Bluetooth 2.0 · 2.0",
   "availableColors": [],
@@ -68,13 +68,13 @@
         "source": "Wikipedia"
       },
       "weight": {
-        "value": "121 g",
+        "value": "122 g",
         "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
-        "value": "2.4\" TFT resistive touchscreen, 256K colors, 320 × 240",
+        "value": "2.4\" Color TN-TFT LCD, 320 × 240",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

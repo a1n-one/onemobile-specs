@@ -30,16 +30,16 @@
     "processor"
   ],
   "fieldSources": {
-    "display": "TechAPI + Wikipedia",
+    "display": "Nokia (offiziell) + TechAPI",
     "processor": "TechAPI + Wikipedia",
-    "ram": "TechAPI + Wikipedia",
-    "storage": "TechAPI + Wikipedia",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI + Wikipedia",
-    "weight": "TechAPI + Wikipedia",
+    "battery": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI",
-    "dimensions": "Wikipedia",
+    "dimensions": "Nokia (offiziell)",
     "androidVersion": "Wikipedia"
   },
   "markets": [
@@ -53,6 +53,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-3-1/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2018/3-1-td-lte-emea-16gb.json",
@@ -80,17 +85,17 @@
     "body": {
       "dimensions": {
         "value": "146.25 × 68.65 × 8.7 mm",
-        "source": "Wikipedia"
+        "source": "Nokia (offiziell)"
       },
       "weight": {
         "value": "138.3 g",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "5.2\" Color IPS TFT LCD, 1440 × 720",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -118,11 +123,11 @@
     "memory": {
       "ram": {
         "value": "2 GB / 3 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "16 GB / 32 GB",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -154,7 +159,7 @@
     "battery": {
       "capacity": {
         "value": "2990 mAh",
-        "source": "TechAPI + Wikipedia"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

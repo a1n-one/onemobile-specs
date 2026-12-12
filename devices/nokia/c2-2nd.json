@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.71\" Color IPS TFT LCD, 960 × 480",
+  "display": "5.7\" Color IPS TFT LCD, 960 × 480",
   "processor": "Mediatek Mt6739",
   "ram": "1 GB / 2 GB",
   "storage": "32 GB",
@@ -15,22 +15,29 @@
   "battery": "2400 mAh",
   "charging": null,
   "androidVersion": "Android 11",
-  "dimensions": null,
+  "dimensions": "153.95 × 75.9 × 9.55 mm",
   "weight": "180 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "Nokia (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -45,6 +52,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-c-2-2nd-edition/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2022/nokia-c2-2nd-edition-2022-premium-edition-lte-latam-32gb-hmd-c2-2.json",
@@ -65,15 +77,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "153.95 × 75.9 × 9.55 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "180 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "5.71\" Color IPS TFT LCD, 960 × 480",
-        "source": "TechAPI"
+        "value": "5.7\" Color IPS TFT LCD, 960 × 480",
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -101,17 +117,17 @@
     "memory": {
       "ram": {
         "value": "1 GB / 2 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "2400 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

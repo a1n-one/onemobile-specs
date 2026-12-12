@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.5\" IPS LCD capacitive touchscreen, 16M colors, 960 × 540",
+  "display": "4.5\" Color IPS TFT LCD, 960 × 540",
   "processor": "Snapdragon 400",
   "ram": "1 GB",
   "storage": "8 GB",
@@ -55,7 +55,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.5\" IPS LCD capacitive touchscreen, 16M colors, 960 × 540",
+        "value": "4.5\" Color IPS TFT LCD, 960 × 540",
         "source": "TechAPI"
       },
       "type": {

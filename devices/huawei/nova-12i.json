@@ -48,7 +48,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2024/huawei-nova-12i-global-dual-sim-td-lte-256gb-ctr-l81-huawei-cartier-b.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/huawei/2024/huawei-nova-12i-global-dual-sim-td-lte-128gb-ctr-l81-huawei-cartier-b.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

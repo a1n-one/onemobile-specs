@@ -44,7 +44,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2023/oppo-reno8-t-5g-2023-global-dual-sim-td-lte-v1-256gb-cph2505-bbk-2505.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2023/oppo-reno8-t-5g-2023-global-dual-sim-td-lte-v1-128gb-cph2505-bbk-2505.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

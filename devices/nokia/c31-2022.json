@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.74\" Color IPS TFT LCD, 1600 × 720",
+  "display": "6.75\" Color IPS TFT LCD, 1600 × 720",
   "processor": "Unisoc Sc9863A",
   "ram": "3 GB / 4 GB",
   "storage": "32 GB / 64 GB / 128 GB",
@@ -15,21 +15,29 @@
   "battery": "5050 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "169.2 × 77.98 × 8.55 mm",
   "weight": "200 g",
-  "ipRating": null,
+  "ipRating": "IP52",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Nokia (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Nokia (offiziell) + TechAPI",
+    "storage": "Nokia (offiziell) + TechAPI",
+    "battery": "Nokia (offiziell) + TechAPI",
+    "weight": "Nokia (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Nokia (offiziell)",
+    "ipRating": "Nokia (offiziell)"
   },
   "markets": [
     "Africa",
@@ -43,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Nokia",
+      "url": "https://www.hmd.com/en_int/nokia-c-31/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/nokia/2022/nokia-c31-2022-standard-edition-dual-sim-td-lte-cn-64gb-hmd-vision.json",
@@ -63,15 +76,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "169.2 × 77.98 × 8.55 mm",
+        "source": "Nokia (offiziell)"
+      },
       "weight": {
         "value": "200 g",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP52",
+        "source": "Nokia (offiziell)"
       }
     },
     "display": {
       "summary": {
-        "value": "6.74\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "value": "6.75\" Color IPS TFT LCD, 1600 × 720",
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -95,17 +116,17 @@
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB / 64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5050 mAh",
-        "source": "TechAPI"
+        "source": "Nokia (offiziell) + TechAPI"
       }
     }
   }

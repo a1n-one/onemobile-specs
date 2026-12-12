@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.65\" AMOLED capacitive touchscreen, 16M colors, 1280 × 720",
+  "display": "4.65\" AM-OLED, 1280 × 720",
   "processor": "Mediatek Mt6577",
   "ram": "1 GB",
   "storage": "16 GB",
@@ -59,7 +59,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.65\" AMOLED capacitive touchscreen, 16M colors, 1280 × 720",
+        "value": "4.65\" AM-OLED, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

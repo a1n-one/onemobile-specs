@@ -44,7 +44,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2019/realme-x2-premium-edition-dual-sim-td-lte-cn-256gb-rmx1991.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2019/realme-x2-premium-edition-dual-sim-td-lte-cn-128gb-rmx1991.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -57,7 +57,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2019-11-01",
+        "value": "2019-10-29",
         "source": "TechAPI"
       }
     },

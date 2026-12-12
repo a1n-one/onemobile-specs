@@ -37,7 +37,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-fire-c-2g-dual-sim-4020e.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-fire-c-2g-dual-sim-4020d.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -50,7 +50,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2014-11-01",
+        "value": "2014-10-01",
         "source": "TechAPI"
       }
     },

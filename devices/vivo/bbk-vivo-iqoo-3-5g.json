@@ -41,7 +41,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2020/bbk-vivo-iqoo-3-5g-top-edition-dual-sim-td-lte-cn-256gb-v1955a-bbk-v1955.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2020/bbk-vivo-iqoo-3-5g-top-edition-dual-sim-td-lte-cn-128gb-v1955a-bbk-v1955.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

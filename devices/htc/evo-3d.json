@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.3\" 3D LCD capacitive touchscreen, 16M colors, 960 × 540",
+  "display": "4.3\" 3D S-LCD capacitive touchscreen, 16M colors, 960 × 540",
   "processor": "Qualcomm Snapdragon S3",
   "ram": "1 GB",
   "storage": null,
@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": "Android 2",
   "dimensions": "127 × 66 × 12 mm",
-  "weight": "170 g",
+  "weight": "170.1 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · microUSB 2.0 (MHL TV-out)",
   "availableColors": [],
@@ -70,13 +70,13 @@
         "source": "Wikipedia"
       },
       "weight": {
-        "value": "170 g",
+        "value": "170.1 g",
         "source": "TechAPI + Wikipedia"
       }
     },
     "display": {
       "summary": {
-        "value": "4.3\" 3D LCD capacitive touchscreen, 16M colors, 960 × 540",
+        "value": "4.3\" 3D S-LCD capacitive touchscreen, 16M colors, 960 × 540",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

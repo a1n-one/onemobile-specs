@@ -50,7 +50,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2023/motorola-moto-edge-40-neo-5g-2023-dual-sim-td-lte-in-256gb-xt2307-2-motorola-manaus.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2023/motorola-moto-edge-40-neo-5g-2023-dual-sim-td-lte-in-128gb-xt2307-2-motorola-manaus.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

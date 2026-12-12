@@ -18,7 +18,7 @@
   "battery": "5000 mAh",
   "charging": "65 W Kabel",
   "androidVersion": "Android 12",
-  "dimensions": "163.2 × 74.7 × 8.18 mm",
+  "dimensions": "163.2 × 74.7 × 8.2 mm",
   "weight": null,
   "ipRating": null,
   "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.1",
@@ -71,7 +71,7 @@
     },
     "body": {
       "dimensions": {
-        "value": "163.2 × 74.7 × 8.18 mm",
+        "value": "163.2 × 74.7 × 8.2 mm",
         "source": "TechAPI"
       }
     },

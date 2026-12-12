@@ -20,21 +20,27 @@
   "battery": "4500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "161.23 × 72.4 × 8.19 mm",
   "weight": "186 g",
-  "ipRating": null,
+  "ipRating": "IP68",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "Motorola (offiziell) + TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "Motorola (offiziell) + TechAPI",
+    "weight": "Motorola (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)",
+    "ipRating": "Motorola (offiziell)"
   },
   "markets": [
     "Asia",
@@ -48,8 +54,13 @@
   ],
   "sources": [
     {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/motorola-edge/50-pro/pmipmgq37ml",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-edge-50-pro-5g-2024-premium-edition-dual-sim-td-lte-jp-256gb-xt2403-4-motorola-macan.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-edge-50-pro-5g-2024-premium-edition-dual-sim-td-lte-in-256gb-xt2403-6-motorola-macan.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -62,14 +73,22 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2024-07-12",
+        "value": "2024-04-01",
         "source": "TechAPI"
       }
     },
     "body": {
+      "dimensions": {
+        "value": "161.23 × 72.4 × 8.19 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
         "value": "186 g",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Motorola (offiziell)"
       }
     },
     "display": {
@@ -93,7 +112,7 @@
       },
       "chipset": {
         "value": "Snapdragon 7 Gen 3",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "memory": {
@@ -109,7 +128,7 @@
     "battery": {
       "capacity": {
         "value": "4500 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

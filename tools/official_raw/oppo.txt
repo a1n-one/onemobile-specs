@@ -1,0 +1,31 @@
+# Quelle: OPPO UK Spezifikationsseiten, https://www.oppo.com/uk ; automatisch gelesen 2026-12-12
+# Chip nicht lesbar (weggelassen); Reno8/Reno8 Pro: Akku pro Zelle angegeben (weggelassen)
+# key|pfad|höhe|breite|tiefe|gewicht|zoll|auflösung|ram|speicher|mAh|chip|android|ip|kabel_w|kabellos_w
+a17|/uk/smartphones/series-a/a17/specs/|164.2|75.6|8.3|189|6.56|1612x720|4|64|4890|||||
+a38|/uk/smartphones/series-a/a38/specs/|163.74|75.03|8.16|190|6.56|1612x720|4|128|5000||||33|
+a40|/uk/smartphones/series-a/a40/specs/|165.77|76.08|7.68|186|6.67|1604x720|4|128|5100|||||
+a5-5g|/uk/smartphones/series-a/a5-5g/specs/|165.71|76.24|7.99|194|6.67|1604x720|4|128|5860||||45|
+a5-pro-5g|/uk/smartphones/series-a/a5-pro-5g/specs/|164.82|75.53|7.76|194|6.67|1604x720|8|256|5800||||45|
+a57|/uk/smartphones/series-a/a57/specs/|163.74|75.03|7.99|187|6.56|1612x720|4|64|4880||||33|
+a6-5g|/uk/smartphones/series-a/a6-5g/specs/|166.61|78.51|8.61|209|6.75|1570x720|6|256|6550|||IP68|45|
+a6-pro-5g|/uk/smartphones/series-a/a6-pro-5g/specs/|158.2|75.02|8|185|6.57|2372x1080|8|256|6500|||IP68|80|
+a60|/uk/smartphones/series-a/a60-5g/specs/|165.71|76.02|7.68|187|6.67|1604x720|4|128|5100||||45|
+a77-5g|/uk/smartphones/series-a/a77-5g/specs/|163.8|75.1|7.99|190||1612x720|4/6|64/128|4880||||33|
+a78-5g|/uk/smartphones/series-a/a78-5g/specs/|163.8|75.1|7.99|188|6.56|1612x720|4|128|4880||||33|
+a80-5g|/uk/smartphones/series-a/a80-5g/specs/|165.79|76.14|7.68|186|6.67|1604x720|8|256|5100||||45|
+a96|/uk/smartphones/series-a/a96/specs/||||191|6.59|2412x1080|8|128|4880||||33|
+find-n2-flip|/uk/smartphones/series-find-n/find-n2-flip/specs/||||191||2520x1080|8|256|4300||||44|
+find-x8-pro|/uk/smartphones/series-find-x/find-x8-pro/specs/|162.27|76.67|8.24|215|6.78|2780x1264|16|512|5910||||80|
+find-x9-pro|/uk/smartphones/series-find-x/find-x9-pro/specs/|161.26|76.46|8.25|224|6.78|2772x1272|16|512|7500|||IP68|80|
+find-x9|/uk/smartphones/series-find-x/find-x9/specs/|156.98|73.93|7.99|203|6.59|2760x1256|12|512|7025|||IP68|80|
+reno10|/uk/smartphones/series-reno/reno10/specs/|162.43|74.19|7.99|185|6.7|2412x1080|8|256|4870|||||
+reno12-f-5g|/uk/smartphones/series-reno/reno12-f-5g/specs/|163.1|75.8|7.76|187|6.67|2400x1080|8|256|4870|||||
+reno12-fs-5g|/uk/smartphones/series-reno/reno12-fs-5g/specs/|163.1|75.8|7.76|187|6.67|2400x1080|12|512|4870|||||
+reno12-pro|/uk/smartphones/series-reno/reno12-pro/specs/|161.5|74.8|7.4|180|6.7|2412x1080|12|512|4880|||||
+reno12|/uk/smartphones/series-reno/reno12/specs/|161.4|74.1|7.57|177|6.7|2412x1080|12|256|4880|||||
+reno13-f-5g|/uk/smartphones/series-reno/reno13-f-5g/specs/|162.2|75.05|7.76|192|6.67|2400x1080|8|256|5800|||||
+reno13-pro|/uk/smartphones/series-reno/reno13-pro/specs/|162.73|76.55|7.55|195|6.83|2800x1272|12|512|5800|||||
+reno13|/uk/smartphones/series-reno/reno13/specs/|157.9|74.73|7.24|181|6.59|2760x1256|12|256|5450|||||
+reno8|/uk/smartphones/series-reno/reno8-5g/specs/|160|73.4|7.67|179|6.4|2400x1080|8|256|||||80|
+reno8-lite|/uk/smartphones/series-reno/reno8-lite-5g/specs/|159.85|73.17|7.49|173|6.43|2400x1080|8|128|4385||||33|
+reno8-pro|/uk/smartphones/series-reno/reno8-pro-5g/specs/|161.2|74.2|7.34|183|6.7|2412x1080|8|256|||||80|

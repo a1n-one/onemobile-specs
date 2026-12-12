@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5.7\" IPS LCD capacitive touchscreen, 16M colors, 1520 × 720",
+  "display": "5.7\" Color IPS TFT LCD, 1520 × 720",
   "processor": "Helio A22",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -62,7 +62,7 @@
     },
     "display": {
       "summary": {
-        "value": "5.7\" IPS LCD capacitive touchscreen, 16M colors, 1520 × 720",
+        "value": "5.7\" Color IPS TFT LCD, 1520 × 720",
         "source": "TechAPI"
       },
       "type": {

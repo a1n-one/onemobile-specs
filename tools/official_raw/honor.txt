@@ -1,0 +1,78 @@
+# Quelle: HONOR Global Spezifikationsseiten, https://www.honor.com ; automatisch gelesen 2026-12-12
+# Faltbare (Magic V…): Displaygrösse/Masse weggelassen (Seite nennt Aussen- und Innendisplay getrennt)
+# key|pfad|höhe|breite|tiefe|gewicht|zoll|auflösung|ram|speicher|mAh|chip|android|ip|kabel_w|kabellos_w
+honor-200-lite|/global/phones/honor-200-lite/spec/|161.05|74.55|6.78|166|6.7|2412x1080|8/12|256|4500|Dimensity 6080|14||35|
+honor-200-pro|/global/phones/honor-200-pro/spec/|163.3|75.2|8.2|199|6.78|2700x1224|12|512|5200|Snapdragon 8s Gen 3|14||100|66
+honor-200-smart|/global/phones/honor-200-smart/spec/|166.9|76.8|8.24|193|6.8|2412x1080|8|256|5100|Snapdragon 4 Gen 2|14|IP64|35|
+honor-200|/global/phones/honor-200/spec/|161.5|74.6|7.7|187|6.7|2664x1200|8/12|256/512|5200|Snapdragon 7 Gen 3|14||100|
+honor-400-lite|/global/phones/honor-400-lite/spec/|161|74.55|7.29|171|6.7|2412x1080|8/12|256|5230|Dimensity 7025-Ultra|15|IP65|35|
+honor-400-pro|/global/phones/honor-400-pro/spec/|160.8|76.1|8.1|205|6.7|2800x1280|12|256/512|6000|Snapdragon 8 Gen 3|15|IP68|100|
+honor-400-smart-5g|/global/phones/honor-400-smart-5g/spec/|166.89|76.8|8.24|206|6.77|1610x720|6/8|128/256|6350|Snapdragon 6s Gen 3|15|IP65|35|
+honor-400|/global/phones/honor-400/spec/|156.5|74.6|7.3|184|6.55|2736x1264|8/12|256/512|6000|Snapdragon 7 Gen 3|15|IP66|100|
+honor-50|/global/phones/honor-50/spec/|159.96|73.76|7.78|175|6.57|2340x1080|6/8|128/256|4300|Snapdragon 778G|11||66|
+honor-600-elite-5g|/global/phones/honor-600-elite-5g/spec/|168.3|78.54|8.3|218.5|6.872|1592x720|8|256|7900|Snapdragon 4 Gen 4|16|IP68|45|
+honor-600-lite|/global/phones/honor-600-lite/spec/|157.43|75.35|7.34|180|6.6|2600x1200|8/12|128/256|6320|Dimensity 7100 Elite|16|IP66|45|
+honor-600-pro|/global/phones/honor-600-pro/spec/|156|74.7|7.8|200|6.57|2728x1264|12|256/512|7000|Snapdragon 8 Elite|16|IP68|80|
+honor-600-smart-5g|/global/phones/honor-600-smart-5g/spec/|168.3|78.54|8.3|216.5|6.872|1592x720|4|128/256|7500|Snapdragon 4 Gen 4|16|IP64|45|
+honor-600|/global/phones/honor-600/spec/|156|74.7|7.8|190|6.57|2728x1264|8/12|256/512|7000|Snapdragon 7 Gen 4|16|IP68|80|
+honor-70-pro-plus|/global/phones/honor-70-pro-plus/spec/|163.9|74.6|8.18|192|6.78|2652x1200|8/12|256|4500|Dimensity 9000|12||100|
+honor-70-pro|/global/phones/honor-70-pro/spec/|163.9|74.6|8.18|192|6.78|2652x1200|8/12|256/512|4500|Dimensity 8000|12||100|
+honor-70|/global/phones/honor-70/spec/|161.4|73.3|7.91|178|6.67|2400x1080|8|128/256|4800|Snapdragon 778G Plus|12||66|
+honor-90-lite|/global/phones/honor-90-lite/spec/|162.9|74.5|7.48|179|6.7|2388x1080|8|256|4500|Dimensity 6020|13|||
+honor-90|/global/phones/honor-90/spec/|161.9|74.1|7.8|183|6.7|2664x1200|8/12|256/512|4900|Snapdragon 7 Gen 1|13||66|
+honor-magic-v2|/global/phones/honor-magic-v2/spec/||||||2344x2156|16|256/512|5000|Snapdragon 8 Gen 2|13||66|
+honor-magic-v3|/global/phones/honor-magic-v3/spec/||||||2344x2156|12|512|5150|Snapdragon 8 Gen 3|14|IPX8|66|50
+honor-magic-v5|/global/phones/honor-magic-v5/spec/||||||2352x2172|16|512|5820|Snapdragon 8 Elite|15|IP58|66|50
+honor-magic-v6|/global/phones/honor-magic-v6/spec/||||||2352x2172|16|512|6660|Snapdragon 8 Elite Gen 5|16|IP68|80|66
+honor-magic-vs|/global/phones/honor-magic-vs/spec/|||||||12|512|5000|Snapdragon 8+ Gen 1|13||66|
+honor-magic-v|/global/phones/honor-magic-v/spec/|||||||12|256/512|4750|Snapdragon 8 Gen 1|12||66|
+honor-magic4-pro|/global/phones/honor-magic4-pro/spec/|163.6|74.7|9.15|215|6.81|2848x1312|8|256|4500|Snapdragon 8 Gen 1|12|IP68|100|
+honor-magic4-ultimate|/global/phones/honor-magic4-ultimate/spec/||||242|6.81|2848x1312|12|512|4500|Snapdragon 8 Gen 1|12|IP68|100|
+honor-magic5-pro|/global/phones/honor-magic5-pro/spec/|162.9|76.7|8.77|219|6.81|2848x1312|12|512|5100|Snapdragon 8 Gen 2|13|IP68|66|50
+honor-magic5-ultimate|/global/phones/honor-magic5-ultimate/spec/|162.9|76.7|8.77|217|6.81|2848x1312|16|512|5350|Snapdragon 8 Gen 2|13|IP68|66|50
+honor-magic5|/global/phones/honor-magic5/spec/|161.4|75.5|7.8|191|6.73|2688x1224|12|256|5100|Snapdragon 8 Gen 2|13||66|
+honor-magic6-pro|/global/phones/honor-magic6-pro/spec/|162.5|75.8|8.9||6.8|2800x1280|12|512|5600|Snapdragon 8 Gen 3|14|IP68||66
+honor-magic7-pro|/global/phones/honor-magic7-pro/spec/|162.7|77.1|8.8|223|6.8|2800x1280|12/16|512|5850|Snapdragon 8 Elite|15|IP68|100|80
+honor-magic7|/global/phones/honor-magic7/spec/|162.1|75.8|7.95|199|6.78|2800x1264|12|256|5650|Snapdragon 8 Elite|15|IP68|100|80
+honor-magic8-pro|/global/phones/honor-magic8-pro/spec/|161.15|75|8.32|219|6.71|2808x1256|12/16|512|7100|Snapdragon 8 Elite Gen 5|16|IP68|100|80
+honor-magic9-pro-max|/global/phones/honor-magic9-pro-max/spec/|161.64|76.98|8.59|233|6.8|2868x1320|12/16|256/512|8000||17|IP68|100|80
+honor-play20-a|/global/phones/honor-play20-a/spec/|171.1|79|8.4|206.5|6.9|1600x720||32/64/128|5850|Helio G81|16|IP52||
+honor-play20-c|/global/phones/honor-play20-c/spec/|168.3|78.5|8.72|214|6.78|1576x720|3/4|32/64/128|5850|Unisoc T610|16|IP52||
+honor-x5-plus|/global/phones/honor-x5-plus/spec/|163.32|75.07|8.35|188|6.56|1612x720|4|64|5200|Helio G36|13|||
+honor-x5b|/global/phones/honor-x5b/spec/|163.85|75.75|8.7|194|6.56|1612x720|4|64|5100|Helio G36|14|||
+honor-x5c-plus|/global/phones/honor-x5c-plus/spec/|167|77|7.89|186|6.74|1600x720|4|128|5130|Helio G81|15|||
+honor-x5c|/global/phones/honor-x5c/spec/|167|77|7.89|186|6.74|1600x720|4|64/128|5130|Helio G81|15|||
+honor-x5d-plus|/global/phones/honor-x5d-plus/spec/|167|77|7.89|186|6.74|1600x720|4|128/256|5130|Helio G81|15|||
+honor-x5d|/global/phones/honor-x5d/spec/|167|77|7.89|186|6.74|1600x720|4|64/128|5130|Helio G81|15|||
+honor-x5|/global/phones/honor-x5/spec/|164.04|75.57|8.92|193|6.5|1600x720|2|32|5000|Helio G25|12|||
+honor-x6a|/global/phones/honor-x6a/spec/|163.32|75.07|8.35|188|6.56|1612x720|4/6|128|5200|Helio G36|13|||
+honor-x6b|/global/phones/honor-x6b/spec/|163.59|75.33|8.39|192|6.56|1612x720|4/6|128/256|5100|Helio G85|14|||
+honor-x6c|/global/phones/honor-x6c/spec/|163.95|75.6|8.39|199|6.61|1604x720|6/8|128/256|5300|Helio G81 Ultra|15|IP64|35|
+honor-x6d-5g|/global/phones/honor-x6d-5g/spec/|167|77|7.89|186|6.75|1600x720|4/8|128/256|5260|Dimensity 6300|16|||
+honor-x6e|/global/phones/honor-x6e/spec/|163.9|75.9|8.29||6.61|1604x720|4/6|128/256|7000|Helio G81 Ultra|16|IP64|45|
+honor-x6|/global/phones/honor-x6/spec/|163.66|75.13|8.68|194|6.5|1600x720|4|64|5000|Helio G25|12|||
+honor-x7a|/global/phones/honor-x7a/spec/|167.48|76.85|8.27|196|6.74|1600x720|4/6|128|6000||12|||
+honor-x7b-5g|/global/phones/honor-x7b-5g/spec/|166.7|76.5|8.24|199|6.8|2412x1080|8|256|6000|Dimensity 6020|13|||
+honor-x7b|/global/phones/honor-x7b/spec/|166.7|76.5|8.24|199|6.8|2412x1080|6/8|128/256|6000|Snapdragon 680|13||35|
+honor-x7c|/global/phones/honor-x7c/spec/||||||1610x720|6/8|128/256|6000|Snapdragon 685|14|IP64||
+honor-x7d|/global/phones/honor-x7d/spec/|166.89|76.8|8.24|208|6.77|1610x720|6/8|128/256/512|6500|Snapdragon 685|15||35|
+honor-x7e-plus|/global/phones/honor-x7e-plus/spec/|168.3|78.54|8.3|218.5|6.872|1592x720|6|256|8100|Snapdragon 685|16|IP68|45|
+honor-x7e|/global/phones/honor-x7e/spec/|163.9|75.9|8.29||6.61|1604x720|6/8|128/256|7000|Helio G81 Ultra|16|IP64|45|
+honor-x7|/global/phones/honor-x7/spec/|167.59|77.19|8.62|198|6.74|1600x720|4/6|128|5000|Snapdragon 680|11|||
+honor-x8-5g|/global/phones/honor-x8-5g/spec/|163.66|75.13|8.68|194|6.5|1600x720|6|128|5000|Snapdragon 480 Plus|11|||
+honor-x8a-5g|/global/phones/honor-x8a-5g/spec/|163.66|75.13|8.68|194|6.5|1600x720|6|128|5000|Snapdragon 480 Plus|12|||
+honor-x8a|/global/phones/honor-x8a/spec/|162.9|74.5|7.48|179|6.7|2388x1080|6/8|128|4500|Helio G88|12|||
+honor-x8b|/global/phones/honor-x8b/spec/|161.05|74.55|6.78|166|6.7|2412x1080|8|128/256/512|4500|Snapdragon 680|13||35|
+honor-x8c|/global/phones/honor-x8c/spec/|161.05|74.55|7.12|174|6.7|2412x1080|6/8|128/256/512|5000|Snapdragon 685|15||35|
+honor-x8d|/global/phones/honor-x8d/spec/|162.9|76.31|7.5|188|6.77|2392x1080|8|128/256/512|6800|Snapdragon 6s 4G Gen 2|16|IP65|45|
+honor-x8|/global/phones/honor-x8/spec/|163.4|74.7|7.45||6.7|2388x1080|6|128|4000|Snapdragon 680|11|||
+honor-x9-5g|/global/phones/honor-x9-5g/spec/|166.07|75.78|8.05||6.81|2388x1080|6/8|128/256|4800|Snapdragon 695|11||66|
+honor-x9a|/global/phones/honor-x9a/spec/|161.6|73.9|7.9|175|6.67|2400x1080|6/8|128/256|5100|Snapdragon 695|12|||
+honor-x9b|/global/phones/honor-x9b/spec/|163.6|75.5|7.98|185|6.78|2652x1200|8/12|256|5800|Snapdragon 6 Gen 1|13|||
+honor-x9c-smart|/global/phones/honor-x9c-smart/spec/|165.98|75.8|7.88|193|6.8|2412x1080|8/12|256|5800|Dimensity 7025-Ultra|14|||
+honor-x9c|/global/phones/honor-x9c/spec/|162.8|75.5|7.98|189|6.78|2700x1224|8/12|256/512|6600|Snapdragon 6 Gen 1|14|||
+honor-x9d|/global/phones/honor-x9d/spec/|161.9|76.1|7.76|193|6.79|2640x1200|8/12|256/512|8300|Snapdragon 6 Gen 4|15|IP66||
+honor-x9e-pro|/global/phones/honor-x9e-pro/spec/|162.2|77|8.08|203|6.8|2788x1280|6/8/12|128/256/512||Snapdragon 6 Gen 5|16|IP66|80|
+honor-x9e-s|/global/phones/honor-x9e-s/spec/|161.9|76.1|7.76|196|6.79|2640x1200|8|256|8560|Snapdragon 6 Gen 4|16|IP66||
+honor-x9|/global/phones/honor-x9/spec/|166.07|75.78|8.05||6.81|2388x1080|6|128|4800|Snapdragon 680|11||66|
+honor-50-lite|/global/phones/honor50lite/spec/|161.8|74.7|8.5|192|6.67|2376x1080|8|128|4300|Snapdragon 662|11|||

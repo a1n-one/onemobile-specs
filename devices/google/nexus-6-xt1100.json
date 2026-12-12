@@ -38,7 +38,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/google/2014/google-nexus-6-xt1100-td-lte-64gb-motorola-shamu.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/google/2014/google-nexus-6-xt1100-td-lte-32gb-motorola-shamu.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

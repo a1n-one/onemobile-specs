@@ -11,28 +11,34 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" Color IPS TFT LCD, 1612 × 720",
-  "processor": "Mediatek Helio G81 Mt6769",
+  "processor": "Helio G81",
   "ram": "2 GB",
   "storage": "64 GB",
   "camera": null,
   "battery": "5200 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "189 g",
-  "ipRating": null,
+  "dimensions": "165.67 × 75.98 × 8.17 mm",
+  "weight": "188.8 g",
+  "ipRating": "IP54",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
+    "processor": "Motorola (offiziell) + TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "Motorola (offiziell) + TechAPI",
+    "weight": "Motorola (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Motorola (offiziell)",
+    "ipRating": "Motorola (offiziell)"
   },
   "markets": [
     "Asia",
@@ -45,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Motorola",
+      "url": "https://www.motorola.com/we/en/p/phones/moto-e/15/pmipmhk40mb",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2025/motorola-moto-e15-2025-td-lte-latam-64gb-xt2523-8-motorola-lamu.json",
@@ -61,9 +72,17 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "165.67 × 75.98 × 8.17 mm",
+        "source": "Motorola (offiziell)"
+      },
       "weight": {
-        "value": "189 g",
-        "source": "TechAPI"
+        "value": "188.8 g",
+        "source": "Motorola (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP54",
+        "source": "Motorola (offiziell)"
       }
     },
     "display": {
@@ -86,8 +105,8 @@
         "source": ""
       },
       "chipset": {
-        "value": "Mediatek Helio G81 Mt6769",
-        "source": "TechAPI"
+        "value": "Helio G81",
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "memory": {
@@ -103,7 +122,7 @@
     "battery": {
       "capacity": {
         "value": "5200 mAh",
-        "source": "TechAPI"
+        "source": "Motorola (offiziell) + TechAPI"
       }
     },
     "misc": {

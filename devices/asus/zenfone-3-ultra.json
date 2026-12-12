@@ -1,7 +1,7 @@
 {
   "id": "asus/zenfone-3-ultra",
   "manufacturer": "Asus",
-  "model": "Zenfone 3 Ultra",
+  "model": "ZenFone 3 Ultra",
   "modelCodes": [
     "ZU680KL"
   ],
@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "6.8\" IPS LCD capacitive touchscreen, 16M colors, 1920 × 1080",
+  "display": "6.77\" Color IPS TFT LCD, 1920 × 1080",
   "processor": "Qualcomm Msm8976 Snapdragon 652",
   "ram": "4 GB",
   "storage": "64 GB / 128 GB",
@@ -65,7 +65,7 @@
     },
     "display": {
       "summary": {
-        "value": "6.8\" IPS LCD capacitive touchscreen, 16M colors, 1920 × 1080",
+        "value": "6.77\" Color IPS TFT LCD, 1920 × 1080",
         "source": "TechAPI"
       },
       "type": {

@@ -38,7 +38,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2014/motorola-new-moto-x-moto-x-2nd-gen-4g-lte-xt1093.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2014/motorola-new-moto-x-moto-x-2nd-gen-4g-lte-xt1092.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -51,7 +51,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2014-10-03",
+        "value": "2014-09-01",
         "source": "TechAPI"
       }
     },

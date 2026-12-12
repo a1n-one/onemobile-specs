@@ -40,7 +40,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-pop-c7-dual-7041d.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/alcatel/2014/alcatel-one-touch-pop-c7-dual-7040e.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -50,6 +50,10 @@
     "launch": {
       "year": {
         "value": 2014,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2014-02-01",
         "source": "TechAPI"
       }
     },

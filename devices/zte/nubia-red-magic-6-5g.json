@@ -49,7 +49,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/zte/2021/nubia-red-magic-6-5g-premium-edition-dual-sim-td-lte-cn-256gb-nx669j.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/zte/2021/nubia-red-magic-6-5g-premium-edition-dual-sim-td-lte-cn-128gb-nx669j.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

@@ -18,23 +18,31 @@
   "charging": "40 W Kabel",
   "androidVersion": "Android 12",
   "dimensions": "161.6 × 73.9 × 7.9 mm",
-  "weight": "172 g",
+  "weight": "175 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Honor (offiziell) + TechAPI",
+    "processor": "Honor (offiziell) + TechAPI",
+    "ram": "Honor (offiziell) + TechAPI",
+    "storage": "Honor (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Honor (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "Honor (offiziell) + TechAPI",
+    "dimensions": "Honor (offiziell) + TechAPI",
+    "weight": "Honor (offiziell)",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -48,6 +56,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Honor",
+      "url": "https://www.honor.com/global/phones/honor-x9a/spec/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/honor/2023/honor-x9a.json",
@@ -66,17 +79,17 @@
     "body": {
       "dimensions": {
         "value": "161.6 × 73.9 × 7.9 mm",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "weight": {
-        "value": "172 g",
-        "source": "TechAPI"
+        "value": "175 g",
+        "source": "Honor (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED",
@@ -98,21 +111,21 @@
       },
       "osVersions": {
         "value": "Android 12",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Snapdragon 695",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -144,7 +157,7 @@
     "battery": {
       "capacity": {
         "value": "5100 mAh",
-        "source": "TechAPI"
+        "source": "Honor (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "40 W",

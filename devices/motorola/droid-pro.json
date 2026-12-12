@@ -1,7 +1,7 @@
 {
   "id": "motorola/droid-pro",
   "manufacturer": "Motorola",
-  "model": "DROID Pro",
+  "model": "DROID PRO",
   "modelCodes": [
     "XT610"
   ],
@@ -9,7 +9,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "3.11\" Color TN-TFT LCD, 480 × 320",
+  "display": "3.1\" TFT capacitive touchscreen, 16M colors, 480 × 320",
   "processor": "Texas Instruments Omap 3620",
   "ram": null,
   "storage": null,
@@ -57,7 +57,7 @@
     },
     "display": {
       "summary": {
-        "value": "3.11\" Color TN-TFT LCD, 480 × 320",
+        "value": "3.1\" TFT capacitive touchscreen, 16M colors, 480 × 320",
         "source": "TechAPI"
       },
       "type": {

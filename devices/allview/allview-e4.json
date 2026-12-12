@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5\" IPS LCD capacitive touchscreen, 1280 × 720",
+  "display": "5\" Color IPS TFT LCD, 1280 × 720",
   "processor": "Mediatek Mt6753",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -60,7 +60,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" IPS LCD capacitive touchscreen, 1280 × 720",
+        "value": "5\" Color IPS TFT LCD, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

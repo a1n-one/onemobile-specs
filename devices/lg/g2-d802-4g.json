@@ -39,7 +39,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2013/lg-g2-d802-4g-lte-32gb.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/lg/2013/lg-g2-d802-4g-lte-16gb.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

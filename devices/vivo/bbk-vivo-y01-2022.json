@@ -47,7 +47,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2022/bbk-vivo-y01-2022-standard-edition-dual-sim-td-lte-v4-ph-32gb.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/vivo/2022/bbk-vivo-y01-2022-standard-edition-dual-sim-td-lte-v1-in-32gb.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }

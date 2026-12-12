@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "2.6\" TFT resistive touchscreen, 65K colors, 320 × 240",
+  "display": "2.64\" Color TN-TFT LCD, 320 × 240",
   "processor": "Qualcomm Msm7200",
   "ram": null,
   "storage": null,
@@ -59,7 +59,7 @@
     },
     "display": {
       "summary": {
-        "value": "2.6\" TFT resistive touchscreen, 65K colors, 320 × 240",
+        "value": "2.64\" Color TN-TFT LCD, 320 × 240",
         "source": "TechAPI"
       },
       "type": {

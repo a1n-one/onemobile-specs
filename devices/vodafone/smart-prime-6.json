@@ -1,13 +1,13 @@
 {
   "id": "vodafone/smart-prime-6",
   "manufacturer": "Vodafone",
-  "model": "Smart Prime 6",
+  "model": "Smart prime 6",
   "modelCodes": [],
   "releaseYear": 2015,
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5\" Color IPS TFT LCD, 1280 × 720",
+  "display": "5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
   "processor": null,
   "ram": "1 GB",
   "storage": "8 GB",
@@ -49,7 +49,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" Color IPS TFT LCD, 1280 × 720",
+        "value": "5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

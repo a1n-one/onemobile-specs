@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.5\" S-LCD capacitive touchscreen, 256K colors, 960 × 540",
+  "display": "4.5\" Color TN-TFT LCD, 960 × 540",
   "processor": "Qualcomm Snapdragon S3",
   "ram": "1 GB",
   "storage": null,
@@ -16,7 +16,7 @@
   "charging": null,
   "androidVersion": "Android 2",
   "dimensions": null,
-  "weight": "176.9 g",
+  "weight": "177 g",
   "ipRating": null,
   "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 3.0 · microUSB 2.0",
   "availableColors": [],
@@ -58,13 +58,13 @@
     },
     "body": {
       "weight": {
-        "value": "176.9 g",
+        "value": "177 g",
         "source": "TechAPI"
       }
     },
     "display": {
       "summary": {
-        "value": "4.5\" S-LCD capacitive touchscreen, 256K colors, 960 × 540",
+        "value": "4.5\" Color TN-TFT LCD, 960 × 540",
         "source": "TechAPI + Wikipedia"
       },
       "type": {

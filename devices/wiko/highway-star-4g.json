@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "5\" AM-OLED, 1280 × 720",
+  "display": "5\" AMOLED capacitive touchscreen, 16M colors, 1280 × 720",
   "processor": "Qualcomm Snapdragon 615 Msm8939",
   "ram": "2 GB",
   "storage": "16 GB",
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" AM-OLED, 1280 × 720",
+        "value": "5\" AMOLED capacitive touchscreen, 16M colors, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

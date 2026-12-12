@@ -49,7 +49,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2021/moto-g10-2021-global-dual-sim-td-lte-64gb-xt2127-2.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2021/moto-g10-2021-dual-sim-td-lte-latam-128gb-xt2127-1.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -62,7 +62,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2021-02-01",
+        "value": "2021-03-01",
         "source": "TechAPI"
       }
     },
@@ -133,10 +133,6 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
-      },
-      "wiredCharging": {
-        "value": "10 W",
         "source": "TechAPI"
       }
     },
