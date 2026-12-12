@@ -17,22 +17,30 @@
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": "Android 14",
-  "dimensions": null,
+  "dimensions": "160.86 × 74.95 × 8.21 mm",
   "weight": "209 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -44,6 +52,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-f6-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-poco-f6-pro-5g-standard-edition-dual-sim-td-lte-jp-512gb-xiaomi-vermeer-p.json",
@@ -64,15 +77,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "160.86 × 74.95 × 8.21 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
         "value": "209 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 3200 × 1440",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -94,23 +111,23 @@
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 2",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB / 512 GB / 1 TB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

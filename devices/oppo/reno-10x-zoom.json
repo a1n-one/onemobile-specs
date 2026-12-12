@@ -13,7 +13,7 @@
   "variant": null,
   "display": "6.65\" AM-OLED, 2340 × 1080",
   "processor": "Snapdragon 855",
-  "ram": "6 GB / 8 GB",
+  "ram": "6 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB",
   "camera": "48 MP",
   "battery": "4065 mAh",
@@ -94,7 +94,7 @@
     },
     "memory": {
       "ram": {
-        "value": "6 GB / 8 GB",
+        "value": "6 GB / 8 GB / 12 GB",
         "source": "TechAPI"
       },
       "storage": {

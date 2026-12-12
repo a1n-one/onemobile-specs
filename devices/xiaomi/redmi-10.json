@@ -17,24 +17,27 @@
   "battery": "5000 mAh",
   "charging": "18 W Kabel",
   "androidVersion": "Android 12",
-  "dimensions": "163.99 × 76.09 × 8.9 mm",
-  "weight": "200 g",
+  "dimensions": "161.95 × 75.53 × 8.92 mm",
+  "weight": "181 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell)",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -49,6 +52,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-10-2022/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-10.json",
@@ -70,12 +78,12 @@
     },
     "body": {
       "dimensions": {
-        "value": "163.99 × 76.09 × 8.9 mm",
-        "source": "TechAPI"
+        "value": "161.95 × 75.53 × 8.92 mm",
+        "source": "Xiaomi (offiziell)"
       },
       "weight": {
-        "value": "200 g",
-        "source": "TechAPI"
+        "value": "181 g",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
@@ -117,7 +125,7 @@
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -149,7 +157,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "18 W",

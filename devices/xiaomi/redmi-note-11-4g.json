@@ -13,7 +13,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
+  "display": "6.43\", 2400 × 1080",
   "processor": null,
   "ram": "4 GB / 6 GB",
   "storage": "64 GB / 128 GB",
@@ -21,22 +21,30 @@
   "battery": "5000 mAh",
   "charging": "33 W Kabel",
   "androidVersion": "Android 11",
-  "dimensions": null,
-  "weight": null,
+  "dimensions": "159.87 × 73.87 × 8.09 mm",
+  "weight": "179 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell)",
+    "display": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -50,6 +58,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-11/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-note-11-4g-premium-edition-dual-sim-td-lte-in-64gb-2201117ti.json",
@@ -69,7 +82,21 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "159.87 × 73.87 × 8.09 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "179 g",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
     "display": {
+      "summary": {
+        "value": "6.43\", 2400 × 1080",
+        "source": "Xiaomi (offiziell)"
+      },
       "type": {
         "value": "AM-OLED display",
         "source": "TechAPI"
@@ -90,17 +117,17 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -132,7 +159,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "33 W",

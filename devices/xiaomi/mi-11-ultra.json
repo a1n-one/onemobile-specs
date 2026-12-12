@@ -18,26 +18,35 @@
   "battery": "5000 mAh",
   "charging": "67 W Kabel · 67 W kabellos",
   "androidVersion": "Android 11",
-  "dimensions": null,
+  "dimensions": "164.3 × 74.6 × 8.38 mm",
   "weight": "234 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.2",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion",
+    "ipRating"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "weight": "TechAPI",
-    "ipRating": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "ipRating": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -48,6 +57,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/mi-11-ultra/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/mi-11-ultra.json",
@@ -68,19 +82,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "164.3 × 74.6 × 8.38 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
         "value": "234 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "ipRating": {
         "value": "IP68",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.81\" AM-OLED, 3200 × 1440",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED",
@@ -102,7 +120,7 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Snapdragon 888",
@@ -112,11 +130,11 @@
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -148,7 +166,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "67 W",

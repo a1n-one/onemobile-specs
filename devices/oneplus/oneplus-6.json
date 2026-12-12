@@ -24,17 +24,21 @@
   "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "battery",
+    "display"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "OnePlus (offiziell) + TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "OnePlus (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "dimensions": "OnePlus (offiziell) + TechAPI",
     "weight": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -49,6 +53,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "OnePlus",
+      "url": "https://www.oneplus.com/global/6/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2018/oneplus-6.json",
@@ -71,7 +80,7 @@
     "body": {
       "dimensions": {
         "value": "155.7 × 75.4 × 7.75 mm",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "weight": {
         "value": "177 g",
@@ -81,7 +90,7 @@
     "display": {
       "summary": {
         "value": "6.28\" AM-OLED, 2280 × 1080",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "type": {
         "value": "AMOLED",
@@ -162,7 +171,7 @@
     "battery": {
       "capacity": {
         "value": "3300 mAh",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "20 W",

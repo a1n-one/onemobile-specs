@@ -24,7 +24,7 @@
   "charging": "40 W Kabel · 27 W kabellos",
   "androidVersion": "Android 10",
   "dimensions": "158.2 × 72.6 × 8.95 mm",
-  "weight": "209 g",
+  "weight": null,
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6 · Bluetooth 5.1 · NFC · USB-C 3.1",
   "availableColors": [],
@@ -40,7 +40,6 @@
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
-    "weight": "TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -79,10 +78,6 @@
     "body": {
       "dimensions": {
         "value": "158.2 × 72.6 × 8.95 mm",
-        "source": "TechAPI"
-      },
-      "weight": {
-        "value": "209 g",
         "source": "TechAPI"
       },
       "ipRating": {

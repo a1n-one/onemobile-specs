@@ -10,26 +10,32 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2400 × 1080",
-  "processor": null,
+  "processor": "Helio G100-Ultra",
   "ram": "8 GB / 12 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "108 MP",
-  "battery": null,
+  "battery": "5500 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
   "weight": null,
-  "ipRating": null,
+  "ipRating": "IP64",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -45,6 +51,11 @@
   ],
   "sources": [
     {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-14-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/redmi-note-14-pro-4g.json",
       "license": "CC BY-SA 4.0",
@@ -59,16 +70,26 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "ipRating": {
+        "value": "IP64",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "platform": {
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "chipset": {
+        "value": "Helio G100-Ultra",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
@@ -78,7 +99,7 @@
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -95,6 +116,12 @@
           "16 MP"
         ],
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5500 mAh",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "misc": {

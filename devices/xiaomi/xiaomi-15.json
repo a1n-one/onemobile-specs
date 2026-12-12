@@ -1,0 +1,210 @@
+{
+  "id": "xiaomi/xiaomi-15",
+  "manufacturer": "Xiaomi",
+  "model": "Xiaomi 15",
+  "modelCodes": [
+    "24129PN74C",
+    "24129PN74G",
+    "24129PN74I"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.36\" AM-OLED, 2670 × 1200",
+  "processor": "Snapdragon 8 Elite",
+  "ram": "12 GB / 16 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": "50 + 50 + 50 MP",
+  "battery": "5240 mAh",
+  "charging": "90 W Kabel · 50 W kabellos",
+  "androidVersion": "Android 15",
+  "dimensions": "152.3 × 71.2 × 8.08 mm",
+  "weight": "192 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 7 · Bluetooth 6.0 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "camera": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "ipRating": "Xiaomi (offiziell) + TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/xiaomi-15/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-15.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2024-10-29",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "152.3 × 71.2 × 8.08 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "192 g",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.36\" AM-OLED, 2670 × 1200",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "LTPO AMOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "460 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "3200 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 15",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Elite",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP, f/1.62, Light Fusion 900, OIS (Haupt)",
+          "50 MP, f/2.2 (Ultraweitwinkel)",
+          "50 MP, f/2, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "32 MP, f/2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 7",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 6.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 2.0",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5240 mAh",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "wiredCharging": {
+        "value": "90 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "50 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "24129PN74C",
+          "24129PN74G",
+          "24129PN74I"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

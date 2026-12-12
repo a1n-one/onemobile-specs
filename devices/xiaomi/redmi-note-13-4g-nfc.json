@@ -17,21 +17,29 @@
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "162.24 × 75.55 × 7.97 mm",
   "weight": "188.5 g",
-  "ipRating": null,
+  "ipRating": "IP54",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -42,6 +50,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-13/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-redmi-note-13-4g-nfc-premium-edition-global-dual-sim-td-lte-256gb-23124ra7eo-xiaomi-sapphire.json",
@@ -62,15 +75,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "162.24 × 75.55 × 7.97 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
         "value": "188.5 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP54",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -94,17 +115,17 @@
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

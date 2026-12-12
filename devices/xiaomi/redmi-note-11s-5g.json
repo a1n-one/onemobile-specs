@@ -23,14 +23,20 @@
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "storage",
+    "processor",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "androidVersion": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
     "weight": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -45,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-11s-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/xiaomi-redmi-note-11s-5g-premium-edition-global-dual-sim-td-lte-128gb-22031116bg-xiaomi-opal.json",
@@ -73,7 +84,7 @@
     "display": {
       "summary": {
         "value": "6.6\" Color IPS TFT LCD, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -91,11 +102,11 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Dimensity 810",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
@@ -105,13 +116,13 @@
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

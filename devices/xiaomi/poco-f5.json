@@ -11,31 +11,39 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2400 × 1080",
-  "processor": "Snapdragon 7 Plus Gen 2",
+  "processor": "Snapdragon 7+ Gen 2",
   "ram": "6 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "64 + 8 + 2 MP",
   "battery": "5000 mAh",
   "charging": "67 W Kabel",
   "androidVersion": "Android 13",
-  "dimensions": "161.1 × 75 × 7.9 mm",
+  "dimensions": "161.11 × 74.95 × 7.9 mm",
   "weight": "181 g",
   "ipRating": "IP53",
   "connectivity": "Wi-Fi 6 · Bluetooth 5.3 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -51,6 +59,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-f5/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2023/f5.json",
@@ -68,12 +81,12 @@
     },
     "body": {
       "dimensions": {
-        "value": "161.1 × 75 × 7.9 mm",
-        "source": "TechAPI"
+        "value": "161.11 × 74.95 × 7.9 mm",
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "weight": {
         "value": "181 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "ipRating": {
         "value": "IP53",
@@ -83,7 +96,7 @@
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "platform": {
@@ -96,18 +109,18 @@
         "source": "TechAPI"
       },
       "chipset": {
-        "value": "Snapdragon 7 Plus Gen 2",
-        "source": "TechAPI"
+        "value": "Snapdragon 7+ Gen 2",
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -129,7 +142,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

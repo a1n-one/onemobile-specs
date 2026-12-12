@@ -10,11 +10,11 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2400 × 1080",
-  "processor": null,
+  "processor": "Snapdragon 695",
   "ram": "6 GB / 8 GB",
   "storage": "64 GB / 128 GB / 256 GB",
   "camera": "108 MP",
-  "battery": null,
+  "battery": "5000 mAh",
   "charging": "67 W Kabel",
   "androidVersion": "Android 11",
   "dimensions": "164.19 × 76.1 × 8.12 mm",
@@ -23,18 +23,26 @@
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "display",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -46,6 +54,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-11-pro-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/redmi-note-11-pro.json",
@@ -68,17 +81,17 @@
     "body": {
       "dimensions": {
         "value": "164.19 × 76.1 × 8.12 mm",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "weight": {
         "value": "202 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED",
@@ -100,7 +113,11 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 695",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
@@ -110,7 +127,7 @@
       },
       "storage": {
         "value": "64 GB / 128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -140,6 +157,10 @@
       }
     },
     "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Xiaomi (offiziell)"
+      },
       "wiredCharging": {
         "value": "67 W",
         "source": "TechAPI"

@@ -11,26 +11,34 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2712 × 1220",
-  "processor": null,
+  "processor": "Dimensity 7300-Ultra",
   "ram": "6 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "64 MP",
-  "battery": null,
+  "battery": "5110 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
-  "ipRating": null,
+  "dimensions": "162.33 × 74.42 × 8.4 mm",
+  "weight": "185.5 g",
+  "ipRating": "IP68",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell)",
+    "battery": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -42,6 +50,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-x7/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2025/x7.json",
@@ -57,16 +70,34 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "162.33 × 74.42 × 8.4 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "185.5 g",
+        "source": "Xiaomi (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2712 × 1220",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "platform": {
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "chipset": {
+        "value": "Dimensity 7300-Ultra",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
@@ -76,7 +107,7 @@
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -93,6 +124,12 @@
           "16 MP"
         ],
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5110 mAh",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "misc": {

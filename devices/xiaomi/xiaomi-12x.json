@@ -1,0 +1,186 @@
+{
+  "id": "xiaomi/xiaomi-12x",
+  "manufacturer": "Xiaomi",
+  "model": "Xiaomi 12X",
+  "modelCodes": [
+    "2112123AC",
+    "2112123AG"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.28\" AM-OLED, 2400 × 1080",
+  "processor": "Snapdragon 870",
+  "ram": "8 GB / 12 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "50 + 13 + 5 MP",
+  "battery": "4500 mAh",
+  "charging": "67 W Kabel",
+  "androidVersion": "Android 11",
+  "dimensions": "152.7 × 69.9 × 8.16 mm",
+  "weight": "176 g",
+  "ipRating": "IP53",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 2.0",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
+  "fieldSources": {
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "camera": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "charging": "TechAPI",
+    "androidVersion": "TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "ipRating": "TechAPI",
+    "connectivity": "TechAPI",
+    "releaseYear": "TechAPI"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/xiaomi-12x/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/mi-12x.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2021,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2021-12-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "152.7 × 69.9 × 8.16 mm",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "weight": {
+        "value": "176 g",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP53",
+        "source": "TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.28\" AM-OLED, 2400 × 1080",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "419 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 11",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 870",
+        "source": "TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB / 12 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50.3 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "32 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "bluetooth": {
+        "value": "Bluetooth 5.1",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB C reversible",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4500 mAh",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "wiredCharging": {
+        "value": "67 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "2112123AC",
+          "2112123AG"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

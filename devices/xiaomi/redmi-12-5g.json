@@ -20,22 +20,32 @@
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 13",
+  "dimensions": "168.6 × 76.28 × 8.17 mm",
   "weight": "199 g",
-  "ipRating": null,
+  "ipRating": "IP53",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "androidVersion": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -46,6 +56,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-12-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-redmi-12-5g-standard-edition-dual-sim-td-lte-jp-128gb-a401xm-xiaomi-sky.json",
@@ -66,15 +81,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "168.6 × 76.28 × 8.17 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
         "value": "199 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP53",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.79\" Color IPS TFT LCD, 2460 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -90,25 +113,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "Xiaomi (offiziell)"
+      },
       "chipset": {
         "value": "Snapdragon 4 Gen 2",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

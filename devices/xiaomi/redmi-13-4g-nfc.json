@@ -10,28 +10,36 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.79\" Color IPS TFT LCD, 2460 × 1080",
-  "processor": "Mediatek Helio G91 Ultra",
-  "ram": "8 GB",
+  "processor": "Helio G91-Ultra",
+  "ram": "6 GB / 8 GB",
   "storage": "128 GB / 256 GB",
   "camera": null,
   "battery": "5030 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "168.6 × 76.28 × 8.3 mm",
   "weight": "205 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -42,6 +50,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-13/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-redmi-13-4g-nfc-premium-edition-global-dual-sim-td-lte-256gb-24040rn64y-xiaomi-tides-moon.json",
@@ -62,15 +75,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "168.6 × 76.28 × 8.3 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
         "value": "205 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.79\" Color IPS TFT LCD, 2460 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -87,24 +104,24 @@
         "source": ""
       },
       "chipset": {
-        "value": "Mediatek Helio G91 Ultra",
-        "source": "TechAPI"
+        "value": "Helio G91-Ultra",
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
-        "value": "8 GB",
-        "source": "TechAPI"
+        "value": "6 GB / 8 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5030 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

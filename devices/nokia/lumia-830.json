@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "5\" Color IPS TFT LCD, 1280 × 720",
+  "display": "5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
   "processor": "Snapdragon 400",
   "ram": "1 GB",
   "storage": "16 GB",
@@ -62,7 +62,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" Color IPS TFT LCD, 1280 × 720",
+        "value": "5\" IPS LCD capacitive touchscreen, 16M colors, 1280 × 720",
         "source": "TechAPI"
       },
       "type": {

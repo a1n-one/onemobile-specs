@@ -10,32 +10,41 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.53\" Color IPS TFT LCD, 2340 × 1080",
-  "processor": null,
+  "processor": "Dimensity 800U",
   "ram": "4 GB",
   "storage": "64 GB / 128 GB",
   "camera": "48 MP",
   "battery": "5000 mAh",
   "charging": "18 W Kabel",
   "androidVersion": "Android 10",
-  "dimensions": "161.96 × 77.25 × 9.2 mm",
+  "dimensions": "161.9 × 77.3 × 9.05 mm",
   "weight": "199 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "processor": "Xiaomi (offiziell)"
   },
   "markets": [
     "Eastern Europe",
@@ -45,6 +54,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-9t/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/redmi-note-9t.json",
@@ -62,18 +76,18 @@
     },
     "body": {
       "dimensions": {
-        "value": "161.96 × 77.25 × 9.2 mm",
-        "source": "TechAPI"
+        "value": "161.9 × 77.3 × 9.05 mm",
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "weight": {
         "value": "199 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.53\" Color IPS TFT LCD, 2340 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -95,17 +109,21 @@
       },
       "osVersions": {
         "value": "Android 10",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Dimensity 800U",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -137,7 +155,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "18 W",

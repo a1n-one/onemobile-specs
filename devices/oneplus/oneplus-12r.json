@@ -16,27 +16,35 @@
   "ram": "8 GB / 12 GB / 16 GB",
   "storage": "128 GB / 256 GB",
   "camera": "50 + 8 + 2 MP",
-  "battery": null,
+  "battery": "5500 mAh",
   "charging": "100 W Kabel",
   "androidVersion": "Android 14",
   "dimensions": "163.3 × 75.3 × 8.8 mm",
-  "weight": null,
+  "weight": "207 g",
   "ipRating": "IP64",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "ram",
+    "storage",
+    "processor",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "OnePlus (offiziell) + TechAPI",
+    "ram": "OnePlus (offiziell) + TechAPI",
+    "storage": "OnePlus (offiziell) + TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "androidVersion": "OnePlus (offiziell) + TechAPI",
+    "dimensions": "OnePlus (offiziell) + TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "OnePlus (offiziell)",
+    "battery": "OnePlus (offiziell)"
   },
   "markets": [
     "Africa",
@@ -53,6 +61,11 @@
     "Worldwide"
   ],
   "sources": [
+    {
+      "name": "OnePlus",
+      "url": "https://www.oneplus.com/global/12r/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2024/12r.json",
@@ -75,7 +88,11 @@
     "body": {
       "dimensions": {
         "value": "163.3 × 75.3 × 8.8 mm",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
+      },
+      "weight": {
+        "value": "207 g",
+        "source": "OnePlus (offiziell)"
       },
       "ipRating": {
         "value": "IP64",
@@ -89,21 +106,21 @@
       },
       "osVersions": {
         "value": "Android 14",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 2",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -120,6 +137,12 @@
           "16 MP"
         ],
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5500 mAh",
+        "source": "OnePlus (offiziell)"
       }
     },
     "misc": {

@@ -4,7 +4,7 @@
   "updated": "2026-12-12",
   "license": "CC BY-SA 4.0",
   "attribution": "Data from TechAPI (github.com/GetTechAPI/TechAPI) and Wikipedia",
-  "count": 6878,
+  "count": 6893,
   "devices": [
     {
       "id": "acer/liquid-express-e320",
@@ -8372,19 +8372,6 @@
       "confirmedCount": 0
     },
     {
-      "id": "asus/rog-phone-5-5g-base",
-      "manufacturer": "Asus",
-      "model": "ROG Phone 5 5G Base",
-      "modelCodes": [
-        "ZS673KS"
-      ],
-      "releaseYear": 2021,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/asus/rog-phone-5-5g-base.json",
-      "confirmedCount": 0
-    },
-    {
       "id": "asus/rog-phone-5-5g-pro",
       "manufacturer": "Asus",
       "model": "ROG Phone 5 5G Pro",
@@ -8564,19 +8551,6 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/asus/zenfone-9.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "asus/zenfone-9-5g-base",
-      "manufacturer": "Asus",
-      "model": "Zenfone 9 5G Base",
-      "modelCodes": [
-        "AI2202"
-      ],
-      "releaseYear": 2022,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/asus/zenfone-9-5g-base.json",
       "confirmedCount": 0
     },
     {
@@ -11615,17 +11589,6 @@
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-b15",
-      "manufacturer": "Cat",
-      "model": "CAT B15",
-      "modelCodes": [],
-      "releaseYear": 2013,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/caterpillar/cat-b15.json",
-      "confirmedCount": 0
-    },
-    {
       "id": "caterpillar/b15-q",
       "manufacturer": "Cat",
       "model": "B15 Q",
@@ -11637,36 +11600,14 @@
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-b15q",
+      "id": "caterpillar/b15q-am",
       "manufacturer": "Cat",
-      "model": "CAT B15Q",
+      "model": "B15Q AM",
       "modelCodes": [],
       "releaseYear": 2014,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/caterpillar/cat-b15q.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "caterpillar/cat-b15q-am",
-      "manufacturer": "Cat",
-      "model": "CAT B15Q AM",
-      "modelCodes": [],
-      "releaseYear": 2014,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/caterpillar/cat-b15q-am.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "caterpillar/cat-s50",
-      "manufacturer": "Cat",
-      "model": "CAT S50",
-      "modelCodes": [],
-      "releaseYear": 2014,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s50.json",
+      "path": "devices/caterpillar/b15q-am.json",
       "confirmedCount": 0
     },
     {
@@ -11692,28 +11633,6 @@
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-s30",
-      "manufacturer": "Cat",
-      "model": "CAT S30",
-      "modelCodes": [],
-      "releaseYear": 2015,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s30.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "caterpillar/cat-s40",
-      "manufacturer": "Cat",
-      "model": "CAT S40",
-      "modelCodes": [],
-      "releaseYear": 2015,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s40.json",
-      "confirmedCount": 0
-    },
-    {
       "id": "caterpillar/s30",
       "manufacturer": "Cat",
       "model": "S30",
@@ -11736,14 +11655,14 @@
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-s60",
+      "id": "caterpillar/s60",
       "manufacturer": "Cat",
-      "model": "CAT S60",
+      "model": "S60",
       "modelCodes": [],
       "releaseYear": 2016,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s60.json",
+      "path": "devices/caterpillar/s60.json",
       "confirmedCount": 0
     },
     {
@@ -11758,71 +11677,71 @@
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-s52",
+      "id": "caterpillar/s52",
       "manufacturer": "Cat",
-      "model": "Cat S52",
+      "model": "S52",
       "modelCodes": [],
       "releaseYear": 2019,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s52.json",
+      "path": "devices/caterpillar/s52.json",
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-s42",
+      "id": "caterpillar/s32",
       "manufacturer": "Cat",
-      "model": "CAT S42",
+      "model": "S32",
       "modelCodes": [],
       "releaseYear": 2020,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s42.json",
+      "path": "devices/caterpillar/s32.json",
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-s62-pro",
+      "id": "caterpillar/s42",
       "manufacturer": "Cat",
-      "model": "CAT S62 Pro",
+      "model": "S42",
       "modelCodes": [],
       "releaseYear": 2020,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s62-pro.json",
+      "path": "devices/caterpillar/s42.json",
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-s32",
+      "id": "caterpillar/s62-pro",
       "manufacturer": "Cat",
-      "model": "Cat S32",
+      "model": "S62 Pro",
       "modelCodes": [],
       "releaseYear": 2020,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s32.json",
+      "path": "devices/caterpillar/s62-pro.json",
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-s42-h",
+      "id": "caterpillar/s42-h",
       "manufacturer": "Cat",
-      "model": "CAT S42 H+",
+      "model": "S42 H+",
       "modelCodes": [],
       "releaseYear": 2021,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s42-h.json",
+      "path": "devices/caterpillar/s42-h.json",
       "confirmedCount": 0
     },
     {
-      "id": "caterpillar/cat-s75-5g-ntn",
+      "id": "caterpillar/s75-5g-ntn",
       "manufacturer": "Cat",
-      "model": "CAT S75 5G NTN",
+      "model": "S75 5G NTN",
       "modelCodes": [
         "BM1S1B"
       ],
       "releaseYear": 2023,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/caterpillar/cat-s75-5g-ntn.json",
+      "path": "devices/caterpillar/s75-5g-ntn.json",
       "confirmedCount": 0
     },
     {
@@ -14651,6 +14570,17 @@
       "confirmedCount": 0
     },
     {
+      "id": "htc/blue-angel",
+      "manufacturer": "HTC",
+      "model": "Blue Angel",
+      "modelCodes": [],
+      "releaseYear": null,
+      "deviceType": "PHONE",
+      "os": "WINDOWS",
+      "path": "devices/htc/blue-angel.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "htc/breeze",
       "manufacturer": "HTC",
       "model": "Breeze",
@@ -17125,7 +17055,7 @@
       "modelCodes": [],
       "releaseYear": 2012,
       "deviceType": "PHONE",
-      "os": "WINDOWS",
+      "os": "ANDROID",
       "path": "devices/htc/htc.json",
       "confirmedCount": 0
     },
@@ -20836,20 +20766,6 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/huawei/nova-y90-nfc.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "huawei/nova-y90-nfc-base",
-      "manufacturer": "Huawei",
-      "model": "nova Y90 NFC Base",
-      "modelCodes": [
-        "CTR-L21",
-        "CTR-LX1"
-      ],
-      "releaseYear": 2022,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/huawei/nova-y90-nfc-base.json",
       "confirmedCount": 0
     },
     {
@@ -28902,6 +28818,28 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/lg/optimus-3d.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "lg/optimus-black",
+      "manufacturer": "LG",
+      "model": "Optimus Black",
+      "modelCodes": [],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/lg/optimus-black.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "lg/optimus-black-optimus-schwarz",
+      "manufacturer": "LG",
+      "model": "Optimus Black / Optimus Schwarz",
+      "modelCodes": [],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/lg/optimus-black-optimus-schwarz.json",
       "confirmedCount": 0
     },
     {
@@ -40090,16 +40028,16 @@
       "confirmedCount": 0
     },
     {
-      "id": "motorola/ferrari-special",
+      "id": "motorola/ferrari",
       "manufacturer": "Motorola",
-      "model": "Ferrari Special",
+      "model": "Ferrari",
       "modelCodes": [
         "XT621"
       ],
       "releaseYear": 2013,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/motorola/ferrari-special.json",
+      "path": "devices/motorola/ferrari.json",
       "confirmedCount": 0
     },
     {
@@ -41874,29 +41812,16 @@
       "manufacturer": "Motorola",
       "model": "Moto G24 4G 2024",
       "modelCodes": [
-        "XT2423-3",
-        "XT2423-5"
-      ],
-      "releaseYear": 2024,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/motorola/moto-g24-4g-2024.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "motorola/moto-g24-4g-2024-base",
-      "manufacturer": "Motorola",
-      "model": "Moto G24 4G 2024 Base",
-      "modelCodes": [
         "XT2423-1",
         "XT2423-2",
         "XT2423-3",
+        "XT2423-5",
         "XT2423-6"
       ],
       "releaseYear": 2024,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/motorola/moto-g24-4g-2024-base.json",
+      "path": "devices/motorola/moto-g24-4g-2024.json",
       "confirmedCount": 0
     },
     {
@@ -41906,7 +41831,8 @@
       "modelCodes": [
         "XT2425-1",
         "XT2425-2",
-        "XT2425-4"
+        "XT2425-4",
+        "XT2425-5"
       ],
       "releaseYear": 2024,
       "deviceType": "PHONE",
@@ -46729,6 +46655,17 @@
       "confirmedCount": 0
     },
     {
+      "id": "nokia/nokia-8800-gold-arte",
+      "manufacturer": "Nokia",
+      "model": "Nokia 8800 Gold Arte",
+      "modelCodes": [],
+      "releaseYear": 2008,
+      "deviceType": "FEATURE",
+      "os": null,
+      "path": "devices/nokia/nokia-8800-gold-arte.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "nokia/x02nk",
       "manufacturer": "Nokia",
       "model": "X02NK",
@@ -49237,6 +49174,28 @@
       "confirmedCount": 0
     },
     {
+      "id": "nokia/lumia-830-gold-4g",
+      "manufacturer": "Nokia",
+      "model": "Lumia 830 Gold 4G",
+      "modelCodes": [],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "WINDOWS",
+      "path": "devices/nokia/lumia-830-gold-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "nokia/lumia-930-gold-4g",
+      "manufacturer": "Nokia",
+      "model": "Lumia 930 Gold 4G",
+      "modelCodes": [],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "WINDOWS",
+      "path": "devices/nokia/lumia-930-gold-4g.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "nokia/nokia-105",
       "manufacturer": "Nokia",
       "model": "Nokia 105",
@@ -50693,7 +50652,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-6.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oneplus/oneplus-6t",
@@ -50707,7 +50666,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-6t.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "oneplus/oneplus-6t-mclaren",
@@ -50780,7 +50739,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-7t.json",
-      "confirmedCount": 0
+      "confirmedCount": 1
     },
     {
       "id": "oneplus/oneplus-7t-pro",
@@ -50900,7 +50859,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-8t.json",
-      "confirmedCount": 0
+      "confirmedCount": 8
     },
     {
       "id": "oneplus/nord-2",
@@ -50945,7 +50904,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-9.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "oneplus/oneplus-9-pro",
@@ -50960,7 +50919,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-9-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 8
     },
     {
       "id": "oneplus/nord-2t",
@@ -51002,7 +50961,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/nord-ce-2-lite-5g-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "oneplus/oneplus-10-pro",
@@ -51019,7 +50978,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-10-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "oneplus/oneplus-10t-5g",
@@ -51035,7 +50994,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-10t-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "oneplus/nord-3",
@@ -51079,7 +51038,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-11.json",
-      "confirmedCount": 0
+      "confirmedCount": 8
     },
     {
       "id": "oneplus/oneplus-12",
@@ -51095,7 +51054,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-12.json",
-      "confirmedCount": 0
+      "confirmedCount": 8
     },
     {
       "id": "oneplus/open-5g-2023",
@@ -51108,7 +51067,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/open-5g-2023.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "oneplus/nord-ce-4-lite-5g",
@@ -51137,7 +51096,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/oneplus/oneplus-12r.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "oppo/a53",
@@ -53117,14 +53076,14 @@
       "confirmedCount": 0
     },
     {
-      "id": "orange/rise-31-special",
+      "id": "orange/rise-31",
       "manufacturer": "Orange",
-      "model": "Rise 31 Special",
+      "model": "Rise 31",
       "modelCodes": [],
       "releaseYear": 2016,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/orange/rise-31-special.json",
+      "path": "devices/orange/rise-31.json",
       "confirmedCount": 0
     },
     {
@@ -78097,14 +78056,30 @@
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/black-shark-helo-standard-edition-global-dual-sim-td-lte-64gb-awm-a0",
+      "id": "xiaomi/black-shark",
       "manufacturer": "Xiaomi",
-      "model": "Black Shark Helo Standard Edition Global Dual SIM TD-LTE 64GB AWM-A0",
-      "modelCodes": [],
+      "model": "Black Shark",
+      "modelCodes": [
+        "SKR-A0",
+        "SKR-H0"
+      ],
       "releaseYear": 2018,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/black-shark-helo-standard-edition-global-dual-sim-td-lte-64gb-awm-a0.json",
+      "path": "devices/xiaomi/black-shark.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "xiaomi/black-shark-helo",
+      "manufacturer": "Xiaomi",
+      "model": "Black Shark Helo",
+      "modelCodes": [
+        "AWM-A0"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/black-shark-helo.json",
       "confirmedCount": 0
     },
     {
@@ -78308,14 +78283,31 @@
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/black-shark-global-dual-sim-td-lte-64gb-skr-h0",
+      "id": "xiaomi/black-shark-2",
       "manufacturer": "Xiaomi",
-      "model": "Black Shark Global Dual SIM TD-LTE 64GB SKR-H0",
-      "modelCodes": [],
+      "model": "Black Shark 2",
+      "modelCodes": [
+        "SKW-A0",
+        "SKW-H0"
+      ],
       "releaseYear": 2019,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/black-shark-global-dual-sim-td-lte-64gb-skr-h0.json",
+      "path": "devices/xiaomi/black-shark-2.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "xiaomi/black-shark-2-pro",
+      "manufacturer": "Xiaomi",
+      "model": "Black Shark 2 Pro",
+      "modelCodes": [
+        "DLT-A0",
+        "DLT-H0"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/black-shark-2-pro.json",
       "confirmedCount": 0
     },
     {
@@ -78567,7 +78559,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-8.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/redmi-note-8-pro",
@@ -78613,21 +78605,17 @@
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/xiaomi",
+      "id": "xiaomi/black-shark-3",
       "manufacturer": "Xiaomi",
-      "model": "Xiaomi",
+      "model": "Black Shark 3",
       "modelCodes": [
-        "DLT-H0",
         "KLE-A0",
-        "KLE-H0",
-        "MBU-A0",
-        "MBU-H0",
-        "SKW-H0"
+        "KLE-H0"
       ],
-      "releaseYear": 2019,
+      "releaseYear": 2020,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/xiaomi.json",
+      "path": "devices/xiaomi/black-shark-3.json",
       "confirmedCount": 0
     },
     {
@@ -78880,6 +78868,33 @@
       "confirmedCount": 0
     },
     {
+      "id": "xiaomi/black-shark-4",
+      "manufacturer": "Xiaomi",
+      "model": "Black Shark 4",
+      "modelCodes": [
+        "PRS-A0",
+        "PRS-H0"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/black-shark-4.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "xiaomi/black-shark-4-pro",
+      "manufacturer": "Xiaomi",
+      "model": "Black Shark 4 Pro",
+      "modelCodes": [
+        "KSR-A0"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/black-shark-4-pro.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "xiaomi/mi-11",
       "manufacturer": "Xiaomi",
       "model": "Mi 11",
@@ -78891,7 +78906,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/mi-11.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/mi-11-lite",
@@ -78906,7 +78921,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/mi-11-lite.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/mi-11-lite-5g-ne",
@@ -78919,7 +78934,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/mi-11-lite-5g-ne.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/mi-11-ultra",
@@ -78933,7 +78948,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/mi-11-ultra.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/mi-11t",
@@ -78946,7 +78961,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/mi-11t.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/mi-11t-pro",
@@ -78961,7 +78976,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/mi-11t-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/mi-11i",
@@ -78974,49 +78989,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/mi-11i.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-12",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 12",
-      "modelCodes": [
-        "2201123C",
-        "2201123G"
-      ],
-      "releaseYear": 2021,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-12.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-12-pro",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 12 Pro",
-      "modelCodes": [
-        "2201122C",
-        "2201122G"
-      ],
-      "releaseYear": 2021,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-12-pro.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-12x",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 12X",
-      "modelCodes": [
-        "2112123AC",
-        "2112123AG"
-      ],
-      "releaseYear": 2021,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-12x.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/poco-f3",
@@ -79112,7 +79085,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-10-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/redmi-9t",
@@ -79128,7 +79101,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-9t.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/redmi-note-10",
@@ -79143,7 +79116,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-10.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/redmi-note-10-pro",
@@ -79158,20 +79131,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-10-pro.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/redmi-note-10-pro-4g-special",
-      "manufacturer": "Xiaomi",
-      "model": "Redmi Note 10 Pro 4G Special",
-      "modelCodes": [
-        "M2101K6G"
-      ],
-      "releaseYear": 2021,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-note-10-pro-4g-special.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/redmi-note-10s",
@@ -79180,26 +79140,14 @@
       "modelCodes": [
         "M2101K7BG",
         "M2101K7BI",
-        "M2101K7BL"
-      ],
-      "releaseYear": 2021,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-note-10s.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/redmi-note-10s-nfc",
-      "manufacturer": "Xiaomi",
-      "model": "Redmi Note 10S NFC",
-      "modelCodes": [
+        "M2101K7BL",
         "M2101K7BNY"
       ],
       "releaseYear": 2021,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-note-10s-nfc.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/redmi-note-10s.json",
+      "confirmedCount": 8
     },
     {
       "id": "xiaomi/redmi-note-11-4g",
@@ -79216,7 +79164,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-11-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "xiaomi/redmi-note-11-pro",
@@ -79229,7 +79177,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-11-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/redmi-note-11-pro-5g",
@@ -79244,7 +79192,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-11-pro-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/redmi-note-8-2021",
@@ -79257,7 +79205,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-8-2021.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/redmi-note-9t",
@@ -79270,88 +79218,76 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-9t.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
-      "id": "xiaomi/mi-12-lite",
+      "id": "xiaomi/xiaomi-12",
       "manufacturer": "Xiaomi",
-      "model": "Mi 12 Lite",
+      "model": "Xiaomi 12",
       "modelCodes": [
-        "2203129G",
-        "2203129I"
+        "2201123C",
+        "2201123G"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-12.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "xiaomi/xiaomi-12-pro",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 12 Pro",
+      "modelCodes": [
+        "2201122C",
+        "2201122G"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-12-pro.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "xiaomi/xiaomi-12x",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 12X",
+      "modelCodes": [
+        "2112123AC",
+        "2112123AG"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-12x.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "xiaomi/black-shark-5",
+      "manufacturer": "Xiaomi",
+      "model": "Black Shark 5",
+      "modelCodes": [
+        "PAR-A0",
+        "PAR-H0"
       ],
       "releaseYear": 2022,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-12-lite.json",
+      "path": "devices/xiaomi/black-shark-5.json",
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/mi-12t",
+      "id": "xiaomi/black-shark-5-pro",
       "manufacturer": "Xiaomi",
-      "model": "Mi 12T",
+      "model": "Black Shark 5 Pro",
       "modelCodes": [
-        "22071212AG"
+        "KTUS-A0",
+        "KTUS-H0"
       ],
       "releaseYear": 2022,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-12t.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-12t-pro",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 12T Pro",
-      "modelCodes": [
-        "22081212R",
-        "22081212UG"
-      ],
-      "releaseYear": 2022,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-12t-pro.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-12t-pro-5g-daniel-arsham",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 12T Pro 5G Daniel Arsham",
-      "modelCodes": [
-        "22081212UG"
-      ],
-      "releaseYear": 2022,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-12t-pro-5g-daniel-arsham.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-13",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 13",
-      "modelCodes": [
-        "2211133C",
-        "2211133G"
-      ],
-      "releaseYear": 2022,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-13.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-13-pro",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 13 Pro",
-      "modelCodes": [
-        "2210132C",
-        "2210132G"
-      ],
-      "releaseYear": 2022,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-13-pro.json",
+      "path": "devices/xiaomi/black-shark-5-pro.json",
       "confirmedCount": 0
     },
     {
@@ -79435,7 +79371,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-m5s.json",
-      "confirmedCount": 0
+      "confirmedCount": 8
     },
     {
       "id": "xiaomi/poco-x4-gt",
@@ -79475,7 +79411,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-10.json",
-      "confirmedCount": 0
+      "confirmedCount": 2
     },
     {
       "id": "xiaomi/redmi-10-2022",
@@ -79489,7 +79425,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-10-2022.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/redmi-10a",
@@ -79504,20 +79440,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-10a.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/redmi-10a-base",
-      "manufacturer": "Xiaomi",
-      "model": "Redmi 10A Base",
-      "modelCodes": [
-        "220233L2G"
-      ],
-      "releaseYear": 2022,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-10a-base.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/redmi-10c-4g",
@@ -79530,7 +79453,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-10c-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/redmi-10c-4g-nfc",
@@ -79543,7 +79466,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-10c-4g-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/redmi-a1",
@@ -79559,7 +79482,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-a1.json",
-      "confirmedCount": 0
+      "confirmedCount": 8
     },
     {
       "id": "xiaomi/redmi-note-11s",
@@ -79575,7 +79498,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-11s.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/redmi-note-11s-5g",
@@ -79588,7 +79511,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-11s-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/redmi-note-12",
@@ -79599,6 +79522,7 @@
         "22111317G",
         "22111317I",
         "23021RAA2G",
+        "23021RAA2Y",
         "23027RAD4I",
         "23028RA60L"
       ],
@@ -79606,7 +79530,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-12.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/redmi-note-12-pro",
@@ -79619,7 +79543,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-12-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "xiaomi/redmi-note-12-pro-5g",
@@ -79634,78 +79558,89 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-12-pro-5g.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "xiaomi/xiaomi-12-lite",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 12 Lite",
+      "modelCodes": [
+        "2203129G",
+        "2203129I"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-12-lite.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "xiaomi/xiaomi-12t",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 12T",
+      "modelCodes": [
+        "22071212AG"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-12t.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "xiaomi/xiaomi-12t-pro",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 12T Pro",
+      "modelCodes": [
+        "22081212R",
+        "22081212UG"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-12t-pro.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "xiaomi/xiaomi-12t-pro-5g-daniel-arsham",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 12T Pro 5G Daniel Arsham",
+      "modelCodes": [
+        "22081212UG"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-12t-pro-5g-daniel-arsham.json",
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/mi-13-lite",
+      "id": "xiaomi/xiaomi-13",
       "manufacturer": "Xiaomi",
-      "model": "Mi 13 Lite",
+      "model": "Xiaomi 13",
       "modelCodes": [
-        "2210129SG"
+        "2211133C",
+        "2211133G"
       ],
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-13-lite.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/xiaomi-13.json",
+      "confirmedCount": 7
     },
     {
-      "id": "xiaomi/mi-13-ultra-5g",
+      "id": "xiaomi/xiaomi-13-pro",
       "manufacturer": "Xiaomi",
-      "model": "Mi 13 Ultra 5G",
+      "model": "Xiaomi 13 Pro",
       "modelCodes": [
-        "2304FPN6DC",
-        "2304FPN6DG"
+        "2210132C",
+        "2210132G"
       ],
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-13-ultra-5g.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-13t-5g",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 13T 5G",
-      "modelCodes": [
-        "2306EPN60G",
-        "2306EPN60R",
-        "XIG04"
-      ],
-      "releaseYear": 2023,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-13t-5g.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-13t-pro-5g",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 13T Pro 5G",
-      "modelCodes": [
-        "23078PND5G",
-        "23088PND5R",
-        "A301XM"
-      ],
-      "releaseYear": 2023,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-13t-pro-5g.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-14-5g",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 14 5G",
-      "modelCodes": [
-        "23127PN0CC",
-        "23127PN0CG"
-      ],
-      "releaseYear": 2023,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-14-5g.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/xiaomi-13-pro.json",
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/poco-c51",
@@ -79723,17 +79658,18 @@
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/poco-c65-4g-nfc",
+      "id": "xiaomi/poco-c65",
       "manufacturer": "Xiaomi",
-      "model": "POCO C65 4G NFC",
+      "model": "POCO C65",
       "modelCodes": [
-        "2310FPCA4G"
+        "2310FPCA4G",
+        "2310FPCA4I"
       ],
       "releaseYear": 2023,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/poco-c65-4g-nfc.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/poco-c65.json",
+      "confirmedCount": 4
     },
     {
       "id": "xiaomi/poco-f5",
@@ -79747,7 +79683,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-f5.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/poco-f5-pro",
@@ -79760,7 +79696,21 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-f5-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
+    },
+    {
+      "id": "xiaomi/poco-m6",
+      "manufacturer": "Xiaomi",
+      "model": "POCO M6",
+      "modelCodes": [
+        "2404APC5FG",
+        "2404APC5FI"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/poco-m6.json",
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/poco-m6-pro",
@@ -79774,7 +79724,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-m6-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/poco-x5",
@@ -79788,7 +79738,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-x5.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/poco-x5-pro",
@@ -79802,7 +79752,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-x5-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/redmi-12-5g",
@@ -79819,7 +79769,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-12-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/redmi-12c",
@@ -79829,26 +79779,14 @@
         "22120RN86C",
         "22120RN86G",
         "22120RN86I",
+        "22126RN91Y",
         "2212ARNC4L"
       ],
       "releaseYear": 2023,
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-12c.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/redmi-12c-nfc",
-      "manufacturer": "Xiaomi",
-      "model": "Redmi 12C NFC",
-      "modelCodes": [
-        "22126RN91Y"
-      ],
-      "releaseYear": 2023,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-12c-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/redmi-13c",
@@ -79857,26 +79795,14 @@
       "modelCodes": [
         "23100RN82L",
         "23106RN0DA",
+        "23108RN04Y",
         "2311DRN14I"
       ],
       "releaseYear": 2023,
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-13c.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/redmi-13c-4g-nfc",
-      "manufacturer": "Xiaomi",
-      "model": "Redmi 13C 4G NFC",
-      "modelCodes": [
-        "23108RN04Y"
-      ],
-      "releaseYear": 2023,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-13c-4g-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/redmi-a2",
@@ -79891,20 +79817,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-a2.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/redmi-note-12-4g-nfc",
-      "manufacturer": "Xiaomi",
-      "model": "Redmi Note 12 4G NFC",
-      "modelCodes": [
-        "23021RAA2Y"
-      ],
-      "releaseYear": 2023,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-note-12-4g-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/redmi-note-13-5g",
@@ -79919,22 +79832,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-13-5g.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/redmi-note-13-5g-base",
-      "manufacturer": "Xiaomi",
-      "model": "Redmi Note 13 5G Base",
-      "modelCodes": [
-        "2312DRAABC",
-        "2312DRAABG",
-        "2312DRAABI"
-      ],
-      "releaseYear": 2023,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-note-13-5g-base.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "xiaomi/redmi-note-13-pro",
@@ -79956,62 +79854,75 @@
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/mi-14-ultra-5g",
+      "id": "xiaomi/xiaomi-13-lite",
       "manufacturer": "Xiaomi",
-      "model": "Mi 14 Ultra 5G",
+      "model": "Xiaomi 13 Lite",
       "modelCodes": [
-        "24030PN60G",
-        "24031PN0DC"
+        "2210129SG"
       ],
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-14-ultra-5g.json",
+      "path": "devices/xiaomi/xiaomi-13-lite.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "xiaomi/xiaomi-13-ultra-5g",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 13 Ultra 5G",
+      "modelCodes": [
+        "2304FPN6DC",
+        "2304FPN6DG"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-13-ultra-5g.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "xiaomi/xiaomi-13t-5g",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 13T 5G",
+      "modelCodes": [
+        "2306EPN60G",
+        "2306EPN60R",
+        "XIG04"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-13t-5g.json",
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/mi-14t-5g",
+      "id": "xiaomi/xiaomi-13t-pro",
       "manufacturer": "Xiaomi",
-      "model": "Mi 14T 5G",
+      "model": "Xiaomi 13T Pro",
       "modelCodes": [
-        "2406APNFAG",
-        "XIG07"
+        "23078PND5G",
+        "23088PND5R",
+        "A301XM"
       ],
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-14t-5g.json",
+      "path": "devices/xiaomi/xiaomi-13t-pro.json",
       "confirmedCount": 0
     },
     {
-      "id": "xiaomi/mi-14t-pro-5g",
+      "id": "xiaomi/xiaomi-14",
       "manufacturer": "Xiaomi",
-      "model": "Mi 14T Pro 5G",
+      "model": "Xiaomi 14",
       "modelCodes": [
-        "2407FPN8EG",
-        "2407FPN8ER",
-        "A402XM"
+        "23127PN0CC",
+        "23127PN0CG"
       ],
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-14t-pro-5g.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/mi-15-5g",
-      "manufacturer": "Xiaomi",
-      "model": "Mi 15 5G",
-      "modelCodes": [
-        "24129PN74C",
-        "24129PN74G",
-        "24129PN74I"
-      ],
-      "releaseYear": 2024,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/mi-15-5g.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/xiaomi-14.json",
+      "confirmedCount": 8
     },
     {
       "id": "xiaomi/mi-mix-flip-5g",
@@ -80039,7 +79950,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-c61-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/poco-c75-2024-4g-nfc",
@@ -80066,7 +79977,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-f6.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "xiaomi/poco-f6-pro",
@@ -80079,20 +79990,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-f6-pro.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/poco-m6-4g-nfc",
-      "manufacturer": "Xiaomi",
-      "model": "POCO M6 4G NFC",
-      "modelCodes": [
-        "2404APC5FG"
-      ],
-      "releaseYear": 2024,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/poco-m6-4g-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
       "id": "xiaomi/poco-x6",
@@ -80106,7 +80004,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-x6.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/poco-x6-pro",
@@ -80120,21 +80018,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-x6-pro.json",
-      "confirmedCount": 0
-    },
-    {
-      "id": "xiaomi/poco-x6-pro-5g-base",
-      "manufacturer": "Xiaomi",
-      "model": "POCO X6 Pro 5G Base",
-      "modelCodes": [
-        "2311DRK48G",
-        "2311DRK48I"
-      ],
-      "releaseYear": 2024,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/xiaomi/poco-x6-pro-5g-base.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/redmi-13-4g-nfc",
@@ -80147,19 +80031,22 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-13-4g-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 6
     },
     {
-      "id": "xiaomi/redmi-14c-4g-nfc",
+      "id": "xiaomi/redmi-14c",
       "manufacturer": "Xiaomi",
-      "model": "Redmi 14C 4G NFC",
+      "model": "Redmi 14C",
       "modelCodes": [
+        "2409BRN2CA",
+        "2409BRN2CC",
+        "2409BRN2CL",
         "2409BRN2CY"
       ],
       "releaseYear": 2024,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-14c-4g-nfc.json",
+      "path": "devices/xiaomi/redmi-14c.json",
       "confirmedCount": 0
     },
     {
@@ -80190,7 +80077,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-a3-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/redmi-a3x-4g",
@@ -80205,7 +80092,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-a3x-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/redmi-note-13-4g-nfc",
@@ -80218,7 +80105,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-13-4g-nfc.json",
-      "confirmedCount": 0
+      "confirmedCount": 5
     },
     {
       "id": "xiaomi/redmi-note-14",
@@ -80227,13 +80114,14 @@
       "modelCodes": [
         "24094RAD4C",
         "24094RAD4G",
-        "24094RAD4I"
+        "24094RAD4I",
+        "24117RN76O"
       ],
       "releaseYear": 2024,
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-14.json",
-      "confirmedCount": 0
+      "confirmedCount": 3
     },
     {
       "id": "xiaomi/redmi-note-14-pro-4g",
@@ -80246,7 +80134,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-14-pro-4g.json",
-      "confirmedCount": 0
+      "confirmedCount": 2
     },
     {
       "id": "xiaomi/redmi-note-14-pro-5g",
@@ -80261,67 +80149,65 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/redmi-note-14-pro-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 1
     },
     {
-      "id": "xiaomi/mi-15-ultra-5g",
+      "id": "xiaomi/xiaomi-14-ultra",
       "manufacturer": "Xiaomi",
-      "model": "Mi 15 Ultra 5G",
+      "model": "Xiaomi 14 Ultra",
       "modelCodes": [
-        "25010PN30C",
-        "25010PN30G",
-        "25010PN30I",
-        "25019PNF3C"
+        "24030PN60G",
+        "24031PN0DC"
       ],
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-15-ultra-5g.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/xiaomi-14-ultra.json",
+      "confirmedCount": 5
     },
     {
-      "id": "xiaomi/mi-15t-5g",
+      "id": "xiaomi/xiaomi-14t",
       "manufacturer": "Xiaomi",
-      "model": "Mi 15T 5G",
+      "model": "Xiaomi 14T",
       "modelCodes": [
-        "25069PTEBG",
-        "XMKZY1"
+        "2406APNFAG",
+        "XIG07"
       ],
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-15t-5g.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/xiaomi-14t.json",
+      "confirmedCount": 3
     },
     {
-      "id": "xiaomi/mi-15t-pro-5g",
+      "id": "xiaomi/xiaomi-14t-pro",
       "manufacturer": "Xiaomi",
-      "model": "Mi 15T Pro 5G",
+      "model": "Xiaomi 14T Pro",
       "modelCodes": [
-        "2506BPN68G",
-        "2506BPN68R",
-        "XMKZZ1"
+        "2407FPN8EG",
+        "2407FPN8ER",
+        "A402XM"
       ],
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-15t-pro-5g.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/xiaomi-14t-pro.json",
+      "confirmedCount": 2
     },
     {
-      "id": "xiaomi/mi-17-5g",
+      "id": "xiaomi/xiaomi-15",
       "manufacturer": "Xiaomi",
-      "model": "Mi 17 5G",
+      "model": "Xiaomi 15",
       "modelCodes": [
-        "25113PN0EC",
-        "25113PN0EG",
-        "25113PN0EI"
+        "24129PN74C",
+        "24129PN74G",
+        "24129PN74I"
       ],
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/mi-17-5g.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/xiaomi-15.json",
+      "confirmedCount": 7
     },
     {
       "id": "xiaomi/mi-mix-flip-2-5g",
@@ -80349,7 +80235,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-f7-5g.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
       "id": "xiaomi/poco-x7",
@@ -80363,7 +80249,7 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-x7.json",
-      "confirmedCount": 0
+      "confirmedCount": 2
     },
     {
       "id": "xiaomi/poco-x7-pro",
@@ -80377,20 +80263,67 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/xiaomi/poco-x7-pro.json",
-      "confirmedCount": 0
+      "confirmedCount": 4
     },
     {
-      "id": "xiaomi/redmi-note-14-4g-nfc",
+      "id": "xiaomi/xiaomi-15-ultra",
       "manufacturer": "Xiaomi",
-      "model": "Redmi Note 14 4G NFC",
+      "model": "Xiaomi 15 Ultra",
       "modelCodes": [
-        "24117RN76O"
+        "25010PN30C",
+        "25010PN30G",
+        "25010PN30I",
+        "25019PNF3C"
       ],
       "releaseYear": 2025,
       "deviceType": "PHONE",
       "os": "ANDROID",
-      "path": "devices/xiaomi/redmi-note-14-4g-nfc.json",
-      "confirmedCount": 0
+      "path": "devices/xiaomi/xiaomi-15-ultra.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "xiaomi/xiaomi-15t-5g",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 15T 5G",
+      "modelCodes": [
+        "25069PTEBG",
+        "XMKZY1"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-15t-5g.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "xiaomi/xiaomi-15t-pro",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 15T Pro",
+      "modelCodes": [
+        "2506BPN68G",
+        "2506BPN68R",
+        "XMKZZ1"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-15t-pro.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "xiaomi/xiaomi-17",
+      "manufacturer": "Xiaomi",
+      "model": "Xiaomi 17",
+      "modelCodes": [
+        "25113PN0EC",
+        "25113PN0EG",
+        "25113PN0EI"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/xiaomi/xiaomi-17.json",
+      "confirmedCount": 7
     },
     {
       "id": "yota/yotaphone",
@@ -80617,19 +80550,6 @@
       "confirmedCount": 0
     },
     {
-      "id": "zte/nubia",
-      "manufacturer": "ZTE",
-      "model": "Nubia",
-      "modelCodes": [
-        "NX513J"
-      ],
-      "releaseYear": 2015,
-      "deviceType": "PHONE",
-      "os": "ANDROID",
-      "path": "devices/zte/nubia.json",
-      "confirmedCount": 0
-    },
-    {
       "id": "zte/blade-d2",
       "manufacturer": "ZTE",
       "model": "Blade D2",
@@ -80676,6 +80596,19 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/zte/blade-a7-vita.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-mars",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic Mars",
+      "modelCodes": [
+        "NX619J"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-mars.json",
       "confirmedCount": 0
     },
     {
@@ -80805,6 +80738,32 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/zte/nubia-m3.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-3",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 3",
+      "modelCodes": [
+        "NX629J"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-3.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-3s",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 3S",
+      "modelCodes": [
+        "NX629J"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-3s.json",
       "confirmedCount": 0
     },
     {
@@ -80939,6 +80898,45 @@
       "confirmedCount": 0
     },
     {
+      "id": "zte/nubia-red-magic-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 5G",
+      "modelCodes": [
+        "NX659J"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-5g-lite",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 5G Lite",
+      "modelCodes": [
+        "NX651J"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-5g-lite.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-5s",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 5S",
+      "modelCodes": [
+        "NX659J"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-5s.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "zte/axon-30",
       "manufacturer": "ZTE",
       "model": "Axon 30",
@@ -81036,6 +81034,71 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/zte/blade-v30-vita.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-6-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 6 5G",
+      "modelCodes": [
+        "NX669J"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-6-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-6-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 6 Pro 5G",
+      "modelCodes": [
+        "NX669J-P"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-6-pro-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-6r-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 6R 5G",
+      "modelCodes": [
+        "NX666J"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-6r-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-6r-5g-satndard",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 6R 5G Satndard",
+      "modelCodes": [
+        "NX666J"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-6r-5g-satndard.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-6s-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 6S Pro 5G",
+      "modelCodes": [
+        "NX669J-S"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-6s-pro-5g.json",
       "confirmedCount": 0
     },
     {
@@ -81156,6 +81219,58 @@
       "confirmedCount": 0
     },
     {
+      "id": "zte/nubia-red-magic-7-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 7 5G",
+      "modelCodes": [
+        "NX679J"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-7-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-7-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 7 Pro 5G",
+      "modelCodes": [
+        "NX709J"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-7-pro-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-7s-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 7S Pro 5G",
+      "modelCodes": [
+        "NX709S"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-7s-pro-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-8-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 8 Pro 5G",
+      "modelCodes": [
+        "NX729J"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-8-pro-5g.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "zte/nubia-z50-5g",
       "manufacturer": "ZTE",
       "model": "Nubia Z50 5G",
@@ -81166,6 +81281,32 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/zte/nubia-z50-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-8s-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 8S Pro 5G",
+      "modelCodes": [
+        "NX729S"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-8s-pro-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-9-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 9 Pro 5G",
+      "modelCodes": [
+        "NX769J"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-9-pro-5g.json",
       "confirmedCount": 0
     },
     {
@@ -81205,6 +81346,71 @@
       "deviceType": "PHONE",
       "os": "ANDROID",
       "path": "devices/zte/nubia-flip-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-10-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 10 Pro 5G",
+      "modelCodes": [
+        "NX789J"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-10-pro-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-9s-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 9S Pro 5G",
+      "modelCodes": [
+        "NX769S"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-9s-pro-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-10-air-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 10 Air 5G",
+      "modelCodes": [
+        "NX779J"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-10-air-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-10-pro-5g-golden-saga",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 10 Pro 5G Golden Saga",
+      "modelCodes": [
+        "NX789J"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-10-pro-5g-golden-saga.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "zte/nubia-red-magic-10s-pro-5g",
+      "manufacturer": "ZTE",
+      "model": "Nubia Red Magic 10S Pro 5G",
+      "modelCodes": [
+        "NX789J"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/zte/nubia-red-magic-10s-pro-5g.json",
       "confirmedCount": 0
     },
     {

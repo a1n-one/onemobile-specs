@@ -5,7 +5,8 @@
   "modelCodes": [
     "XT2425-1",
     "XT2425-2",
-    "XT2425-4"
+    "XT2425-4",
+    "XT2425-5"
   ],
   "releaseYear": 2024,
   "deviceType": "PHONE",
@@ -13,14 +14,14 @@
   "variant": null,
   "display": "6.56\" Color IPS TFT LCD, 1612 × 720",
   "processor": "Helio G85",
-  "ram": "8 GB",
+  "ram": "4 GB / 8 GB",
   "storage": "128 GB / 256 GB",
   "camera": null,
   "battery": "6000 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
-  "weight": "197 g",
+  "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
@@ -32,7 +33,6 @@
     "ram": "TechAPI",
     "storage": "TechAPI",
     "battery": "TechAPI",
-    "weight": "TechAPI",
     "releaseYear": "TechAPI"
   },
   "markets": [
@@ -46,7 +46,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-g24-power-4g-2024-premium-edition-td-lte-latam-256gb-xt2425-1-motorola-fogop.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-g24-power-4g-2024-base-edition-td-lte-latam-256gb-xt2425-1-motorola-fogop.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -60,12 +60,6 @@
       },
       "date": {
         "value": "2024-02-22",
-        "source": "TechAPI"
-      }
-    },
-    "body": {
-      "weight": {
-        "value": "197 g",
         "source": "TechAPI"
       }
     },
@@ -95,7 +89,7 @@
     },
     "memory": {
       "ram": {
-        "value": "8 GB",
+        "value": "4 GB / 8 GB",
         "source": "TechAPI"
       },
       "storage": {
@@ -114,7 +108,8 @@
         "value": [
           "XT2425-1",
           "XT2425-2",
-          "XT2425-4"
+          "XT2425-4",
+          "XT2425-5"
         ],
         "source": "TechAPI"
       }

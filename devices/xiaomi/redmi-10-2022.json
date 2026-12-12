@@ -10,30 +10,38 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
-  "processor": null,
+  "display": "6.5\", 2400 × 1080",
+  "processor": "Helio G88",
   "ram": "4 GB / 6 GB",
   "storage": "64 GB / 128 GB",
   "camera": "50.3 MP",
-  "battery": null,
+  "battery": "5000 mAh",
   "charging": "18 W Kabel",
   "androidVersion": "Android 11",
   "dimensions": "161.95 × 75.53 × 8.92 mm",
-  "weight": null,
+  "weight": "181 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Xiaomi (offiziell)",
+    "battery": "Xiaomi (offiziell)",
+    "display": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -44,6 +52,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-10-2022/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-10-2022-premium-edition.json",
@@ -66,10 +79,18 @@
     "body": {
       "dimensions": {
         "value": "161.95 × 75.53 × 8.92 mm",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "weight": {
+        "value": "181 g",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
+      "summary": {
+        "value": "6.5\", 2400 × 1080",
+        "source": "Xiaomi (offiziell)"
+      },
       "type": {
         "value": "IPS TFT LCD",
         "source": "TechAPI"
@@ -90,7 +111,11 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Helio G88",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
@@ -100,7 +125,7 @@
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -130,6 +155,10 @@
       }
     },
     "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Xiaomi (offiziell)"
+      },
       "wiredCharging": {
         "value": "18 W",
         "source": "TechAPI"

@@ -6,6 +6,7 @@
     "22120RN86C",
     "22120RN86G",
     "22120RN86I",
+    "22126RN91Y",
     "2212ARNC4L"
   ],
   "releaseYear": 2023,
@@ -26,18 +27,26 @@
   "connectivity": "Bluetooth 5.1 · USB Micro-AB",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
@@ -50,6 +59,11 @@
     "Southeast Asia"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-12c/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/redmi-12c-top-edition.json",
@@ -68,17 +82,17 @@
     "body": {
       "dimensions": {
         "value": "168.76 × 76.41 × 8.77 mm",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "weight": {
         "value": "192 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.71\" Color IPS TFT LCD, 1650 × 720",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "IPS TFT LCD",
@@ -96,7 +110,7 @@
       },
       "osVersions": {
         "value": "Android 12",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Helio G85",
@@ -106,11 +120,11 @@
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB / 64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -142,7 +156,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "10 W",
@@ -155,6 +169,7 @@
           "22120RN86C",
           "22120RN86G",
           "22120RN86I",
+          "22126RN91Y",
           "2212ARNC4L"
         ],
         "source": "TechAPI"

@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": "4.7\" IPS LCD capacitive touchscreen, 16M colors, 960 × 540",
+  "display": "4.7\" Color IPS TFT LCD, 960 × 540",
   "processor": "Snapdragon 210",
   "ram": "1 GB",
   "storage": "16 GB",
@@ -33,7 +33,14 @@
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
-  "markets": null,
+  "markets": [
+    "Asia",
+    "Eastern Europe",
+    "Europe",
+    "North America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
   "sources": [
     {
       "name": "TechAPI",
@@ -58,7 +65,7 @@
     },
     "display": {
       "summary": {
-        "value": "4.7\" IPS LCD capacitive touchscreen, 16M colors, 960 × 540",
+        "value": "4.7\" Color IPS TFT LCD, 960 × 540",
         "source": "TechAPI"
       },
       "type": {

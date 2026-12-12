@@ -7,6 +7,7 @@
     "22111317G",
     "22111317I",
     "23021RAA2G",
+    "23021RAA2Y",
     "23027RAD4I",
     "23028RA60L"
   ],
@@ -15,7 +16,7 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2400 × 1080",
-  "processor": null,
+  "processor": "Snapdragon 685",
   "ram": "4 GB / 6 GB / 8 GB",
   "storage": "64 GB / 128 GB / 256 GB",
   "camera": "48 MP",
@@ -24,22 +25,28 @@
   "androidVersion": "Android 12",
   "dimensions": "165.88 × 76.21 × 7.98 mm",
   "weight": null,
-  "ipRating": null,
+  "ipRating": "IP53",
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "processor": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -52,6 +59,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-12/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-note-12.json",
@@ -75,12 +87,16 @@
       "dimensions": {
         "value": "165.88 × 76.21 × 7.98 mm",
         "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP53",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED",
@@ -103,6 +119,10 @@
       "osVersions": {
         "value": "Android 12",
         "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 685",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
@@ -112,7 +132,7 @@
       },
       "storage": {
         "value": "64 GB / 128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -144,7 +164,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "33 W",
@@ -158,6 +178,7 @@
           "22111317G",
           "22111317I",
           "23021RAA2G",
+          "23021RAA2Y",
           "23027RAD4I",
           "23028RA60L"
         ],

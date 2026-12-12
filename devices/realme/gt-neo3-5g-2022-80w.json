@@ -12,7 +12,7 @@
   "variant": null,
   "display": "6.7\" AM-OLED, 2412 × 1080",
   "processor": "Dimensity 8100",
-  "ram": "8 GB / 12 GB",
+  "ram": "6 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB",
   "camera": null,
   "battery": "5000 mAh",
@@ -44,7 +44,7 @@
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-realme-gt-neo3-5g-2022-80w-premium-edition-dual-sim-td-lte-cn-256gb-rmx3560-bbk-pickle.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oppo/2022/oppo-realme-gt-neo3-5g-2022-80w-base-edition-dual-sim-td-lte-cn-128gb-rmx3560-bbk-pickle.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -93,7 +93,7 @@
     },
     "memory": {
       "ram": {
-        "value": "8 GB / 12 GB",
+        "value": "6 GB / 8 GB / 12 GB",
         "source": "TechAPI"
       },
       "storage": {

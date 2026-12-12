@@ -26,14 +26,16 @@
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
     "storage": "TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "OnePlus (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
     "dimensions": "TechAPI",
@@ -49,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "OnePlus",
+      "url": "https://www.oneplus.com/global/7t/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2019/7t.json",
@@ -149,7 +156,7 @@
     "battery": {
       "capacity": {
         "value": "3800 mAh",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "30 W",

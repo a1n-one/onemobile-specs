@@ -11,32 +11,40 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2712 × 1220",
-  "processor": null,
+  "processor": "Dimensity 8300-Ultra",
   "ram": "8 GB / 12 GB",
   "storage": "256 GB / 512 GB",
   "camera": "64 + 8 + 2 MP",
   "battery": "5000 mAh",
   "charging": "67 W Kabel",
   "androidVersion": "Android 14",
-  "dimensions": "160.5 × 74 × 8.25 mm",
-  "weight": null,
+  "dimensions": "160.45 × 74.34 × 8.25 mm",
+  "weight": "186 g",
   "ipRating": "IP54",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.4 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "ipRating"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "ipRating": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -53,6 +61,11 @@
     "Worldwide"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-x6-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2024/x6-pro.json",
@@ -74,18 +87,22 @@
     },
     "body": {
       "dimensions": {
-        "value": "160.5 × 74 × 8.25 mm",
-        "source": "TechAPI"
+        "value": "160.45 × 74.34 × 8.25 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "186 g",
+        "source": "Xiaomi (offiziell)"
       },
       "ipRating": {
         "value": "IP54",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2712 × 1220",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "platform": {
@@ -96,16 +113,20 @@
       "osVersions": {
         "value": "Android 14",
         "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Dimensity 8300-Ultra",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -127,7 +148,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

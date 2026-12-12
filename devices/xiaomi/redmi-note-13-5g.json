@@ -13,27 +13,34 @@
   "variant": null,
   "display": "6.67\" AM-OLED, 2400 × 1080",
   "processor": "Mediatek Dimensity 6080 Mt6833Gp",
-  "ram": "8 GB / 12 GB",
+  "ram": "6 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "174.5 g",
-  "ipRating": null,
+  "dimensions": "162.24 × 75.55 × 7.97 mm",
+  "weight": "188.5 g",
+  "ipRating": "IP54",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell)",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -46,8 +53,13 @@
   ],
   "sources": [
     {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-13/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/xiaomi-redmi-note-13-5g-premium-edition-dual-sim-td-lte-cn-256gb-2312draabc-xiaomi-gold.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/xiaomi-redmi-note-13-5g-base-edition-dual-sim-td-lte-cn-128gb-2312draabc-xiaomi-gold.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -65,15 +77,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "162.24 × 75.55 × 7.97 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
-        "value": "174.5 g",
-        "source": "TechAPI"
+        "value": "188.5 g",
+        "source": "Xiaomi (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP54",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -96,18 +116,18 @@
     },
     "memory": {
       "ram": {
-        "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "value": "6 GB / 8 GB / 12 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

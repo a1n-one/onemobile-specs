@@ -1,0 +1,77 @@
+# Quelle: Xiaomi Global Specs-Seiten, https://www.mi.com ; automatisch gelesen 2026-12-12
+# key|pfad|höhe|breite|tiefe|gewicht|zoll|auflösung|ram|speicher|mAh|chip|android|ip|kabel_w|kabellos_w
+mi-11-lite|/global/product/mi-11-lite/specs/|160.53|75.73|6.81|157|6.55|2400x1080|6/8|64/128|4250|Snapdragon 732G|11||33|
+mi-11-lite-5g-ne|/global/product/xiaomi-11-lite-5g-ne/specs/|160.53|75.73|6.81|158|6.55|2400x1080|6/8|128/256|4250|Snapdragon 778G|11||33|
+mi-11i|/global/product/mi-11i/specs/|163.7|76.4|7.8|196||2400x1080||128/256|4520|Snapdragon 888|11||33|
+mi-11|/global/product/mi-11/specs/|164.3|74.6|8.06|196|6.81|3200x1440|8|128/256|4600|Snapdragon 888|11||55|50
+mi-11-ultra|/global/product/mi-11-ultra/specs/|164.3|74.6|8.38|234|6.81|3200x1440|12|256|5000||11|IP68|67|67
+mi-11t-pro|/global/product/xiaomi-11t-pro/specs/|164.1|76.9|8.8|204|6.67|2400x1080|8/12|128/256|5000||||120|
+mi-12-pro|/global/product/xiaomi-12-pro/specs/|163.6|74.6|8.16|205|6.73|3200x1440|8/12|256|4600||||120|50
+mi-12-lite|/global/product/xiaomi-12-lite/specs/||||173|6.55|2400x1080|6/8|128/256|4300|Snapdragon 778G|12||67|
+mi-12|/global/product/xiaomi-12/specs/|152.7|69.9|8.16|180|6.28|2400x1080|8/12|128/256|4500||||67|50
+mi-12x|/global/product/xiaomi-12x/specs/|152.7|69.9|8.16|176|6.28|2400x1080|8|128/256|4500||||67|
+mi-11t|/global/product/xiaomi-11t/specs/|164.1|76.9|8.8|203|6.67|2400x1080|8|128/256|5000|Dimensity 1200-Ultra|||67|
+mi-13|/global/product/xiaomi-13/specs/|152.8|71.5|7.98|189|6.36|2400x1080|8/12|256|4500|Snapdragon 8 Gen 2||IP68|67|50
+mi-12t-pro|/global/product/xiaomi-12t-pro/specs/|163.1|75.9|8.6|205|6.67|2712x1220|8/12|128/256|5000|Snapdragon 8+ Gen 1|12||120|
+mi-13-lite|/global/product/xiaomi-13-lite/specs/||||171|6.55|2400x1080|8|128/256|4500||12||67|
+mi-12t|/global/product/xiaomi-12t/specs/|163.1|75.9|8.6|202|6.67|2712x1220|8|128/256|5000|Dimensity 8100-Ultra|12||120|
+mi-13-pro|/global/product/xiaomi-13-pro/specs/|162.9|74.6|8.38|229|6.73|3200x1440|12|256/512|4820|Snapdragon 8 Gen 2||IP68|120|50
+mi-14-ultra-5g|/global/product/xiaomi-14-ultra/specs/|161.4|75.3|9.2|219.8|6.73|3200x1440|16|512|5000|Snapdragon 8 Gen 3|||90|80
+mi-13-ultra-5g|/global/product/xiaomi-13-ultra/specs/|163.18|74.64|9.06|227|6.73|3200x1440|12|512|5000|Snapdragon 8 Gen 2|13|IP68|90|50
+mi-15-ultra-5g|/global/product/xiaomi-15-ultra/specs/|161.3|75.3|9.35|229|6.73|3200x1440|16|512|5410|Snapdragon 8 Elite||IP68|90|80
+mi-14-5g|/global/product/xiaomi-14/specs/|152.8|71.5|8.2|193|6.36|2670x1200|12|256/512|4610|Snapdragon 8 Gen 3||IP68|90|50
+mi-14t-5g|/global/product/xiaomi-14t/specs/|160.5|75.1|7.8|195||2712x1220||||Dimensity 8300-Ultra||IP68|67|
+mi-15-5g|/global/product/xiaomi-15/specs/||||192|6.36|2670x1200|12|256/512|5240|Snapdragon 8 Elite||IP68|90|50
+mi-14t-pro-5g|/global/product/xiaomi-14t-pro/specs/|160.4|75.1|8.39|209||2712x1220||||Dimensity 9300+||IP68|120|50
+mi-17-5g|/global/product/xiaomi-17/specs/|151.1|71.8|8.06|191|6.3|2656x1220|12|256/512|6330|Snapdragon 8 Elite Gen 5||IP68|100|50
+mi-15t-5g|/global/product/xiaomi-15t/specs/|163.2|78|7.5|194|6.83|2772x1280||256/512|5500|Dimensity 8400-Ultra||IP68|67|
+mi-15t-pro-5g|/global/product/xiaomi-15t-pro/specs/|162.7|77.9|7.96|210|6.83|2772x1280||256/512|5500|Dimensity 9400+||IP68|90|50
+poco-f5|/global/product/poco-f5/specs/|161.11|74.95|7.9|181|6.67|2400x1080|8/12|256|5000|Snapdragon 7+ Gen 2|||67|
+poco-c61-4g|/global/product/poco-c61/specs/|168.4|76.3|8.3|199|6.71|1650x720|3/4|64/128|5000|Helio G36|14|||
+poco-f5-pro|/global/product/poco-f5-pro/specs/|162.78|75.44|8.59|204|6.67|3200x1440||256/512|5160|Snapdragon 8+ Gen 1||IP53|67|30
+poco-f7-5g|/global/product/poco-f7/specs/|163.1|77.9|8.2||6.83|2772x1280|12|256/512|6500|Snapdragon 8s Gen 4|||90|
+poco-f6-pro|/global/product/poco-f6-pro/specs/|160.86|74.95|8.21|209|6.67|3200x1440|12|256/512|5000|Snapdragon 8 Gen 2|||120|
+poco-c65-4g-nfc|/global/product/poco-c65/specs/|168|78|8.09|192|6.74|1600x720|6/8|128/256|5000|Helio G85||||
+poco-m6-pro|/global/product/poco-m6-pro/specs/|161.1|74.95|7.98|179|6.67|2400x1080|8/12|256/512|5000|Helio G99-Ultra||IP54|67|
+poco-x6-pro|/global/product/poco-x6-pro/specs/|160.45|74.34|8.25|186|6.67|2712x1220|8/12|256/512|5000|Dimensity 8300-Ultra||IP54|67|
+poco-m6-4g-nfc|/global/product/poco-m6/specs/|168.6|76.28|8.3|205|6.79|2460x1080|6/8|128/256|5030|Helio G91-Ultra|||33|
+poco-f6|/global/product/poco-f6/specs/|160.5|74.4|7.8|179|6.67|2712x1220|8/12|256/512|5000|Snapdragon 8s Gen 3|||90|
+poco-m5s|/global/product/poco-m5s/specs/|160.46|74.5|8.29|178.8|6.43|2400x1080|4/6|64/128|5000|Helio G95|12|IP53|33|
+redmi-10|/global/product/redmi-10/specs/|161.95|75.53|8.92|181|6.5|2400x1080||64/128|5000|Helio G88|11||18|
+poco-x6|/global/product/poco-x6/specs/|161.15|74.24|7.98|181|6.67|2712x1220|8/12|256/512|5100|Snapdragon 7s Gen 2||IP54|67|
+redmi-12c|/global/product/redmi-12c/specs/|168.76|76.41|8.77|192|6.71|1650x720|3/4/6|32/64/128|5000||12||10|
+poco-x5|/global/product/poco-x5-5g/specs/|165.88|76.21|7.98|189|6.67|2400x1080||256|5000|Snapdragon 695|||33|
+poco-x5-pro|/global/product/poco-x5-pro-5g/specs/|162.91|76.03|7.9|181|6.67|2400x1080||256|5000|Snapdragon 778G|||67|
+poco-x7-pro|/global/product/poco-x7-pro/specs/|160.75|75.24|8.29|195|6.67|2712x1220|8/12|256/512|6000|Dimensity 8400-Ultra|||90|
+poco-x7|/global/product/poco-x7/specs/|162.33|74.42|8.4|185.5|6.67|2712x1220||256/512|5110|Dimensity 7300-Ultra||IP68|45|
+redmi-10-2022|/global/product/redmi-10-2022/specs/|161.95|75.53|8.92|181|6.5|2400x1080||64/128|5000|Helio G88|11||18|
+redmi-10a|/global/product/redmi-10a/specs/|||||6.53|1600x720||128|5000|Helio G25|11||10|
+redmi-12-5g|/global/product/redmi-12-5g/specs/|168.6|76.28|8.17|199|6.79|2460x1080|4/8|128/256|5000|Snapdragon 4 Gen 2|13|IP53|18|
+redmi-10c-4g|/global/product/redmi-10c/specs/|||||6.71|1650x720||64/128|5000||11||18|
+redmi-13-4g-nfc|/global/product/redmi-13/specs/|168.6|76.28|8.3|205|6.79|2460x1080|6/8|128/256|5030|Helio G91-Ultra|||33|
+redmi-13c|/global/product/redmi-13c/specs/|168|78|8.09|192|6.74|1600x720|4/6/8|128/256|5000|Helio G85|13|||
+redmi-a1|/global/product/redmi-a1/specs/|164.9|76.75|9.09|192|6.52|1600x720|2/3|32|5000|Helio A22|12||10|
+redmi-9t|/global/product/redmi-9t/specs/|162.3|77.3|9.6|198|6.53|2340x1080||64/128|6000|Snapdragon 662|10||18|
+redmi-a3-4g|/global/product/redmi-a3/specs/|168.4|76.3|8.3||6.71|1650x720|3/4|64/128|5000|Helio G36||||
+redmi-a2|/global/product/redmi-a2/specs/|164.9|76.75|9.09|192|6.52|1600x720|2/3|32|5000|Helio G36|12||10|
+redmi-a3x-4g|/global/product/redmi-a3x/specs/|168.4|76.3|8.3||6.71|1650x720|3/4|64/128|5000|Unisoc T603||||
+redmi-note-10|/global/product/redmi-note-10/specs/|160.46|74.5|8.29|178.8|6.43|2400x1080|4/6|64/128|5000|Snapdragon 678||IP53|33|
+redmi-note-11-4g|/global/product/redmi-note-11/specs/|159.87|73.87|8.09|179|6.43|2400x1080|4/6|64/128|5000||11|||
+redmi-note-10-pro|/global/product/redmi-note-10-pro/specs/|164|76.5|8.1|193|6.67|2400x1080|6/8|64/128/256|5020|Snapdragon 732G|11|IP53|33|
+redmi-note-10s|/global/product/redmi-note-10s/specs/|160.46|74.5|8.29|178.8|6.43|2400x1080|6/8|64/128|5000|Helio G95|11|IP53|33|
+redmi-note-11-pro|/global/product/redmi-note-11-pro/specs/|164.19|76.1|8.12|202|6.67|2400x1080||128|5000|Helio G96|11||67|
+redmi-note-11s|/global/product/redmi-note-11s/specs/|159.87|73.87|8.09||6.43|2400x1080|6/8|64/128|5000|Helio G96|11|||
+redmi-note-12-pro-5g|/global/product/redmi-note-12-pro-5g/specs/|162.9|76|7.9|187|6.67|2400x1080|6/8|128/256|5000||||67|
+redmi-note-12|/global/product/redmi-note-12/specs/|||||6.67|2400x1080||128|5000|Snapdragon 685|13|IP53|33|
+redmi-note-13-5g|/global/product/redmi-note-13-5g/specs/|161.11|74.95|7.6|174.5|6.67|2400x1080|6/8|128/256|5000||||33|
+redmi-note-11-pro-5g|/global/product/redmi-note-11-pro-5g/specs/|164.19|76.1|8.12|202|6.67|2400x1080||128|5000|Snapdragon 695|11||67|
+redmi-note-11s-5g|/global/product/redmi-note-11s-5g/specs/|||||6.6|2400x1080||64/128|5000|Dimensity 810|11|||
+redmi-note-12-4g-nfc|/global/product/redmi-note-12/specs/|||||6.67|2400x1080||128|5000|Snapdragon 685|13|IP53|33|
+redmi-note-14-pro-5g|/global/product/redmi-note-14-pro-5g/specs/|162.33|74.42||190|6.67|2712x1220||256/512|5110|Dimensity 7300-Ultra||IP68|45|
+redmi-note-8-2021|/global/product/redmi-note-8-2021/specs/|158.3|75.3|8.35|190|6.3|2340x1080|4|64/128|4000||11||18|
+redmi-note-12-pro|/global/product/redmi-note-12-pro/specs/|164.2|76.1|8.12|201.8|6.67|2400x1080|6/8|128/256|5000|Snapdragon 732G|11||67|
+redmi-note-14-4g-nfc|/global/product/redmi-note-14/specs/|163.25|76.55|8.16|196.5|6.67|2400x1080|6/8|128/256|5500|Helio G99-Ultra||IP54|33|
+redmi-note-13-4g-nfc|/global/product/redmi-note-13/specs/|162.24|75.55|7.97|188.5|6.67|2400x1080|6/8|128/256|5000|||IP54|33|
+redmi-note-14|/global/product/redmi-note-14/specs/|163.25|76.55|8.16|196.5|6.67|2400x1080|6/8|128/256|5500|Helio G99-Ultra||IP54|33|
+redmi-note-14-pro-4g|/global/product/redmi-note-14-pro/specs/|||||6.67|2400x1080||128/256/512|5500|Helio G100-Ultra||IP64|45|
+redmi-note-9t|/global/product/redmi-note-9t/specs/|161.9|77.3|9.05|199|6.53|2340x1080|4|64/128|5000|Dimensity 800U|10|||

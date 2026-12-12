@@ -11,26 +11,33 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.83\" AM-OLED, 2772 × 1280",
-  "processor": "Snapdragon 8S Gen 4",
+  "processor": "Snapdragon 8s Gen 4",
   "ram": "12 GB",
   "storage": "256 GB / 512 GB",
   "camera": null,
-  "battery": null,
+  "battery": "6500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
+  "dimensions": "163.1 × 77.9 × 8.2 mm",
   "weight": null,
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "battery": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -43,6 +50,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-f7/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2025/xiaomi-poco-f7-5g-dual-sim-td-lte-in-256gb-25053pc47i-xiaomi-onyx.json",
@@ -62,10 +74,16 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "163.1 × 77.9 × 8.2 mm",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
     "display": {
       "summary": {
         "value": "6.83\" AM-OLED, 2772 × 1280",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -82,18 +100,24 @@
         "source": ""
       },
       "chipset": {
-        "value": "Snapdragon 8S Gen 4",
-        "source": "TechAPI"
+        "value": "Snapdragon 8s Gen 4",
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "12 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "6500 mAh",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "misc": {

@@ -11,28 +11,37 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.71\" Color IPS TFT LCD, 1650 × 720",
-  "processor": "Mediatek Helio G36 Mt6765V Xb",
+  "processor": "Helio G36",
   "ram": "3 GB / 4 GB / 6 GB",
   "storage": "64 GB / 128 GB",
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 14",
+  "dimensions": "168.4 × 76.3 × 8.3 mm",
   "weight": "199 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "androidVersion": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -45,6 +54,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-c61/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-poco-c61-4g-top-edition-dual-sim-td-lte-in-128gb-2312bpc51h-xiaomi-blue.json",
@@ -65,15 +79,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "168.4 × 76.3 × 8.3 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
         "value": "199 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.71\" Color IPS TFT LCD, 1650 × 720",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -89,25 +107,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 14",
+        "source": "Xiaomi (offiziell)"
+      },
       "chipset": {
-        "value": "Mediatek Helio G36 Mt6765V Xb",
-        "source": "TechAPI"
+        "value": "Helio G36",
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "3 GB / 4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

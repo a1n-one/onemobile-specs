@@ -5,6 +5,7 @@
   "modelCodes": [
     "23100RN82L",
     "23106RN0DA",
+    "23108RN04Y",
     "2311DRN14I"
   ],
   "releaseYear": 2023,
@@ -19,29 +20,38 @@
   "battery": "5000 mAh",
   "charging": "18 W Kabel",
   "androidVersion": "Android 13",
-  "dimensions": "168 × 76.6 × 8.09 mm",
+  "dimensions": "168 × 78 × 8.09 mm",
   "weight": "192 g",
   "ipRating": "IP52",
   "connectivity": "Wi-Fi 5 · Bluetooth 5.3 · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell) + TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
   },
   "markets": [
+    "Africa",
     "Asia",
     "Eastern Europe",
     "Europe",
@@ -49,9 +59,15 @@
     "North America",
     "Oceania",
     "South America",
-    "Southeast Asia"
+    "Southeast Asia",
+    "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-13c/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/redmi-13c.json",
@@ -73,12 +89,12 @@
     },
     "body": {
       "dimensions": {
-        "value": "168 × 76.6 × 8.09 mm",
-        "source": "TechAPI"
+        "value": "168 × 78 × 8.09 mm",
+        "source": "Xiaomi (offiziell)"
       },
       "weight": {
         "value": "192 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "ipRating": {
         "value": "IP52",
@@ -88,7 +104,7 @@
     "display": {
       "summary": {
         "value": "6.74\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "IPS LCD",
@@ -114,21 +130,21 @@
       },
       "osVersions": {
         "value": "Android 13",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Helio G85",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -169,7 +185,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "18 W",
@@ -181,6 +197,7 @@
         "value": [
           "23100RN82L",
           "23106RN0DA",
+          "23108RN04Y",
           "2311DRN14I"
         ],
         "source": "TechAPI"

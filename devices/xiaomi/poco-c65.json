@@ -1,0 +1,150 @@
+{
+  "id": "xiaomi/poco-c65",
+  "manufacturer": "Xiaomi",
+  "model": "POCO C65",
+  "modelCodes": [
+    "2310FPCA4G",
+    "2310FPCA4I"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.74\", 1600 × 720",
+  "processor": "Helio G85",
+  "ram": "4 GB / 6 GB / 8 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": "50 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 13",
+  "dimensions": "168 × 78 × 8.09 mm",
+  "weight": "192 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage",
+    "processor"
+  ],
+  "fieldSources": {
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "camera": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "androidVersion": "TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell)",
+    "display": "Xiaomi (offiziell)"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "South America",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-c65/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2024/c65.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "168 × 78 × 8.09 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "192 g",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.74\", 1600 × 720",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Helio G85",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB / 6 GB / 8 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB / 256 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "50 MP (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "5 MP"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "2310FPCA4G",
+          "2310FPCA4I"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

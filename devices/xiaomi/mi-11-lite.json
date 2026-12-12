@@ -12,7 +12,7 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.55\" AM-OLED, 2400 × 1080",
-  "processor": null,
+  "processor": "Snapdragon 732G",
   "ram": "6 GB / 8 GB",
   "storage": "64 GB / 128 GB",
   "camera": "64.4 MP",
@@ -20,24 +20,32 @@
   "charging": "33 W Kabel",
   "androidVersion": "Android 11",
   "dimensions": "160.53 × 75.73 × 6.81 mm",
-  "weight": "159 g",
+  "weight": "157 g",
   "ipRating": null,
   "connectivity": "Bluetooth 5.2 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell)",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "processor": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -50,6 +58,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/mi-11-lite/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/mi-11-lite.json",
@@ -72,17 +85,17 @@
     "body": {
       "dimensions": {
         "value": "160.53 × 75.73 × 6.81 mm",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "weight": {
-        "value": "159 g",
-        "source": "TechAPI"
+        "value": "157 g",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.55\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED",
@@ -104,17 +117,21 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 732G",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -146,7 +163,7 @@
     "battery": {
       "capacity": {
         "value": "4250 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "33 W",

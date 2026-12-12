@@ -13,28 +13,37 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.7\" AM-OLED, 2412 × 1080",
-  "processor": "Snapdragon 8 Plus Gen 1",
+  "processor": "Snapdragon 8+ Gen 1",
   "ram": "8 GB / 12 GB / 16 GB",
   "storage": "128 GB / 256 GB",
   "camera": "50 MP",
-  "battery": null,
+  "battery": "4800 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 12",
+  "dimensions": "163 × 75.4 × 8.75 mm",
   "weight": "203.5 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "OnePlus (offiziell) + TechAPI",
+    "processor": "OnePlus (offiziell) + TechAPI",
+    "ram": "OnePlus (offiziell) + TechAPI",
+    "storage": "OnePlus (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "OnePlus (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "OnePlus (offiziell)",
+    "battery": "OnePlus (offiziell)",
+    "androidVersion": "OnePlus (offiziell)"
   },
   "markets": [
     "Asia",
@@ -47,6 +56,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "OnePlus",
+      "url": "https://www.oneplus.com/global/10t/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2022/10t-5g.json",
@@ -63,15 +77,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163 × 75.4 × 8.75 mm",
+        "source": "OnePlus (offiziell)"
+      },
       "weight": {
         "value": "203.5 g",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.7\" AM-OLED, 2412 × 1080",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "platform": {
@@ -79,19 +97,23 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 12",
+        "source": "OnePlus (offiziell)"
+      },
       "chipset": {
-        "value": "Snapdragon 8 Plus Gen 1",
-        "source": "TechAPI"
+        "value": "Snapdragon 8+ Gen 1",
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -108,6 +130,12 @@
           "16 MP"
         ],
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4800 mAh",
+        "source": "OnePlus (offiziell)"
       }
     },
     "misc": {

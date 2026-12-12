@@ -16,23 +16,27 @@
   "ram": "8 GB / 12 GB / 16 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "200 MP",
-  "battery": null,
+  "battery": "5500 mAh",
   "charging": null,
   "androidVersion": null,
   "dimensions": null,
   "weight": null,
-  "ipRating": null,
+  "ipRating": "IP64",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "storage"
+  ],
   "fieldSources": {
     "display": "TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "battery": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -44,6 +48,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-14-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/redmi-note-14-pro-5g.json",
@@ -57,6 +66,12 @@
       "year": {
         "value": 2024,
         "source": "TechAPI"
+      }
+    },
+    "body": {
+      "ipRating": {
+        "value": "IP64",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
@@ -82,7 +97,7 @@
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -99,6 +114,12 @@
           "16 MP"
         ],
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5500 mAh",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "misc": {

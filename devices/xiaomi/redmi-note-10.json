@@ -11,31 +11,39 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
-  "processor": null,
+  "display": "6.43\", 2400 × 1080",
+  "processor": "Snapdragon 678",
   "ram": "4 GB / 6 GB",
   "storage": "64 GB / 128 GB",
   "camera": "48 MP",
   "battery": "5000 mAh",
   "charging": "33 W Kabel",
   "androidVersion": "Android 11",
-  "dimensions": "161.81 × 75.34 × 8.92 mm",
-  "weight": null,
-  "ipRating": null,
+  "dimensions": "160.46 × 74.5 × 8.29 mm",
+  "weight": "178.8 g",
+  "ipRating": "IP53",
   "connectivity": "Bluetooth 5.0 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Xiaomi (offiziell)",
+    "display": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -48,6 +56,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-10/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/redmi-note-10.json",
@@ -69,11 +82,23 @@
     },
     "body": {
       "dimensions": {
-        "value": "161.81 × 75.34 × 8.92 mm",
-        "source": "TechAPI"
+        "value": "160.46 × 74.5 × 8.29 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "178.8 g",
+        "source": "Xiaomi (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP53",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
+      "summary": {
+        "value": "6.43\", 2400 × 1080",
+        "source": "Xiaomi (offiziell)"
+      },
       "type": {
         "value": "IPS TFT LCD",
         "source": "TechAPI"
@@ -95,16 +120,20 @@
       "osVersions": {
         "value": "Android 11",
         "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 678",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -136,7 +165,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "18 W",

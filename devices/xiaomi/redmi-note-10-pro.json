@@ -14,31 +14,40 @@
   "display": "6.67\" AM-OLED, 2400 × 1080",
   "processor": "Snapdragon 732G",
   "ram": "6 GB / 8 GB",
-  "storage": "64 GB / 128 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
   "camera": "108 MP",
   "battery": "5020 mAh",
   "charging": "33 W Kabel",
   "androidVersion": "Android 11",
-  "dimensions": "164 × 75.6 × 8.1 mm",
-  "weight": "192 g",
-  "ipRating": null,
+  "dimensions": "164 × 76.5 × 8.1 mm",
+  "weight": "193 g",
+  "ipRating": "IP53",
   "connectivity": "Bluetooth 5.1 · USB C reversible",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell) + TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell) + TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -51,6 +60,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-10-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/redmi-note-10-pro.json",
@@ -72,18 +86,22 @@
     },
     "body": {
       "dimensions": {
-        "value": "164 × 75.6 × 8.1 mm",
-        "source": "TechAPI"
+        "value": "164 × 76.5 × 8.1 mm",
+        "source": "Xiaomi (offiziell)"
       },
       "weight": {
-        "value": "192 g",
-        "source": "TechAPI"
+        "value": "193 g",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP53",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED",
@@ -105,21 +123,21 @@
       },
       "osVersions": {
         "value": "Android 11",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Snapdragon 732G",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
-        "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "value": "64 GB / 128 GB / 256 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -151,7 +169,7 @@
     "battery": {
       "capacity": {
         "value": "5020 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "33 W",

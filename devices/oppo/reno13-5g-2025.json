@@ -12,8 +12,8 @@
   "variant": null,
   "display": "6.59\" AM-OLED, 2760 × 1256",
   "processor": "Dimensity 8350",
-  "ram": "12 GB / 16 GB",
-  "storage": "256 GB / 512 GB / 1 TB",
+  "ram": "8 GB / 12 GB / 16 GB",
+  "storage": "128 GB / 256 GB / 512 GB / 1 TB",
   "camera": null,
   "battery": "5600 mAh",
   "charging": null,
@@ -99,11 +99,11 @@
     },
     "memory": {
       "ram": {
-        "value": "12 GB / 16 GB",
+        "value": "8 GB / 12 GB / 16 GB",
         "source": "TechAPI"
       },
       "storage": {
-        "value": "256 GB / 512 GB / 1 TB",
+        "value": "128 GB / 256 GB / 512 GB / 1 TB",
         "source": "TechAPI"
       }
     },

@@ -11,7 +11,7 @@
   "variant": null,
   "display": "5.92\" AM-OLED, 2400 × 1080",
   "processor": "Snapdragon 8 Plus Gen 1",
-  "ram": "8 GB / 16 GB",
+  "ram": "6 GB / 8 GB / 16 GB",
   "storage": "128 GB / 256 GB",
   "camera": "50 + 12 MP",
   "battery": "4300 mAh",
@@ -112,7 +112,7 @@
     },
     "memory": {
       "ram": {
-        "value": "8 GB / 16 GB",
+        "value": "6 GB / 8 GB / 16 GB",
         "source": "TechAPI"
       },
       "storage": {

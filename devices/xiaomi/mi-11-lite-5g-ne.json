@@ -12,26 +12,35 @@
   "display": "6.55\" AM-OLED, 2400 × 1080",
   "processor": "Snapdragon 778G",
   "ram": "6 GB / 8 GB",
-  "storage": "128 GB",
+  "storage": "128 GB / 256 GB",
   "camera": null,
   "battery": "4250 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 11",
+  "dimensions": "160.53 × 75.73 × 6.81 mm",
   "weight": "158 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "androidVersion": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -44,6 +53,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/xiaomi-11-lite-5g-ne/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2021/xiaomi-mi-11-lite-5g-ne-premium-edition-global-dual-sim-td-lte-128gb-2109119dg-xiaomi-lisa.json",
@@ -64,15 +78,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "160.53 × 75.73 × 6.81 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
         "value": "158 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.55\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -88,25 +106,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 11",
+        "source": "Xiaomi (offiziell)"
+      },
       "chipset": {
         "value": "Snapdragon 778G",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
-        "value": "128 GB",
-        "source": "TechAPI"
+        "value": "128 GB / 256 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "4250 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

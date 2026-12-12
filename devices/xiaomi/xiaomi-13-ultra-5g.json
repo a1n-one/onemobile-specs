@@ -1,0 +1,151 @@
+{
+  "id": "xiaomi/xiaomi-13-ultra-5g",
+  "manufacturer": "Xiaomi",
+  "model": "Xiaomi 13 Ultra 5G",
+  "modelCodes": [
+    "2304FPN6DC",
+    "2304FPN6DG"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.73\" AM-OLED, 3200 × 1440",
+  "processor": "Snapdragon 8 Gen 2",
+  "ram": "12 GB / 16 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 13",
+  "dimensions": "163.18 × 74.64 × 9.06 mm",
+  "weight": "227 g",
+  "ipRating": "IP68",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "weight",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
+  "fieldSources": {
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "androidVersion": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/xiaomi-13-ultra/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/xiaomi-mi-13-ultra-5g-premium-edition-dual-sim-td-lte-cn-1tb-2304fpn6dc-xiaomi-ishtar.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "TechAPI"
+      },
+      "date": {
+        "value": "2023-04-01",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "163.18 × 74.64 × 9.06 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "227 g",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.73\" AM-OLED, 3200 × 1440",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "AM-OLED display",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "521 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "Xiaomi (offiziell)"
+      },
+      "chipset": {
+        "value": "Snapdragon 8 Gen 2",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB / 16 GB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5000 mAh",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "2304FPN6DC",
+          "2304FPN6DG"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -11,7 +11,7 @@
   "variant": null,
   "display": "6.72\" Color IPS TFT LCD, 2400 × 1080",
   "processor": "Helio G88",
-  "ram": "6 GB / 8 GB",
+  "ram": "4 GB / 6 GB / 8 GB",
   "storage": "64 GB / 128 GB / 256 GB",
   "camera": null,
   "battery": "5000 mAh",
@@ -97,7 +97,7 @@
     },
     "memory": {
       "ram": {
-        "value": "6 GB / 8 GB",
+        "value": "4 GB / 6 GB / 8 GB",
         "source": "TechAPI"
       },
       "storage": {

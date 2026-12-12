@@ -16,22 +16,28 @@
   "camera": null,
   "battery": "4805 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 13",
   "dimensions": null,
   "weight": "245 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
+    "processor": "OnePlus (offiziell) + TechAPI",
+    "ram": "OnePlus (offiziell) + TechAPI",
+    "storage": "OnePlus (offiziell) + TechAPI",
+    "battery": "OnePlus (offiziell) + TechAPI",
     "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "androidVersion": "OnePlus (offiziell)"
   },
   "markets": [
     "Asia",
@@ -41,6 +47,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "OnePlus",
+      "url": "https://www.oneplus.com/global/open/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2023/oneplus-open-5g-2023-premium-edition-global-td-lte-512gb-cph2551-bbk-hedwig.json",
@@ -85,25 +96,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "OnePlus (offiziell)"
+      },
       "chipset": {
         "value": "Snapdragon 8 Gen 2",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "16 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "storage": {
         "value": "512 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "4805 mAh",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "misc": {

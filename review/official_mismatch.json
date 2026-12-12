@@ -1,0 +1,313 @@
+[
+  {
+    "id": "oneplus/open-5g-2023",
+    "field": "resolution",
+    "official": [
+      2268,
+      2440
+    ],
+    "techapi": [
+      1116,
+      2484
+    ],
+    "url": "https://www.oneplus.com/global/open/specs"
+  },
+  {
+    "id": "xiaomi/mi-11",
+    "field": "dimensions",
+    "official": [
+      164.3,
+      74.6,
+      8.06
+    ],
+    "techapi": [
+      164.3,
+      74.6,
+      8.56
+    ],
+    "url": "https://www.mi.com/global/product/mi-11/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/mi-11-lite",
+    "field": "weight",
+    "official": 157.0,
+    "techapi": 159.0,
+    "url": "https://www.mi.com/global/product/mi-11-lite/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/poco-f5-pro",
+    "field": "dimensions",
+    "official": [
+      162.78,
+      75.44,
+      8.59
+    ],
+    "techapi": [
+      162.8,
+      75.4,
+      9.35
+    ],
+    "url": "https://www.mi.com/global/product/poco-f5-pro/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/poco-f6",
+    "field": "dimensions",
+    "official": [
+      160.5,
+      74.4,
+      7.8
+    ],
+    "techapi": [
+      160.5,
+      74.0,
+      8.0
+    ],
+    "url": "https://www.mi.com/global/product/poco-f6/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/poco-x6-pro",
+    "field": "dimensions",
+    "official": [
+      160.45,
+      74.34,
+      8.25
+    ],
+    "techapi": [
+      160.5,
+      74.0,
+      8.25
+    ],
+    "url": "https://www.mi.com/global/product/poco-x6-pro/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-10",
+    "field": "dimensions",
+    "official": [
+      161.95,
+      75.53,
+      8.92
+    ],
+    "techapi": [
+      163.99,
+      76.09,
+      8.9
+    ],
+    "url": "https://www.mi.com/global/product/redmi-10-2022/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-10",
+    "field": "weight",
+    "official": 181.0,
+    "techapi": 200.0,
+    "url": "https://www.mi.com/global/product/redmi-10-2022/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-10",
+    "field": "resolution",
+    "official": [
+      1080,
+      2400
+    ],
+    "techapi": [
+      1080,
+      2048
+    ],
+    "url": "https://www.mi.com/global/product/redmi-10-2022/specs/"
+  },
+  {
+    "id": "xiaomi/redmi-10",
+    "field": "processor",
+    "official": "Helio G88",
+    "techapi": "dimensity-700",
+    "url": "https://www.mi.com/global/product/redmi-10-2022/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-10",
+    "field": "androidVersion",
+    "official": "11",
+    "techapi": "12",
+    "url": "https://www.mi.com/global/product/redmi-10-2022/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-13c",
+    "field": "dimensions",
+    "official": [
+      168.0,
+      78.0,
+      8.09
+    ],
+    "techapi": [
+      168.0,
+      76.6,
+      8.09
+    ],
+    "url": "https://www.mi.com/global/product/redmi-13c/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-a2",
+    "field": "androidVersion",
+    "official": "12",
+    "techapi": "13",
+    "url": "https://www.mi.com/global/product/redmi-a2/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-note-10",
+    "field": "dimensions",
+    "official": [
+      160.46,
+      74.5,
+      8.29
+    ],
+    "techapi": [
+      161.81,
+      75.34,
+      8.92
+    ],
+    "url": "https://www.mi.com/global/product/redmi-note-10/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-note-10-pro",
+    "field": "dimensions",
+    "official": [
+      164.0,
+      76.5,
+      8.1
+    ],
+    "techapi": [
+      164.0,
+      75.6,
+      8.1
+    ],
+    "url": "https://www.mi.com/global/product/redmi-note-10-pro/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-note-11s",
+    "field": "display",
+    "official": 6.6,
+    "techapi": 6.43,
+    "url": "https://www.mi.com/global/product/redmi-note-11s-5g/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-note-11s",
+    "field": "processor",
+    "official": "Dimensity 810",
+    "techapi": "helio-g96",
+    "url": "https://www.mi.com/global/product/redmi-note-11s-5g/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-note-12",
+    "field": "androidVersion",
+    "official": "13",
+    "techapi": "12",
+    "url": "https://www.mi.com/global/product/redmi-note-12/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-note-12-pro",
+    "field": "dimensions",
+    "official": [
+      164.2,
+      76.1,
+      8.12
+    ],
+    "techapi": [
+      162.9,
+      76.0,
+      7.9
+    ],
+    "url": "https://www.mi.com/global/product/redmi-note-12-pro/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-note-12-pro",
+    "field": "androidVersion",
+    "official": "11",
+    "techapi": "12",
+    "url": "https://www.mi.com/global/product/redmi-note-12-pro/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-note-12-pro-5g",
+    "field": "weight",
+    "official": 201.8,
+    "techapi": 187.0,
+    "url": "https://www.mi.com/global/product/redmi-note-12-pro/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-note-12-pro-5g",
+    "field": "processor",
+    "official": "Snapdragon 732G",
+    "techapi": "dimensity-1080",
+    "url": "https://www.mi.com/global/product/redmi-note-12-pro/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-note-12-pro-5g",
+    "field": "androidVersion",
+    "official": "11",
+    "techapi": "12",
+    "url": "https://www.mi.com/global/product/redmi-note-12-pro/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-note-13-5g",
+    "field": "weight",
+    "official": 188.5,
+    "techapi": 174.5,
+    "url": "https://www.mi.com/global/product/redmi-note-13/specs/",
+    "used": "official"
+  },
+  {
+    "id": "xiaomi/redmi-note-14-pro-5g",
+    "field": "resolution",
+    "official": [
+      1080,
+      2400
+    ],
+    "techapi": [
+      1220,
+      2712
+    ],
+    "url": "https://www.mi.com/global/product/redmi-note-14-pro/specs/"
+  },
+  {
+    "id": "xiaomi/redmi-note-14-pro-5g",
+    "field": "processor",
+    "official": "Helio G100-Ultra",
+    "techapi": "snapdragon-7s-gen-3",
+    "url": "https://www.mi.com/global/product/redmi-note-14-pro/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/redmi-note-8",
+    "field": "androidVersion",
+    "official": "11",
+    "techapi": "9",
+    "url": "https://www.mi.com/global/product/redmi-note-8-2021/specs/",
+    "used": "techapi"
+  },
+  {
+    "id": "xiaomi/xiaomi-13-ultra-5g",
+    "field": "battery",
+    "official": 5000.0,
+    "techapi": 4800,
+    "url": "https://www.mi.com/global/product/xiaomi-13-ultra/specs/",
+    "used": "official"
+  }
+]

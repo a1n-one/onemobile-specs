@@ -20,24 +20,33 @@
   "battery": "5000 mAh",
   "charging": "100 W Kabel",
   "androidVersion": "Android 13",
-  "dimensions": "163.1 × 74.1 × 8.5 mm",
+  "dimensions": "163.1 × 74.1 × 8.53 mm",
   "weight": "205 g",
   "ipRating": "IP64",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor",
+    "androidVersion"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "OnePlus (offiziell) + TechAPI",
+    "processor": "OnePlus (offiziell) + TechAPI",
+    "ram": "OnePlus (offiziell) + TechAPI",
+    "storage": "OnePlus (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "OnePlus (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "androidVersion": "OnePlus (offiziell) + TechAPI",
+    "dimensions": "OnePlus (offiziell) + TechAPI",
+    "weight": "OnePlus (offiziell) + TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -53,6 +62,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "OnePlus",
+      "url": "https://www.oneplus.com/global/11/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2023/oneplus-11.json",
@@ -74,12 +88,12 @@
     },
     "body": {
       "dimensions": {
-        "value": "163.1 × 74.1 × 8.5 mm",
-        "source": "TechAPI"
+        "value": "163.1 × 74.1 × 8.53 mm",
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "weight": {
         "value": "205 g",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "ipRating": {
         "value": "IP64",
@@ -89,7 +103,7 @@
     "display": {
       "summary": {
         "value": "6.7\" AM-OLED, 3216 × 1440",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "type": {
         "value": "AMOLED LTPO3",
@@ -115,21 +129,21 @@
       },
       "osVersions": {
         "value": "Android 13",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 2",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB / 16 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -171,7 +185,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "100 W",

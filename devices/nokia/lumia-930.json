@@ -7,7 +7,7 @@
   "deviceType": "PHONE",
   "os": "WINDOWS",
   "variant": null,
-  "display": "5\" AM-OLED, 1920 × 1080",
+  "display": "5\" AMOLED capacitive touchscreen, 16M colors, 1920 × 1080",
   "processor": "Snapdragon 800",
   "ram": "2 GB",
   "storage": "32 GB",
@@ -58,7 +58,7 @@
     },
     "display": {
       "summary": {
-        "value": "5\" AM-OLED, 1920 × 1080",
+        "value": "5\" AMOLED capacitive touchscreen, 16M colors, 1920 × 1080",
         "source": "TechAPI"
       },
       "type": {

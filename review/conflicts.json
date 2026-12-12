@@ -583,6 +583,16 @@
     "techapi": "Datensätze widersprechen sich"
   },
   {
+    "id": "caterpillar/s42",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "caterpillar/s60",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
     "id": "caterpillar/s61",
     "field": "weight",
     "techapi": "Datensätze widersprechen sich"
@@ -1080,6 +1090,11 @@
   {
     "id": "huawei/p40-pro",
     "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "huawei/p40-pro",
+    "field": "weight",
     "techapi": "Datensätze widersprechen sich"
   },
   {
@@ -1784,6 +1799,11 @@
   },
   {
     "id": "motorola/moto-g10-2021",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "motorola/moto-g24-power-4g-2024",
     "field": "weight",
     "techapi": "Datensätze widersprechen sich"
   },
@@ -3218,6 +3238,11 @@
     "techapi": "Datensätze widersprechen sich"
   },
   {
+    "id": "xiaomi/black-shark-5",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
     "id": "xiaomi/mi-10-lite-5g",
     "field": "processor",
     "techapi": "Datensätze widersprechen sich"
@@ -3240,31 +3265,6 @@
   {
     "id": "xiaomi/mi-11-ultra",
     "field": "dimensions",
-    "techapi": "Datensätze widersprechen sich"
-  },
-  {
-    "id": "xiaomi/mi-12t",
-    "field": "processor",
-    "techapi": "Datensätze widersprechen sich"
-  },
-  {
-    "id": "xiaomi/mi-14-ultra-5g",
-    "field": "battery",
-    "techapi": "Datensätze widersprechen sich"
-  },
-  {
-    "id": "xiaomi/mi-15-ultra-5g",
-    "field": "battery",
-    "techapi": "Datensätze widersprechen sich"
-  },
-  {
-    "id": "xiaomi/mi-15-ultra-5g",
-    "field": "weight",
-    "techapi": "Datensätze widersprechen sich"
-  },
-  {
-    "id": "xiaomi/mi-17-5g",
-    "field": "battery",
     "techapi": "Datensätze widersprechen sich"
   },
   {
@@ -3298,6 +3298,16 @@
     "techapi": "Datensätze widersprechen sich"
   },
   {
+    "id": "xiaomi/poco-c65",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-c65",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
     "id": "xiaomi/poco-f3",
     "field": "processor",
     "techapi": "Datensätze widersprechen sich"
@@ -3320,6 +3330,21 @@
   {
     "id": "xiaomi/poco-f7-5g",
     "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-m6",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-m6",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/poco-m6",
+    "field": "processor",
     "techapi": "Datensätze widersprechen sich"
   },
   {
@@ -3423,6 +3448,11 @@
     "techapi": "Datensätze widersprechen sich"
   },
   {
+    "id": "xiaomi/redmi-14c",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
     "id": "xiaomi/redmi-14c-5g",
     "field": "display",
     "techapi": "Datensätze widersprechen sich"
@@ -3549,6 +3579,21 @@
   },
   {
     "id": "xiaomi/redmi-note-13-pro",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-14",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-14",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/redmi-note-14",
     "field": "processor",
     "techapi": "Datensätze widersprechen sich"
   },
@@ -3598,23 +3643,58 @@
     "techapi": "Datensätze widersprechen sich"
   },
   {
-    "id": "xiaomi/xiaomi",
-    "field": "display",
+    "id": "xiaomi/xiaomi-12t",
+    "field": "processor",
     "techapi": "Datensätze widersprechen sich"
   },
   {
-    "id": "xiaomi/xiaomi",
-    "field": "battery",
-    "techapi": "Datensätze widersprechen sich"
-  },
-  {
-    "id": "xiaomi/xiaomi",
+    "id": "xiaomi/xiaomi-13",
     "field": "weight",
     "techapi": "Datensätze widersprechen sich"
   },
   {
-    "id": "xiaomi/xiaomi",
+    "id": "xiaomi/xiaomi-13-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi-13t-pro",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi-14t",
     "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi-14-ultra",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi-14-ultra",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi-15-ultra",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi-15-ultra",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi-17",
+    "field": "display",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "xiaomi/xiaomi-17",
+    "field": "battery",
     "techapi": "Datensätze widersprechen sich"
   },
   {
@@ -3714,6 +3794,41 @@
   },
   {
     "id": "zte/nubia-flip-5g",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-red-magic-10-pro-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-red-magic-3s",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-red-magic-5g-lite",
+    "field": "weight",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-red-magic-5g-lite",
+    "field": "processor",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-red-magic-6-pro-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-red-magic-6s-pro-5g",
+    "field": "battery",
+    "techapi": "Datensätze widersprechen sich"
+  },
+  {
+    "id": "zte/nubia-red-magic-6s-pro-5g",
     "field": "weight",
     "techapi": "Datensätze widersprechen sich"
   },

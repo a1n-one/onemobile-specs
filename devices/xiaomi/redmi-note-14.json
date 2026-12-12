@@ -5,35 +5,42 @@
   "modelCodes": [
     "24094RAD4C",
     "24094RAD4G",
-    "24094RAD4I"
+    "24094RAD4I",
+    "24117RN76O"
   ],
   "releaseYear": 2024,
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2400 × 1080",
-  "processor": "Mediatek Dimensity 7025 Mt6855V Atza",
+  "processor": "Helio G99-Ultra",
   "ram": "6 GB / 8 GB / 12 GB",
   "storage": "128 GB / 256 GB",
   "camera": null,
-  "battery": "5110 mAh",
+  "battery": "5500 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": "190 g",
-  "ipRating": null,
+  "dimensions": "163.25 × 76.55 × 8.16 mm",
+  "weight": "196.5 g",
+  "ipRating": "IP54",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell)",
+    "battery": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -45,6 +52,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-14/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2024/xiaomi-redmi-note-14-5g-premium-edition-dual-sim-td-lte-in-128gb-24094rad4i-xiaomi-beryl.json",
@@ -65,15 +77,23 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "163.25 × 76.55 × 8.16 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
-        "value": "190 g",
-        "source": "TechAPI"
+        "value": "196.5 g",
+        "source": "Xiaomi (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP54",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AM-OLED display",
@@ -90,24 +110,24 @@
         "source": ""
       },
       "chipset": {
-        "value": "Mediatek Dimensity 7025 Mt6855V Atza",
-        "source": "TechAPI"
+        "value": "Helio G99-Ultra",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
-        "value": "5110 mAh",
-        "source": "TechAPI"
+        "value": "5500 mAh",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "misc": {
@@ -115,7 +135,8 @@
         "value": [
           "24094RAD4C",
           "24094RAD4G",
-          "24094RAD4I"
+          "24094RAD4I",
+          "24117RN76O"
         ],
         "source": "TechAPI"
       }

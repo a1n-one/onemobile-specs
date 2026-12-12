@@ -13,7 +13,7 @@
   "variant": null,
   "display": "6.81\" AM-OLED, 2848 × 1312",
   "processor": "Snapdragon 8 Gen 2",
-  "ram": "12 GB / 16 GB",
+  "ram": "8 GB / 12 GB / 16 GB",
   "storage": "256 GB / 512 GB",
   "camera": "50 + 50 + 50 MP",
   "battery": null,
@@ -101,7 +101,7 @@
     },
     "memory": {
       "ram": {
-        "value": "12 GB / 16 GB",
+        "value": "8 GB / 12 GB / 16 GB",
         "source": "TechAPI"
       },
       "storage": {

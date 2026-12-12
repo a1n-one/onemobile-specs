@@ -11,31 +11,39 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2712 × 1220",
-  "processor": null,
+  "processor": "Dimensity 8400-Ultra",
   "ram": "8 GB / 12 GB",
   "storage": "256 GB / 512 GB",
   "camera": "50 + 8 MP",
-  "battery": null,
+  "battery": "6000 mAh",
   "charging": "90 W Kabel",
   "androidVersion": "Android 15",
-  "dimensions": "160.8 × 75.2 × 8.4 mm",
-  "weight": null,
+  "dimensions": "160.75 × 75.24 × 8.29 mm",
+  "weight": "195 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6 · Bluetooth 5.4 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Xiaomi (offiziell)",
+    "battery": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -53,6 +61,11 @@
   ],
   "sources": [
     {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-x7-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2025/x7-pro.json",
       "license": "CC BY-SA 4.0",
@@ -69,8 +82,12 @@
     },
     "body": {
       "dimensions": {
-        "value": "160.8 × 75.2 × 8.4 mm",
-        "source": "TechAPI"
+        "value": "160.75 × 75.24 × 8.29 mm",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "weight": {
+        "value": "195 g",
+        "source": "Xiaomi (offiziell)"
       },
       "ipRating": {
         "value": "IP68",
@@ -80,7 +97,7 @@
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2712 × 1220",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "platform": {
@@ -91,16 +108,20 @@
       "osVersions": {
         "value": "Android 15",
         "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Dimensity 8400-Ultra",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -117,6 +138,12 @@
           "20 MP"
         ],
         "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "6000 mAh",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "misc": {

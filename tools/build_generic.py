@@ -44,7 +44,8 @@ PARENT = {"redmi": "xiaomi", "poco": "xiaomi"}
 
 CUT = re.compile(r"\b(standard|premium|pemium|deluxe|top|basic|edition|dual|sim|global|td-lte|lte-a|lte|wcdma|umts|gsm|cdma|"
                  r"hspa\+?|eu|emea|in|cn|jp|us|na|latam|apac|ru|kr|tw|hk|uk|de|fr|it|es|au|my|id|th|vn|ph|"
-                 r"\d+\s?(gb|tb)|black|white|green|blue|red|gold|silver|purple|pink|xlte|wimax|cdma2000|ev-do|evdo)\b", re.I)
+                 r"\d+\s?(gb|tb)|xlte|wimax|cdma2000|ev-do|evdo)\b", re.I)
+COLORS = {"black", "white", "green", "blue", "red", "gold", "silver", "purple", "pink", "grey", "gray", "base", "special"}
 CODE = re.compile(r"^[A-Z0-9][A-Z0-9-]{4,}$")
 
 
@@ -68,6 +69,8 @@ def clean_name(name, brand):
     while len(toks) > 1 and CODE.match(toks[-1]) and re.search(r"\d", toks[-1]) and re.search(r"[A-Z]", toks[-1]) \
             and len(toks[-1]) >= 7:
         toks.pop()
+    while len(toks) > 1 and toks[-1].lower() in COLORS:
+        toks.pop()
     n = " ".join(toks).strip(" -/,")
     label = brand_label(brand)
     for pre in {label, brand.replace("-", " "), "Xiaomi", "Google"}:
@@ -83,6 +86,8 @@ def clean_name(name, brand):
         if len(t) > 1 and cp.fullmatch(t[-1]) and not cp.fullmatch(t[0]):
             t = t[:-1]
         n = " ".join(t)
+    if brand == "xiaomi":
+        n = re.sub(r"^Mi (1[2-9])", r"Xiaomi \1", n)
     if re.match(r"^\d", n) or len(n) <= 2:
         n = f"{label if brand not in PARENT else 'Xiaomi'} {n}"
     return n.strip()
@@ -168,10 +173,10 @@ def build_generic(tech_root, out_root, skip_names):
         maker, key = k
         if k in base:
             continue
-        for suf in ("5g", "4g"):
-            if key.endswith(suf) and (maker, key[:-2]) in base:
-                tgt = (maker, key[:-2])
-                groups[tgt] += [(re.sub(r"\s?[54]G$", "", n), b, d) for n, b, d in groups.pop(k)]
+        for suf in ("4gnfc", "5g", "4g", "nfc"):
+            if key.endswith(suf) and (maker, key[:-len(suf)]) in base and key != "pocox3nfc":
+                tgt = (maker, key[:-len(suf)])
+                groups[tgt] += [(re.sub(r"(\s?[54]G)?(\s?NFC)?$", "", n, flags=re.I), b, d) for n, b, d in groups.pop(k)]
                 break
     index, conflicts = [], []
     used_ids = set()
@@ -243,6 +248,7 @@ def build_generic(tech_root, out_root, skip_names):
             note(f_, b_)
         panel = collections.Counter((d.get("display") or {}).get("type") for d in ds if (d.get("display") or {}).get("type")).most_common(1)
         disp = None
+        pn = ""
         if size and not c_size:
             pn = re.sub(r"\s*display$", "", panel[0][0], flags=re.I) if panel else ""
             disp = f"{size:g}\"" + (f" {pn}" if pn else "") + (f", {res[1]} × {res[0]}" if res and not cr else "")
@@ -293,9 +299,12 @@ def build_generic(tech_root, out_root, skip_names):
         dev["sources"] = [{"name": "TechAPI", "url": f"{TECHAPI_REPO}/blob/main/{main['_path']}",
                            "license": "CC BY-SA 4.0", "attribution": "Data from TechAPI"}]
         dev["updated"] = today
-        off = load_official(maker).get(did.split("/", 1)[1])
-        if off:
-            apply_official(dev, off)
+        raw = load_raw(maker).get(canon(did.split("/", 1)[1]))
+        if raw:
+            apply_raw(dev, raw, dict(dims=dm if not cd else None, weight=wt, size=size if not c_size else None,
+                                    res=res if not cr else None, ram=rams, sto=stos, bat=bat, soc=soc if not cs else None,
+                                    android=osv[0][0] if osv else None, ip=dev["ipRating"], panel=pn if size else ""),
+                      MISMATCH)
         path = f"devices/{did}.json"
         os.makedirs(os.path.join(out_root, "devices", maker), exist_ok=True)
         with open(os.path.join(out_root, path), "w", encoding="utf-8") as f:
@@ -304,6 +313,91 @@ def build_generic(tech_root, out_root, skip_names):
                       "releaseYear": y, "deviceType": dtype, "os": os_, "path": path,
                       "confirmedCount": len(dev["confirmed"])})
     return index, conflicts
+
+
+MISMATCH = []
+ORIGIN = {"xiaomi": "https://www.mi.com", "oneplus": "https://www.oneplus.com", "sony": "https://www.sony.com",
+          "motorola": "https://www.motorola.com", "nokia": "https://www.hmd.com", "hmd": "https://www.hmd.com",
+          "fairphone": "https://www.fairphone.com", "nothing": "https://nothing.tech", "honor": "https://www.honor.com",
+          "realme": "https://www.realme.com", "oppo": "https://www.oppo.com", "vivo": "https://www.vivo.com",
+          "huawei": "https://consumer.huawei.com", "asus": "https://www.asus.com", "zte": "https://www.ztedevices.com"}
+_RAW = {}
+
+
+def canon(slug):
+    s = re.sub(r"-(5g|4g|nfc|base|20\d\d)(?=-|$)", "", slug)
+    s = re.sub(r"-(5g|4g|nfc|base|20\d\d)(?=-|$)", "", s)
+    s = re.sub(r"^mi-(1[2-9])", r"xiaomi-\1", s)
+    return s.replace("pocophone-poco-", "poco-")
+
+
+def load_raw(maker):
+    if maker not in _RAW:
+        _RAW[maker] = {}
+        p = os.path.join(os.path.dirname(__file__), "official_raw", f"{maker}.txt")
+        if os.path.exists(p):
+            for line in open(p, encoding="utf-8"):
+                if not line.strip() or line.startswith("#"):
+                    continue
+                f = line.rstrip("\n").split("|")
+                f += [""] * (16 - len(f))
+                num = lambda x: float(x) if x else None
+                lst = lambda x: sorted({float(v) for v in x.split("/") if v}) if x else None
+                _RAW[maker][canon(f[0])] = dict(url=ORIGIN.get(maker, "") + f[1],
+                    dims=(num(f[2]), num(f[3]), num(f[4])) if f[2] and f[3] and f[4] else None, weight=num(f[5]),
+                    size=num(f[6]), res=res_key(f[7]) if f[7] else None, ram=lst(f[8]), sto=lst(f[9]), bat=num(f[10]),
+                    soc=f[11] or None, android=f[12] or None, ip=f[13] or None, wired=num(f[14]), wireless=num(f[15]))
+    return _RAW[maker]
+
+
+def _n(x):
+    return re.sub(r"[^a-z0-9+]", "", (x or "").lower().replace("plus", "+"))
+
+
+def apply_raw(dev, o, t, mismatch):
+    """Herstellerwert bestätigt TechAPI (-> confirmed) oder füllt eine Lücke. Bei Widerspruch bleibt TechAPI
+    stehen (automatisch gelesene Seiten können Lesefehler enthalten) und der Fall kommt in review/official_mismatch.json."""
+    maker = dev["manufacturer"] + " (offiziell)"
+    used = False
+
+    def take(field, ov, tv, same, show, prefer=False):
+        nonlocal used
+        if ov is None:
+            return
+        if tv is None:
+            dev[field] = show(ov); dev["fieldSources"][field] = maker; used = True
+        elif same(ov, tv):
+            dev[field] = show(ov)
+            if field not in dev["confirmed"]:
+                dev["confirmed"].append(field)
+            dev["fieldSources"][field] = maker + " + TechAPI"; used = True
+        else:
+            mismatch.append({"id": dev["id"], "field": field, "official": ov, "techapi": tv, "url": o["url"],
+                             "used": "official" if prefer else "techapi"})
+            if prefer:  # klar beschriftete Werte (Masse, Gewicht, Akku, Zoll): Hersteller gilt
+                dev[field] = show(ov); dev["fieldSources"][field] = maker; used = True
+
+    close = lambda tol: (lambda a, b: abs(a - b) <= tol(a))
+    take("dimensions", o["dims"], t["dims"], lambda a, b: all(abs(p - q) <= .25 for p, q in zip(a, b)), fmt_dims, True)
+    take("weight", o["weight"], t["weight"], close(lambda a: 1.5), lambda v: f"{v:g} g", True)
+    take("battery", o["bat"], t["bat"], close(lambda a: max(10, a * .01)), lambda v: f"{int(v)} mAh", True)
+    if o["size"] is not None:
+        r = o["res"] or t["res"]
+        show = lambda v: f"{v:g}\"" + (f" {t['panel']}" if t["panel"] else "") + (f", {r[1]} × {r[0]}" if r else "")
+        if t["res"] and o["res"] and o["res"] != t["res"]:
+            mismatch.append({"id": dev["id"], "field": "resolution", "official": o["res"], "techapi": t["res"], "url": o["url"]})
+        else:
+            take("display", o["size"], t["size"], close(lambda a: .06), show, True)
+    take("ram", o["ram"], t["ram"] or None, lambda a, b: bool(set(a) & set(b)),
+         lambda v: " / ".join(fmt_gb(x) for x in sorted(set(v) | set(t["ram"] or []))))
+    take("storage", o["sto"], t["sto"] or None, lambda a, b: bool(set(a) & set(b)),
+         lambda v: fmt_storage(sorted(set(v) | set(t["sto"] or []))))
+    take("processor", o["soc"], t["soc"], lambda a, b: _n(a).replace("mediatek", "") in _n(b).replace("mediatek", "")
+         or _n(b).replace("mediatek", "").replace("qualcomm", "") in _n(a), lambda v: v)
+    take("androidVersion", o["android"], t["android"], lambda a, b: a == b, lambda v: f"Android {v}")
+    take("ipRating", o["ip"], t["ip"], lambda a, b: a == b, lambda v: v)
+    if used:
+        dev["sources"].insert(0, {"name": dev["manufacturer"], "url": o["url"], "license": "Herstellerangaben (Fakten)"})
 
 
 def apply_official(dev, off):

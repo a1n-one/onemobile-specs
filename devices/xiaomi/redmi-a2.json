@@ -12,29 +12,37 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.52\" Color IPS TFT LCD, 1600 × 720",
-  "processor": "Mediatek Helio G36 Mt6765V Xb",
+  "processor": "Helio G36",
   "ram": "2 GB / 3 GB / 4 GB",
   "storage": "32 GB / 64 GB",
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": "Android 13",
-  "dimensions": null,
+  "dimensions": "164.9 × 76.75 × 9.09 mm",
   "weight": "192 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "androidVersion": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -46,6 +54,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-a2/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2023/xiaomi-redmi-a2-4g-top-edition-dual-sim-td-lte-in-64gb-23028rn4dh-xiaomi-water-cloud.json",
@@ -66,15 +79,19 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "164.9 × 76.75 × 9.09 mm",
+        "source": "Xiaomi (offiziell)"
+      },
       "weight": {
         "value": "192 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "display": {
       "summary": {
         "value": "6.52\" Color IPS TFT LCD, 1600 × 720",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -95,24 +112,24 @@
         "source": "TechAPI"
       },
       "chipset": {
-        "value": "Mediatek Helio G36 Mt6765V Xb",
-        "source": "TechAPI"
+        "value": "Helio G36",
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "2 GB / 3 GB / 4 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "32 GB / 64 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

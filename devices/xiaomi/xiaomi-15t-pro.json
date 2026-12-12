@@ -1,0 +1,140 @@
+{
+  "id": "xiaomi/xiaomi-15t-pro",
+  "manufacturer": "Xiaomi",
+  "model": "Xiaomi 15T Pro",
+  "modelCodes": [
+    "2506BPN68G",
+    "2506BPN68R",
+    "XMKZZ1"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.83\" AM-OLED, 2772 × 1280",
+  "processor": "Dimensity 9400+",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB / 1 TB",
+  "camera": null,
+  "battery": "5500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "162.7 × 77.9 × 7.96 mm",
+  "weight": "210 g",
+  "ipRating": "IP68",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "weight",
+    "battery",
+    "display",
+    "storage",
+    "processor"
+  ],
+  "fieldSources": {
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
+    "ram": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
+  },
+  "markets": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Eastern Europe",
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "Southeast Asia",
+    "Western Europe"
+  ],
+  "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/xiaomi-15t-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/unknown/xiaomi-15t-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2025,
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "162.7 × 77.9 × 7.96 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "210 g",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.83\" AM-OLED, 2772 × 1280",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      },
+      "density": {
+        "value": "447 ppi",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "chipset": {
+        "value": "Dimensity 9400+",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB / 1 TB",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5500 mAh",
+        "source": "Xiaomi (offiziell) + TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "2506BPN68G",
+          "2506BPN68R",
+          "XMKZZ1"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

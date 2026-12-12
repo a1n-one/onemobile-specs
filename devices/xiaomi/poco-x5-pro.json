@@ -18,24 +18,31 @@
   "battery": "5000 mAh",
   "charging": "67 W Kabel",
   "androidVersion": "Android 12",
-  "dimensions": "162.9 × 76 × 7.9 mm",
+  "dimensions": "162.91 × 76.03 × 7.9 mm",
   "weight": "181 g",
   "ipRating": "IP53",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.1 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "weight",
+    "battery",
+    "display",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "processor": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "processor": "Xiaomi (offiziell) + TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
-    "weight": "TechAPI",
+    "dimensions": "Xiaomi (offiziell) + TechAPI",
+    "weight": "Xiaomi (offiziell) + TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
     "releaseYear": "TechAPI"
@@ -53,6 +60,11 @@
   ],
   "sources": [
     {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-x5-pro-5g/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2023/x5-pro.json",
       "license": "CC BY-SA 4.0",
@@ -69,12 +81,12 @@
     },
     "body": {
       "dimensions": {
-        "value": "162.9 × 76 × 7.9 mm",
-        "source": "TechAPI"
+        "value": "162.91 × 76.03 × 7.9 mm",
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "weight": {
         "value": "181 g",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "ipRating": {
         "value": "IP53",
@@ -84,7 +96,7 @@
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "platform": {
@@ -98,7 +110,7 @@
       },
       "chipset": {
         "value": "Snapdragon 778G",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "memory": {
@@ -108,7 +120,7 @@
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -130,7 +142,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

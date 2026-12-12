@@ -10,32 +10,39 @@
   "os": "ANDROID",
   "variant": null,
   "display": "6.67\" AM-OLED, 2400 × 1080",
-  "processor": null,
+  "processor": "Snapdragon 732G",
   "ram": "6 GB / 8 GB",
   "storage": "128 GB / 256 GB",
   "camera": "50 + 8 + 2 MP",
   "battery": "5000 mAh",
   "charging": "67 W Kabel",
   "androidVersion": "Android 12",
-  "dimensions": "162.9 × 76 × 7.9 mm",
-  "weight": null,
+  "dimensions": "164.2 × 76.1 × 8.12 mm",
+  "weight": "201.8 g",
   "ipRating": "IP53",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 2.0",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "charging": "TechAPI",
     "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)"
   },
   "markets": [
     "Africa",
@@ -48,6 +55,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-note-12-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/redmi-note-12-pro.json",
@@ -69,8 +81,12 @@
     },
     "body": {
       "dimensions": {
-        "value": "162.9 × 76 × 7.9 mm",
-        "source": "TechAPI"
+        "value": "164.2 × 76.1 × 8.12 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "201.8 g",
+        "source": "Xiaomi (offiziell)"
       },
       "ipRating": {
         "value": "IP53",
@@ -80,7 +96,7 @@
     "display": {
       "summary": {
         "value": "6.67\" AM-OLED, 2400 × 1080",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "AMOLED",
@@ -107,16 +123,20 @@
       "osVersions": {
         "value": "Android 12",
         "source": "TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 732G",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -158,7 +178,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "67 W",

@@ -1,0 +1,18 @@
+# Quelle: OnePlus Specs-Seiten, https://www.oneplus.com ; abgerufen 2026-12-12
+# key|pfad|höhe|breite|tiefe|gewicht|zoll|auflösung|ram|speicher|mAh|chip|android|ip|kabel_w|kabellos_w
+oneplus-6|/global/6/specs|155.7|75.4|7.75||6.28|2280x1080|||3300|||||
+oneplus-9|/global/9/specs|160|74.2|8.7|192|6.55|2400x1080|8|128|4500|Snapdragon 888|11|||15
+oneplus-11|/global/11/specs|163.1|74.1|8.53|205|6.7|3216x1440|8/16|128/256|5000|Snapdragon 8 Gen 2|13||100|
+oneplus-12|/global/12/specs|164.3|75.8|9.15|220|6.82|3168x1440|12/16|256/512|5400|Snapdragon 8 Gen 3|14||100|50
+oneplus-13|/global/13/specs|162.9|76.5|8.5|213||3168x1440|12/16|256/512|6000|Snapdragon 8 Elite|15||100|50
+oneplus-6t|/global/6t/specs|157.5|74.8|8.2||6.41|2340x1080|||3700|||||
+oneplus-7t|/global/7t/specs|||||||||3800|||||
+oneplus-8t|/global/8t/specs|160.7|74.1|8.4|188|6.55|2400x1080|8/12|128/256|4500|Snapdragon 865|11|||
+oneplus-9-pro|/global/9-pro/specs|163.2|73.6|8.7|197|6.7||12|256|4500|Snapdragon 888|11|||50
+oneplus-10-pro|/global/10-pro/specs|163|73.9|8.55|200.5|||8/12|128/256|5000|Snapdragon 8 Gen 1|12||80|50
+oneplus-10t|/global/10t/specs|163|75.4|8.75|203.5|6.7||8/16|128/256|4800|Snapdragon 8+ Gen 1|12||150|
+oneplus-12r|/global/12r/specs|163.3|75.3|8.8|207||2780x1264|16|256|5500|Snapdragon 8 Gen 2|14||100|
+oneplus-13r|/global/13r/specs|161.72|75.77|8.02|206||2780x1264|12|256|6000|Snapdragon 8 Gen 3|15||80|
+open|/global/open/specs|||||7.82|2440x2268|16|512|4805|Snapdragon 8 Gen 2|13||67|
+nord-ce-2-lite|/global/nord-ce-2-lite-5g/specs|164.3|75.6|8.5|195||2412x1080|6|128|5000|Snapdragon 695|12||33|
+nord-4|/global/nord-4/specs|162.6|75|7.99|199.5||2772x1240|12/16|256/512|5500|Snapdragon 7 Plus Gen 3|14||100|

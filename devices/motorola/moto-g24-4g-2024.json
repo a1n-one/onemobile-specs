@@ -3,8 +3,11 @@
   "manufacturer": "Motorola",
   "model": "Moto G24 4G 2024",
   "modelCodes": [
+    "XT2423-1",
+    "XT2423-2",
     "XT2423-3",
-    "XT2423-5"
+    "XT2423-5",
+    "XT2423-6"
   ],
   "releaseYear": 2024,
   "deviceType": "PHONE",
@@ -12,8 +15,8 @@
   "variant": null,
   "display": "6.56\" Color IPS TFT LCD, 1612 × 720",
   "processor": "Helio G85",
-  "ram": "8 GB",
-  "storage": "128 GB",
+  "ram": "4 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
@@ -36,15 +39,19 @@
   },
   "markets": [
     "Asia",
+    "Australia",
+    "Central America",
     "Eastern Europe",
     "Europe",
     "Middle East",
+    "North America",
+    "South America",
     "Western Europe"
   ],
   "sources": [
     {
       "name": "TechAPI",
-      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-g24-4g-2024-premium-edition-dual-sim-td-lte-jp-128gb-xt2423-5-motorola-fogo.json",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/motorola/2024/motorola-moto-g24-4g-2024-base-edition-td-lte-latam-128gb-xt2423-1-motorola-fogo.json",
       "license": "CC BY-SA 4.0",
       "attribution": "Data from TechAPI"
     }
@@ -57,7 +64,7 @@
         "source": "TechAPI"
       },
       "date": {
-        "value": "2024-03-22",
+        "value": "2024-02-22",
         "source": "TechAPI"
       }
     },
@@ -93,11 +100,11 @@
     },
     "memory": {
       "ram": {
-        "value": "8 GB",
+        "value": "4 GB / 8 GB",
         "source": "TechAPI"
       },
       "storage": {
-        "value": "128 GB",
+        "value": "128 GB / 256 GB",
         "source": "TechAPI"
       }
     },
@@ -110,8 +117,11 @@
     "misc": {
       "modelCodes": {
         "value": [
+          "XT2423-1",
+          "XT2423-2",
           "XT2423-3",
-          "XT2423-5"
+          "XT2423-5",
+          "XT2423-6"
         ],
         "source": "TechAPI"
       }

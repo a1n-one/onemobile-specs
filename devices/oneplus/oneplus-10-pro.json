@@ -22,25 +22,33 @@
   "charging": "80 W Kabel · 50 W kabellos",
   "androidVersion": "Android 12",
   "dimensions": "163 × 73.9 × 8.55 mm",
-  "weight": null,
+  "weight": "200.5 g",
   "ipRating": "IP68",
   "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.1",
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "dimensions",
+    "battery",
+    "ram",
+    "storage",
+    "processor",
+    "androidVersion"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "processor": "OnePlus (offiziell) + TechAPI",
+    "ram": "OnePlus (offiziell) + TechAPI",
+    "storage": "OnePlus (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
+    "battery": "OnePlus (offiziell) + TechAPI",
     "charging": "TechAPI",
-    "androidVersion": "TechAPI",
-    "dimensions": "TechAPI",
+    "androidVersion": "OnePlus (offiziell) + TechAPI",
+    "dimensions": "OnePlus (offiziell) + TechAPI",
     "ipRating": "TechAPI",
     "connectivity": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "weight": "OnePlus (offiziell)"
   },
   "markets": [
     "Asia",
@@ -53,6 +61,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "OnePlus",
+      "url": "https://www.oneplus.com/global/10-pro/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2022/10-pro.json",
@@ -75,7 +88,11 @@
     "body": {
       "dimensions": {
         "value": "163 × 73.9 × 8.55 mm",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
+      },
+      "weight": {
+        "value": "200.5 g",
+        "source": "OnePlus (offiziell)"
       },
       "ipRating": {
         "value": "IP68",
@@ -107,21 +124,21 @@
       },
       "osVersions": {
         "value": "Android 12",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "chipset": {
         "value": "Snapdragon 8 Gen 1",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -153,7 +170,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "wiredCharging": {
         "value": "80 W",

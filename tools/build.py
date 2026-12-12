@@ -374,6 +374,10 @@ def build(tech_root, out_root):
     OFFICIAL_CHANGES.extend(g_changes)
     from build_generic import build_generic
     x_index, x_conf = build_generic(tech_root, out_root, set())
+    import build_generic as BG
+    os.makedirs(os.path.join(out_root, "review"), exist_ok=True)
+    with open(os.path.join(out_root, "review/official_mismatch.json"), "w", encoding="utf-8") as f:
+        json.dump(BG.MISMATCH, f, ensure_ascii=False, indent=2); f.write("\n")
     index += x_index
     all_conflicts += x_conf
     from details import add_details

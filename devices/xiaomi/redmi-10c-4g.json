@@ -16,22 +16,27 @@
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
+  "androidVersion": "Android 11",
   "dimensions": null,
   "weight": "190 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "display",
+    "storage"
+  ],
   "fieldSources": {
-    "display": "TechAPI",
+    "display": "Xiaomi (offiziell) + TechAPI",
     "processor": "TechAPI",
     "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
+    "battery": "Xiaomi (offiziell) + TechAPI",
     "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "releaseYear": "TechAPI",
+    "androidVersion": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -40,6 +45,11 @@
     "Southeast Asia"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/redmi-10c/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/xiaomi/2022/xiaomi-redmi-10c-4g-premium-edition-global-dual-sim-td-lte-64gb-220333qag-xiaomi-fog.json",
@@ -68,7 +78,7 @@
     "display": {
       "summary": {
         "value": "6.71\" Color IPS TFT LCD, 1650 × 720",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "type": {
         "value": "Color IPS TFT LCD display",
@@ -84,6 +94,10 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 11",
+        "source": "Xiaomi (offiziell)"
+      },
       "chipset": {
         "value": "Snapdragon 680",
         "source": "TechAPI"
@@ -96,13 +110,13 @@
       },
       "storage": {
         "value": "64 GB / 128 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

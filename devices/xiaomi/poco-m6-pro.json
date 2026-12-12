@@ -10,27 +10,36 @@
   "deviceType": "PHONE",
   "os": "ANDROID",
   "variant": null,
-  "display": null,
-  "processor": null,
+  "display": "6.67\", 2400 × 1080",
+  "processor": "Helio G99-Ultra",
   "ram": "4 GB / 6 GB / 8 GB / 12 GB",
   "storage": "64 GB / 128 GB / 256 GB / 512 GB",
   "camera": "50 MP",
   "battery": "5000 mAh",
   "charging": null,
   "androidVersion": null,
-  "dimensions": null,
-  "weight": null,
-  "ipRating": null,
+  "dimensions": "161.1 × 74.95 × 7.98 mm",
+  "weight": "179 g",
+  "ipRating": "IP54",
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "battery",
+    "ram",
+    "storage"
+  ],
   "fieldSources": {
-    "ram": "TechAPI",
-    "storage": "TechAPI",
+    "ram": "Xiaomi (offiziell) + TechAPI",
+    "storage": "Xiaomi (offiziell) + TechAPI",
     "camera": "TechAPI",
-    "battery": "TechAPI",
-    "releaseYear": "TechAPI"
+    "battery": "Xiaomi (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "Xiaomi (offiziell)",
+    "weight": "Xiaomi (offiziell)",
+    "display": "Xiaomi (offiziell)",
+    "processor": "Xiaomi (offiziell)",
+    "ipRating": "Xiaomi (offiziell)"
   },
   "markets": [
     "Asia",
@@ -42,6 +51,11 @@
     "Western Europe"
   ],
   "sources": [
+    {
+      "name": "Xiaomi",
+      "url": "https://www.mi.com/global/product/poco-m6-pro/specs/",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/poco/2023/m6-pro.json",
@@ -57,20 +71,44 @@
         "source": "TechAPI"
       }
     },
+    "body": {
+      "dimensions": {
+        "value": "161.1 × 74.95 × 7.98 mm",
+        "source": "Xiaomi (offiziell)"
+      },
+      "weight": {
+        "value": "179 g",
+        "source": "Xiaomi (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP54",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.67\", 2400 × 1080",
+        "source": "Xiaomi (offiziell)"
+      }
+    },
     "platform": {
       "os": {
         "value": "Android",
         "source": ""
+      },
+      "chipset": {
+        "value": "Helio G99-Ultra",
+        "source": "Xiaomi (offiziell)"
       }
     },
     "memory": {
       "ram": {
         "value": "4 GB / 6 GB / 8 GB / 12 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       },
       "storage": {
         "value": "64 GB / 128 GB / 256 GB / 512 GB",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "mainCamera": {
@@ -92,7 +130,7 @@
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "Xiaomi (offiziell) + TechAPI"
       }
     },
     "misc": {

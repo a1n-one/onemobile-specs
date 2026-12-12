@@ -11,7 +11,7 @@
   "variant": null,
   "display": "6.78\" AM-OLED, 2448 × 1080",
   "processor": "Snapdragon 888",
-  "ram": "12 GB / 16 GB / 18 GB",
+  "ram": "8 GB / 12 GB / 16 GB / 18 GB",
   "storage": "128 GB / 256 GB / 512 GB",
   "camera": "64 + 13 + 5 MP",
   "battery": "6000 mAh",
@@ -110,7 +110,7 @@
     },
     "memory": {
       "ram": {
-        "value": "12 GB / 16 GB / 18 GB",
+        "value": "8 GB / 12 GB / 16 GB / 18 GB",
         "source": "TechAPI"
       },
       "storage": {

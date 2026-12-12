@@ -17,22 +17,30 @@
   "camera": null,
   "battery": "5000 mAh",
   "charging": null,
-  "androidVersion": null,
-  "dimensions": null,
+  "androidVersion": "Android 12",
+  "dimensions": "164.3 × 75.6 × 8.5 mm",
   "weight": "195 g",
   "ipRating": null,
   "connectivity": null,
   "availableColors": [],
   "updatesUntil": null,
-  "confirmed": [],
+  "confirmed": [
+    "weight",
+    "battery",
+    "ram",
+    "storage",
+    "processor"
+  ],
   "fieldSources": {
     "display": "TechAPI",
-    "processor": "TechAPI",
-    "ram": "TechAPI",
-    "storage": "TechAPI",
-    "battery": "TechAPI",
-    "weight": "TechAPI",
-    "releaseYear": "TechAPI"
+    "processor": "OnePlus (offiziell) + TechAPI",
+    "ram": "OnePlus (offiziell) + TechAPI",
+    "storage": "OnePlus (offiziell) + TechAPI",
+    "battery": "OnePlus (offiziell) + TechAPI",
+    "weight": "OnePlus (offiziell) + TechAPI",
+    "releaseYear": "TechAPI",
+    "dimensions": "OnePlus (offiziell)",
+    "androidVersion": "OnePlus (offiziell)"
   },
   "markets": [
     "Africa",
@@ -49,6 +57,11 @@
     "Worldwide"
   ],
   "sources": [
+    {
+      "name": "OnePlus",
+      "url": "https://www.oneplus.com/global/nord-ce-2-lite-5g/specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
     {
       "name": "TechAPI",
       "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/oneplus/2022/oneplus-nord-ce-2-lite-5g-2022-premium-edition-dual-sim-td-lte-in-cph2381-bbk-2381.json",
@@ -69,9 +82,13 @@
       }
     },
     "body": {
+      "dimensions": {
+        "value": "164.3 × 75.6 × 8.5 mm",
+        "source": "OnePlus (offiziell)"
+      },
       "weight": {
         "value": "195 g",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "display": {
@@ -93,25 +110,29 @@
         "value": "Android",
         "source": ""
       },
+      "osVersions": {
+        "value": "Android 12",
+        "source": "OnePlus (offiziell)"
+      },
       "chipset": {
         "value": "Snapdragon 695",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "memory": {
       "ram": {
         "value": "6 GB / 8 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       },
       "storage": {
         "value": "128 GB",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "battery": {
       "capacity": {
         "value": "5000 mAh",
-        "source": "TechAPI"
+        "source": "OnePlus (offiziell) + TechAPI"
       }
     },
     "misc": {
