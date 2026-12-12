@@ -1,0 +1,70 @@
+{
+  "id": "samsung/galaxy-a12",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A12",
+  "modelCodes": [
+    "SM-A125A",
+    "SM-A125AZ",
+    "SM-A125F",
+    "SM-A125M",
+    "SM-A125N",
+    "SM-A125P",
+    "SM-A125R4",
+    "SM-A125T",
+    "SM-A125U",
+    "SM-A125U1",
+    "SM-A125V",
+    "SM-A125W"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\", 1600 × 720",
+  "processor": "Helio G35",
+  "ram": "6 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "48 MP",
+  "battery": "5000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "205 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a12?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-a125u-galaxy-a12-2020-lte-a-us-32gb-sm-a125v.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A125F",
+  "updated": "2026-12-12"
+}

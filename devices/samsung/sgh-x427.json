@@ -1,0 +1,42 @@
+{
+  "id": "samsung/sgh-x427",
+  "manufacturer": "Samsung",
+  "model": "SGH-X427",
+  "modelCodes": [
+    "SGH-X427M"
+  ],
+  "releaseYear": 2004,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "700 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "79 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2004/samsung-sgh-x427m.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-X427M",
+  "updated": "2026-12-12"
+}

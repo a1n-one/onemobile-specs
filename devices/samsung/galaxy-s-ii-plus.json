@@ -1,0 +1,60 @@
+{
+  "id": "samsung/galaxy-s-ii-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S II Plus",
+  "modelCodes": [
+    "GT-I9105",
+    "GT-I9105P"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.3\", 800 × 480",
+  "processor": "Broadcom Bcm28155",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "1650 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.1",
+  "dimensions": "125.3 × 66.1 × 8.9 mm",
+  "weight": "121 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s-ii-plus?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i9105-galaxy-s-ii-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9105, GT-I9105P",
+  "updated": "2026-12-12"
+}

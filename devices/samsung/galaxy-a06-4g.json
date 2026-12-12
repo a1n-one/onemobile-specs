@@ -1,0 +1,47 @@
+{
+  "id": "samsung/galaxy-a06-4g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A06 4G",
+  "modelCodes": [
+    "SM-A065F",
+    "SM-A065M"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.74\", 1600 × 720",
+  "processor": "Helio G85",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "189 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/samsung-sm-a065m-ds-galaxy-a06-4g-2024-standard-edition-dual-sim-td-lte-latam-128gb-samsung-a065.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A065F",
+  "updated": "2026-12-12"
+}

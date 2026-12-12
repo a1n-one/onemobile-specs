@@ -1,0 +1,52 @@
+{
+  "id": "samsung/galaxy-a17-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A17 5G",
+  "modelCodes": [
+    "SM-A176A",
+    "SM-A176B",
+    "SM-A176T",
+    "SM-A176U",
+    "SM-A176U1",
+    "SM-A176V",
+    "SM-A176W"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.66\", 2340 × 1080",
+  "processor": "Exynos 1330",
+  "ram": "4 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "192 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/samsung-sm-a176u1-galaxy-a17-5g-2025-standard-edition-dual-sim-td-lte-us-128gb-samsung-a176.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A176B",
+  "updated": "2026-12-12"
+}

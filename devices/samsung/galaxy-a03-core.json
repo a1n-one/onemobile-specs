@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-a03-core",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A03 Core",
+  "modelCodes": [
+    "SM-A032F",
+    "SM-A032M"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\", 1600 × 720",
+  "processor": "Unisoc Sc9863A",
+  "ram": "2 GB",
+  "storage": "32 GB",
+  "camera": "8 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 11",
+  "dimensions": null,
+  "weight": "211 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Blue",
+    "Black"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a03_core?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-a03-core-2021/sm-a032m-galaxy-a03-core-2021-td-lte-latam-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A032F",
+  "updated": "2026-12-12"
+}

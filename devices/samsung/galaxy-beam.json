@@ -1,0 +1,57 @@
+{
+  "id": "samsung/galaxy-beam",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Beam",
+  "modelCodes": [
+    "GT-I8530"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4\", 800 × 480",
+  "processor": "Novathor U8500",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "2000 mAh",
+  "charging": null,
+  "androidVersion": "Android 2.3",
+  "dimensions": "124 × 64.2 × 12.5 mm",
+  "weight": "145.3 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-beam?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-i8530-galaxy-beam.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8530",
+  "updated": "2026-12-12"
+}

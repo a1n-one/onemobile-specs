@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-s-2",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S 2",
+  "modelCodes": [
+    "GT-S7582",
+    "GT-S7582L"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4\", 800 × 480",
+  "processor": "Broadcom Bcm21664",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "118 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-s7582-galaxy-s-duos-2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S7582, GT-S7582L",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "samsung/galaxy-551",
+  "manufacturer": "Samsung",
+  "model": "Galaxy 551",
+  "modelCodes": [
+    "GT-I5508",
+    "GT-I5510",
+    "GT-I5510L",
+    "GT-I5510M"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.19\", 400 × 240",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "116.2 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2010/samsung-gt-i5500-galaxy-europa.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I5508, GT-I5510, GT-I5510L, GT-I5510M",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-y-pro-galaxy-txt",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Y Pro / Galaxy Txt",
+  "modelCodes": [
+    "GT-B5510",
+    "GT-B5510B",
+    "GT-B5510L"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "2.6\", 320 × 240",
+  "processor": "Broadcom Bcm21553",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "109 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/samsung-gt-b5510-galaxy-y-pro-galaxy-txt.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-B5510, GT-B5510B, GT-B5510L",
+  "updated": "2026-12-12"
+}

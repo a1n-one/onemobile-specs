@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-m40",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M40",
+  "modelCodes": [
+    "SM-M405F"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\", 2340 × 1080",
+  "processor": "Snapdragon 675",
+  "ram": "6 GB",
+  "storage": "128 GB",
+  "camera": "32 MP",
+  "battery": "3500 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "168 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-m405f-ds-galaxy-m40-2019-dual-sim-td-lte-in-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M405F",
+  "updated": "2026-12-12"
+}

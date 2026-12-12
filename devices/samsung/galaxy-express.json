@@ -1,0 +1,60 @@
+{
+  "id": "samsung/galaxy-express",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Express",
+  "modelCodes": [
+    "GT-I8730",
+    "GT-I8730T"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.5\", 800 × 480",
+  "processor": "Snapdragon 400",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2000 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.1",
+  "dimensions": "132.2 × 69.1 × 9.3 mm",
+  "weight": "139.1 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-express?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i8730t-galaxy-express.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8730, GT-I8730T",
+  "updated": "2026-12-12"
+}

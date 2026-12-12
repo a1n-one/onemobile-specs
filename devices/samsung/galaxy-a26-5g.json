@@ -1,0 +1,68 @@
+{
+  "id": "samsung/galaxy-a26-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A26 5G",
+  "modelCodes": [
+    "SM-A266B",
+    "SM-A266M",
+    "SM-A266R4",
+    "SM-A266U",
+    "SM-A266U1",
+    "SM-A266X"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\", 2340 × 1080",
+  "processor": "Exynos 1380",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 15",
+  "dimensions": "164 × 77.5 × 7.7 mm",
+  "weight": "200 g",
+  "ipRating": "IP67",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a26-5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/samsung-sm-a266b-ds-galaxy-a26-5g-2025-premium-edition-global-dual-sim-td-lte-256gb-samsung-a266.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A266B",
+  "updated": "2026-12-12"
+}

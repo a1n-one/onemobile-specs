@@ -1,0 +1,44 @@
+{
+  "id": "samsung/gt-i8250",
+  "manufacturer": "Samsung",
+  "model": "GT-I8250",
+  "modelCodes": [
+    "GT-I8250"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.98\", 800 × 480",
+  "processor": "Marvell Pxa920H",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1650 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "125 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-i8250-galaxy.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8250",
+  "updated": "2026-12-12"
+}

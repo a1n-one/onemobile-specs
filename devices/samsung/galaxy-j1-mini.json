@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-j1-mini",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J1 mini",
+  "modelCodes": [
+    "SM-J105B",
+    "SM-J105F",
+    "SM-J105M",
+    "SM-J105Y"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.97\", 800 × 480",
+  "processor": "Spreadtrum Sc9830A",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "123 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/samsung-sm-j105f-ds-galaxy-j1-mini-2016-duos-4g-lte-galaxy-j1-nxt.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J105B, SM-J105F",
+  "updated": "2026-12-12"
+}

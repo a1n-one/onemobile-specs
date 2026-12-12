@@ -1,0 +1,47 @@
+{
+  "id": "samsung/innov8",
+  "manufacturer": "Samsung",
+  "model": "INNOV8",
+  "modelCodes": [
+    "GT-I8510",
+    "GT-I8510C",
+    "GT-I8510L",
+    "GT-I8510M"
+  ],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.8\", 320 × 240",
+  "processor": "Ti Omap 2430",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "136 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2008/samsung-gt-i8510-innov8-8gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8510, GT-I8510C, GT-I8510L, GT-I8510M",
+  "updated": "2026-12-12"
+}

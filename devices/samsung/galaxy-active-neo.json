@@ -1,0 +1,47 @@
+{
+  "id": "samsung/galaxy-active-neo",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Active neo",
+  "modelCodes": [
+    "SM-G388D",
+    "SM-G388F"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.5\", 800 × 480",
+  "processor": "Marvell Armada Pxa1908",
+  "ram": "2 GB",
+  "storage": "8 GB / 16 GB",
+  "camera": null,
+  "battery": "2200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "154 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/samsung-sm-g388f-galaxy-xcover-3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G388F",
+  "updated": "2026-12-12"
+}

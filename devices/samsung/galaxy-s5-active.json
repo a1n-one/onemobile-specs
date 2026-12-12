@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-s5-active",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S5 Active",
+  "modelCodes": [
+    "SM-G870A",
+    "SM-G870D",
+    "SM-G870F",
+    "SM-G870F0",
+    "SM-G870W"
+  ],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.09\", 1920 × 1080",
+  "processor": "Snapdragon 801",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "2800 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "170 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/samsung-sm-g870w-galaxy-s5-active-lte-a.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G870F, SM-G870F0",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "samsung/galaxy-a14-4g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A14 4G",
+  "modelCodes": [
+    "SM-A145F",
+    "SM-A145M",
+    "SM-A145P",
+    "SM-A145R"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.57\", 2408 × 1080",
+  "processor": "Exynos 850",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "50.1 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 13",
+  "dimensions": null,
+  "weight": "201 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/galaxy-a14/sm-a145m-ds-galaxy-a14-4g-2023-standard-edition-td-lte-latam-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A145F",
+  "updated": "2026-12-12"
+}

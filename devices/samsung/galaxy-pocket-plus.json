@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-pocket-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Pocket Plus",
+  "modelCodes": [
+    "GT-S5303",
+    "GT-S5303B"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "2.8\", 320 × 240",
+  "processor": "Broadcom Bcm21654",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "95.5 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-s5303-galaxy-pocket-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S5303, GT-S5303B",
+  "updated": "2026-12-12"
+}

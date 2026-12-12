@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-j2-core",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J2 Core",
+  "modelCodes": [
+    "SM-J260F",
+    "SM-J260FU",
+    "SM-J260G",
+    "SM-J260GU",
+    "SM-J260M",
+    "SM-J260MU"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\", 960 × 540",
+  "processor": "Snapdragon 425",
+  "ram": "1 GB / 8 GB",
+  "storage": "8 GB / 16 GB",
+  "camera": "8 MP",
+  "battery": "2600 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "143.4 × 72.1 × 8.9 mm",
+  "weight": "154 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "battery",
+    "weight",
+    "dimensions",
+    "display"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_j2_core?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-j2-core-2020/sm-j260gu-ds-galaxy-j2-core-2020-dual-sim-td-lte-apac.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J260F",
+  "updated": "2026-12-12"
+}

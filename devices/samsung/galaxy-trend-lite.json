@@ -1,0 +1,44 @@
+{
+  "id": "samsung/galaxy-trend-lite",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Trend Lite",
+  "modelCodes": [
+    "GT-S7390"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.02\", 800 × 480",
+  "processor": null,
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "126 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-s7390-galaxy-trend-lite.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S7390",
+  "updated": "2026-12-12"
+}

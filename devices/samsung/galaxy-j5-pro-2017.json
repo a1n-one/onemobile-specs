@@ -1,0 +1,51 @@
+{
+  "id": "samsung/galaxy-j5-pro-2017",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J5 Pro (2017)",
+  "modelCodes": [
+    "SM-J530F",
+    "SM-J530GM",
+    "SM-J530Y",
+    "SM-J530YM"
+  ],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.19\", 1280 × 720",
+  "processor": "Samsung Exynos 7 Octa 7870",
+  "ram": "2 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": "12.8 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": "Android 7",
+  "dimensions": null,
+  "weight": "160 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/galaxy-j5-2017/sm-j530gm-galaxy-j5-2017-td-lte-latam-16gb-galaxy-j5-pro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J530F",
+  "updated": "2026-12-12"
+}

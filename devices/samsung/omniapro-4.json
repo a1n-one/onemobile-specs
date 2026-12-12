@@ -1,0 +1,44 @@
+{
+  "id": "samsung/omniapro-4",
+  "manufacturer": "Samsung",
+  "model": "OmniaPRO 4",
+  "modelCodes": [
+    "GT-B7350"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.62\", 320 × 320",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "107 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2010/samsung-gt-b7350-omniapro-4.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-B7350",
+  "updated": "2026-12-12"
+}

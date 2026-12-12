@@ -1,0 +1,47 @@
+{
+  "id": "samsung/galaxy-grand-prime-value-edition",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Grand Prime Value Edition",
+  "modelCodes": [
+    "SM-G531F",
+    "SM-G531Y"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\", 960 × 540",
+  "processor": "Marvell Armada Pxa1908",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2600 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "156 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/samsung-sm-g531f-galaxy-grand-prime-value-edition-duos-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G531F",
+  "updated": "2026-12-12"
+}

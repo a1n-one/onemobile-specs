@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-j4-core",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J4 Core",
+  "modelCodes": [
+    "SM-J410F",
+    "SM-J410G"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.01\", 1480 × 720",
+  "processor": "Snapdragon 425",
+  "ram": "1 GB",
+  "storage": "16 GB",
+  "camera": "8 MP",
+  "battery": "3300 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "177 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/sm-j410f-ds-galaxy-j4-core-duos-td-lte-global.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J410F",
+  "updated": "2026-12-12"
+}

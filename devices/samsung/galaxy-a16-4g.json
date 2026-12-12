@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-a16-4g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A16 4G",
+  "modelCodes": [
+    "SM-A165F",
+    "SM-A165M",
+    "SM-A165N"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.66\", 2340 × 1080",
+  "processor": "Helio G99",
+  "ram": "4 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "200 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/samsung-sm-a165m-ds-galaxy-a16-4g-2024-standard-edition-dual-sim-td-lte-latam-128gb-samsung-a165.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A165F",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "samsung/sgh-z560",
+  "manufacturer": "Samsung",
+  "model": "SGH-Z560",
+  "modelCodes": [
+    "SGH-Z560"
+  ],
+  "releaseYear": null,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {},
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/unknown/samsung-sgh-z560.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-Z560",
+  "updated": "2026-12-12"
+}

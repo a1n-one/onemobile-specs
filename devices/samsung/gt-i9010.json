@@ -1,0 +1,44 @@
+{
+  "id": "samsung/gt-i9010",
+  "manufacturer": "Samsung",
+  "model": "GT-I9010",
+  "modelCodes": [
+    "GT-I9010"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.97\", 800 × 480",
+  "processor": "Samsung Intrinsity S5Pc110",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1650 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "123 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/samsung-gt-i9010-giorgio-armani-galaxy-s.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9010",
+  "updated": "2026-12-12"
+}

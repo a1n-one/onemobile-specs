@@ -1,0 +1,66 @@
+{
+  "id": "samsung/galaxy-a20s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A20s",
+  "modelCodes": [
+    "SM-A207F",
+    "SM-A207M"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\", 1560 × 720",
+  "processor": "Snapdragon 450",
+  "ram": "4 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "4000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "183 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Black",
+    "Blue",
+    "Green",
+    "Red"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "battery",
+    "display",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a20s?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a207m-ds-galaxy-a20s-2019-dual-sim-td-lte-latam-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A207F",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "samsung/galaxy-core",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Core",
+  "modelCodes": [
+    "GT-I8260",
+    "GT-I8262",
+    "GT-I8262D"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.3\", 800 × 480",
+  "processor": "Qualcomm Snapdragon S4",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "1800 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.1",
+  "dimensions": "129.3 × 67.6 × 8.95 mm",
+  "weight": "124 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-core?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i8262-gt-i8262d-galaxy-core-duos.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8260, GT-I8262, GT-I8262D",
+  "updated": "2026-12-12"
+}

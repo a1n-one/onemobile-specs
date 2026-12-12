@@ -1,0 +1,59 @@
+{
+  "id": "samsung/galaxy-core-prime",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Core Prime",
+  "modelCodes": [
+    "SM-G360AZ",
+    "SM-G360BT",
+    "SM-G360F",
+    "SM-G360FY",
+    "SM-G360G",
+    "SM-G360GY",
+    "SM-G360H",
+    "SM-G360HU",
+    "SM-G360M",
+    "SM-G360P",
+    "SM-G360R6",
+    "SM-G360T",
+    "SM-G360T1",
+    "SM-G360V"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.5\", 800 × 480",
+  "processor": "Snapdragon 410",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "140 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/samsung-sm-g360gy-galaxy-core-prime-td-lte-samsung-g360.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G360F",
+  "updated": "2026-12-12"
+}

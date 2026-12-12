@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-trend-ii",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Trend II",
+  "modelCodes": [
+    "GT-S7572",
+    "GT-S7898",
+    "GT-S7898I"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.97\", 800 × 480",
+  "processor": null,
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "127.6 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-sch-i739-galaxy-trend-ii.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S7572, GT-S7898, GT-S7898I",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "samsung/galaxy-j5-prime-2016",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J5 Prime (2016)",
+  "modelCodes": [
+    "SM-G570F",
+    "SM-G570M",
+    "SM-G570Y"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\", 1280 × 720",
+  "processor": "Samsung Exynos 7 Quad 7570",
+  "ram": "2 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": "13 MP",
+  "battery": "2400 mAh",
+  "charging": null,
+  "androidVersion": "Android 6",
+  "dimensions": "142.8 × 69.5 × 8.1 mm",
+  "weight": "143 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 b/g/n · Bluetooth 4.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "connectivity": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/galaxy-j5-prime/samsung-galaxy-j5-prime-2gb-32gb-4g-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G570F",
+  "updated": "2026-12-12"
+}

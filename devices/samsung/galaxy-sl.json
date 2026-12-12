@@ -1,0 +1,45 @@
+{
+  "id": "samsung/galaxy-sl",
+  "manufacturer": "Samsung",
+  "model": "Galaxy SL",
+  "modelCodes": [
+    "GT-I9003",
+    "GT-I9003L"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.97\", 800 × 480",
+  "processor": "Ti Omap 3630",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1650 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "131 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/samsung-gt-i9003-galaxy-sl.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9003, GT-I9003L",
+  "updated": "2026-12-12"
+}

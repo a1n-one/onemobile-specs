@@ -1,0 +1,44 @@
+{
+  "id": "samsung/gt-i7110",
+  "manufacturer": "Samsung",
+  "model": "GT-I7110",
+  "modelCodes": [
+    "GT-I7110"
+  ],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.6\", 320 × 240",
+  "processor": "Ti Omap 2430",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "125 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2008/samsung-gt-i7110.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I7110",
+  "updated": "2026-12-12"
+}

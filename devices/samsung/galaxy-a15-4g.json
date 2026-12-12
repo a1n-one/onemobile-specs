@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-a15-4g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A15 4G",
+  "modelCodes": [
+    "SM-A155F",
+    "SM-A155M",
+    "SM-A155N"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.45\", 2340 × 1080",
+  "processor": "Helio G99",
+  "ram": "4 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "200 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/samsung-sm-a155f-dsn-galaxy-a15-4g-2024-standard-edition-global-dual-sim-td-lte-128gb-samsung-a155.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A155F",
+  "updated": "2026-12-12"
+}

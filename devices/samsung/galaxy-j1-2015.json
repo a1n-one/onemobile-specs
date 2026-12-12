@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-j1-2015",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J1 (2015)",
+  "modelCodes": [
+    "SM-J100F",
+    "SM-J100FN",
+    "SM-J100H",
+    "SM-J100M",
+    "SM-J100VPP",
+    "SM-J100X"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.3\", 800 × 480",
+  "processor": "Marvell Armada Pxa1908",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1850 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "123 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/samsung-sm-j100m-galaxy-j1-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J100F, SM-J100FN",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-pocket-galaxy-y-lite",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Pocket / Galaxy Y Lite",
+  "modelCodes": [
+    "GT-S5301",
+    "GT-S5302",
+    "GT-S5302B"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "2.8\", 320 × 240",
+  "processor": "Broadcom Bcm21553",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "103 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-s5302-galaxy-pocket-duos-galaxy-y-duos-lite.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S5301, GT-S5302, GT-S5302B",
+  "updated": "2026-12-12"
+}

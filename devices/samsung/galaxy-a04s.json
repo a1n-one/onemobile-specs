@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-a04s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A04s",
+  "modelCodes": [
+    "SM-A047F",
+    "SM-A047M",
+    "SM-A047X"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\", 1600 × 720",
+  "processor": "Exynos 850",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "50.1 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 12",
+  "dimensions": "164.7 × 76.7 × 9.1 mm",
+  "weight": "195 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04s?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-a04s-2022-premium-edition/sm-a047m-ds-galaxy-a04s-2022-premium-edition-dual-sim-td-lte-latam-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A047F",
+  "updated": "2026-12-12"
+}

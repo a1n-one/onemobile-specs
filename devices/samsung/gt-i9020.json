@@ -1,0 +1,45 @@
+{
+  "id": "samsung/gt-i9020",
+  "manufacturer": "Samsung",
+  "model": "GT-I9020",
+  "modelCodes": [
+    "GT-I9020A",
+    "GT-I9020T"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.97\", 800 × 480",
+  "processor": "Samsung Exynos 3 Single 3110 S5Pc111",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "129 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/samsung-gt-i9020a-nexus-s-samsung-soju.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9020A, GT-I9020T",
+  "updated": "2026-12-12"
+}

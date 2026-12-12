@@ -1,0 +1,40 @@
+{
+  "id": "samsung/sgh-x660",
+  "manufacturer": "Samsung",
+  "model": "SGH-X660",
+  "modelCodes": [
+    "SGH-X660"
+  ],
+  "releaseYear": 2005,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2005/samsung-sgh-x660.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-X660",
+  "updated": "2026-12-12"
+}

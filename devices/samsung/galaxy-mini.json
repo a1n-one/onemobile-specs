@@ -1,0 +1,56 @@
+{
+  "id": "samsung/galaxy-mini",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Mini",
+  "modelCodes": [
+    "GT-S5578"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.14\", 320 × 240",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": "Android 2.2",
+  "dimensions": "110.4 × 60.6 × 12.1 mm",
+  "weight": "106.6 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-mini?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/samsung-sgh-t499-dart-samsung-tass.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S5578",
+  "updated": "2026-12-12"
+}

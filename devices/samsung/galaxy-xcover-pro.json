@@ -1,0 +1,70 @@
+{
+  "id": "samsung/galaxy-xcover-pro",
+  "manufacturer": "Samsung",
+  "model": "Galaxy XCover Pro",
+  "modelCodes": [
+    "SM-G715A",
+    "SM-G715FN",
+    "SM-G715U",
+    "SM-G715U1",
+    "SM-G715V",
+    "SM-G715W"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\", 2340 × 1080",
+  "processor": "Exynos 9611",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "24.8 MP",
+  "battery": "4050 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 10.0",
+  "dimensions": "159.9 × 76.7 × 9.94 mm",
+  "weight": "218 g",
+  "ipRating": "IP68",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_xcover_pro?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-g715fn-galaxy-xcover-pro-2020-global-td-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G715FN",
+  "updated": "2026-12-12"
+}

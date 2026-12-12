@@ -1,0 +1,58 @@
+{
+  "id": "samsung/galaxy-w",
+  "manufacturer": "Samsung",
+  "model": "Galaxy W",
+  "modelCodes": [
+    "GT-I8150",
+    "GT-I8150B",
+    "GT-I8150T"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.7\", 800 × 480",
+  "processor": "Qualcomm Snapdragon S2",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1350 mAh",
+  "charging": null,
+  "androidVersion": "Android 2.3",
+  "dimensions": "113.5 × 65.99 × 9.97 mm",
+  "weight": "112 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-w?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/samsung-gt-i8150-galaxy-w-samsung-ancora.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8150, GT-I8150B, GT-I8150T",
+  "updated": "2026-12-12"
+}

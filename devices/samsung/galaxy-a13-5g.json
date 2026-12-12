@@ -1,0 +1,57 @@
+{
+  "id": "samsung/galaxy-a13-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A13 5G",
+  "modelCodes": [
+    "SM-A136A",
+    "SM-A136B",
+    "SM-A136M",
+    "SM-A136R4",
+    "SM-A136S",
+    "SM-A136T",
+    "SM-A136U",
+    "SM-A136U1",
+    "SM-A136W"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.52\", 1600 × 720",
+  "processor": "Dimensity 700",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "50.3 MP",
+  "battery": "5000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 11",
+  "dimensions": null,
+  "weight": "195 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/sm-a136u1-galaxy-a13-5g-2021-td-lte-us-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A136B",
+  "updated": "2026-12-12"
+}

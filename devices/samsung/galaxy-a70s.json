@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-a70s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A70s",
+  "modelCodes": [
+    "SM-A707F"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\", 2400 × 1080",
+  "processor": "Snapdragon 675",
+  "ram": "6 GB",
+  "storage": "128 GB",
+  "camera": "64.4 MP",
+  "battery": "4500 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "187 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a707f-dsm-galaxy-a70s-2019-standard-edition-global-dual-sim-td-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A707F",
+  "updated": "2026-12-12"
+}

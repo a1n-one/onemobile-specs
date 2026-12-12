@@ -1,0 +1,56 @@
+{
+  "id": "samsung/galaxy-s-plus-galaxy-s-edition",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S Plus / Galaxy S Edition",
+  "modelCodes": [
+    "GT-I9001"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.97\", 800 × 480",
+  "processor": "Qualcomm Snapdragon S2",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1650 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "119 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Metallic Black",
+    "Ceramic White"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "weight",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "Samsung (offiziell)",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s-plus?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/samsung-gt-i9001-galaxy-s-plus-galaxy-s-2011-edition.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9001",
+  "updated": "2026-12-12"
+}

@@ -356,6 +356,16 @@ def build(tech_root, out_root):
     global LAST_SAMSUNG
     LAST_SAMSUNG = s_index
     index += [{k: v for k, v in x.items() if not k.startswith("_")} for x in s_index]
+    # alle übrigen in Europa verkauften Samsung-Handys
+    from build_samsung import load as load_samsung
+    from build_samsung_eu import write_all as write_samsung_eu, norm_model
+    from wiki_samsung import SAMSUNG
+    covered = set()
+    for x in s_index:
+        covered |= set(x["modelCodes"])
+    eu_index, eu_conf = write_samsung_eu(load_samsung(tech_root), out_root, covered, {norm_model(m["name"]) for m in SAMSUNG})
+    index += eu_index
+    all_conflicts += eu_conf
     all_conflicts += s_conf
     index.sort(key=lambda x: (x["manufacturer"], x["releaseYear"] or 0, x["model"]))
     idx = {"schemaVersion": SCHEMA_VERSION, "version": today.replace("-", "."), "updated": today,

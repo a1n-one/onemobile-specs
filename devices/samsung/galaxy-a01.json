@@ -1,0 +1,69 @@
+{
+  "id": "samsung/galaxy-a01",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A01",
+  "modelCodes": [
+    "SM-A015A",
+    "SM-A015AZ",
+    "SM-A015F",
+    "SM-A015G",
+    "SM-A015M",
+    "SM-A015T1",
+    "SM-A015U",
+    "SM-A015U1",
+    "SM-A015V"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.7\", 1520 × 720",
+  "processor": "Snapdragon 439",
+  "ram": null,
+  "storage": null,
+  "camera": "13 MP",
+  "battery": "3000 mAh",
+  "charging": "10 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "149 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Black",
+    "Blue",
+    "Red"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "display",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a01?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-a015m-galaxy-a01-2019-lte-latam.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A015F",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-a8-2015",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A8 (2015)",
+  "modelCodes": [
+    "SM-A800F",
+    "SM-A800IZ",
+    "SM-A800J",
+    "SM-A800S",
+    "SM-A800YZ"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.68\", 1920 × 1080",
+  "processor": "Samsung Exynos 5 Octa 5430",
+  "ram": "2 GB",
+  "storage": "32 GB",
+  "camera": null,
+  "battery": "3050 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "151 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/samsung-sm-a800s-galaxy-a8-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A800F",
+  "updated": "2026-12-12"
+}

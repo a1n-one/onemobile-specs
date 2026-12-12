@@ -1,0 +1,69 @@
+{
+  "id": "samsung/galaxy-a10",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A10",
+  "modelCodes": [
+    "SM-A105F",
+    "SM-A105FN",
+    "SM-A105G",
+    "SM-A105M",
+    "SM-A105N"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.2\", 1520 × 720",
+  "processor": "Samsung Exynos 7 Octa 7884",
+  "ram": "2 GB",
+  "storage": "32 GB",
+  "camera": "13 MP",
+  "battery": "3400 mAh",
+  "charging": null,
+  "androidVersion": "Android 9.0",
+  "dimensions": null,
+  "weight": "168 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Black",
+    "Blue",
+    "Red"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "androidVersion",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a10?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/galaxy-a10-2019/sm-a105m-ds-galaxy-a10-2019-dual-sim-lte-a-latam-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A105F, SM-A105FN",
+  "updated": "2026-12-12"
+}

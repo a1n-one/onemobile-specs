@@ -1,0 +1,73 @@
+{
+  "id": "samsung/galaxy-a71-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A71 5G",
+  "modelCodes": [
+    "SM-A716A",
+    "SM-A716B",
+    "SM-A716P",
+    "SM-A716R4",
+    "SM-A716S",
+    "SM-A716T",
+    "SM-A716U",
+    "SM-A716U1",
+    "SM-A716V"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\", 2400 × 1080",
+  "processor": "Snapdragon 765G",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": "63.7 MP",
+  "battery": "4500 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "185 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Prism Cube Black",
+    "Prism Cube Sliver",
+    "Prism Cube Blue"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a71_5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-a716u1-galaxy-a71-5g-td-lte-us.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A716B",
+  "updated": "2026-12-12"
+}

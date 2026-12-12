@@ -1,0 +1,53 @@
+{
+  "id": "samsung/galaxy-a6-plus-2018",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A6+ (2018)",
+  "modelCodes": [
+    "SM-A605F",
+    "SM-A605FN",
+    "SM-A605G",
+    "SM-A605GN",
+    "SM-A605K",
+    "SM-A605XC"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.05\", 2220 × 1080",
+  "processor": "Snapdragon 450",
+  "ram": "4 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "15.9 MP",
+  "battery": "3500 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "191 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/sm-a605g-ds-galaxy-a6-2018-duos-td-lte-apac-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A605F, SM-A605FN",
+  "updated": "2026-12-12"
+}

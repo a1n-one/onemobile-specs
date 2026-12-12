@@ -1,0 +1,42 @@
+{
+  "id": "samsung/sgh-m310",
+  "manufacturer": "Samsung",
+  "model": "SGH-M310",
+  "modelCodes": [
+    "SGH-M310"
+  ],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "87 × 45 × 19 mm",
+  "weight": "87 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2008/samsung-sgh-m310.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-M310",
+  "updated": "2026-12-12"
+}

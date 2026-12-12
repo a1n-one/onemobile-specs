@@ -1,0 +1,66 @@
+{
+  "id": "samsung/galaxy-y",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Y",
+  "modelCodes": [
+    "GT-S5360",
+    "GT-S5360B",
+    "GT-S5360L",
+    "GT-S5360T",
+    "GT-S5363",
+    "GT-S5368",
+    "GT-S5369",
+    "GT-S6102",
+    "GT-S6102B",
+    "GT-S6102E"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3\", 320 × 240",
+  "processor": "Broadcom Bcm21553",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": "Android 2.3",
+  "dimensions": "104 × 58 × 11.5 mm",
+  "weight": "97.5 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-y?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-s6102-galaxy-y-duos.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S5360, GT-S5360B, GT-S5360L, GT-S5360T, GT-S5363, GT-S5368, GT-S5369, GT-S6102",
+  "updated": "2026-12-12"
+}

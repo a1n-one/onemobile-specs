@@ -1,0 +1,45 @@
+{
+  "id": "samsung/gt-c6625",
+  "manufacturer": "Samsung",
+  "model": "GT-C6625",
+  "modelCodes": [
+    "GT-C6625",
+    "GT-C6625V"
+  ],
+  "releaseYear": 2009,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.6\", 320 × 240",
+  "processor": "Stmicroelectronics Nomadik Stn8810",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1300 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "107.7 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2009/samsung-gt-c6625v.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-C6625, GT-C6625V",
+  "updated": "2026-12-12"
+}

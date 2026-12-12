@@ -1,0 +1,40 @@
+{
+  "id": "samsung/sgh-x636",
+  "manufacturer": "Samsung",
+  "model": "SGH-X636",
+  "modelCodes": [
+    "SGH-X636"
+  ],
+  "releaseYear": 2006,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2006/samsung-sgh-x636.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-X636",
+  "updated": "2026-12-12"
+}

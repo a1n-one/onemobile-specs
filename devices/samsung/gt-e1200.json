@@ -1,0 +1,44 @@
+{
+  "id": "samsung/gt-e1200",
+  "manufacturer": "Samsung",
+  "model": "GT-E1200",
+  "modelCodes": [
+    "GT-E1200",
+    "GT-E1200I",
+    "GT-E1200R"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "800 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "65.1 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2011/samsung-gt-e1200.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-E1200, GT-E1200I, GT-E1200R",
+  "updated": "2026-12-12"
+}

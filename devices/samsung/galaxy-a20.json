@@ -1,0 +1,77 @@
+{
+  "id": "samsung/galaxy-a20",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A20",
+  "modelCodes": [
+    "SM-A205F",
+    "SM-A205G",
+    "SM-A205GN",
+    "SM-A205P",
+    "SM-A205R4",
+    "SM-A205S",
+    "SM-A205T",
+    "SM-A205U",
+    "SM-A205U1",
+    "SM-A205V",
+    "SM-A205W"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.4\", 1560 × 720",
+  "processor": "Samsung Exynos 7 Octa 7884",
+  "ram": "3 GB",
+  "storage": "32 GB",
+  "camera": "13 MP",
+  "battery": "4000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 9.0",
+  "dimensions": null,
+  "weight": "169 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Black",
+    "Deep Blue",
+    "Red",
+    "Coral Orange"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "androidVersion",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a20?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a205u-galaxy-a20-2019-td-lte-us-sm-a205t.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A205F",
+  "updated": "2026-12-12"
+}

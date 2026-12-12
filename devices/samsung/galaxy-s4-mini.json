@@ -1,0 +1,70 @@
+{
+  "id": "samsung/galaxy-s4-mini",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S4 Mini",
+  "modelCodes": [
+    "GT-I9190",
+    "GT-I9192",
+    "GT-I9192I",
+    "GT-I9195",
+    "GT-I9195F3",
+    "GT-I9195I",
+    "GT-I9195L",
+    "GT-I9195T",
+    "GT-I9195X",
+    "GT-I9197",
+    "GT-I9197X",
+    "GT-I9197Z",
+    "GT-I9198"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.3\", 960 × 540",
+  "processor": "Snapdragon 400",
+  "ram": null,
+  "storage": "8 GB / 16 GB",
+  "camera": null,
+  "battery": "1900 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.2",
+  "dimensions": "124.6 × 61.3 × 8.94 mm",
+  "weight": "107 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s4-mini?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i9197-galaxy-s4-mini-td-lte-samsung-serrano.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9190, GT-I9192, GT-I9192I, GT-I9195, GT-I9195F3, GT-I9195I, GT-I9195L, GT-I9195T",
+  "updated": "2026-12-12"
+}

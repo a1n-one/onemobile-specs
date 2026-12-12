@@ -1,0 +1,58 @@
+{
+  "id": "samsung/galaxy-a02s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A02s",
+  "modelCodes": [
+    "SM-A025A",
+    "SM-A025AZ",
+    "SM-A025F",
+    "SM-A025G",
+    "SM-A025M",
+    "SM-A025R4",
+    "SM-A025T",
+    "SM-A025U",
+    "SM-A025U1",
+    "SM-A025V"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\", 1600 × 720",
+  "processor": "Snapdragon 450",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "5000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "196 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-a025f-ds-galaxy-a02s-2020-global-dual-sim-td-lte-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A025F",
+  "updated": "2026-12-12"
+}

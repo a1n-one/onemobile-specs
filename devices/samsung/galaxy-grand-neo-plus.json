@@ -1,0 +1,54 @@
+{
+  "id": "samsung/galaxy-grand-neo-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Grand Neo+",
+  "modelCodes": [
+    "GT-I9060",
+    "GT-I9060C",
+    "GT-I9060I",
+    "GT-I9060L",
+    "GT-I9060M",
+    "GT-I9082",
+    "GT-I9082C",
+    "GT-I9082I",
+    "GT-I9082L"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.01\", 800 × 480",
+  "processor": "Broadcom Bcm23550",
+  "ram": "1 GB",
+  "storage": "8 GB / 16 GB",
+  "camera": null,
+  "battery": "2100 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "163 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i9082c-galaxy-grand-neo-duos-samsung-baffin.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9060, GT-I9060C, GT-I9060I, GT-I9060L, GT-I9060M, GT-I9082, GT-I9082C, GT-I9082I",
+  "updated": "2026-12-12"
+}

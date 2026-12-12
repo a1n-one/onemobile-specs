@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-m02s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M02s",
+  "modelCodes": [
+    "SM-M025F"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.52\", 1600 × 720",
+  "processor": "Snapdragon 450",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "196 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-m025f-ds-galaxy-m02s-2021-global-dual-sim-td-lte-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M025F",
+  "updated": "2026-12-12"
+}

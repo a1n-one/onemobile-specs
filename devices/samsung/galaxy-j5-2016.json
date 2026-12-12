@@ -1,0 +1,56 @@
+{
+  "id": "samsung/galaxy-j5-2016",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J5 (2016)",
+  "modelCodes": [
+    "SM-J510F",
+    "SM-J510FN",
+    "SM-J510FQ",
+    "SM-J510G",
+    "SM-J510GN",
+    "SM-J510H",
+    "SM-J510K",
+    "SM-J510L",
+    "SM-J510MN",
+    "SM-J510S",
+    "SM-J510UN"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.19\", 1280 × 720",
+  "processor": "Snapdragon 410",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "3100 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "155.4 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/samsung-sm-j510l-galaxy-j5-2016-4g-lte-samsung-j510.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J510F, SM-J510FN",
+  "updated": "2026-12-12"
+}

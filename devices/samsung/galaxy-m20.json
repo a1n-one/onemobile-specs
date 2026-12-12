@@ -1,0 +1,53 @@
+{
+  "id": "samsung/galaxy-m20",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M20",
+  "modelCodes": [
+    "SM-M205F",
+    "SM-M205FN",
+    "SM-M205G",
+    "SM-M205M",
+    "SM-M205N"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\", 2340 × 1080",
+  "processor": "Exynos 7904",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "5000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "186 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-m205f-ds-galaxy-m20-duos-global-td-lte-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M205F, SM-M205FN",
+  "updated": "2026-12-12"
+}

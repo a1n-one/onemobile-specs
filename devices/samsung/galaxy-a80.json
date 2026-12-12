@@ -1,0 +1,66 @@
+{
+  "id": "samsung/galaxy-a80",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A80",
+  "modelCodes": [
+    "SM-A805F",
+    "SM-A805N"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\", 2400 × 1080",
+  "processor": "Snapdragon 730",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": "48 MP",
+  "battery": "3700 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 9.0",
+  "dimensions": null,
+  "weight": "220 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Phantom Black",
+    "Angel Gold",
+    "Ghost White"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "battery",
+    "display",
+    "androidVersion",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a80?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a805f-galaxy-a80-2019-global-td-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A805F",
+  "updated": "2026-12-12"
+}

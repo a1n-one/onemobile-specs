@@ -1,0 +1,58 @@
+{
+  "id": "samsung/galaxy-premier",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Premier",
+  "modelCodes": [
+    "GT-I9260",
+    "GT-I9268"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.65\", 1280 × 720",
+  "processor": "Ti Omap 4470",
+  "ram": "1 GB",
+  "storage": "8 GB / 16 GB",
+  "camera": null,
+  "battery": "2100 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "134.2 × 68.02 × 8.99 mm",
+  "weight": "130 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-premier?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i9260-galaxy-premier-16gb-samsung-superior.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9260, GT-I9268",
+  "updated": "2026-12-12"
+}

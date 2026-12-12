@@ -1,0 +1,71 @@
+{
+  "id": "samsung/galaxy-a6-2018",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A6 (2018)",
+  "modelCodes": [
+    "SM-A600A",
+    "SM-A600AZ",
+    "SM-A600F",
+    "SM-A600FN",
+    "SM-A600FZ",
+    "SM-A600G",
+    "SM-A600N",
+    "SM-A600P",
+    "SM-A600T",
+    "SM-A600U",
+    "SM-A600X"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.6\", 1480 × 720",
+  "processor": "Samsung Exynos 7 Octa 7870",
+  "ram": "4 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "15.9 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": "Android 8.0",
+  "dimensions": "149.9 × 70.8 × 7.7 mm",
+  "weight": "162 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a6?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/galaxy-a6-2018/sm-a600a-galaxy-a6-2018-lte-us.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A600F, SM-A600FN",
+  "updated": "2026-12-12"
+}

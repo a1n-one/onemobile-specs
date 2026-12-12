@@ -1,0 +1,44 @@
+{
+  "id": "samsung/gt-c6620",
+  "manufacturer": "Samsung",
+  "model": "GT-C6620",
+  "modelCodes": [
+    "GT-C6620"
+  ],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.4\", 320 × 240",
+  "processor": "Stmicroelectronics Nomadik Stn8810",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "108.8 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2008/samsung-gt-c6620.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-C6620",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "samsung/galaxy-a07-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A07 5G",
+  "modelCodes": [
+    "SM-A076B",
+    "SM-A076E",
+    "SM-A076M",
+    "SM-A076X"
+  ],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\", 1600 × 720",
+  "processor": "Dimensity 6300",
+  "ram": "4 GB / 6 GB / 8 GB",
+  "storage": "64 GB / 128 GB / 256 GB",
+  "camera": null,
+  "battery": "6000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "167.4 × 77.4 × 8.2 mm",
+  "weight": "199 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a07-5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/samsung-sm-a076e-ds-galaxy-a07-5g-2026-premium-edition-dual-sim-td-lte-mea-128gb-samsung-a076.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A076B",
+  "updated": "2026-12-12"
+}

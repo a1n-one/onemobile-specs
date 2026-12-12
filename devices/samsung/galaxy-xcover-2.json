@@ -1,0 +1,61 @@
+{
+  "id": "samsung/galaxy-xcover-2",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Xcover 2",
+  "modelCodes": [
+    "GT-S7710",
+    "GT-S7710L"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4\", 800 × 480",
+  "processor": "Novathor U8420",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1700 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.1",
+  "dimensions": "130.5 × 67.7 × 12 mm",
+  "weight": "148.5 g",
+  "ipRating": "IP67",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-xcover-2?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-s7710-galaxy-xcover-2.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S7710, GT-S7710L",
+  "updated": "2026-12-12"
+}

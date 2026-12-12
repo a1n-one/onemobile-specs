@@ -1,0 +1,72 @@
+{
+  "id": "samsung/galaxy-a70",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A70",
+  "modelCodes": [
+    "SM-A705F",
+    "SM-A705FN",
+    "SM-A705GM",
+    "SM-A705MN",
+    "SM-A705U",
+    "SM-A705W",
+    "SM-A705YN"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\", 2400 × 1080",
+  "processor": "Snapdragon 675",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": "32 MP",
+  "battery": "4500 mAh",
+  "charging": "25 W Kabel",
+  "androidVersion": "Android 9.0",
+  "dimensions": null,
+  "weight": "183 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Black",
+    "Blue",
+    "Coral",
+    "White"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "battery",
+    "display",
+    "androidVersion",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a70?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a705mn-ds-galaxy-a70-2019-dual-sim-td-lte-apac-am-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A705F, SM-A705FN",
+  "updated": "2026-12-12"
+}

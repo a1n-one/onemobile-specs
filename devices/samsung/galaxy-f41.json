@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-f41",
+  "manufacturer": "Samsung",
+  "model": "Galaxy F41",
+  "modelCodes": [
+    "SM-F415F"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.38\", 2340 × 1080",
+  "processor": "Exynos 9611",
+  "ram": "6 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "64.4 MP",
+  "battery": "6000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "191 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-f415f-ds-galaxy-m21s-2020-global-dual-sim-td-lte-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-F415F",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "samsung/galaxy-a5-2017",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A5 (2017)",
+  "modelCodes": [
+    "SM-A520F",
+    "SM-A520K",
+    "SM-A520L",
+    "SM-A520S",
+    "SM-A520W",
+    "SM-A520X"
+  ],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.2\", 1920 × 1080",
+  "processor": "Exynos 7880",
+  "ram": "3 GB",
+  "storage": "16 GB / 32 GB / 64 GB",
+  "camera": "16 MP",
+  "battery": "3000 mAh",
+  "charging": "18 W Kabel",
+  "androidVersion": "Android 6",
+  "dimensions": "146.1 × 71.4 × 7.9 mm",
+  "weight": "157 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2017/galaxy-a5/samsung-galaxy-a5-3gb-64gb-4g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A520F",
+  "updated": "2026-12-12"
+}

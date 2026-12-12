@@ -1,0 +1,45 @@
+{
+  "id": "samsung/galaxy-s-ii-4g-au",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S II 4G AU",
+  "modelCodes": [
+    "GT-I9210",
+    "GT-I9210T"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.52\", 800 × 480",
+  "processor": "Qualcomm Snapdragon S3",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1850 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "132 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-i9210-galaxy-s-ii-lte-eu-samsung-celox.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9210, GT-I9210T",
+  "updated": "2026-12-12"
+}

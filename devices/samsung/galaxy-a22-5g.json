@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-a22-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A22 5G",
+  "modelCodes": [
+    "SM-A226B",
+    "SM-A226BR",
+    "SM-A226L"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.6\", 2408 × 1080",
+  "processor": "Dimensity 700",
+  "ram": "4 GB / 8 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "48 MP",
+  "battery": "5000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 11",
+  "dimensions": "167.2 × 76.4 × 9 mm",
+  "weight": "203 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a22_5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-a226b-dsn-galaxy-a22-5g-2021-global-dual-sim-td-lte-64gb-galaxy-a22s.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A226B",
+  "updated": "2026-12-12"
+}

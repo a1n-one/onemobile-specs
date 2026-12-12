@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-j7-duo-am",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J7 Duo AM",
+  "modelCodes": [
+    "SM-J720F",
+    "SM-J720M"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.49\", 1280 × 720",
+  "processor": "Samsung Exynos 7 Octa 7884",
+  "ram": "3 GB",
+  "storage": "32 GB",
+  "camera": "12.8 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "174 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/sm-j720f-ds-galaxy-j7-duo-dual-sim-td-lte-in.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J720F",
+  "updated": "2026-12-12"
+}

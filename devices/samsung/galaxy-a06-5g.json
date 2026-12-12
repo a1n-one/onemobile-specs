@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-a06-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A06 5G",
+  "modelCodes": [
+    "SM-A066B",
+    "SM-A066E",
+    "SM-A066M"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.74\", 1600 × 720",
+  "processor": "Dimensity 6300",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "191 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/samsung-sm-a066e-ds-galaxy-a06-5g-2025-standard-edition-dual-sim-td-lte-mea-64gb-samsung-a066.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A066B",
+  "updated": "2026-12-12"
+}

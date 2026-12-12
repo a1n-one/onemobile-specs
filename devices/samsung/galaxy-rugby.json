@@ -1,0 +1,47 @@
+{
+  "id": "samsung/galaxy-rugby",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Rugby",
+  "modelCodes": [
+    "GT-S5690",
+    "GT-S5690L",
+    "GT-S5690M",
+    "GT-S5690R"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.65\", 480 × 320",
+  "processor": "Marvell Pxa968",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "135.5 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-s5690m-galaxy-rugby.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S5690, GT-S5690L, GT-S5690M, GT-S5690R",
+  "updated": "2026-12-12"
+}

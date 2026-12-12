@@ -1,0 +1,60 @@
+{
+  "id": "samsung/galaxy-nexus-prime",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Nexus / Prime",
+  "modelCodes": [
+    "GT-I9250",
+    "GT-I9250M"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.65\", 1280 × 720",
+  "processor": "Ti Omap 4460",
+  "ram": null,
+  "storage": "16 GB / 32 GB",
+  "camera": null,
+  "battery": "1750 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.0",
+  "dimensions": "135.5 × 67.94 × 8.94 mm",
+  "weight": "135 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-nexus?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-i9250m-galaxy-nexus-samsung-yakju.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9250, GT-I9250M",
+  "updated": "2026-12-12"
+}

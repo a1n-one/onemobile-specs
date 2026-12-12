@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-j7-neo",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J7 Neo",
+  "modelCodes": [
+    "SM-J701F",
+    "SM-J701M",
+    "SM-J701MT"
+  ],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.49\", 1920 × 1080",
+  "processor": "Samsung Exynos 7 Octa 7870",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": "12.8 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": "Android 7",
+  "dimensions": null,
+  "weight": "170 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2017/sm-j701mt-galaxy-j7-neo-2017-hd-tv-duos-lte-a-latam.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J701F",
+  "updated": "2026-12-12"
+}

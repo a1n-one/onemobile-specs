@@ -1,0 +1,43 @@
+{
+  "id": "samsung/gt-s5230",
+  "manufacturer": "Samsung",
+  "model": "GT-S5230",
+  "modelCodes": [
+    "GT-S5230"
+  ],
+  "releaseYear": 2009,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "104 × 53 × 11.9 mm",
+  "weight": "93.5 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2009/samsung-gt-s5230.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S5230",
+  "updated": "2026-12-12"
+}

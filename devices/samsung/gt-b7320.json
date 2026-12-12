@@ -1,0 +1,45 @@
+{
+  "id": "samsung/gt-b7320",
+  "manufacturer": "Samsung",
+  "model": "GT-B7320",
+  "modelCodes": [
+    "GT-B7320",
+    "GT-B7320L"
+  ],
+  "releaseYear": 2009,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.4\", 320 × 240",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1480 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "101 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2009/samsung-gt-b7320l-omniapro.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-B7320, GT-B7320L",
+  "updated": "2026-12-12"
+}

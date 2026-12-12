@@ -1,0 +1,52 @@
+{
+  "id": "samsung/galaxy-j7-2015",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J7 (2015)",
+  "modelCodes": [
+    "SM-J700F",
+    "SM-J700H",
+    "SM-J700K",
+    "SM-J700M",
+    "SM-J700P",
+    "SM-J700T",
+    "SM-J700T1"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.5\", 1280 × 720",
+  "processor": "Samsung Exynos 7 Octa 7580",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "171 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/samsung-sm-j700p-galaxy-j7-td-lte-us-samsung-j700.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J700F",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "samsung/galaxy-beam-halo",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Beam / Halo",
+  "modelCodes": [
+    "GT-I8520"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.7\", 800 × 480",
+  "processor": "Texas Instruments Omap 3440",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1800 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "156 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2010/samsung-gt-i8520-galaxy-beam-16gb-halo.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8520",
+  "updated": "2026-12-12"
+}

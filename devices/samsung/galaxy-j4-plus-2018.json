@@ -1,0 +1,62 @@
+{
+  "id": "samsung/galaxy-j4-plus-2018",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J4+ (2018)",
+  "modelCodes": [
+    "SM-J415F",
+    "SM-J415FN",
+    "SM-J415G",
+    "SM-J415GN",
+    "SM-J415N",
+    "SM-J415X"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6\", 1480 × 720",
+  "processor": "Snapdragon 425",
+  "ram": "2 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": "12.8 MP",
+  "battery": "3300 mAh",
+  "charging": null,
+  "androidVersion": "Android 8.1",
+  "dimensions": null,
+  "weight": "178 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_j4_plus?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/sm-j415gn-galaxy-j4-2018-td-lte-apac-16gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J415F, SM-J415FN",
+  "updated": "2026-12-12"
+}

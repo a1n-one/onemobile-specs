@@ -1,0 +1,44 @@
+{
+  "id": "samsung/omniapro-5-omnia-652",
+  "manufacturer": "Samsung",
+  "model": "OmniaPRO 5 / Omnia 652",
+  "modelCodes": [
+    "GT-B5620",
+    "GT-B6520"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.4\", 320 × 240",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "111 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2010/samsung-gt-b5620-omniapro-5-gt-b6520-omnia-652.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-B5620, GT-B6520",
+  "updated": "2026-12-12"
+}

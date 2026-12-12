@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-m10",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M10",
+  "modelCodes": [
+    "SM-M105F",
+    "SM-M105G",
+    "SM-M105M"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.22\", 1520 × 720",
+  "processor": "Samsung Exynos 7 Octa 7870",
+  "ram": "2 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": "13 MP",
+  "battery": "3400 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "163 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/galaxy-m10/sm-m105g-ds-galaxy-m10-duos-td-lte-emea-16gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M105F",
+  "updated": "2026-12-12"
+}

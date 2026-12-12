@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-alpha",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Alpha",
+  "modelCodes": [
+    "SM-G850A",
+    "SM-G850F",
+    "SM-G850K",
+    "SM-G850L",
+    "SM-G850S",
+    "SM-G850T"
+  ],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.7\", 1280 × 720",
+  "processor": "Samsung Exynos 5 Octa 5430",
+  "ram": "2 GB",
+  "storage": "32 GB",
+  "camera": null,
+  "battery": "1860 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.4",
+  "dimensions": "132.4 × 65.5 × 6.7 mm",
+  "weight": "115 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-alpha?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/samsung-sm-g850l-galaxy-alpha-lte-a.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G850F",
+  "updated": "2026-12-12"
+}

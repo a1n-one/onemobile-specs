@@ -1,0 +1,51 @@
+{
+  "id": "samsung/galaxy-xcover-fieldpro",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Xcover FieldPro",
+  "modelCodes": [
+    "SM-G889A",
+    "SM-G889F",
+    "SM-G889G",
+    "SM-G889YB"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.08\", 2560 × 1440",
+  "processor": "Exynos 9810",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "12 MP",
+  "battery": "4500 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "256 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-g889f-galaxy-xcover-fieldpro-global-dual-sim-td-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G889F",
+  "updated": "2026-12-12"
+}

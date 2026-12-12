@@ -1,0 +1,59 @@
+{
+  "id": "samsung/galaxy-a02",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A02",
+  "modelCodes": [
+    "SM-A022F",
+    "SM-A022G",
+    "SM-A022M"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\", 1600 × 720",
+  "processor": "MediaTek Mt6739",
+  "ram": "2 GB / 3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "206 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "battery",
+    "display"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a02?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/galaxy-a02-2021-standard-edition/sm-a022f-ds-galaxy-a02-2021-standard-edition-global-dual-sim-td-lte-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A022F",
+  "updated": "2026-12-12"
+}

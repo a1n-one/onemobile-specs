@@ -1,0 +1,58 @@
+{
+  "id": "samsung/galaxy-music",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Music",
+  "modelCodes": [
+    "GT-S6010",
+    "GT-S6010L",
+    "GT-S6012",
+    "GT-S6012B"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3\", 320 × 240",
+  "processor": "Broadcom Bcm21654",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1300 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "110.1 × 59 × 12.25 mm",
+  "weight": "106.9 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-music?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-s6012-galaxy-music-duos.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S6010, GT-S6010L, GT-S6012, GT-S6012B",
+  "updated": "2026-12-12"
+}

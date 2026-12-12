@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-m23-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M23 5G",
+  "modelCodes": [
+    "SM-M236B",
+    "SM-M236L",
+    "SM-M236Q"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.58\", 2408 × 1080",
+  "processor": "Snapdragon 750G",
+  "ram": "6 GB",
+  "storage": "128 GB",
+  "camera": "50.3 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 12",
+  "dimensions": null,
+  "weight": "198 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-buddy-2/sm-m236l-galaxy-buddy-2-5g-2022-standard-edition-td-lte-kr-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M236B",
+  "updated": "2026-12-12"
+}

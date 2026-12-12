@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-m70e-5g-m07",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M70e 5G / M07",
+  "modelCodes": [
+    "SM-M076B"
+  ],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.74\", 1600 × 720",
+  "processor": "Dimensity 6300",
+  "ram": "4 GB",
+  "storage": "128 GB",
+  "camera": null,
+  "battery": "6000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "199 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2026/samsung-sm-m076b-ds-galaxy-m70e-5g-2026-standard-edition-global-dual-sim-td-lte-128gb-m07-samsung-a076.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M076B",
+  "updated": "2026-12-12"
+}

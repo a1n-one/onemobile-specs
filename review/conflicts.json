@@ -35,6 +35,88 @@
     "techapiVariants": null
   },
   {
+    "id": "samsung/galaxy-a01",
+    "field": "ram",
+    "samsung": [
+      8
+    ],
+    "techapi": 2.0
+  },
+  {
+    "id": "samsung/galaxy-a01",
+    "field": "storage",
+    "samsung": [
+      128
+    ],
+    "techapi": [
+      16
+    ]
+  },
+  {
+    "id": "samsung/galaxy-a3-2016",
+    "field": "ram",
+    "samsung": [
+      1.5
+    ],
+    "techapi": 2
+  },
+  {
+    "id": "samsung/galaxy-a90-5g",
+    "field": "ram",
+    "samsung": [
+      8
+    ],
+    "techapi": 6.0
+  },
+  {
+    "id": "samsung/galaxy-beam",
+    "field": "ram",
+    "samsung": [
+      6
+    ],
+    "techapi": 1
+  },
+  {
+    "id": "samsung/galaxy-chat",
+    "field": "ram",
+    "samsung": [
+      4
+    ],
+    "techapi": 1
+  },
+  {
+    "id": "samsung/galaxy-mega-5-8",
+    "field": "ram",
+    "samsung": [
+      1.5
+    ],
+    "techapi": 2
+  },
+  {
+    "id": "samsung/galaxy-mega-6-3",
+    "field": "ram",
+    "samsung": [
+      1.5
+    ],
+    "techapi": 2
+  },
+  {
+    "id": "samsung/galaxy-s4-mini",
+    "field": "ram",
+    "samsung": [
+      1.5
+    ],
+    "techapi": 2
+  },
+  {
+    "id": "samsung/galaxy-s5-mini",
+    "field": "ram",
+    "samsung": [
+      1.5
+    ],
+    "techapi": 2
+  },
+  {
     "id": "samsung/galaxy-s",
     "field": "ram",
     "wikipedia": [

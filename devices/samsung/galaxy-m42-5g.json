@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-m42-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M42 5G",
+  "modelCodes": [
+    "SM-M426B"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.6\", 1600 × 720",
+  "processor": "Snapdragon 750G",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 11",
+  "dimensions": null,
+  "weight": "190 g",
+  "ipRating": null,
+  "connectivity": "Yes · Bluetooth Yes",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "connectivity": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/galaxy-m42-5g-8gb-ram-128gb/samsung-galaxy-m42-5g-8gb-ram-128gb-8gb-128gb-5g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M426B",
+  "updated": "2026-12-12"
+}

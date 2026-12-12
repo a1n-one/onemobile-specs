@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-a2-core-galaxy-gio",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A2 Core / Galaxy Gio",
+  "modelCodes": [
+    "SM-A260F",
+    "SM-A260G"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.98\", 960 × 540",
+  "processor": "Samsung Exynos 7 Octa 7870",
+  "ram": "1 GB",
+  "storage": "16 GB",
+  "camera": "5 MP",
+  "battery": "2600 mAh",
+  "charging": null,
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "150 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a260f-ds-galaxy-a2-core-2019-global-dual-sim-td-lte-galaxy-gio.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A260F",
+  "updated": "2026-12-12"
+}

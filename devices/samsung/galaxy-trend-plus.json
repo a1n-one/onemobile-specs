@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-trend-plus",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Trend Plus",
+  "modelCodes": [
+    "GT-S7580",
+    "GT-S7580E",
+    "GT-S7580L",
+    "GT-S7583T"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4\", 800 × 480",
+  "processor": "Broadcom Bcm21664",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "118 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-s7580-galaxy-trend-plus.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S7580, GT-S7580E, GT-S7580L, GT-S7583T",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "samsung/galaxy-star-trios",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Star Trios",
+  "modelCodes": [
+    "GT-S5283B"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.14\", 320 × 240",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1300 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "105 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-s5283b-galaxy-star-trios.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S5283B",
+  "updated": "2026-12-12"
+}

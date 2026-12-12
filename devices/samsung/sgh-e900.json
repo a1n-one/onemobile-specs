@@ -1,0 +1,42 @@
+{
+  "id": "samsung/sgh-e900",
+  "manufacturer": "Samsung",
+  "model": "SGH-E900",
+  "modelCodes": [
+    "SGH-E900"
+  ],
+  "releaseYear": 2006,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2\"",
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "93.6 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2006/samsung-sgh-e900.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-E900",
+  "updated": "2026-12-12"
+}

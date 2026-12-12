@@ -1,0 +1,45 @@
+{
+  "id": "samsung/gt-b7300",
+  "manufacturer": "Samsung",
+  "model": "GT-B7300",
+  "modelCodes": [
+    "GT-B7300",
+    "GT-B7300C"
+  ],
+  "releaseYear": 2009,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.99\", 400 × 240",
+  "processor": "Samsung S3C6410",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "109 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2009/samsung-gt-b7300-omnialite-samsung-buckingham.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-B7300, GT-B7300C",
+  "updated": "2026-12-12"
+}

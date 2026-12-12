@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-a05s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A05s",
+  "modelCodes": [
+    "SM-A057F",
+    "SM-A057G",
+    "SM-A057M"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.72\", 2400 × 1080",
+  "processor": "Snapdragon 680",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "195 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/samsung-sm-a057f-galaxy-a05s-2023-standard-edition-global-td-lte-128gb-samsung-a057.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A057F",
+  "updated": "2026-12-12"
+}

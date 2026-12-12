@@ -1,0 +1,52 @@
+{
+  "id": "samsung/galaxy-j1-2016",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J1 (2016)",
+  "modelCodes": [
+    "SM-J120A",
+    "SM-J120F",
+    "SM-J120FN",
+    "SM-J120G",
+    "SM-J120H",
+    "SM-J120M",
+    "SM-J120P"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.49\", 800 × 480",
+  "processor": "Samsung Exynos 3 Quad 3475",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2050 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "131 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/samsung-sm-j120f-ds-galaxy-j1-6-duos-4g-lte-galaxy-j1-2016.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J120F, SM-J120FN",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "samsung/gt-i7500",
+  "manufacturer": "Samsung",
+  "model": "GT-I7500",
+  "modelCodes": [
+    "GT-I7500",
+    "GT-I7500L"
+  ],
+  "releaseYear": 2009,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.19\", 480 × 320",
+  "processor": "Qualcomm Msm7200A",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "114 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2009/samsung-gt-i7500l-galaxy.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I7500, GT-I7500L",
+  "updated": "2026-12-12"
+}

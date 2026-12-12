@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-m15-prime-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M15 Prime 5G",
+  "modelCodes": [
+    "SM-M156B"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.45\", 2340 × 1080",
+  "processor": "Dimensity 6100 Plus",
+  "ram": "4 GB",
+  "storage": "128 GB",
+  "camera": null,
+  "battery": "6000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "217 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/samsung-sm-m156b-dsn-galaxy-m15-5g-2024-standard-edition-dual-sim-global-td-lte-128gb-samsung-m156.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M156B",
+  "updated": "2026-12-12"
+}

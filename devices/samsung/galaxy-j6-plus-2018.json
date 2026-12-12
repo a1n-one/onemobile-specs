@@ -1,0 +1,59 @@
+{
+  "id": "samsung/galaxy-j6-plus-2018",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J6+ (2018)",
+  "modelCodes": [
+    "SM-J610F",
+    "SM-J610FN",
+    "SM-J610G"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6\", 1480 × 720",
+  "processor": "Snapdragon 425",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "12.8 MP",
+  "battery": "3300 mAh",
+  "charging": null,
+  "androidVersion": "Android 8.1",
+  "dimensions": null,
+  "weight": "178 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_j6_plus?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/sm-j610fn-ds-galaxy-j6-2018-duos-td-lte-emea-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J610F, SM-J610FN",
+  "updated": "2026-12-12"
+}

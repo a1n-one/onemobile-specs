@@ -1,0 +1,48 @@
+{
+  "id": "samsung/omnia-ii-m8",
+  "manufacturer": "Samsung",
+  "model": "Omnia II / M8",
+  "modelCodes": [
+    "GT-I8000",
+    "GT-I8000H",
+    "GT-I8000L",
+    "GT-I8000T",
+    "GT-I8000U"
+  ],
+  "releaseYear": 2009,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.7\", 800 × 480",
+  "processor": "Samsung S3C6410",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "129 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2009/samsung-gt-i8000t-omnia-icon-m8-8gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8000, GT-I8000H, GT-I8000L, GT-I8000T, GT-I8000U",
+  "updated": "2026-12-12"
+}

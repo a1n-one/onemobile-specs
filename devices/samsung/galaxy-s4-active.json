@@ -1,0 +1,61 @@
+{
+  "id": "samsung/galaxy-s4-active",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S4 Active",
+  "modelCodes": [
+    "GT-I9295"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\", 1920 × 1080",
+  "processor": "Snapdragon 600",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "2600 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.2",
+  "dimensions": "139.7 × 71.3 × 9.1 mm",
+  "weight": "153 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s4-active?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i9295-galaxy-s4-active-samsung-fortius.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9295",
+  "updated": "2026-12-12"
+}

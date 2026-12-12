@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-m32-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M32 5G",
+  "modelCodes": [
+    "SM-M326B"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\", 1600 × 720",
+  "processor": "Dimensity 720",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 11",
+  "dimensions": "164.2 × 76.1 × 9.1 mm",
+  "weight": "205 g",
+  "ipRating": null,
+  "connectivity": "Yes · Bluetooth Yes",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/galaxy-m32-5g/samsung-galaxy-m32-5g-8gb-128gb-5g.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M326B",
+  "updated": "2026-12-12"
+}

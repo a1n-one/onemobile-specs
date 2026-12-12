@@ -4,7 +4,7 @@
   "updated": "2026-12-12",
   "license": "CC BY-SA 4.0",
   "attribution": "Data from TechAPI (github.com/GetTechAPI/TechAPI) and Wikipedia",
-  "count": 152,
+  "count": 511,
   "devices": [
     {
       "id": "apple/iphone",
@@ -854,6 +854,110 @@
       "confirmedCount": 9
     },
     {
+      "id": "samsung/gt-c3750",
+      "manufacturer": "Samsung",
+      "model": "GT-C3750",
+      "modelCodes": [
+        "GT-C3750"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-c3750.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-e1050",
+      "manufacturer": "Samsung",
+      "model": "GT-E1050",
+      "modelCodes": [
+        "GT-E1050"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-e1050.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-e1150",
+      "manufacturer": "Samsung",
+      "model": "GT-E1150",
+      "modelCodes": [
+        "GT-E1150I"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-e1150.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-e1205",
+      "manufacturer": "Samsung",
+      "model": "GT-E1205",
+      "modelCodes": [
+        "GT-E1205Y"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-e1205.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-e1270",
+      "manufacturer": "Samsung",
+      "model": "GT-E1270",
+      "modelCodes": [
+        "GT-E1270"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-e1270.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i6220",
+      "manufacturer": "Samsung",
+      "model": "GT-I6220",
+      "modelCodes": [
+        "GT-I6220"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-i6220.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-s3370",
+      "manufacturer": "Samsung",
+      "model": "GT-S3370",
+      "modelCodes": [
+        "GT-S3370"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-s3370.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-s5610",
+      "manufacturer": "Samsung",
+      "model": "GT-S5610",
+      "modelCodes": [
+        "GT-S5610"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-s5610.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-a51",
       "manufacturer": "Samsung",
       "model": "Galaxy A51",
@@ -892,6 +996,1189 @@
       "confirmedCount": 8
     },
     {
+      "id": "samsung/sgh-b130",
+      "manufacturer": "Samsung",
+      "model": "SGH-B130",
+      "modelCodes": [
+        "SGH-B130"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-b130.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c100",
+      "manufacturer": "Samsung",
+      "model": "SGH-C100",
+      "modelCodes": [
+        "SGH-C100"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c100.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c120",
+      "manufacturer": "Samsung",
+      "model": "SGH-C120",
+      "modelCodes": [
+        "SGH-C120"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c120.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c130",
+      "manufacturer": "Samsung",
+      "model": "SGH-C130",
+      "modelCodes": [
+        "SGH-C130"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c130.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c140",
+      "manufacturer": "Samsung",
+      "model": "SGH-C140",
+      "modelCodes": [
+        "SGH-C140"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c140.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c240",
+      "manufacturer": "Samsung",
+      "model": "SGH-C240",
+      "modelCodes": [
+        "SGH-C240"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c240.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c260",
+      "manufacturer": "Samsung",
+      "model": "SGH-C260",
+      "modelCodes": [
+        "SGH-C260"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c260.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c417",
+      "manufacturer": "Samsung",
+      "model": "SGH-C417",
+      "modelCodes": [
+        "SGH-C417"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c417.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d407",
+      "manufacturer": "Samsung",
+      "model": "SGH-D407",
+      "modelCodes": [
+        "SGH-D407"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d407.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d520",
+      "manufacturer": "Samsung",
+      "model": "SGH-D520",
+      "modelCodes": [
+        "SGH-D520"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d520.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d980",
+      "manufacturer": "Samsung",
+      "model": "SGH-D980",
+      "modelCodes": [
+        "SGH-D980"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d980.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e330",
+      "manufacturer": "Samsung",
+      "model": "SGH-E330",
+      "modelCodes": [
+        "SGH-E330"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e330.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e700",
+      "manufacturer": "Samsung",
+      "model": "SGH-E700",
+      "modelCodes": [
+        "SGH-E700"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e700.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e720",
+      "manufacturer": "Samsung",
+      "model": "SGH-E720",
+      "modelCodes": [
+        "SGH-E720"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e720.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e740",
+      "manufacturer": "Samsung",
+      "model": "SGH-E740",
+      "modelCodes": [
+        "SGH-E740"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e740.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e820",
+      "manufacturer": "Samsung",
+      "model": "SGH-E820",
+      "modelCodes": [
+        "SGH-E820"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e820.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e950",
+      "manufacturer": "Samsung",
+      "model": "SGH-E950",
+      "modelCodes": [
+        "SGH-E950"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e950.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-f480",
+      "manufacturer": "Samsung",
+      "model": "SGH-F480",
+      "modelCodes": [
+        "SGH-F480"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-f480.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-g800",
+      "manufacturer": "Samsung",
+      "model": "SGH-G800",
+      "modelCodes": [
+        "SGH-G800"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-g800.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-l170",
+      "manufacturer": "Samsung",
+      "model": "SGH-L170",
+      "modelCodes": [
+        "SGH-L170"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-l170.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-l760",
+      "manufacturer": "Samsung",
+      "model": "SGH-L760",
+      "modelCodes": [
+        "SGH-L760"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-l760.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-m200",
+      "manufacturer": "Samsung",
+      "model": "SGH-M200",
+      "modelCodes": [
+        "SGH-M200"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-m200.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-p300",
+      "manufacturer": "Samsung",
+      "model": "SGH-P300",
+      "modelCodes": [
+        "SGH-P300"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-p300.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-p510",
+      "manufacturer": "Samsung",
+      "model": "SGH-P510",
+      "modelCodes": [
+        "SGH-P510"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-p510.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x160",
+      "manufacturer": "Samsung",
+      "model": "SGH-X160",
+      "modelCodes": [
+        "SGH-X160"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x160.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x200",
+      "manufacturer": "Samsung",
+      "model": "SGH-X200",
+      "modelCodes": [
+        "SGH-X200"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x200.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x480",
+      "manufacturer": "Samsung",
+      "model": "SGH-X480",
+      "modelCodes": [
+        "SGH-X480"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x480.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x490",
+      "manufacturer": "Samsung",
+      "model": "SGH-X490",
+      "modelCodes": [
+        "SGH-X490"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x490.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x495",
+      "manufacturer": "Samsung",
+      "model": "SGH-X495",
+      "modelCodes": [
+        "SGH-X495"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x495.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x497",
+      "manufacturer": "Samsung",
+      "model": "SGH-X497",
+      "modelCodes": [
+        "SGH-X497"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x497.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x600",
+      "manufacturer": "Samsung",
+      "model": "SGH-X600",
+      "modelCodes": [
+        "SGH-X600"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x600.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x608",
+      "manufacturer": "Samsung",
+      "model": "SGH-X608",
+      "modelCodes": [
+        "SGH-X608"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x608.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x640",
+      "manufacturer": "Samsung",
+      "model": "SGH-X640",
+      "modelCodes": [
+        "SGH-X640"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x640.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x700",
+      "manufacturer": "Samsung",
+      "model": "SGH-X700",
+      "modelCodes": [
+        "SGH-X700"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x700.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-z400",
+      "manufacturer": "Samsung",
+      "model": "SGH-Z400",
+      "modelCodes": [
+        "SGH-Z400"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-z400.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-z560",
+      "manufacturer": "Samsung",
+      "model": "SGH-Z560",
+      "modelCodes": [
+        "SGH-Z560"
+      ],
+      "releaseYear": null,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-z560.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e715",
+      "manufacturer": "Samsung",
+      "model": "SGH-E715",
+      "modelCodes": [
+        "SGH-E715"
+      ],
+      "releaseYear": 2003,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e715.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x450",
+      "manufacturer": "Samsung",
+      "model": "SGH-X450",
+      "modelCodes": [
+        "SGH-X450"
+      ],
+      "releaseYear": 2003,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x450.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c110",
+      "manufacturer": "Samsung",
+      "model": "SGH-C110",
+      "modelCodes": [
+        "SGH-C110"
+      ],
+      "releaseYear": 2004,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c110.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d500",
+      "manufacturer": "Samsung",
+      "model": "SGH-D500",
+      "modelCodes": [
+        "SGH-D500"
+      ],
+      "releaseYear": 2004,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d500.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d710",
+      "manufacturer": "Samsung",
+      "model": "SGH-D710",
+      "modelCodes": [
+        "SGH-D710"
+      ],
+      "releaseYear": 2004,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d710.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x427",
+      "manufacturer": "Samsung",
+      "model": "SGH-X427",
+      "modelCodes": [
+        "SGH-X427M"
+      ],
+      "releaseYear": 2004,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x427.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d600",
+      "manufacturer": "Samsung",
+      "model": "SGH-D600",
+      "modelCodes": [
+        "SGH-D600"
+      ],
+      "releaseYear": 2005,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d600.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d720",
+      "manufacturer": "Samsung",
+      "model": "SGH-D720",
+      "modelCodes": [
+        "SGH-D720"
+      ],
+      "releaseYear": 2005,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d720.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d730",
+      "manufacturer": "Samsung",
+      "model": "SGH-D730",
+      "modelCodes": [
+        "SGH-D730"
+      ],
+      "releaseYear": 2005,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d730.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x660",
+      "manufacturer": "Samsung",
+      "model": "SGH-X660",
+      "modelCodes": [
+        "SGH-X660"
+      ],
+      "releaseYear": 2005,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x660.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c300",
+      "manufacturer": "Samsung",
+      "model": "SGH-C300",
+      "modelCodes": [
+        "SGH-C300"
+      ],
+      "releaseYear": 2006,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c300.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d807",
+      "manufacturer": "Samsung",
+      "model": "SGH-D807",
+      "modelCodes": [
+        "SGH-D807"
+      ],
+      "releaseYear": 2006,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d807.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d900",
+      "manufacturer": "Samsung",
+      "model": "SGH-D900",
+      "modelCodes": [
+        "SGH-D900",
+        "SGH-D900I"
+      ],
+      "releaseYear": 2006,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d900.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e250",
+      "manufacturer": "Samsung",
+      "model": "SGH-E250",
+      "modelCodes": [
+        "SGH-E250",
+        "SGH-E250I"
+      ],
+      "releaseYear": 2006,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e250.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-e900",
+      "manufacturer": "Samsung",
+      "model": "SGH-E900",
+      "modelCodes": [
+        "SGH-E900"
+      ],
+      "releaseYear": 2006,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-e900.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x636",
+      "manufacturer": "Samsung",
+      "model": "SGH-X636",
+      "modelCodes": [
+        "SGH-X636"
+      ],
+      "releaseYear": 2006,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x636.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-x820",
+      "manufacturer": "Samsung",
+      "model": "SGH-X820",
+      "modelCodes": [
+        "SGH-X820"
+      ],
+      "releaseYear": 2006,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-x820.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-z600",
+      "manufacturer": "Samsung",
+      "model": "SGH-Z600",
+      "modelCodes": [
+        "SGH-Z600"
+      ],
+      "releaseYear": 2006,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-z600.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-c160",
+      "manufacturer": "Samsung",
+      "model": "SGH-C160",
+      "modelCodes": [
+        "SGH-C160"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-c160.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d700",
+      "manufacturer": "Samsung",
+      "model": "SGH-D700",
+      "modelCodes": [
+        "SGH-D700"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d700.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-d880",
+      "manufacturer": "Samsung",
+      "model": "SGH-D880",
+      "modelCodes": [
+        "SGH-D880"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-d880.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-f210",
+      "manufacturer": "Samsung",
+      "model": "SGH-F210",
+      "modelCodes": [
+        "SGH-F210"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-f210.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-g600",
+      "manufacturer": "Samsung",
+      "model": "SGH-G600",
+      "modelCodes": [
+        "SGH-G600"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-g600.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-p310",
+      "manufacturer": "Samsung",
+      "model": "SGH-P310",
+      "modelCodes": [
+        "SGH-P310"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-p310.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-p520",
+      "manufacturer": "Samsung",
+      "model": "SGH-P520",
+      "modelCodes": [
+        "SGH-P520"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-p520.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-u600",
+      "manufacturer": "Samsung",
+      "model": "SGH-U600",
+      "modelCodes": [
+        "SGH-U600"
+      ],
+      "releaseYear": 2007,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-u600.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-c6620",
+      "manufacturer": "Samsung",
+      "model": "GT-C6620",
+      "modelCodes": [
+        "GT-C6620"
+      ],
+      "releaseYear": 2008,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-c6620.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i7110",
+      "manufacturer": "Samsung",
+      "model": "GT-I7110",
+      "modelCodes": [
+        "GT-I7110"
+      ],
+      "releaseYear": 2008,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-i7110.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/innov8",
+      "manufacturer": "Samsung",
+      "model": "INNOV8",
+      "modelCodes": [
+        "GT-I8510",
+        "GT-I8510C",
+        "GT-I8510L",
+        "GT-I8510M"
+      ],
+      "releaseYear": 2008,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/innov8.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-g810",
+      "manufacturer": "Samsung",
+      "model": "SGH-G810",
+      "modelCodes": [
+        "SGH-G810"
+      ],
+      "releaseYear": 2008,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-g810.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-l870",
+      "manufacturer": "Samsung",
+      "model": "SGH-L870",
+      "modelCodes": [
+        "SGH-L870"
+      ],
+      "releaseYear": 2008,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-l870.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/sgh-m310",
+      "manufacturer": "Samsung",
+      "model": "SGH-M310",
+      "modelCodes": [
+        "SGH-M310"
+      ],
+      "releaseYear": 2008,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/sgh-m310.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-b7300",
+      "manufacturer": "Samsung",
+      "model": "GT-B7300",
+      "modelCodes": [
+        "GT-B7300",
+        "GT-B7300C"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-b7300.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-b7320",
+      "manufacturer": "Samsung",
+      "model": "GT-B7320",
+      "modelCodes": [
+        "GT-B7320",
+        "GT-B7320L"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-b7320.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-b7330",
+      "manufacturer": "Samsung",
+      "model": "GT-B7330",
+      "modelCodes": [
+        "GT-B7330"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-b7330.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-b7610",
+      "manufacturer": "Samsung",
+      "model": "GT-B7610",
+      "modelCodes": [
+        "GT-B7610"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-b7610.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-b7620",
+      "manufacturer": "Samsung",
+      "model": "GT-B7620",
+      "modelCodes": [
+        "GT-B7620"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-b7620.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-c6625",
+      "manufacturer": "Samsung",
+      "model": "GT-C6625",
+      "modelCodes": [
+        "GT-C6625",
+        "GT-C6625V"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-c6625.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i7500",
+      "manufacturer": "Samsung",
+      "model": "GT-I7500",
+      "modelCodes": [
+        "GT-I7500",
+        "GT-I7500L"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i7500.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i8320",
+      "manufacturer": "Samsung",
+      "model": "GT-I8320",
+      "modelCodes": [
+        "GT-I8320"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i8320.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i8910",
+      "manufacturer": "Samsung",
+      "model": "GT-I8910",
+      "modelCodes": [
+        "GT-I8910"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i8910.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-s3500",
+      "manufacturer": "Samsung",
+      "model": "GT-S3500",
+      "modelCodes": [
+        "GT-S3500I"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-s3500.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-s5230",
+      "manufacturer": "Samsung",
+      "model": "GT-S5230",
+      "modelCodes": [
+        "GT-S5230"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-s5230.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-spica",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Spica",
+      "modelCodes": [
+        "GT-I5700",
+        "GT-I5700L",
+        "GT-I5700R"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-spica.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/m1",
+      "manufacturer": "Samsung",
+      "model": "M1",
+      "modelCodes": [
+        "GT-I6410"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/m1.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/omnia-ii-m8",
+      "manufacturer": "Samsung",
+      "model": "Omnia II / M8",
+      "modelCodes": [
+        "GT-I8000",
+        "GT-I8000H",
+        "GT-I8000L",
+        "GT-I8000T",
+        "GT-I8000U"
+      ],
+      "releaseYear": 2009,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/omnia-ii-m8.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/ch-t-322",
+      "manufacturer": "Samsung",
+      "model": "Ch@t 322",
+      "modelCodes": [
+        "GT-S3222"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/ch-t-322.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i9020",
+      "manufacturer": "Samsung",
+      "model": "GT-I9020",
+      "modelCodes": [
+        "GT-I9020A",
+        "GT-I9020T"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i9020.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-3-galaxy-taos",
+      "manufacturer": "Samsung",
+      "model": "Galaxy 3 / Galaxy Taos",
+      "modelCodes": [
+        "GT-I5800",
+        "GT-I5800D",
+        "GT-I5800L"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-3-galaxy-taos.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-551",
+      "manufacturer": "Samsung",
+      "model": "Galaxy 551",
+      "modelCodes": [
+        "GT-I5508",
+        "GT-I5510",
+        "GT-I5510L",
+        "GT-I5510M"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-551.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-apollo-galaxy-naos",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Apollo / Galaxy Naos",
+      "modelCodes": [
+        "GT-I5801"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-apollo-galaxy-naos.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-beam-halo",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Beam / Halo",
+      "modelCodes": [
+        "GT-I8520"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-beam-halo.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-europa",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Europa",
+      "modelCodes": [
+        "GT-I5500",
+        "GT-I5500B",
+        "GT-I5500L",
+        "GT-I5500M",
+        "GT-I5503",
+        "GT-I5503T"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-europa.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-s",
       "manufacturer": "Samsung",
       "model": "Galaxy S",
@@ -912,6 +2199,270 @@
       "confirmedCount": 8
     },
     {
+      "id": "samsung/omnia-7",
+      "manufacturer": "Samsung",
+      "model": "Omnia 7",
+      "modelCodes": [
+        "GT-I8700"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/omnia-7.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/omniapro-4",
+      "manufacturer": "Samsung",
+      "model": "OmniaPRO 4",
+      "modelCodes": [
+        "GT-B7350"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/omniapro-4.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/omniapro-5-omnia-652",
+      "manufacturer": "Samsung",
+      "model": "OmniaPRO 5 / Omnia 652",
+      "modelCodes": [
+        "GT-B5620",
+        "GT-B6520"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/omniapro-5-omnia-652.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/wave",
+      "manufacturer": "Samsung",
+      "model": "Wave",
+      "modelCodes": [
+        "GT-S8500"
+      ],
+      "releaseYear": 2010,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/wave.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-e1200",
+      "manufacturer": "Samsung",
+      "model": "GT-E1200",
+      "modelCodes": [
+        "GT-E1200",
+        "GT-E1200I",
+        "GT-E1200R"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-e1200.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-e1207",
+      "manufacturer": "Samsung",
+      "model": "GT-E1207",
+      "modelCodes": [
+        "GT-E1207T"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-e1207.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-e1215",
+      "manufacturer": "Samsung",
+      "model": "GT-E1215",
+      "modelCodes": [
+        "GT-E1215"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "FEATURE",
+      "os": "OTHER",
+      "path": "devices/samsung/gt-e1215.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i8350",
+      "manufacturer": "Samsung",
+      "model": "GT-I8350",
+      "modelCodes": [
+        "GT-I8350"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i8350.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i9010",
+      "manufacturer": "Samsung",
+      "model": "GT-I9010",
+      "modelCodes": [
+        "GT-I9010"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i9010.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i9023",
+      "manufacturer": "Samsung",
+      "model": "GT-I9023",
+      "modelCodes": [
+        "GT-I9023"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i9023.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-ace",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Ace",
+      "modelCodes": [
+        "GT-S5830",
+        "GT-S5830B",
+        "GT-S5830C",
+        "GT-S5830D",
+        "GT-S5830F",
+        "GT-S5830G",
+        "GT-S5830I",
+        "GT-S5830L",
+        "GT-S5830M",
+        "GT-S5830T",
+        "GT-S5831I",
+        "GT-S5838",
+        "GT-S5839I",
+        "GT-S6352",
+        "GT-S6358",
+        "GT-S6802",
+        "GT-S6802B"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-ace.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-fit",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Fit",
+      "modelCodes": [
+        "GT-S5670",
+        "GT-S5670B",
+        "GT-S5670L"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-fit.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-gio",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Gio",
+      "modelCodes": [
+        "GT-S5660",
+        "GT-S5660B",
+        "GT-S5660L",
+        "GT-S5660M",
+        "GT-S5660V"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-gio.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-m-pro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M Pro",
+      "modelCodes": [
+        "GT-B7800"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m-pro.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-mini",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Mini",
+      "modelCodes": [
+        "GT-S5578"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-mini.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-mini-plus-galaxy-pop-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Mini Plus / Galaxy Pop Plus",
+      "modelCodes": [
+        "GT-S5570",
+        "GT-S5570B",
+        "GT-S5570I",
+        "GT-S5570L"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-mini-plus-galaxy-pop-plus.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-pro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Pro",
+      "modelCodes": [
+        "GT-B7510",
+        "GT-B7510B",
+        "GT-B7510L"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-pro.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-r",
+      "manufacturer": "Samsung",
+      "model": "Galaxy R",
+      "modelCodes": [
+        "GT-I9103"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-r.json",
+      "confirmedCount": 5
+    },
+    {
       "id": "samsung/galaxy-s2",
       "manufacturer": "Samsung",
       "model": "Galaxy S II",
@@ -930,6 +2481,262 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s2.json",
       "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s-plus-galaxy-s-edition",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S Plus / Galaxy S Edition",
+      "modelCodes": [
+        "GT-I9001"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s-plus-galaxy-s-edition.json",
+      "confirmedCount": 2
+    },
+    {
+      "id": "samsung/galaxy-sl",
+      "manufacturer": "Samsung",
+      "model": "Galaxy SL",
+      "modelCodes": [
+        "GT-I9003",
+        "GT-I9003L"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-sl.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-w",
+      "manufacturer": "Samsung",
+      "model": "Galaxy W",
+      "modelCodes": [
+        "GT-I8150",
+        "GT-I8150B",
+        "GT-I8150T"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-w.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-y-pro-galaxy-txt",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Y Pro / Galaxy Txt",
+      "modelCodes": [
+        "GT-B5510",
+        "GT-B5510B",
+        "GT-B5510L"
+      ],
+      "releaseYear": 2011,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-y-pro-galaxy-txt.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-b9062",
+      "manufacturer": "Samsung",
+      "model": "GT-B9062",
+      "modelCodes": [
+        "GT-B9062"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-b9062.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-b9120",
+      "manufacturer": "Samsung",
+      "model": "GT-B9120",
+      "modelCodes": [
+        "GT-B9120"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-b9120.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i8250",
+      "manufacturer": "Samsung",
+      "model": "GT-I8250",
+      "modelCodes": [
+        "GT-I8250"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i8250.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i8750",
+      "manufacturer": "Samsung",
+      "model": "GT-I8750",
+      "modelCodes": [
+        "GT-I8750"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i8750.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i9050",
+      "manufacturer": "Samsung",
+      "model": "GT-I9050",
+      "modelCodes": [
+        "GT-I9050"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i9050.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-s7530",
+      "manufacturer": "Samsung",
+      "model": "GT-S7530",
+      "modelCodes": [
+        "GT-S7530",
+        "GT-S7530E",
+        "GT-S7530L"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-s7530.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-ace-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Ace 2",
+      "modelCodes": [
+        "GT-I8160",
+        "GT-I8160L",
+        "GT-I8160P"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-ace-2.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-ace-hugo-boss-edition",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Ace Hugo Boss Edition",
+      "modelCodes": [
+        "GT-S8530"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-ace-hugo-boss-edition.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-ace-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Ace Plus",
+      "modelCodes": [
+        "GT-S7500",
+        "GT-S7500L",
+        "GT-S7500T",
+        "GT-S7500W",
+        "GT-S7508"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-ace-plus.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-beam",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Beam",
+      "modelCodes": [
+        "GT-I8530"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-beam.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-chat",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Chat",
+      "modelCodes": [
+        "GT-B5330",
+        "GT-B5330B",
+        "GT-B5330L"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-chat.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-mini-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Mini 2",
+      "modelCodes": [
+        "GT-S6500",
+        "GT-S6500D",
+        "GT-S6500L",
+        "GT-S6500T"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-mini-2.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-music",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Music",
+      "modelCodes": [
+        "GT-S6010",
+        "GT-S6010L",
+        "GT-S6012",
+        "GT-S6012B"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-music.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-nexus-prime",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Nexus / Prime",
+      "modelCodes": [
+        "GT-I9250",
+        "GT-I9250M"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-nexus-prime.json",
+      "confirmedCount": 6
     },
     {
       "id": "samsung/galaxy-note-2",
@@ -960,6 +2767,80 @@
       "confirmedCount": 8
     },
     {
+      "id": "samsung/galaxy-pocket",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Pocket",
+      "modelCodes": [
+        "GT-S5300",
+        "GT-S5300B",
+        "GT-S5300L"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-pocket.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-pocket-galaxy-y-lite",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Pocket / Galaxy Y Lite",
+      "modelCodes": [
+        "GT-S5301",
+        "GT-S5302",
+        "GT-S5302B"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-pocket-galaxy-y-lite.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-rugby",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Rugby",
+      "modelCodes": [
+        "GT-S5690",
+        "GT-S5690L",
+        "GT-S5690M",
+        "GT-S5690R"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-rugby.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-s-advance",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S Advance",
+      "modelCodes": [
+        "GT-I9070",
+        "GT-I9070P"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s-advance.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-s-ii-4g-au",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S II 4G AU",
+      "modelCodes": [
+        "GT-I9210",
+        "GT-I9210T"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s-ii-4g-au.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-s3",
       "manufacturer": "Samsung",
       "model": "Galaxy S III",
@@ -986,6 +2867,366 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s3.json",
       "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s-iii-mini-nfc",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S III Mini NFC",
+      "modelCodes": [
+        "GT-I8190",
+        "GT-I8190L",
+        "GT-I8190T"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s-iii-mini-nfc.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-y",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Y",
+      "modelCodes": [
+        "GT-S5360",
+        "GT-S5360B",
+        "GT-S5360L",
+        "GT-S5360T",
+        "GT-S5363",
+        "GT-S5368",
+        "GT-S5369",
+        "GT-S6102",
+        "GT-S6102B",
+        "GT-S6102E"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-y.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-y-pop",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Y Pop",
+      "modelCodes": [
+        "GT-S6108"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-y-pop.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-y-pro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Y Pro",
+      "modelCodes": [
+        "GT-B5512",
+        "GT-S5512"
+      ],
+      "releaseYear": 2012,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-y-pro.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/gt-b7810",
+      "manufacturer": "Samsung",
+      "model": "GT-B7810",
+      "modelCodes": [
+        "GT-B7810"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-b7810.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-b9388",
+      "manufacturer": "Samsung",
+      "model": "GT-B9388",
+      "modelCodes": [
+        "GT-B9388"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-b9388.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i8258",
+      "manufacturer": "Samsung",
+      "model": "GT-I8258",
+      "modelCodes": [
+        "GT-I8258"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i8258.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/gt-i8268",
+      "manufacturer": "Samsung",
+      "model": "GT-I8268",
+      "modelCodes": [
+        "GT-I8268"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/gt-i8268.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-ace-3",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Ace 3",
+      "modelCodes": [
+        "GT-S7275",
+        "GT-S7275B",
+        "GT-S7275R",
+        "GT-S7275T",
+        "GT-S7275Y"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-ace-3.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-ace-3-3g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Ace 3 3G",
+      "modelCodes": [
+        "GT-S7270",
+        "GT-S7270L"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-ace-3-3g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-ace-3-td",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Ace 3 TD",
+      "modelCodes": [
+        "GT-S7278",
+        "GT-S7278U"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-ace-3-td.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-ace3-3g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Ace3 3G",
+      "modelCodes": [
+        "GT-S7272",
+        "GT-S7272C"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-ace3-3g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-core",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Core",
+      "modelCodes": [
+        "GT-I8260",
+        "GT-I8262",
+        "GT-I8262D"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-core.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-express",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Express",
+      "modelCodes": [
+        "GT-I8730",
+        "GT-I8730T"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-express.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-fame",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Fame",
+      "modelCodes": [
+        "GT-S6810",
+        "GT-S6810P",
+        "GT-S6812",
+        "GT-S6812B",
+        "GT-S6818"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-fame.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-fame-lite",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Fame Lite",
+      "modelCodes": [
+        "GT-S6790"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-fame-lite.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-golden",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Golden",
+      "modelCodes": [
+        "GT-I9230",
+        "GT-I9235"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-golden.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-grand",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Grand",
+      "modelCodes": [
+        "GT-I9080",
+        "GT-I9080E",
+        "GT-I9080L",
+        "GT-I9118"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-grand.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-grand-3g-td",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Grand / 3G TD",
+      "modelCodes": [
+        "GT-I9128",
+        "GT-I9128E",
+        "GT-I9128I",
+        "GT-I9128V"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-grand-3g-td.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-grand-neo-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Grand Neo+",
+      "modelCodes": [
+        "GT-I9060",
+        "GT-I9060C",
+        "GT-I9060I",
+        "GT-I9060L",
+        "GT-I9060M",
+        "GT-I9082",
+        "GT-I9082C",
+        "GT-I9082I",
+        "GT-I9082L"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-grand-neo-plus.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-mega-5-8",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Mega 5.8",
+      "modelCodes": [
+        "GT-I9150"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-mega-5-8.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-mega-5-8-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Mega 5.8 Plus",
+      "modelCodes": [
+        "GT-I9152",
+        "GT-I9152P"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-mega-5-8-plus.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-mega-6-3",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Mega 6.3",
+      "modelCodes": [
+        "GT-I9200",
+        "GT-I9200X",
+        "GT-I9205",
+        "GT-I9208",
+        "SGH-M819N"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-mega-6-3.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-mega-plus-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Mega Plus 4G",
+      "modelCodes": [
+        "GT-I9158",
+        "GT-I9158P",
+        "GT-I9158V"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-mega-plus-4g.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-note-3",
@@ -1016,6 +3257,102 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-note-3.json",
       "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-pocket-neo",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Pocket Neo",
+      "modelCodes": [
+        "GT-S5310",
+        "GT-S5312"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-pocket-neo.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-pocket-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Pocket Plus",
+      "modelCodes": [
+        "GT-S5303",
+        "GT-S5303B"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-pocket-plus.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-premier",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Premier",
+      "modelCodes": [
+        "GT-I9260",
+        "GT-I9268"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-premier.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-q",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Q",
+      "modelCodes": [
+        "GT-B9150"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-q.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-s-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S 2",
+      "modelCodes": [
+        "GT-S7582",
+        "GT-S7582L"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s-2.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-s-ii-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S II Plus",
+      "modelCodes": [
+        "GT-I9105",
+        "GT-I9105P"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s-ii-plus.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-s-ii-tv",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S II TV",
+      "modelCodes": [
+        "GT-S7273T"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s-ii-tv.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-s4",
@@ -1049,6 +3386,288 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s4.json",
       "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s4-active",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S4 Active",
+      "modelCodes": [
+        "GT-I9295"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s4-active.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-s4-mini",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S4 Mini",
+      "modelCodes": [
+        "GT-I9190",
+        "GT-I9192",
+        "GT-I9192I",
+        "GT-I9195",
+        "GT-I9195F3",
+        "GT-I9195I",
+        "GT-I9195L",
+        "GT-I9195T",
+        "GT-I9195X",
+        "GT-I9197",
+        "GT-I9197X",
+        "GT-I9197Z",
+        "GT-I9198"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s4-mini.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-s4-with-plus-galaxy-s4-advance",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S4 with + / Galaxy S4 Advance",
+      "modelCodes": [
+        "GT-I9506"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s4-with-plus-galaxy-s4-advance.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-star-pro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Star Pro",
+      "modelCodes": [
+        "GT-S7260"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-star-pro.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-star-trios",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Star Trios",
+      "modelCodes": [
+        "GT-S5283B"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-star-trios.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-trend-ii",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Trend II",
+      "modelCodes": [
+        "GT-S7572",
+        "GT-S7898",
+        "GT-S7898I"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-trend-ii.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-trend-lite",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Trend Lite",
+      "modelCodes": [
+        "GT-S7390"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-trend-lite.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-trend-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Trend Plus",
+      "modelCodes": [
+        "GT-S7580",
+        "GT-S7580E",
+        "GT-S7580L",
+        "GT-S7583T"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-trend-plus.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-win",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Win",
+      "modelCodes": [
+        "GT-I8550",
+        "GT-I8550L"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-win.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-win-galaxy-grand-quattro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Win / Galaxy Grand Quattro",
+      "modelCodes": [
+        "GT-I8552"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-win-galaxy-grand-quattro.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-xcover-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Xcover 2",
+      "modelCodes": [
+        "GT-S7710",
+        "GT-S7710L"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover-2.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-young",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Young",
+      "modelCodes": [
+        "GT-S6310",
+        "GT-S6310B",
+        "GT-S6310L",
+        "GT-S6310N",
+        "GT-S6310T",
+        "GT-S6312"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-young.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-young-tv",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Young TV",
+      "modelCodes": [
+        "GT-S6313T"
+      ],
+      "releaseYear": 2013,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-young-tv.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-alpha",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Alpha",
+      "modelCodes": [
+        "SM-G850A",
+        "SM-G850F",
+        "SM-G850K",
+        "SM-G850L",
+        "SM-G850S",
+        "SM-G850T"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-alpha.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-avant",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Avant",
+      "modelCodes": [
+        "SM-G386F",
+        "SM-G386T",
+        "SM-G386T1"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-avant.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-core-advance",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Core Advance",
+      "modelCodes": [
+        "GT-I8580"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-core-advance.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-core-max",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Core Max",
+      "modelCodes": [
+        "SM-G510F"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-core-max.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-grand-neo-tv",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Grand Neo TV",
+      "modelCodes": [
+        "GT-I9063T",
+        "GT-I9168",
+        "GT-I9168I"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-grand-neo-tv.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-mega-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Mega 2",
+      "modelCodes": [
+        "SM-G750A",
+        "SM-G750F",
+        "SM-G750H"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-mega-2.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-note-4",
@@ -1101,6 +3720,49 @@
       "confirmedCount": 9
     },
     {
+      "id": "samsung/galaxy-pocket-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Pocket 2",
+      "modelCodes": [
+        "SM-G110B"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-pocket-2.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-s-iii-mini-value-edition",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S III Mini Value Edition",
+      "modelCodes": [
+        "GT-I8200",
+        "GT-I8200L",
+        "GT-I8200N",
+        "GT-I8200Q"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s-iii-mini-value-edition.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-s4-value-edition",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S4 Value Edition",
+      "modelCodes": [
+        "GT-I9515",
+        "GT-I9515L"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s4-value-edition.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-s5",
       "manufacturer": "Samsung",
       "model": "Galaxy S5",
@@ -1136,6 +3798,318 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-s5-4g-plus-galaxy-s-5-plus",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S5 4G+ / Galaxy S 5 Plus",
+      "modelCodes": [
+        "SM-G901F"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s5-4g-plus-galaxy-s-5-plus.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-s5-active",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S5 Active",
+      "modelCodes": [
+        "SM-G870A",
+        "SM-G870D",
+        "SM-G870F",
+        "SM-G870F0",
+        "SM-G870W"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s5-active.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-s5-mini",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S5 Mini",
+      "modelCodes": [
+        "SM-G800A",
+        "SM-G800F",
+        "SM-G800H",
+        "SM-G800HQ",
+        "SM-G800M",
+        "SM-G800R4",
+        "SM-G800X",
+        "SM-G800Y"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s5-mini.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-siii-neo-galaxy-s3-ve",
+      "manufacturer": "Samsung",
+      "model": "Galaxy SIII Neo / Galaxy S3 VE",
+      "modelCodes": [
+        "GT-I9301I",
+        "GT-I9301Q"
+      ],
+      "releaseYear": 2014,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-siii-neo-galaxy-s3-ve.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a3-2015",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A3 (2015)",
+      "modelCodes": [
+        "SM-A300F",
+        "SM-A300FU",
+        "SM-A300G",
+        "SM-A300H",
+        "SM-A300M",
+        "SM-A300X",
+        "SM-A300XU",
+        "SM-A300XZ",
+        "SM-A300Y",
+        "SM-A300YZ"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a3-2015.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a5-2015",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A5 (2015)",
+      "modelCodes": [
+        "SM-A500F",
+        "SM-A500F1",
+        "SM-A500FD",
+        "SM-A500FU",
+        "SM-A500G",
+        "SM-A500H",
+        "SM-A500K",
+        "SM-A500L",
+        "SM-A500M",
+        "SM-A500S",
+        "SM-A500W",
+        "SM-A500X",
+        "SM-A500XZ",
+        "SM-A500Y",
+        "SM-A500YZ"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a5-2015.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a7-2015",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A7 (2015)",
+      "modelCodes": [
+        "SM-A700F",
+        "SM-A700FD",
+        "SM-A700FZ",
+        "SM-A700H",
+        "SM-A700K",
+        "SM-A700L",
+        "SM-A700S",
+        "SM-A700X",
+        "SM-A700YD"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a7-2015.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-a8-2015",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A8 (2015)",
+      "modelCodes": [
+        "SM-A800F",
+        "SM-A800IZ",
+        "SM-A800J",
+        "SM-A800S",
+        "SM-A800YZ"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a8-2015.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-active-neo",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Active neo",
+      "modelCodes": [
+        "SM-G388D",
+        "SM-G388F"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-active-neo.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-core-prime",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Core Prime",
+      "modelCodes": [
+        "SM-G360AZ",
+        "SM-G360BT",
+        "SM-G360F",
+        "SM-G360FY",
+        "SM-G360G",
+        "SM-G360GY",
+        "SM-G360H",
+        "SM-G360HU",
+        "SM-G360M",
+        "SM-G360P",
+        "SM-G360R6",
+        "SM-G360T",
+        "SM-G360T1",
+        "SM-G360V"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-core-prime.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-core-prime-value-edition",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Core Prime Value Edition",
+      "modelCodes": [
+        "SM-G361F",
+        "SM-G361H",
+        "SM-G361HU",
+        "SM-G361M"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-core-prime-value-edition.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-grand-prime-value-edition",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Grand Prime Value Edition",
+      "modelCodes": [
+        "SM-G531F",
+        "SM-G531Y"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-grand-prime-value-edition.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j1-2015",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J1 (2015)",
+      "modelCodes": [
+        "SM-J100F",
+        "SM-J100FN",
+        "SM-J100H",
+        "SM-J100M",
+        "SM-J100VPP",
+        "SM-J100X"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j1-2015.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j1-ace-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J1 Ace 4G",
+      "modelCodes": [
+        "SM-J110F",
+        "SM-J110G",
+        "SM-J110H",
+        "SM-J110L",
+        "SM-J110M"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j1-ace-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j2-2015",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J2 (2015)",
+      "modelCodes": [
+        "SM-J200F",
+        "SM-J200G",
+        "SM-J200GU",
+        "SM-J200H",
+        "SM-J200M",
+        "SM-J200Y"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j2-2015.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j5-2015",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J5 (2015)",
+      "modelCodes": [
+        "SM-J500F",
+        "SM-J500FN",
+        "SM-J500G",
+        "SM-J500H",
+        "SM-J500M",
+        "SM-J500N0",
+        "SM-J500Y"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j5-2015.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j7-2015",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J7 (2015)",
+      "modelCodes": [
+        "SM-J700F",
+        "SM-J700H",
+        "SM-J700K",
+        "SM-J700M",
+        "SM-J700P",
+        "SM-J700T",
+        "SM-J700T1"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j7-2015.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-note-5",
       "manufacturer": "Samsung",
       "model": "Galaxy Note 5",
@@ -1161,6 +4135,22 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-note-5.json",
       "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-s5-neo",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S5 Neo",
+      "modelCodes": [
+        "SM-G903F",
+        "SM-G903FD",
+        "SM-G903M",
+        "SM-G903W"
+      ],
+      "releaseYear": 2015,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s5-neo.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-s6",
@@ -1243,6 +4233,259 @@
       "confirmedCount": 9
     },
     {
+      "id": "samsung/galaxy-a3-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A3 (2016)",
+      "modelCodes": [
+        "SM-A310F",
+        "SM-A310M",
+        "SM-A310N",
+        "SM-A310N0",
+        "SM-A310X",
+        "SM-A310Y"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a3-2016.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-a5-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A5 (2016)",
+      "modelCodes": [
+        "SM-A510F",
+        "SM-A510FD",
+        "SM-A510K",
+        "SM-A510L",
+        "SM-A510M",
+        "SM-A510S",
+        "SM-A510X",
+        "SM-A510XZ",
+        "SM-A510Y"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a5-2016.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a7-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A7 (2016)",
+      "modelCodes": [
+        "SM-A710F",
+        "SM-A710FD",
+        "SM-A710K",
+        "SM-A710L",
+        "SM-A710M",
+        "SM-A710S",
+        "SM-A710X",
+        "SM-A710XZ",
+        "SM-A710Y"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a7-2016.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-c9-pro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy C9 Pro",
+      "modelCodes": [
+        "SM-C900F",
+        "SM-C900X",
+        "SM-C900Y"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-c9-pro.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j1-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J1 (2016)",
+      "modelCodes": [
+        "SM-J120A",
+        "SM-J120F",
+        "SM-J120FN",
+        "SM-J120G",
+        "SM-J120H",
+        "SM-J120M",
+        "SM-J120P"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j1-2016.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j1-ace-neo",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J1 Ace Neo",
+      "modelCodes": [
+        "SM-J111F",
+        "SM-J111M"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j1-ace-neo.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j1-mini",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J1 mini",
+      "modelCodes": [
+        "SM-J105B",
+        "SM-J105F",
+        "SM-J105M",
+        "SM-J105Y"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j1-mini.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j2-prime-tv",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J2 Prime TV",
+      "modelCodes": [
+        "SM-G532F",
+        "SM-G532G",
+        "SM-G532M",
+        "SM-G532MT"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j2-prime-tv.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j2-pro-edition",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J2 Pro Edition",
+      "modelCodes": [
+        "SM-J210F"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j2-pro-edition.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j3-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J3 (2016)",
+      "modelCodes": [
+        "SM-J320A",
+        "SM-J320AZ",
+        "SM-J320F",
+        "SM-J320FN",
+        "SM-J320G",
+        "SM-J320H",
+        "SM-J320M",
+        "SM-J320N0",
+        "SM-J320P",
+        "SM-J320R4",
+        "SM-J320V",
+        "SM-J320VPP",
+        "SM-J320W8",
+        "SM-J320X",
+        "SM-J320Y",
+        "SM-J320YZ",
+        "SM-J320ZN"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j3-2016.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j5-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J5 (2016)",
+      "modelCodes": [
+        "SM-J510F",
+        "SM-J510FN",
+        "SM-J510FQ",
+        "SM-J510G",
+        "SM-J510GN",
+        "SM-J510H",
+        "SM-J510K",
+        "SM-J510L",
+        "SM-J510MN",
+        "SM-J510S",
+        "SM-J510UN"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j5-2016.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j5-prime-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J5 Prime (2016)",
+      "modelCodes": [
+        "SM-G570F",
+        "SM-G570M",
+        "SM-G570Y"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j5-prime-2016.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j7-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J7 (2016)",
+      "modelCodes": [
+        "SM-J710F",
+        "SM-J710FN",
+        "SM-J710FQ",
+        "SM-J710GN",
+        "SM-J710K",
+        "SM-J710MN"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j7-2016.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j7-prime-2016",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J7 Prime (2016)",
+      "modelCodes": [
+        "SM-G610F",
+        "SM-G610M",
+        "SM-G610Y"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j7-prime-2016.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-note-7",
       "manufacturer": "Samsung",
       "model": "Galaxy Note 7",
@@ -1254,6 +4497,21 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-note-7.json",
       "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-on7",
+      "manufacturer": "Samsung",
+      "model": "Galaxy On7",
+      "modelCodes": [
+        "SM-G600F",
+        "SM-G600FY",
+        "SM-G600S"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-on7.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-s7",
@@ -1305,6 +4563,126 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-xcover-3-value-edition",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Xcover 3 Value Edition",
+      "modelCodes": [
+        "SM-G389F"
+      ],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover-3-value-edition.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a3-2017",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A3 (2017)",
+      "modelCodes": [
+        "SM-A320F",
+        "SM-A320FL",
+        "SM-A320X",
+        "SM-A320Y"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a3-2017.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a5-2017",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A5 (2017)",
+      "modelCodes": [
+        "SM-A520F",
+        "SM-A520K",
+        "SM-A520L",
+        "SM-A520S",
+        "SM-A520W",
+        "SM-A520X"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a5-2017.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-c7-pro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy C7 Pro",
+      "modelCodes": [
+        "SM-C701F",
+        "SM-C701X"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-c7-pro.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j1-mini-prime-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J1 Mini Prime 4G",
+      "modelCodes": [
+        "SM-J106F",
+        "SM-J106H",
+        "SM-J106M"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j1-mini-prime-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j5-pro-2017",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J5 Pro (2017)",
+      "modelCodes": [
+        "SM-J530F",
+        "SM-J530GM",
+        "SM-J530Y",
+        "SM-J530YM"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j5-pro-2017.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j7-max",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J7 Max",
+      "modelCodes": [
+        "SM-G615F"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j7-max.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j7-neo",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J7 Neo",
+      "modelCodes": [
+        "SM-J701F",
+        "SM-J701M",
+        "SM-J701MT"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j7-neo.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-note-8",
       "manufacturer": "Samsung",
       "model": "Galaxy Note 8",
@@ -1336,6 +4714,270 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-s8-plus.json",
       "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-xcover-4",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Xcover 4",
+      "modelCodes": [
+        "SM-G390F",
+        "SM-G390W",
+        "SM-G390Y"
+      ],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover-4.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a6-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A6 (2018)",
+      "modelCodes": [
+        "SM-A600A",
+        "SM-A600AZ",
+        "SM-A600F",
+        "SM-A600FN",
+        "SM-A600FZ",
+        "SM-A600G",
+        "SM-A600N",
+        "SM-A600P",
+        "SM-A600T",
+        "SM-A600U",
+        "SM-A600X"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a6-2018.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-a6-plus-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A6+ (2018)",
+      "modelCodes": [
+        "SM-A605F",
+        "SM-A605FN",
+        "SM-A605G",
+        "SM-A605GN",
+        "SM-A605K",
+        "SM-A605XC"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a6-plus-2018.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a7-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A7 (2018)",
+      "modelCodes": [
+        "SM-A750C",
+        "SM-A750F",
+        "SM-A750FN",
+        "SM-A750G",
+        "SM-A750GN",
+        "SM-A750N",
+        "SM-A750X"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a7-2018.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a8-star",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A8 Star",
+      "modelCodes": [
+        "SM-G885F",
+        "SM-G885S",
+        "SM-G885Y"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a8-star.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a8-plus-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A8+ (2018)",
+      "modelCodes": [
+        "SM-A730F",
+        "SM-A730X"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a8-plus-2018.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a9-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A9 (2018)",
+      "modelCodes": [
+        "SM-A920F",
+        "SM-A920N"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a9-2018.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-feel-2",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Feel 2",
+      "modelCodes": [
+        "SM-A530D",
+        "SM-A530F",
+        "SM-A530N",
+        "SM-A530W",
+        "SM-A530X"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-feel-2.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j2-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J2 (2018)",
+      "modelCodes": [
+        "SM-J250F",
+        "SM-J250G",
+        "SM-J250M",
+        "SM-J250N"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j2-2018.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j4-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J4 (2018)",
+      "modelCodes": [
+        "SM-J400F",
+        "SM-J400G",
+        "SM-J400M"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j4-2018.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-j4-core",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J4 Core",
+      "modelCodes": [
+        "SM-J410F",
+        "SM-J410G"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j4-core.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j4-plus-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J4+ (2018)",
+      "modelCodes": [
+        "SM-J415F",
+        "SM-J415FN",
+        "SM-J415G",
+        "SM-J415GN",
+        "SM-J415N",
+        "SM-J415X"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j4-plus-2018.json",
+      "confirmedCount": 3
+    },
+    {
+      "id": "samsung/galaxy-j6-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J6 (2018)",
+      "modelCodes": [
+        "SM-J600F",
+        "SM-J600FN",
+        "SM-J600FZ",
+        "SM-J600G",
+        "SM-J600GF",
+        "SM-J600GT",
+        "SM-J600L",
+        "SM-J600N"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j6-2018.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-j6-plus-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J6+ (2018)",
+      "modelCodes": [
+        "SM-J610F",
+        "SM-J610FN",
+        "SM-J610G"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j6-plus-2018.json",
+      "confirmedCount": 3
+    },
+    {
+      "id": "samsung/galaxy-j7-duo-am",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J7 Duo AM",
+      "modelCodes": [
+        "SM-J720F",
+        "SM-J720M"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j7-duo-am.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j8-2018",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J8 (2018)",
+      "modelCodes": [
+        "SM-J810F",
+        "SM-J810G",
+        "SM-J810GF",
+        "SM-J810M",
+        "SM-J810Y"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j8-2018.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-note-9",
@@ -1392,6 +5034,104 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-a10",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A10",
+      "modelCodes": [
+        "SM-A105F",
+        "SM-A105FN",
+        "SM-A105G",
+        "SM-A105M",
+        "SM-A105N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a10.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-a10s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A10s",
+      "modelCodes": [
+        "SM-A107F",
+        "SM-A107M"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a10s.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-a2-core-galaxy-gio",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A2 Core / Galaxy Gio",
+      "modelCodes": [
+        "SM-A260F",
+        "SM-A260G"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a2-core-galaxy-gio.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a20",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A20",
+      "modelCodes": [
+        "SM-A205F",
+        "SM-A205G",
+        "SM-A205GN",
+        "SM-A205P",
+        "SM-A205R4",
+        "SM-A205S",
+        "SM-A205T",
+        "SM-A205U",
+        "SM-A205U1",
+        "SM-A205V",
+        "SM-A205W"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a20.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-a20e",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A20e",
+      "modelCodes": [
+        "SM-A202D",
+        "SM-A202F",
+        "SM-A202J",
+        "SM-A202K"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a20e.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a20s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A20s",
+      "modelCodes": [
+        "SM-A207F",
+        "SM-A207M"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a20s.json",
+      "confirmedCount": 4
+    },
+    {
       "id": "samsung/galaxy-a30",
       "manufacturer": "Samsung",
       "model": "Galaxy A30",
@@ -1406,6 +5146,37 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a30.json",
       "confirmedCount": 9
+    },
+    {
+      "id": "samsung/galaxy-a30s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A30s",
+      "modelCodes": [
+        "SM-A307F",
+        "SM-A307FN",
+        "SM-A307G",
+        "SM-A307GN",
+        "SM-A307GT"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a30s.json",
+      "confirmedCount": 3
+    },
+    {
+      "id": "samsung/galaxy-a40",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A40",
+      "modelCodes": [
+        "SM-A405FM",
+        "SM-A405FN"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a40.json",
+      "confirmedCount": 6
     },
     {
       "id": "samsung/galaxy-a50",
@@ -1427,6 +5198,94 @@
       "confirmedCount": 8
     },
     {
+      "id": "samsung/galaxy-a50s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A50s",
+      "modelCodes": [
+        "SM-A507FN"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a50s.json",
+      "confirmedCount": 3
+    },
+    {
+      "id": "samsung/galaxy-a70",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A70",
+      "modelCodes": [
+        "SM-A705F",
+        "SM-A705FN",
+        "SM-A705GM",
+        "SM-A705MN",
+        "SM-A705U",
+        "SM-A705W",
+        "SM-A705YN"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a70.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-a70s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A70s",
+      "modelCodes": [
+        "SM-A707F"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a70s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a80",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A80",
+      "modelCodes": [
+        "SM-A805F",
+        "SM-A805N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a80.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-a9-pro-2019",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A9 Pro (2019)",
+      "modelCodes": [
+        "SM-A910F",
+        "SM-G887F",
+        "SM-G887N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a9-pro-2019.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a90-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A90 5G",
+      "modelCodes": [
+        "SM-A908B",
+        "SM-A908N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a90-5g.json",
+      "confirmedCount": 4
+    },
+    {
       "id": "samsung/galaxy-fold",
       "manufacturer": "Samsung",
       "model": "Galaxy Fold",
@@ -1443,6 +5302,92 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-fold.json",
       "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-m10",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M10",
+      "modelCodes": [
+        "SM-M105F",
+        "SM-M105G",
+        "SM-M105M"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m10.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m10s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M10s",
+      "modelCodes": [
+        "SM-M107F"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m10s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m20",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M20",
+      "modelCodes": [
+        "SM-M205F",
+        "SM-M205FN",
+        "SM-M205G",
+        "SM-M205M",
+        "SM-M205N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m20.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m30",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M30",
+      "modelCodes": [
+        "SM-M305F",
+        "SM-M305M"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m30.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m30s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M30s",
+      "modelCodes": [
+        "SM-M307F",
+        "SM-M307FN"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m30s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m40",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M40",
+      "modelCodes": [
+        "SM-M405F"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m40.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-note-10",
@@ -1557,6 +5502,93 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-xcover-4s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Xcover 4s",
+      "modelCodes": [
+        "SM-G398FN"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover-4s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a01",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A01",
+      "modelCodes": [
+        "SM-A015A",
+        "SM-A015AZ",
+        "SM-A015F",
+        "SM-A015G",
+        "SM-A015M",
+        "SM-A015T1",
+        "SM-A015U",
+        "SM-A015U1",
+        "SM-A015V"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a01.json",
+      "confirmedCount": 3
+    },
+    {
+      "id": "samsung/galaxy-a01-core",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A01 Core",
+      "modelCodes": [
+        "SM-A013F",
+        "SM-A013G",
+        "SM-A013M"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a01-core.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a11",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A11",
+      "modelCodes": [
+        "SM-A115A",
+        "SM-A115AP",
+        "SM-A115AZ",
+        "SM-A115F",
+        "SM-A115M",
+        "SM-A115R4",
+        "SM-A115T",
+        "SM-A115U",
+        "SM-A115U1",
+        "SM-A115V",
+        "SM-A115W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a11.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-a21s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A21s",
+      "modelCodes": [
+        "SM-A217F",
+        "SM-A217M",
+        "SM-A217N"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a21s.json",
+      "confirmedCount": 5
+    },
+    {
       "id": "samsung/galaxy-a31",
       "manufacturer": "Samsung",
       "model": "Galaxy A31",
@@ -1572,6 +5604,38 @@
       "confirmedCount": 9
     },
     {
+      "id": "samsung/galaxy-a41",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A41",
+      "modelCodes": [
+        "SM-A415D",
+        "SM-A415F",
+        "SM-A415J"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a41.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-a42-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A42 5G",
+      "modelCodes": [
+        "SM-A426B",
+        "SM-A426N",
+        "SM-A426U",
+        "SM-A426U1",
+        "SM-A426V"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a42-5g.json",
+      "confirmedCount": 4
+    },
+    {
       "id": "samsung/galaxy-a51-5g",
       "manufacturer": "Samsung",
       "model": "Galaxy A51 5G",
@@ -1585,6 +5649,194 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a51-5g.json",
       "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-a71",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A71",
+      "modelCodes": [
+        "SM-A715F",
+        "SM-A715W",
+        "SM-A715X"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a71.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-a71-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A71 5G",
+      "modelCodes": [
+        "SM-A716A",
+        "SM-A716B",
+        "SM-A716P",
+        "SM-A716R4",
+        "SM-A716S",
+        "SM-A716T",
+        "SM-A716U",
+        "SM-A716U1",
+        "SM-A716V"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a71-5g.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-f41",
+      "manufacturer": "Samsung",
+      "model": "Galaxy F41",
+      "modelCodes": [
+        "SM-F415F"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-f41.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-j2-core",
+      "manufacturer": "Samsung",
+      "model": "Galaxy J2 Core",
+      "modelCodes": [
+        "SM-J260F",
+        "SM-J260FU",
+        "SM-J260G",
+        "SM-J260GU",
+        "SM-J260M",
+        "SM-J260MU"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-j2-core.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-m01",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M01",
+      "modelCodes": [
+        "SM-M015F",
+        "SM-M015G"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m01.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m01-core",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M01 Core",
+      "modelCodes": [
+        "SM-M013F"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m01-core.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m01s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M01s",
+      "modelCodes": [
+        "SM-M017F"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m01s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m11",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M11",
+      "modelCodes": [
+        "SM-M115F",
+        "SM-M115M"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m11.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m21",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M21",
+      "modelCodes": [
+        "SM-M215F",
+        "SM-M215G"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m21.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m31",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M31",
+      "modelCodes": [
+        "SM-M315F"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m31.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m31s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M31s",
+      "modelCodes": [
+        "SM-M317F"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m31s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m51",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M51",
+      "modelCodes": [
+        "SM-M515F"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m51.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-note-10-lite",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Note 10 Lite",
+      "modelCodes": [
+        "SM-N770F",
+        "SM-N770X"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-note-10-lite.json",
+      "confirmedCount": 5
     },
     {
       "id": "samsung/galaxy-note-20",
@@ -1621,6 +5873,20 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-note-20-ultra.json",
       "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-s10-lite",
+      "manufacturer": "Samsung",
+      "model": "Galaxy S10 Lite",
+      "modelCodes": [
+        "SM-G770F",
+        "SM-G770U1"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-s10-lite.json",
+      "confirmedCount": 5
     },
     {
       "id": "samsung/galaxy-s20",
@@ -1690,6 +5956,40 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-xcover-pro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy XCover Pro",
+      "modelCodes": [
+        "SM-G715A",
+        "SM-G715FN",
+        "SM-G715U",
+        "SM-G715U1",
+        "SM-G715V",
+        "SM-G715W"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover-pro.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-xcover-fieldpro",
+      "manufacturer": "Samsung",
+      "model": "Galaxy Xcover FieldPro",
+      "modelCodes": [
+        "SM-G889A",
+        "SM-G889F",
+        "SM-G889G",
+        "SM-G889YB"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover-fieldpro.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-z-flip",
       "manufacturer": "Samsung",
       "model": "Galaxy Z Flip",
@@ -1725,6 +6025,143 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-z-fold-2.json",
       "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-a02",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A02",
+      "modelCodes": [
+        "SM-A022F",
+        "SM-A022G",
+        "SM-A022M"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a02.json",
+      "confirmedCount": 3
+    },
+    {
+      "id": "samsung/galaxy-a02s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A02s",
+      "modelCodes": [
+        "SM-A025A",
+        "SM-A025AZ",
+        "SM-A025F",
+        "SM-A025G",
+        "SM-A025M",
+        "SM-A025R4",
+        "SM-A025T",
+        "SM-A025U",
+        "SM-A025U1",
+        "SM-A025V"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a02s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a03-core",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A03 Core",
+      "modelCodes": [
+        "SM-A032F",
+        "SM-A032M"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a03-core.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "samsung/galaxy-a03s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A03s",
+      "modelCodes": [
+        "SM-A037F",
+        "SM-A037G",
+        "SM-A037M",
+        "SM-A037T",
+        "SM-A037U",
+        "SM-A037U1",
+        "SM-A037W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a03s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a12",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A12",
+      "modelCodes": [
+        "SM-A125A",
+        "SM-A125AZ",
+        "SM-A125F",
+        "SM-A125M",
+        "SM-A125N",
+        "SM-A125P",
+        "SM-A125R4",
+        "SM-A125T",
+        "SM-A125U",
+        "SM-A125U1",
+        "SM-A125V",
+        "SM-A125W"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a12.json",
+      "confirmedCount": 4
+    },
+    {
+      "id": "samsung/galaxy-a12-nacho",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A12 Nacho",
+      "modelCodes": [
+        "SM-A127F",
+        "SM-A127M"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a12-nacho.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a22-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A22 4G",
+      "modelCodes": [
+        "SM-A225F",
+        "SM-A225M"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a22-4g.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-a22-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A22 5G",
+      "modelCodes": [
+        "SM-A226B",
+        "SM-A226BR",
+        "SM-A226L"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a22-5g.json",
+      "confirmedCount": 6
     },
     {
       "id": "samsung/galaxy-a32",
@@ -1801,6 +6238,130 @@
       "confirmedCount": 8
     },
     {
+      "id": "samsung/galaxy-a72",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A72",
+      "modelCodes": [
+        "SM-A725F",
+        "SM-A725M"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a72.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-m02",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M02",
+      "modelCodes": [
+        "SM-M022F",
+        "SM-M022G",
+        "SM-M022M"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m02.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m02s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M02s",
+      "modelCodes": [
+        "SM-M025F"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m02s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m12",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M12",
+      "modelCodes": [
+        "SM-M127F",
+        "SM-M127G",
+        "SM-M127N"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m12.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m32-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M32 4G",
+      "modelCodes": [
+        "SM-M325F",
+        "SM-M325FV"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m32-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m32-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M32 5G",
+      "modelCodes": [
+        "SM-M326B"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m32-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m42-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M42 5G",
+      "modelCodes": [
+        "SM-M426B"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m42-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m52-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M52 5G",
+      "modelCodes": [
+        "SM-M526B",
+        "SM-M526BR"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m52-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m62",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M62",
+      "modelCodes": [
+        "SM-M625F"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m62.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-s21",
       "manufacturer": "Samsung",
       "model": "Galaxy S21",
@@ -1852,6 +6413,20 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-xcover-5",
+      "manufacturer": "Samsung",
+      "model": "Galaxy XCover 5",
+      "modelCodes": [
+        "SM-G525F",
+        "SM-G525N"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover-5.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-z-flip-3",
       "manufacturer": "Samsung",
       "model": "Galaxy Z Flip 3",
@@ -1884,6 +6459,144 @@
       "confirmedCount": 8
     },
     {
+      "id": "samsung/galaxy-a03",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A03",
+      "modelCodes": [
+        "SM-A035F",
+        "SM-A035G",
+        "SM-A035M"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a03.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a04",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A04",
+      "modelCodes": [
+        "SM-A045F",
+        "SM-A045M",
+        "SM-A045X"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a04.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a04e",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A04e",
+      "modelCodes": [
+        "SM-A042F",
+        "SM-A042M",
+        "SM-A042X"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a04e.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a04s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A04s",
+      "modelCodes": [
+        "SM-A047F",
+        "SM-A047M",
+        "SM-A047X"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a04s.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a13",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A13",
+      "modelCodes": [
+        "SM-A135F",
+        "SM-A135M",
+        "SM-A135N",
+        "SM-A135R4",
+        "SM-A135T",
+        "SM-A135U",
+        "SM-A135U1",
+        "SM-A135V",
+        "SM-A137",
+        "SM-A137F"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a13.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a13-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A13 5G",
+      "modelCodes": [
+        "SM-A136A",
+        "SM-A136B",
+        "SM-A136M",
+        "SM-A136R4",
+        "SM-A136S",
+        "SM-A136T",
+        "SM-A136U",
+        "SM-A136U1",
+        "SM-A136W"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a13-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a23-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A23 4G",
+      "modelCodes": [
+        "SM-A235F",
+        "SM-A235M",
+        "SM-A235N"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a23-4g.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-a23-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A23 5G",
+      "modelCodes": [
+        "SM-A236A",
+        "SM-A236B",
+        "SM-A236E",
+        "SM-A236M",
+        "SM-A236T",
+        "SM-A236U",
+        "SM-A236U1",
+        "SM-A236V"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a23-5g.json",
+      "confirmedCount": 7
+    },
+    {
       "id": "samsung/galaxy-a33-5g",
       "manufacturer": "Samsung",
       "model": "Galaxy A33 5G",
@@ -1912,6 +6625,105 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a53-5g.json",
       "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-a73-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A73 5G",
+      "modelCodes": [
+        "SM-A736",
+        "SM-A736B"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a73-5g.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "samsung/galaxy-m04",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M04",
+      "modelCodes": [
+        "SM-M045F"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m04.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m13",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M13",
+      "modelCodes": [
+        "SM-M135F",
+        "SM-M135FU",
+        "SM-M135M"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m13.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "samsung/galaxy-m13-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M13 5G",
+      "modelCodes": [
+        "SM-M136B"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m13-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m23-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M23 5G",
+      "modelCodes": [
+        "SM-M236B",
+        "SM-M236L",
+        "SM-M236Q"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m23-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m33-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M33 5G",
+      "modelCodes": [
+        "SM-M336B",
+        "SM-M336BU",
+        "SM-M336K"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m33-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m53-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M53 5G",
+      "modelCodes": [
+        "SM-M536B",
+        "SM-M536S"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m53-5g.json",
+      "confirmedCount": 7
     },
     {
       "id": "samsung/galaxy-s21-fe",
@@ -1977,6 +6789,25 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-xcover6-pro-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy XCover6 Pro 5G",
+      "modelCodes": [
+        "SM-G736A",
+        "SM-G736B",
+        "SM-G736T",
+        "SM-G736U",
+        "SM-G736U1",
+        "SM-G736V",
+        "SM-G736W"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover6-pro-5g.json",
+      "confirmedCount": 8
+    },
+    {
       "id": "samsung/galaxy-z-flip-4",
       "manufacturer": "Samsung",
       "model": "Galaxy Z Flip 4",
@@ -2010,6 +6841,106 @@
       "confirmedCount": 11
     },
     {
+      "id": "samsung/galaxy-a05",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A05",
+      "modelCodes": [
+        "SM-A055F",
+        "SM-A055M",
+        "SM-A055X"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a05.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a05s",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A05s",
+      "modelCodes": [
+        "SM-A057F",
+        "SM-A057G",
+        "SM-A057M"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a05s.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a14-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A14 4G",
+      "modelCodes": [
+        "SM-A145F",
+        "SM-A145M",
+        "SM-A145P",
+        "SM-A145R"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a14-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a14-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A14 5G",
+      "modelCodes": [
+        "SM-A146A",
+        "SM-A146B",
+        "SM-A146M",
+        "SM-A146P",
+        "SM-A146T",
+        "SM-A146U",
+        "SM-A146U1",
+        "SM-A146V",
+        "SM-A146W"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a14-5g.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "samsung/galaxy-a24-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A24 4G",
+      "modelCodes": [
+        "SM-A245F",
+        "SM-A245M",
+        "SM-A245N"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a24-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a25-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A25 5G",
+      "modelCodes": [
+        "SM-A256B",
+        "SM-A256E",
+        "SM-A256N",
+        "SM-A256R4",
+        "SM-A256U",
+        "SM-A256U1"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a25-5g.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-a34-5g",
       "manufacturer": "Samsung",
       "model": "Galaxy A34 5G",
@@ -2035,6 +6966,47 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a54-5g.json",
       "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-m14-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M14 5G",
+      "modelCodes": [
+        "SM-M146B"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m14-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m34-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M34 5G",
+      "modelCodes": [
+        "SM-M346B",
+        "SM-M346B1",
+        "SM-M346B2"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m34-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m54-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M54 5G",
+      "modelCodes": [
+        "SM-M546B"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m54-5g.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-s23",
@@ -2138,6 +7110,95 @@
       "confirmedCount": 11
     },
     {
+      "id": "samsung/galaxy-a06-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A06 4G",
+      "modelCodes": [
+        "SM-A065F",
+        "SM-A065M"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a06-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a15-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A15 4G",
+      "modelCodes": [
+        "SM-A155F",
+        "SM-A155M",
+        "SM-A155N"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a15-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a15-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A15 5G",
+      "modelCodes": [
+        "SM-A156A",
+        "SM-A156B",
+        "SM-A156E",
+        "SM-A156M",
+        "SM-A156R4",
+        "SM-A156T",
+        "SM-A156U",
+        "SM-A156U1",
+        "SM-A156V",
+        "SM-A156W"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a15-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a16-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A16 4G",
+      "modelCodes": [
+        "SM-A165F",
+        "SM-A165M",
+        "SM-A165N"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a16-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a16-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A16 5G",
+      "modelCodes": [
+        "SM-A166A",
+        "SM-A166B",
+        "SM-A166E",
+        "SM-A166M",
+        "SM-A166P",
+        "SM-A166R4",
+        "SM-A166T",
+        "SM-A166U",
+        "SM-A166U1",
+        "SM-A166V",
+        "SM-A166W"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a16-5g.json",
+      "confirmedCount": 0
+    },
+    {
       "id": "samsung/galaxy-a35-5g",
       "manufacturer": "Samsung",
       "model": "Galaxy A35 5G",
@@ -2165,6 +7226,85 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a55-5g.json",
       "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-m05",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M05",
+      "modelCodes": [
+        "SM-M055F"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m05.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m14-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M14 4G",
+      "modelCodes": [
+        "SM-M145F"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m14-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m15-prime-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M15 Prime 5G",
+      "modelCodes": [
+        "SM-M156B"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m15-prime-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m35-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M35 5G",
+      "modelCodes": [
+        "SM-M356B"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m35-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m55-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M55 5G",
+      "modelCodes": [
+        "SM-M556B",
+        "SM-M556E"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m55-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m55s-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M55s 5G",
+      "modelCodes": [
+        "SM-M558B"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m55s-5g.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-s24",
@@ -2234,6 +7374,19 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-xcover7-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy XCover7 5G",
+      "modelCodes": [
+        "SM-G556B"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover7-5g.json",
+      "confirmedCount": 8
+    },
+    {
       "id": "samsung/galaxy-z-flip-6",
       "manufacturer": "Samsung",
       "model": "Galaxy Z Flip 6",
@@ -2270,6 +7423,88 @@
       "confirmedCount": 11
     },
     {
+      "id": "samsung/galaxy-a06-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A06 5G",
+      "modelCodes": [
+        "SM-A066B",
+        "SM-A066E",
+        "SM-A066M"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a06-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a07-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A07 4G",
+      "modelCodes": [
+        "SM-A075F",
+        "SM-A075M",
+        "SM-A075X"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a07-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a17-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A17 4G",
+      "modelCodes": [
+        "SM-A175F",
+        "SM-A175M",
+        "SM-A175N"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a17-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a17-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A17 5G",
+      "modelCodes": [
+        "SM-A176A",
+        "SM-A176B",
+        "SM-A176T",
+        "SM-A176U",
+        "SM-A176U1",
+        "SM-A176V",
+        "SM-A176W"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a17-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-a26-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A26 5G",
+      "modelCodes": [
+        "SM-A266B",
+        "SM-A266M",
+        "SM-A266R4",
+        "SM-A266U",
+        "SM-A266U1",
+        "SM-A266X"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a26-5g.json",
+      "confirmedCount": 8
+    },
+    {
       "id": "samsung/galaxy-a36-5g",
       "manufacturer": "Samsung",
       "model": "Galaxy A36 5G",
@@ -2301,6 +7536,71 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a56-5g.json",
       "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-m06-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M06 5G",
+      "modelCodes": [
+        "SM-M066B"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m06-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m07-4g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M07 4G",
+      "modelCodes": [
+        "SM-M075F"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m07-4g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m17-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M17 5G",
+      "modelCodes": [
+        "SM-M176B"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m17-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m36-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M36 5G",
+      "modelCodes": [
+        "SM-M366B"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m36-5g.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "samsung/galaxy-m56-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M56 5G",
+      "modelCodes": [
+        "SM-M566B"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m56-5g.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-s25",
@@ -2387,6 +7687,26 @@
       "confirmedCount": 10
     },
     {
+      "id": "samsung/galaxy-xcover7-pro-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy XCover7 Pro 5G",
+      "modelCodes": [
+        "SM-G766A",
+        "SM-G766B",
+        "SM-G766N",
+        "SM-G766T",
+        "SM-G766U",
+        "SM-G766U1",
+        "SM-G766V",
+        "SM-G766W"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-xcover7-pro-5g.json",
+      "confirmedCount": 8
+    },
+    {
       "id": "samsung/galaxy-z-flip-7",
       "manufacturer": "Samsung",
       "model": "Galaxy Z Flip 7",
@@ -2451,6 +7771,22 @@
       "confirmedCount": 11
     },
     {
+      "id": "samsung/galaxy-a07-5g",
+      "manufacturer": "Samsung",
+      "model": "Galaxy A07 5G",
+      "modelCodes": [
+        "SM-A076B",
+        "SM-A076E",
+        "SM-A076M",
+        "SM-A076X"
+      ],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-a07-5g.json",
+      "confirmedCount": 6
+    },
+    {
       "id": "samsung/galaxy-a37-5g",
       "manufacturer": "Samsung",
       "model": "Galaxy A37 5G",
@@ -2471,6 +7807,19 @@
       "os": "ANDROID",
       "path": "devices/samsung/galaxy-a57-5g.json",
       "confirmedCount": 10
+    },
+    {
+      "id": "samsung/galaxy-m70e-5g-m07",
+      "manufacturer": "Samsung",
+      "model": "Galaxy M70e 5G / M07",
+      "modelCodes": [
+        "SM-M076B"
+      ],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/samsung/galaxy-m70e-5g-m07.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/galaxy-s26",

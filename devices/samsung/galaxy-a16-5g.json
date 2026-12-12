@@ -1,0 +1,56 @@
+{
+  "id": "samsung/galaxy-a16-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A16 5G",
+  "modelCodes": [
+    "SM-A166A",
+    "SM-A166B",
+    "SM-A166E",
+    "SM-A166M",
+    "SM-A166P",
+    "SM-A166R4",
+    "SM-A166T",
+    "SM-A166U",
+    "SM-A166U1",
+    "SM-A166V",
+    "SM-A166W"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.66\", 2340 × 1080",
+  "processor": "Exynos 1330",
+  "ram": "4 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "200 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2024/samsung-sm-a166p-ds-galaxy-a16-5g-2024-top-edition-global-dual-sim-td-lte-256gb-samsung-a166p.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A166B",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "samsung/sgh-p520",
+  "manufacturer": "Samsung",
+  "model": "SGH-P520",
+  "modelCodes": [
+    "SGH-P520"
+  ],
+  "releaseYear": 2007,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "960 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "88 × 54 × 11.6 mm",
+  "weight": "102 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2007/samsung-sgh-p520-giorgio-armani.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-P520",
+  "updated": "2026-12-12"
+}

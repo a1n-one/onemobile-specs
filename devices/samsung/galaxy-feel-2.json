@@ -1,0 +1,52 @@
+{
+  "id": "samsung/galaxy-feel-2",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Feel 2",
+  "modelCodes": [
+    "SM-A530D",
+    "SM-A530F",
+    "SM-A530N",
+    "SM-A530W",
+    "SM-A530X"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.59\", 2220 × 1080",
+  "processor": "Exynos 7885",
+  "ram": "4 GB",
+  "storage": "32 GB",
+  "camera": "15.9 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "168 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/sm-a530d-galaxy-feel-2-lte-jp-sc-02l-sgh-n767.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A530F",
+  "updated": "2026-12-12"
+}

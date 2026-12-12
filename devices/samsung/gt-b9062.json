@@ -1,0 +1,44 @@
+{
+  "id": "samsung/gt-b9062",
+  "manufacturer": "Samsung",
+  "model": "GT-B9062",
+  "modelCodes": [
+    "GT-B9062"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.19\", 800 × 480",
+  "processor": "Qualcomm Snapdragon S2",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1650 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "143 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-b9062-galaxy.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-B9062",
+  "updated": "2026-12-12"
+}

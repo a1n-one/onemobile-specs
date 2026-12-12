@@ -1,0 +1,53 @@
+{
+  "id": "samsung/galaxy-c9-pro",
+  "manufacturer": "Samsung",
+  "model": "Galaxy C9 Pro",
+  "modelCodes": [
+    "SM-C900F",
+    "SM-C900X",
+    "SM-C900Y"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6\", 1920 × 1080",
+  "processor": "Qualcomm Msm8976 Pro Snapdragon 653",
+  "ram": "6 GB",
+  "storage": "64 GB",
+  "camera": "16 MP",
+  "battery": "4000 mAh",
+  "charging": "18 W Kabel",
+  "androidVersion": "Android 6",
+  "dimensions": "162.9 × 80.7 × 6.9 mm",
+  "weight": "189 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/galaxy-c9-pro/samsung-galaxy-c9-pro-6gb-64gb-4g-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-C900F",
+  "updated": "2026-12-12"
+}

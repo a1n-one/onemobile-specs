@@ -1,0 +1,55 @@
+{
+  "id": "samsung/galaxy-a03s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A03s",
+  "modelCodes": [
+    "SM-A037F",
+    "SM-A037G",
+    "SM-A037M",
+    "SM-A037T",
+    "SM-A037U",
+    "SM-A037U1",
+    "SM-A037W"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.52\", 1600 × 720",
+  "processor": "Helio P35",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "5000 mAh",
+  "charging": "8 W Kabel",
+  "androidVersion": "Android 11",
+  "dimensions": null,
+  "weight": "196 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/sm-a037u-galaxy-a03s-2021-standard-edition-td-lte-us-32gb-sm-a037t.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A037F",
+  "updated": "2026-12-12"
+}

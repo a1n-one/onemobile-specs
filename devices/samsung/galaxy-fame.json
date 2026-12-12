@@ -1,0 +1,62 @@
+{
+  "id": "samsung/galaxy-fame",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Fame",
+  "modelCodes": [
+    "GT-S6810",
+    "GT-S6810P",
+    "GT-S6812",
+    "GT-S6812B",
+    "GT-S6818"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.5\", 480 × 320",
+  "processor": "Broadcom Bcm21654G",
+  "ram": "1 GB",
+  "storage": null,
+  "camera": null,
+  "battery": "1300 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.1",
+  "dimensions": "113.2 × 61.6 × 11.6 mm",
+  "weight": "120.6 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-fame?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-s6818-galaxy-fame.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S6810, GT-S6810P, GT-S6812, GT-S6812B, GT-S6818",
+  "updated": "2026-12-12"
+}

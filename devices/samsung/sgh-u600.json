@@ -1,0 +1,42 @@
+{
+  "id": "samsung/sgh-u600",
+  "manufacturer": "Samsung",
+  "model": "SGH-U600",
+  "modelCodes": [
+    "SGH-U600"
+  ],
+  "releaseYear": 2007,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "103.2 × 49.3 × 10.9 mm",
+  "weight": "81 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2007/samsung-sgh-u600.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-U600",
+  "updated": "2026-12-12"
+}

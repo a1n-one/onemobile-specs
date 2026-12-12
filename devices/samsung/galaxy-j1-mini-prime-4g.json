@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-j1-mini-prime-4g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J1 Mini Prime 4G",
+  "modelCodes": [
+    "SM-J106F",
+    "SM-J106H",
+    "SM-J106M"
+  ],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.97\", 800 × 480",
+  "processor": "Spreadtrum Sc9830I",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": "5 MP",
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": "Android 6",
+  "dimensions": null,
+  "weight": "126 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2017/galaxy-j1-mini-prime-2017/sm-j106m-ds-galaxy-j1-mini-prime-2017-duos-4g-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J106F",
+  "updated": "2026-12-12"
+}

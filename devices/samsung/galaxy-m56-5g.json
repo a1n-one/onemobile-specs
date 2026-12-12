@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-m56-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M56 5G",
+  "modelCodes": [
+    "SM-M566B"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.74\", 2340 × 1080",
+  "processor": "Exynos 1480",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "180 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/samsung-sm-m566b-ds-galaxy-m56-5g-2025-dual-sim-global-td-lte-256gb-samsung-m566.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M566B",
+  "updated": "2026-12-12"
+}

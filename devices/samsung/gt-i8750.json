@@ -1,0 +1,44 @@
+{
+  "id": "samsung/gt-i8750",
+  "manufacturer": "Samsung",
+  "model": "GT-I8750",
+  "modelCodes": [
+    "GT-I8750"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.8\", 1280 × 720",
+  "processor": "Qualcomm Snapdragon S4",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "2300 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "135 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-i8750-ativ-s-16gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8750",
+  "updated": "2026-12-12"
+}

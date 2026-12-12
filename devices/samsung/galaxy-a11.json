@@ -1,0 +1,75 @@
+{
+  "id": "samsung/galaxy-a11",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A11",
+  "modelCodes": [
+    "SM-A115A",
+    "SM-A115AP",
+    "SM-A115AZ",
+    "SM-A115F",
+    "SM-A115M",
+    "SM-A115R4",
+    "SM-A115T",
+    "SM-A115U",
+    "SM-A115U1",
+    "SM-A115V",
+    "SM-A115W"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.4\", 1560 × 720",
+  "processor": "Snapdragon 450",
+  "ram": "3 GB",
+  "storage": "32 GB / 64 GB",
+  "camera": "13 MP",
+  "battery": "4000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "177 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Black",
+    "White",
+    "Blue",
+    "Red"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "battery",
+    "display",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a11?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-a115f-ds-galaxy-a11-2020-global-dual-sim-td-lte-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A115F",
+  "updated": "2026-12-12"
+}

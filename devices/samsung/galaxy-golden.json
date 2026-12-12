@@ -1,0 +1,47 @@
+{
+  "id": "samsung/galaxy-golden",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Golden",
+  "modelCodes": [
+    "GT-I9230",
+    "GT-I9235"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.67\", 800 × 480",
+  "processor": "Snapdragon 400",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "1820 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "179 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i9230-galaxy-golden.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9230, GT-I9235",
+  "updated": "2026-12-12"
+}

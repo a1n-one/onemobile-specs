@@ -1,0 +1,71 @@
+{
+  "id": "samsung/galaxy-a13",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A13",
+  "modelCodes": [
+    "SM-A135F",
+    "SM-A135M",
+    "SM-A135N",
+    "SM-A135R4",
+    "SM-A135T",
+    "SM-A135U",
+    "SM-A135U1",
+    "SM-A135V",
+    "SM-A137",
+    "SM-A137F"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.6\", 2408 × 1080",
+  "processor": "Exynos 850",
+  "ram": "6 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "49.9 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 12.0",
+  "dimensions": "165.1 × 76.4 × 8.8 mm",
+  "weight": "195 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a13?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-a13-2022-top-edition/sm-a135f-ds-galaxy-a13-2022-top-edition-global-dual-sim-td-lte-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A135F, SM-A137F",
+  "updated": "2026-12-12"
+}

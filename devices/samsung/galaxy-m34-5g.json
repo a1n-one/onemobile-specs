@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-m34-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M34 5G",
+  "modelCodes": [
+    "SM-M346B",
+    "SM-M346B1",
+    "SM-M346B2"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.46\", 2340 × 1080",
+  "processor": "Exynos 1280",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": null,
+  "battery": "6000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "208 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/samsung-sm-m346b2-ds-galaxy-m34-5g-2023-standard-edition-global-dual-sim-td-lte-128gb-samsung-m346.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M346B",
+  "updated": "2026-12-12"
+}

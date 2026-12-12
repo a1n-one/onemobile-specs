@@ -1,0 +1,69 @@
+{
+  "id": "samsung/galaxy-a7-2016",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A7 (2016)",
+  "modelCodes": [
+    "SM-A710F",
+    "SM-A710FD",
+    "SM-A710K",
+    "SM-A710L",
+    "SM-A710M",
+    "SM-A710S",
+    "SM-A710X",
+    "SM-A710XZ",
+    "SM-A710Y"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.5\", 1920 × 1080",
+  "processor": "Samsung Exynos 7 Octa 7580",
+  "ram": "3 GB",
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "3300 mAh",
+  "charging": null,
+  "androidVersion": "Android 5.1",
+  "dimensions": "151.5 × 74.1 × 7.3 mm",
+  "weight": "172 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a7-2016?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/samsung-sm-a710k-galaxy-a7-2016-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A710F, SM-A710FD",
+  "updated": "2026-12-12"
+}

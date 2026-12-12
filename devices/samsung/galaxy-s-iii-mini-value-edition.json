@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-s-iii-mini-value-edition",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S III Mini Value Edition",
+  "modelCodes": [
+    "GT-I8200",
+    "GT-I8200L",
+    "GT-I8200N",
+    "GT-I8200Q"
+  ],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4\", 800 × 480",
+  "processor": "Marvell Pxa986",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "112 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/samsung-gt-i8200n-galaxy-s-iii-mini-value-edition-samsung-golden-ve.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I8200, GT-I8200L, GT-I8200N, GT-I8200Q",
+  "updated": "2026-12-12"
+}

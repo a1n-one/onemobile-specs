@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-a24-4g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A24 4G",
+  "modelCodes": [
+    "SM-A245F",
+    "SM-A245M",
+    "SM-A245N"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.46\", 2340 × 1080",
+  "processor": "Helio G99",
+  "ram": "4 GB",
+  "storage": "128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "195 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/samsung-sm-a245n-galaxy-a24-4g-2023-standard-edition-td-lte-kr-128gb-samsung-a245.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A245F",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "samsung/sgh-d900",
+  "manufacturer": "Samsung",
+  "model": "SGH-D900",
+  "modelCodes": [
+    "SGH-D900",
+    "SGH-D900I"
+  ],
+  "releaseYear": 2006,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "103.5 × 51 × 12.9 mm",
+  "weight": "83 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2006/samsung-sgh-d900.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-D900, SGH-D900I",
+  "updated": "2026-12-12"
+}

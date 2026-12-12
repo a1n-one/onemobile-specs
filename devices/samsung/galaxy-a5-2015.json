@@ -1,0 +1,75 @@
+{
+  "id": "samsung/galaxy-a5-2015",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A5 (2015)",
+  "modelCodes": [
+    "SM-A500F",
+    "SM-A500F1",
+    "SM-A500FD",
+    "SM-A500FU",
+    "SM-A500G",
+    "SM-A500H",
+    "SM-A500K",
+    "SM-A500L",
+    "SM-A500M",
+    "SM-A500S",
+    "SM-A500W",
+    "SM-A500X",
+    "SM-A500XZ",
+    "SM-A500Y",
+    "SM-A500YZ"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\", 1280 × 720",
+  "processor": "Snapdragon 410",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "2300 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.4",
+  "dimensions": "139.3 × 69.7 × 6.7 mm",
+  "weight": "123 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a5?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/samsung-sm-a500l-galaxy-a5-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A500F, SM-A500FD",
+  "updated": "2026-12-12"
+}

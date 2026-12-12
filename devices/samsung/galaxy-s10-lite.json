@@ -1,0 +1,60 @@
+{
+  "id": "samsung/galaxy-s10-lite",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S10 Lite",
+  "modelCodes": [
+    "SM-G770F",
+    "SM-G770U1"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.7\", 2400 × 1080",
+  "processor": "Snapdragon 855",
+  "ram": "8 GB",
+  "storage": "128 GB / 512 GB",
+  "camera": "48 MP",
+  "battery": "4500 mAh",
+  "charging": null,
+  "androidVersion": "Android 10.0",
+  "dimensions": null,
+  "weight": "186 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_s10_lite?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-g770u1-galaxy-s10-lite-td-lte-us-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G770F",
+  "updated": "2026-12-12"
+}

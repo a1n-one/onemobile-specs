@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-m62",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M62",
+  "modelCodes": [
+    "SM-M625F"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.67\", 2400 × 1080",
+  "processor": "Exynos 9825",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": "63.7 MP",
+  "battery": "7000 mAh",
+  "charging": null,
+  "androidVersion": "Android 11",
+  "dimensions": null,
+  "weight": "218 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-m625f-ds-galaxy-m62-2021-global-dual-sim-td-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M625F",
+  "updated": "2026-12-12"
+}

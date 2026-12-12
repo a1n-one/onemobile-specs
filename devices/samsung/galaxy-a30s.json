@@ -1,0 +1,68 @@
+{
+  "id": "samsung/galaxy-a30s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A30s",
+  "modelCodes": [
+    "SM-A307F",
+    "SM-A307FN",
+    "SM-A307G",
+    "SM-A307GN",
+    "SM-A307GT"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.4\", 1560 × 720",
+  "processor": "Exynos 7904",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "24.9 MP",
+  "battery": "4000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "169 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Prism Crush Black",
+    "Prism Crush White",
+    "Prism Crush Violet",
+    "Prism Crush Green"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "display",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a30s?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a307fn-ds-galaxy-a30s-2019-dual-sim-td-lte-emea-in-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A307F, SM-A307FN",
+  "updated": "2026-12-12"
+}

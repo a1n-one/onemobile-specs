@@ -10,7 +10,7 @@ Die App lädt die Daten automatisch, damit niemand Specs eintippen muss.
 | Hersteller | Geräte | Stand |
 |---|---|---|
 | Apple (alle iPhones 2007–2026) | 55 | 2026-12-05 |
-| Samsung (Galaxy S, Note, Z Fold/Flip, A3x/A5x) | 97 | 2026-12-05 |
+| Samsung: alle in Europa verkauften Handys (Galaxy S, Note, Z, A, M, J, Xcover, ältere Galaxy-Modelle, Tastenhandys) | 456 | 2026-12-12 |
 
 ## Aufbau
 
@@ -22,6 +22,8 @@ tools/build.py                   baut die Datenbank aus TechAPI + Wikipedia
 tools/wiki_apple.py              Werte aus den Wikipedia-Infoboxen (Apple)
 tools/wiki_samsung.py            Werte aus den Wikipedia-Infoboxen (Samsung)
 tools/build_samsung.py           Samsung-Abgleich (viele TechAPI-Datensätze pro Modell)
+tools/build_samsung_eu.py        alle übrigen in Europa verkauften Samsung-Handys
+tools/official_samsung*.py/.json offizielle Samsung-Spec-Tabellen (Samsung Mobile Press)
 ```
 
 ### Laden in der App
@@ -76,6 +78,7 @@ Ein fehlender Wert ist `null` (bzw. `[]`). **Lieber leer als falsch.**
 5. **Plausibilität:** RAM 0–32 GB (kein RAM bei Tastenhandys), Akku 300–12 000 mAh, Gewicht 50–500 g, Display 1–10", Masse 3–260 mm.
 6. **Modellnummern**, die TechAPI mehreren Modellen zuordnet, werden weggelassen.
 7. **Samsung:** TechAPI hat pro Modell viele Datensätze (Speicher, Region, Importquelle). Verglichen wird der häufigste TechAPI-Wert. RAM/Speicher gelten als bestätigt, wenn der TechAPI-Wert eine der Wikipedia-Ausführungen ist. Bei mehreren Prozessoren (Exynos/Snapdragon) steht ein Hinweis in `note`.
+9. **Weitere Samsung-Modelle (Europa):** Ein Modell = eine Samsung-Modellnummern-Familie mit mindestens einer europäischen Variante (SM-…F/FN/B, GT-, SGH-). Werte aus Samsungs Spec-Tabellen, sonst TechAPI (dann als «TechAPI» markiert, nicht bestätigt). RAM/Speicher aus automatisch gelesenen Herstellertabellen nur, wenn TechAPI denselben Wert kennt. Vor 2013 bleiben RAM/Speicher leer, wenn nur TechAPI sie nennt.
 8. **Faltbare:** Masse zugeklappt und aufgeklappt; nennt TechAPI nur das Aussendisplay, wird es zusätzlich angezeigt.
 
 ## Aktualisieren (monatlich)

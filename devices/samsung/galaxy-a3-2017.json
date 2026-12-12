@@ -1,0 +1,53 @@
+{
+  "id": "samsung/galaxy-a3-2017",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A3 (2017)",
+  "modelCodes": [
+    "SM-A320F",
+    "SM-A320FL",
+    "SM-A320X",
+    "SM-A320Y"
+  ],
+  "releaseYear": 2017,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.7\", 1280 × 720",
+  "processor": "Samsung Exynos 7 Octa 7870",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": "13 MP",
+  "battery": "2350 mAh",
+  "charging": null,
+  "androidVersion": "Android 6",
+  "dimensions": "135.4 × 66.2 × 7.9 mm",
+  "weight": "138 g",
+  "ipRating": null,
+  "connectivity": "Wi-Fi 802.11 a/b/g/n/ac · Bluetooth 4.2 · NFC",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "connectivity": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2017/galaxy-a3/samsung-galaxy-a3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A320F",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "samsung/sgh-x480",
+  "manufacturer": "Samsung",
+  "model": "SGH-X480",
+  "modelCodes": [
+    "SGH-X480"
+  ],
+  "releaseYear": null,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "800 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "85 × 43.5 × 22 mm",
+  "weight": "75 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/unknown/samsung-sgh-x480.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-X480",
+  "updated": "2026-12-12"
+}

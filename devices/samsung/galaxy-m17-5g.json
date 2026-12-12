@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-m17-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M17 5G",
+  "modelCodes": [
+    "SM-M176B"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.66\", 2340 × 1080",
+  "processor": "Exynos 1330",
+  "ram": "4 GB",
+  "storage": "128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "192 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/samsung-sm-m176b-ds-galaxy-m17-5g-2025-standard-edition-global-dual-sim-td-lte-128gb-samsung-a176.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M176B",
+  "updated": "2026-12-12"
+}

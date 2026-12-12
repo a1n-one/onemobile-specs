@@ -1,0 +1,51 @@
+{
+  "id": "samsung/galaxy-j2-prime-tv",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J2 Prime TV",
+  "modelCodes": [
+    "SM-G532F",
+    "SM-G532G",
+    "SM-G532M",
+    "SM-G532MT"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.98\", 960 × 540",
+  "processor": "MediaTek Mt6737T",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": "8 MP",
+  "battery": "2600 mAh",
+  "charging": null,
+  "androidVersion": "Android 6",
+  "dimensions": null,
+  "weight": "160 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/galaxy-j2-prime-tv/sm-g532mt-galaxy-j2-prime-tv-duos-lte-latam-16gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G532F",
+  "updated": "2026-12-12"
+}

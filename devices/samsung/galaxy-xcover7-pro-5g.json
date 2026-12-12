@@ -1,0 +1,70 @@
+{
+  "id": "samsung/galaxy-xcover7-pro-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy XCover7 Pro 5G",
+  "modelCodes": [
+    "SM-G766A",
+    "SM-G766B",
+    "SM-G766N",
+    "SM-G766T",
+    "SM-G766U",
+    "SM-G766U1",
+    "SM-G766V",
+    "SM-G766W"
+  ],
+  "releaseYear": 2025,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.6\", 2408 × 1080",
+  "processor": "Snapdragon 7S Gen 3",
+  "ram": "6 GB",
+  "storage": "128 GB",
+  "camera": null,
+  "battery": "4350 mAh",
+  "charging": null,
+  "androidVersion": "Android 15",
+  "dimensions": "168.6 × 79.9 × 10.2 mm",
+  "weight": "240 g",
+  "ipRating": "IP68",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-xcover7-pro?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2025/samsung-sm-g766u-galaxy-xcover7-pro-5g-2025-td-lte-us-128gb-sm-g766v-samsung-g766.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G766B",
+  "updated": "2026-12-12"
+}

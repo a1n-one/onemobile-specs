@@ -1,0 +1,68 @@
+{
+  "id": "samsung/galaxy-s5-mini",
+  "manufacturer": "Samsung",
+  "model": "Galaxy S5 Mini",
+  "modelCodes": [
+    "SM-G800A",
+    "SM-G800F",
+    "SM-G800H",
+    "SM-G800HQ",
+    "SM-G800M",
+    "SM-G800R4",
+    "SM-G800X",
+    "SM-G800Y"
+  ],
+  "releaseYear": 2014,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.5\", 1280 × 720",
+  "processor": "Samsung Exynos 3 Quad 3470",
+  "ram": null,
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "2100 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.4",
+  "dimensions": "131.1 × 64.8 × 9.1 mm",
+  "weight": "120 g",
+  "ipRating": "IP67",
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "ipRating": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s5-mini?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/samsung-sm-g800m-galaxy-s5-mini-lte-a-samsung-atlantic.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G800F",
+  "updated": "2026-12-12"
+}

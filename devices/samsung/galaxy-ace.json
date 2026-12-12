@@ -1,0 +1,72 @@
+{
+  "id": "samsung/galaxy-ace",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Ace",
+  "modelCodes": [
+    "GT-S5830",
+    "GT-S5830B",
+    "GT-S5830C",
+    "GT-S5830D",
+    "GT-S5830F",
+    "GT-S5830G",
+    "GT-S5830I",
+    "GT-S5830L",
+    "GT-S5830M",
+    "GT-S5830T",
+    "GT-S5831I",
+    "GT-S5838",
+    "GT-S5839I",
+    "GT-S6352",
+    "GT-S6358",
+    "GT-S6802",
+    "GT-S6802B"
+  ],
+  "releaseYear": 2011,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.5\", 480 × 320",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1350 mAh",
+  "charging": null,
+  "androidVersion": "Android 2.2",
+  "dimensions": "112.4 × 59.9 × 11.5 mm",
+  "weight": "113 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-ace?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/samsung-sm-g310r5-greatcall-touch3-jitterbug-touch-3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S5830, GT-S5830B, GT-S5830C, GT-S5830D, GT-S5830F, GT-S5830G, GT-S5830I, GT-S5830L",
+  "updated": "2026-12-12"
+}

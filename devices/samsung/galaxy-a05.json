@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-a05",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A05",
+  "modelCodes": [
+    "SM-A055F",
+    "SM-A055M",
+    "SM-A055X"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.74\", 1600 × 720",
+  "processor": "Helio G85",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": null,
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "195 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2023/samsung-sm-a055m-ds-galaxy-a05-2023-standard-edition-dual-sim-td-lte-latam-64gb-samsung-a055.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A055F",
+  "updated": "2026-12-12"
+}

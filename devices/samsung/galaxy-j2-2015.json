@@ -1,0 +1,53 @@
+{
+  "id": "samsung/galaxy-j2-2015",
+  "manufacturer": "Samsung",
+  "model": "Galaxy J2 (2015)",
+  "modelCodes": [
+    "SM-J200F",
+    "SM-J200G",
+    "SM-J200GU",
+    "SM-J200H",
+    "SM-J200M",
+    "SM-J200Y"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4.7\", 960 × 540",
+  "processor": "Samsung Exynos 3 Quad 3475",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": "5 MP",
+  "battery": "2000 mAh",
+  "charging": null,
+  "androidVersion": "Android 5",
+  "dimensions": null,
+  "weight": "130 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/galaxy-j2/sm-j200m-ds-galaxy-j2-duos-lte-latam.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-J200F",
+  "updated": "2026-12-12"
+}

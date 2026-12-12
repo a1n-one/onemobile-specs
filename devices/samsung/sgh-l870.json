@@ -1,0 +1,44 @@
+{
+  "id": "samsung/sgh-l870",
+  "manufacturer": "Samsung",
+  "model": "SGH-L870",
+  "modelCodes": [
+    "SGH-L870"
+  ],
+  "releaseYear": 2008,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": "2.36\", 320 × 240",
+  "processor": "Stmicroelectronics Nomadik Stn8815P14",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "120 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2008/samsung-sgh-l870.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-L870",
+  "updated": "2026-12-12"
+}

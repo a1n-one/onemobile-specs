@@ -1,0 +1,59 @@
+{
+  "id": "samsung/galaxy-a9-2018",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A9 (2018)",
+  "modelCodes": [
+    "SM-A920F",
+    "SM-A920N"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\", 2220 × 1080",
+  "processor": "Snapdragon 660",
+  "ram": "6 GB / 8 GB",
+  "storage": "128 GB",
+  "camera": "24 MP",
+  "battery": "3800 mAh",
+  "charging": null,
+  "androidVersion": "Android 8.0",
+  "dimensions": null,
+  "weight": "183 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "battery",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a9?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2018/sm-a920f-galaxy-a9-2018-global-td-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A920F",
+  "updated": "2026-12-12"
+}

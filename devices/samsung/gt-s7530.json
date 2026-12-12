@@ -1,0 +1,46 @@
+{
+  "id": "samsung/gt-s7530",
+  "manufacturer": "Samsung",
+  "model": "GT-S7530",
+  "modelCodes": [
+    "GT-S7530",
+    "GT-S7530E",
+    "GT-S7530L"
+  ],
+  "releaseYear": 2012,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.98\", 800 × 480",
+  "processor": "Qualcomm Snapdragon S2",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "119 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2012/samsung-gt-s7530-omnia-m-gt-s7530e.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S7530, GT-S7530E, GT-S7530L",
+  "updated": "2026-12-12"
+}

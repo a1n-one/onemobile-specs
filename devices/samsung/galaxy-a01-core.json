@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-a01-core",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A01 Core",
+  "modelCodes": [
+    "SM-A013F",
+    "SM-A013G",
+    "SM-A013M"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.31\", 1480 × 720",
+  "processor": "MediaTek Mt6739",
+  "ram": "1 GB",
+  "storage": "16 GB / 32 GB",
+  "camera": "8 MP",
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "150 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-a01-core-2020/sm-a013m-ds-galaxy-a01-core-2020-dual-sim-lte-latam.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A013F",
+  "updated": "2026-12-12"
+}

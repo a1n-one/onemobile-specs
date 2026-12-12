@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-a50s",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A50s",
+  "modelCodes": [
+    "SM-A507FN"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.4\", 2340 × 1080",
+  "processor": "Exynos 9610",
+  "ram": "6 GB",
+  "storage": "128 GB",
+  "camera": "48 MP",
+  "battery": "4000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 9",
+  "dimensions": null,
+  "weight": "166 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Prism Crush Black",
+    "Prism Crush White",
+    "Prism Crush Violet",
+    "Prism Crush Green"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "display",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a50s?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a507fn-ds-galaxy-a50s-2019-premium-edition-global-dual-sim-td-lte-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A507FN",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "samsung/galaxy-a41",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A41",
+  "modelCodes": [
+    "SM-A415D",
+    "SM-A415F",
+    "SM-A415J"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.1\", 2400 × 1080",
+  "processor": "Helio P65",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "48 MP",
+  "battery": "3500 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "152 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Prism Crush Black",
+    "Prism Crush White",
+    "Prism Crush Blue",
+    "Prism Crush Red"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a41?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-a415f-dsn-galaxy-a41-2020-global-dual-sim-td-lte-sm-a415f-ds.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A415F",
+  "updated": "2026-12-12"
+}

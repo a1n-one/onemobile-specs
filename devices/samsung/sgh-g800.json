@@ -1,0 +1,40 @@
+{
+  "id": "samsung/sgh-g800",
+  "manufacturer": "Samsung",
+  "model": "SGH-G800",
+  "modelCodes": [
+    "SGH-G800"
+  ],
+  "releaseYear": null,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "102 × 53 × 17 mm",
+  "weight": null,
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "dimensions": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/unknown/samsung-sgh-g800.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-G800",
+  "updated": "2026-12-12"
+}

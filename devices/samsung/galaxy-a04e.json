@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-a04e",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A04e",
+  "modelCodes": [
+    "SM-A042F",
+    "SM-A042M",
+    "SM-A042X"
+  ],
+  "releaseYear": 2022,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.5\", 1600 × 720",
+  "processor": "Helio P35",
+  "ram": "3 GB / 4 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "13 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 12",
+  "dimensions": "164.2 × 75.9 × 9.1 mm",
+  "weight": "188 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04e?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2022/galaxy-a04e-2022-standard-edition/sm-a042m-galaxy-a04e-2022-standard-edition-td-lte-latam-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A042F",
+  "updated": "2026-12-12"
+}

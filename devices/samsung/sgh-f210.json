@@ -1,0 +1,42 @@
+{
+  "id": "samsung/sgh-f210",
+  "manufacturer": "Samsung",
+  "model": "SGH-F210",
+  "modelCodes": [
+    "SGH-F210"
+  ],
+  "releaseYear": 2007,
+  "deviceType": "FEATURE",
+  "os": "OTHER",
+  "variant": null,
+  "display": null,
+  "processor": null,
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": null,
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": "87.8 × 31 × 20.5 mm",
+  "weight": "72 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2007/samsung-sgh-f210.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SGH-F210",
+  "updated": "2026-12-12"
+}

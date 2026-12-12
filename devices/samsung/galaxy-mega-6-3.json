@@ -1,0 +1,63 @@
+{
+  "id": "samsung/galaxy-mega-6-3",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Mega 6.3",
+  "modelCodes": [
+    "GT-I9200",
+    "GT-I9200X",
+    "GT-I9205",
+    "GT-I9208",
+    "SGH-M819N"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\", 1280 × 720",
+  "processor": "Snapdragon 400",
+  "ram": null,
+  "storage": "8 GB / 16 GB",
+  "camera": null,
+  "battery": "3200 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.2",
+  "dimensions": "167.6 × 88 × 8 mm",
+  "weight": "199 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-mega-6-3?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-i9208-galaxy-mega-6-3.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9200, GT-I9200X, GT-I9205, GT-I9208, SGH-M819N",
+  "updated": "2026-12-12"
+}

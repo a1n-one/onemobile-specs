@@ -1,0 +1,67 @@
+{
+  "id": "samsung/galaxy-a7-2015",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A7 (2015)",
+  "modelCodes": [
+    "SM-A700F",
+    "SM-A700FD",
+    "SM-A700FZ",
+    "SM-A700H",
+    "SM-A700K",
+    "SM-A700L",
+    "SM-A700S",
+    "SM-A700X",
+    "SM-A700YD"
+  ],
+  "releaseYear": 2015,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.5\", 1920 × 1080",
+  "processor": "Qualcomm Snapdragon 615 Msm8939",
+  "ram": "2 GB",
+  "storage": "16 GB",
+  "camera": null,
+  "battery": "2600 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.4",
+  "dimensions": "151 × 76.2 × 6.3 mm",
+  "weight": "141 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "Samsung-Modellnummer",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a7?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2015/samsung-sm-a700l-galaxy-a7-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A700F, SM-A700FD",
+  "updated": "2026-12-12"
+}

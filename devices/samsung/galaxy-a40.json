@@ -1,0 +1,68 @@
+{
+  "id": "samsung/galaxy-a40",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A40",
+  "modelCodes": [
+    "SM-A405FM",
+    "SM-A405FN"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.9\", 2340 × 1080",
+  "processor": "Exynos 7885",
+  "ram": "4 GB",
+  "storage": "64 GB",
+  "camera": "15.9 MP",
+  "battery": "3100 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 9.0",
+  "dimensions": null,
+  "weight": "140 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [
+    "Black",
+    "Blue",
+    "White",
+    "Coral"
+  ],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display",
+    "androidVersion",
+    "availableColors"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "availableColors": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a40?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-a405fn-ds-galaxy-a40-2019-global-dual-sim-td-lte-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A405FN",
+  "updated": "2026-12-12"
+}

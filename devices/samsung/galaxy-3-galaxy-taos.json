@@ -1,0 +1,46 @@
+{
+  "id": "samsung/galaxy-3-galaxy-taos",
+  "manufacturer": "Samsung",
+  "model": "Galaxy 3 / Galaxy Taos",
+  "modelCodes": [
+    "GT-I5800",
+    "GT-I5800D",
+    "GT-I5800L"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "3.19\", 400 × 240",
+  "processor": "Samsung S5P6422",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "109 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2010/samsung-gt-i5800-galaxy-3-galaxy-taos.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I5800, GT-I5800D, GT-I5800L",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "samsung/galaxy-grand",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Grand",
+  "modelCodes": [
+    "GT-I9080",
+    "GT-I9080E",
+    "GT-I9080L",
+    "GT-I9118"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5\", 800 × 480",
+  "processor": "Broadcom Bcm28155",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "2100 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.1",
+  "dimensions": "143.7 × 77 × 9.6 mm",
+  "weight": "162 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-grand?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2014/samsung-gt-i9118-galaxy-grand-duos-samsung-baffin.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I9080, GT-I9080E, GT-I9080L, GT-I9118",
+  "updated": "2026-12-12"
+}

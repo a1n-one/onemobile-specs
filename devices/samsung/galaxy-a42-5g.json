@@ -1,0 +1,62 @@
+{
+  "id": "samsung/galaxy-a42-5g",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A42 5G",
+  "modelCodes": [
+    "SM-A426B",
+    "SM-A426N",
+    "SM-A426U",
+    "SM-A426U1",
+    "SM-A426V"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.6\", 2340 × 1080",
+  "processor": "Snapdragon 750G",
+  "ram": "8 GB",
+  "storage": "128 GB",
+  "camera": "48 MP",
+  "battery": "5000 mAh",
+  "charging": null,
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "193 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "storage",
+    "battery",
+    "display"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "Samsung (offiziell) + TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "TechAPI",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy_a42_5g?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/galaxy-a42/sm-a426b-ds-galaxy-a42-5g-2020-top-edition-global-dual-sim-td-lte-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A426B",
+  "updated": "2026-12-12"
+}

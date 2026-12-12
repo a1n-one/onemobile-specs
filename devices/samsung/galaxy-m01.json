@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-m01",
+  "manufacturer": "Samsung",
+  "model": "Galaxy M01",
+  "modelCodes": [
+    "SM-M015F",
+    "SM-M015G"
+  ],
+  "releaseYear": 2020,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.7\", 1520 × 720",
+  "processor": "Snapdragon 439",
+  "ram": "3 GB",
+  "storage": "32 GB",
+  "camera": "13 MP",
+  "battery": "4000 mAh",
+  "charging": null,
+  "androidVersion": "Android 10",
+  "dimensions": null,
+  "weight": "168 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2020/sm-m015g-ds-galaxy-m01-2020-dual-sim-td-lte-apac-32gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-M015F",
+  "updated": "2026-12-12"
+}

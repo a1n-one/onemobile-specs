@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-a9-pro-2019",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A9 Pro (2019)",
+  "modelCodes": [
+    "SM-A910F",
+    "SM-G887F",
+    "SM-G887N"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.39\", 2340 × 1080",
+  "processor": "Snapdragon 710",
+  "ram": "6 GB",
+  "storage": "32 GB / 128 GB",
+  "camera": "24 MP",
+  "battery": "3400 mAh",
+  "charging": null,
+  "androidVersion": "Android 8",
+  "dimensions": null,
+  "weight": "173 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2019/sm-g887f-ds-galaxy-a9-pro-2018-duos-global-td-lte-128gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A910F, SM-G887F",
+  "updated": "2026-12-12"
+}

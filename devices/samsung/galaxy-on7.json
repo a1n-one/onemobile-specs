@@ -1,0 +1,48 @@
+{
+  "id": "samsung/galaxy-on7",
+  "manufacturer": "Samsung",
+  "model": "Galaxy On7",
+  "modelCodes": [
+    "SM-G600F",
+    "SM-G600FY",
+    "SM-G600S"
+  ],
+  "releaseYear": 2016,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.46\", 1280 × 720",
+  "processor": "Snapdragon 410",
+  "ram": "2 GB",
+  "storage": "8 GB / 16 GB",
+  "camera": null,
+  "battery": "3000 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "171 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2016/samsung-sm-g600fy-galaxy-on7-duos-td-lte-samsung-g600.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-G600F",
+  "updated": "2026-12-12"
+}

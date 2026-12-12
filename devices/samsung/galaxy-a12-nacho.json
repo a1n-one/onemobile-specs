@@ -1,0 +1,50 @@
+{
+  "id": "samsung/galaxy-a12-nacho",
+  "manufacturer": "Samsung",
+  "model": "Galaxy A12 Nacho",
+  "modelCodes": [
+    "SM-A127F",
+    "SM-A127M"
+  ],
+  "releaseYear": 2021,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.52\", 1600 × 720",
+  "processor": "Exynos 850",
+  "ram": "4 GB",
+  "storage": "32 GB / 64 GB / 128 GB",
+  "camera": "48 MP",
+  "battery": "5000 mAh",
+  "charging": "15 W Kabel",
+  "androidVersion": "Android 11",
+  "dimensions": null,
+  "weight": "205 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "TechAPI",
+    "storage": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2021/sm-a127m-ds-galaxy-a12-nacho-2021-dual-sim-td-lte-latam-64gb.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: SM-A127F",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "samsung/galaxy-ace-3",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Ace 3",
+  "modelCodes": [
+    "GT-S7275",
+    "GT-S7275B",
+    "GT-S7275R",
+    "GT-S7275T",
+    "GT-S7275Y"
+  ],
+  "releaseYear": 2013,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "4\", 800 × 480",
+  "processor": "Snapdragon 400",
+  "ram": "1 GB",
+  "storage": "8 GB",
+  "camera": null,
+  "battery": "1500 mAh",
+  "charging": null,
+  "androidVersion": "Android 4.2",
+  "dimensions": "121.2 × 62.7 × 9.8 mm",
+  "weight": "115 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "ram",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "androidVersion"
+  ],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "ram": "Samsung (offiziell) + TechAPI",
+    "storage": "TechAPI",
+    "battery": "Samsung (offiziell)",
+    "weight": "Samsung (offiziell)",
+    "dimensions": "Samsung (offiziell)",
+    "display": "Samsung (offiziell) + TechAPI",
+    "processor": "TechAPI",
+    "androidVersion": "Samsung (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Samsung",
+      "url": "https://www.samsungmobilepress.com/media-assets/galaxy-ace-3?tab=specs",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2013/samsung-gt-s7275-gt-s7275r-galaxy-ace-3-lte.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-S7275, GT-S7275B, GT-S7275R, GT-S7275T, GT-S7275Y",
+  "updated": "2026-12-12"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "samsung/galaxy-europa",
+  "manufacturer": "Samsung",
+  "model": "Galaxy Europa",
+  "modelCodes": [
+    "GT-I5500",
+    "GT-I5500B",
+    "GT-I5500L",
+    "GT-I5500M",
+    "GT-I5503",
+    "GT-I5503T"
+  ],
+  "releaseYear": 2010,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "2.8\", 320 × 240",
+  "processor": "Qualcomm Msm7227 Snapdragon S1",
+  "ram": null,
+  "storage": null,
+  "camera": null,
+  "battery": "1200 mAh",
+  "charging": null,
+  "androidVersion": null,
+  "dimensions": null,
+  "weight": "102 g",
+  "ipRating": null,
+  "connectivity": null,
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "TechAPI",
+    "battery": "TechAPI",
+    "weight": "TechAPI",
+    "display": "TechAPI",
+    "processor": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/samsung/2010/samsung-gt-i5500m-galaxy-europa.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "note": "Europäische Modellnummern: GT-I5500, GT-I5500B, GT-I5500L, GT-I5500M, GT-I5503, GT-I5503T",
+  "updated": "2026-12-12"
+}
