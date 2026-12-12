@@ -11,6 +11,7 @@ Die App lädt die Daten automatisch, damit niemand Specs eintippen muss.
 |---|---|---|
 | Apple (alle iPhones 2007–2026) | 55 | 2026-12-05 |
 | Samsung: alle in Europa verkauften Handys (Galaxy S, Note, Z, A, M, J, Xcover, ältere Galaxy-Modelle, Tastenhandys) | 456 | 2026-12-12 |
+| Google Pixel (Pixel 1 bis Pixel 11, inkl. Fold) | 38 | 2026-12-12 |
 
 ## Aufbau
 
@@ -73,7 +74,7 @@ Zusätzlich hat jedes Gerät ein ausführliches Datenblatt in Abschnitten: `laun
 
 ## Regeln
 
-0. **Hersteller zuerst:** Steht ein Wert im offiziellen Datenblatt des Herstellers (Apple: support.apple.com Tech Specs; Samsung: samsungmobilepress.com Tech Specs), gilt dieser Wert. Löst der Hersteller einen Widerspruch, ist er erledigt. Welche Quelle ein Feld hat, steht pro Gerät in `fieldSources`. Änderungen gegenüber dem Abgleich stehen in `review/official_changes.json`.
+0. **Hersteller zuerst:** Steht ein Wert im offiziellen Datenblatt des Herstellers (Apple: support.apple.com Tech Specs; Samsung: samsungmobilepress.com Tech Specs; Google: support.google.com/pixelphone Tech Specs), gilt dieser Wert. Löst der Hersteller einen Widerspruch, ist er erledigt. Welche Quelle ein Feld hat, steht pro Gerät in `fieldSources`. Änderungen gegenüber dem Abgleich stehen in `review/official_changes.json`.
 1. **Weitere Quellen:** [TechAPI](https://github.com/GetTechAPI/TechAPI) (CC BY-SA 4.0) und Wikipedia (CC BY-SA 4.0) für alles, was der Hersteller nicht veröffentlicht (z. B. RAM und Akku-mAh bei Apple). Keine Übernahme aus GSMArena, XDA o. Ä.
 2. **Abgleich:** Stimmen TechAPI und Wikipedia überein → Feld kommt in `confirmed[]`.
    Toleranzen: Gewicht ±1.5 g, Masse ±0.15 mm, Display ±0.06", Akku ±0.5 % (mind. 10 mAh).

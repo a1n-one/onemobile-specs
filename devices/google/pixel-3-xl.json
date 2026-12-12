@@ -1,0 +1,196 @@
+{
+  "id": "google/pixel-3-xl",
+  "manufacturer": "Google",
+  "model": "Pixel 3 XL",
+  "modelCodes": [
+    "G013C",
+    "G013D"
+  ],
+  "releaseYear": 2018,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\" OLED, 2960 × 1440",
+  "processor": "Snapdragon 845",
+  "ram": "4 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "12.2 MP",
+  "battery": "3430 mAh",
+  "charging": "18 W Kabel · 10 W kabellos",
+  "androidVersion": "Android 9",
+  "dimensions": "158 × 76.7 × 7.9 mm",
+  "weight": "184 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "Google (offiziell) + TechAPI",
+    "ram": "Google (offiziell) + TechAPI",
+    "storage": "Google (offiziell) + TechAPI",
+    "battery": "Google (offiziell) + TechAPI",
+    "weight": "Google (offiziell) + TechAPI",
+    "dimensions": "TechAPI",
+    "display": "TechAPI",
+    "processor": "Google (offiziell) + TechAPI",
+    "androidVersion": "Google (offiziell) + TechAPI",
+    "ipRating": "Google (offiziell) + TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://support.google.com/pixelphone/answer/16043605",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/google/2018/pixel-3-xl.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2018,
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "date": {
+        "value": "2018-10-18",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "158 × 76.7 × 7.9 mm",
+        "source": "TechAPI"
+      },
+      "weight": {
+        "value": "184 g",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.3\" OLED, 2960 × 1440",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "523 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "60 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "424 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 9",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 845",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "4 GB",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12.2 MP, f/1.8, OIS (Haupt)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/1.8",
+          "8 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "3430 mAh",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "wiredCharging": {
+        "value": "18 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "10 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "G013C",
+          "G013D"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

@@ -584,5 +584,47 @@
       63.5,
       11.5
     ]
+  },
+  {
+    "id": "google/pixel-9-pro-fold",
+    "field": "dimensions",
+    "official": [
+      155.2,
+      77.1,
+      10.5
+    ],
+    "techapi": [
+      155.2,
+      150.2,
+      10.5
+    ]
+  },
+  {
+    "id": "google/pixel-fold",
+    "field": "dimensions",
+    "official": [
+      139.7,
+      79.5,
+      12.1
+    ],
+    "techapi": [
+      158.7,
+      139.7,
+      12.1
+    ]
+  },
+  {
+    "id": "google/pixel-7a",
+    "field": "dimensions",
+    "official": [
+      152.0,
+      72.9,
+      9.0
+    ],
+    "techapi": [
+      152.4,
+      72.9,
+      9.0
+    ]
   }
 ]

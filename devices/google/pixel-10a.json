@@ -1,0 +1,191 @@
+{
+  "id": "google/pixel-10a",
+  "manufacturer": "Google",
+  "model": "Pixel 10a",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\" P-OLED, 2424 × 1080, 120 Hz",
+  "processor": "Google Tensor G4",
+  "ram": "8 GB",
+  "storage": "128 GB / 256 GB",
+  "camera": "48 + 13 MP",
+  "battery": "5100 mAh",
+  "charging": "30 W Kabel · 10 W kabellos",
+  "androidVersion": "Android 16",
+  "dimensions": "153.9 × 73 × 9 mm",
+  "weight": "183 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": "7 Jahre OS- und Sicherheitsupdates ab Verfügbarkeit (laut Google)",
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "dimensions",
+    "display",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "Google (offiziell) + TechAPI",
+    "ram": "Google (offiziell) + TechAPI",
+    "storage": "Google (offiziell) + TechAPI",
+    "battery": "Google (offiziell) + TechAPI",
+    "weight": "Google (offiziell) + TechAPI",
+    "dimensions": "Google (offiziell) + TechAPI",
+    "display": "Google (offiziell) + TechAPI",
+    "processor": "Google (offiziell) + TechAPI",
+    "androidVersion": "Google (offiziell) + TechAPI",
+    "ipRating": "Google (offiziell) + TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "Google (offiziell) + TechAPI",
+    "updatesUntil": "Google (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://support.google.com/pixelphone/answer/7158570",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/google/2026/pixel-10a.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2026,
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "date": {
+        "value": "2026-03-05",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "153.9 × 73 × 9 mm",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "weight": {
+        "value": "183 g",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.3\" P-OLED, 2424 × 1080, 120 Hz",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "type": {
+        "value": "pOLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "422 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "3000 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 16",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Google Tensor G4",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "8 GB",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "128 GB / 256 GB",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP, f/1.7, OIS (Haupt)",
+          "13 MP, f/2.2 (Ultraweitwinkel)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "13 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6E",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.3",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      },
+      "summary": {
+        "value": "Wi-Fi 6E · Bluetooth 5.3 · NFC · USB-C 3.2",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "5100 mAh",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "wiredCharging": {
+        "value": "30 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "10 W",
+        "source": "TechAPI"
+      }
+    }
+  }
+}

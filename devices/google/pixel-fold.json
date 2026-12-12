@@ -1,0 +1,201 @@
+{
+  "id": "google/pixel-fold",
+  "manufacturer": "Google",
+  "model": "Pixel Fold",
+  "modelCodes": [
+    "G0B96",
+    "G9FPL"
+  ],
+  "releaseYear": 2023,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": "Faltbar",
+  "display": "7.6\" OLED, 2208 × 1840, 120 Hz · Aussendisplay 5.8\"",
+  "processor": "Google Tensor G2",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "48 + 10.8 + 10.8 + 8 MP",
+  "battery": "4821 mAh",
+  "charging": "30 W Kabel · 7 W kabellos",
+  "androidVersion": "Android 13",
+  "dimensions": "zugeklappt 139.7 × 79.5 × 12.1 mm · aufgeklappt 139.7 × 158.7 × 5.8 mm",
+  "weight": "283 g",
+  "ipRating": "IPX8",
+  "connectivity": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "weight",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "Google (offiziell) + TechAPI",
+    "ram": "Google (offiziell) + TechAPI",
+    "storage": "Google (offiziell) + TechAPI",
+    "battery": "TechAPI",
+    "weight": "Google (offiziell) + TechAPI",
+    "dimensions": "Google (offiziell)",
+    "display": "Google (offiziell)",
+    "processor": "Google (offiziell) + TechAPI",
+    "androidVersion": "Google (offiziell) + TechAPI",
+    "ipRating": "Google (offiziell) + TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "Google (offiziell) + TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://support.google.com/pixelphone/answer/7158570",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/google/2023/pixel-fold.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2023,
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "date": {
+        "value": "2023-06-27",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "zugeklappt 139.7 × 79.5 × 12.1 mm · aufgeklappt 139.7 × 158.7 × 5.8 mm",
+        "source": "Google (offiziell)"
+      },
+      "weight": {
+        "value": "283 g",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IPX8",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "7.6\" OLED, 2208 × 1840, 120 Hz · Aussendisplay 5.8\"",
+        "source": "Google (offiziell)"
+      },
+      "type": {
+        "value": "OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "380 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "1450 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 13",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Google Tensor G2",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP, f/1.7, Samsung GN1, OIS (Haupt)",
+          "10.8 MP, f/2.2 (Ultraweitwinkel)",
+          "10.8 MP, f/3.05, OIS (Tele)",
+          "8 MP, f/2 (inner-selfie)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 6E",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.3",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      },
+      "summary": {
+        "value": "Wi-Fi 6E · Bluetooth 5.2 · NFC · USB-C 3.2",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4821 mAh",
+        "source": "TechAPI"
+      },
+      "wiredCharging": {
+        "value": "30 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "7 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "G0B96",
+          "G9FPL"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

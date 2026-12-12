@@ -367,6 +367,11 @@ def build(tech_root, out_root):
     index += eu_index
     all_conflicts += eu_conf
     all_conflicts += s_conf
+    from build_google import build_google
+    g_index, g_conf, g_changes = build_google(tech_root, out_root)
+    index += g_index
+    all_conflicts += g_conf
+    OFFICIAL_CHANGES.extend(g_changes)
     from details import add_details
     add_details(tech_root, out_root)  # ausführliches Datenblatt pro Gerät
     index.sort(key=lambda x: (x["manufacturer"], x["releaseYear"] or 0, x["model"]))

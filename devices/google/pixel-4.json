@@ -1,0 +1,197 @@
+{
+  "id": "google/pixel-4",
+  "manufacturer": "Google",
+  "model": "Pixel 4",
+  "modelCodes": [
+    "G020I",
+    "G020M",
+    "G020N"
+  ],
+  "releaseYear": 2019,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "5.7\" OLED, 2280 × 1080",
+  "processor": "Snapdragon 855",
+  "ram": "6 GB",
+  "storage": "64 GB / 128 GB",
+  "camera": "16 + 12.2 MP",
+  "battery": "2800 mAh",
+  "charging": "18 W Kabel · 11 W kabellos",
+  "androidVersion": "Android 10",
+  "dimensions": "147.1 × 68.8 × 8.2 mm",
+  "weight": "162 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 5 · Bluetooth 5.0 · NFC · USB-C 3.1",
+  "availableColors": [],
+  "updatesUntil": null,
+  "confirmed": [
+    "releaseYear",
+    "storage",
+    "battery",
+    "dimensions",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "Google (offiziell) + TechAPI",
+    "ram": "TechAPI",
+    "storage": "Google (offiziell) + TechAPI",
+    "battery": "Google (offiziell) + TechAPI",
+    "weight": "TechAPI",
+    "dimensions": "Google (offiziell) + TechAPI",
+    "display": "TechAPI",
+    "processor": "Google (offiziell) + TechAPI",
+    "androidVersion": "Google (offiziell) + TechAPI",
+    "ipRating": "Google (offiziell) + TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "TechAPI"
+  },
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://support.google.com/pixelphone/answer/16043605",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/google/2019/pixel-4.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2019,
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "date": {
+        "value": "2019-10-24",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "147.1 × 68.8 × 8.2 mm",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "weight": {
+        "value": "162 g",
+        "source": "TechAPI"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "5.7\" OLED, 2280 × 1080",
+        "source": "TechAPI"
+      },
+      "type": {
+        "value": "P-OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "444 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "90 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "444 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 10",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Snapdragon 855",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "6 GB",
+        "source": "TechAPI"
+      },
+      "storage": {
+        "value": "64 GB / 128 GB",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "12.2 MP, f/1.7, OIS (Haupt)",
+          "16 MP, f/2.4, OIS (Tele)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "8 MP, f/2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 5",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.0",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.1",
+        "source": "TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "2800 mAh",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "wiredCharging": {
+        "value": "18 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "11 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "G020I",
+          "G020M",
+          "G020N"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

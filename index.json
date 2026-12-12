@@ -4,7 +4,7 @@
   "updated": "2026-12-12",
   "license": "CC BY-SA 4.0",
   "attribution": "Data from TechAPI (github.com/GetTechAPI/TechAPI) and Wikipedia",
-  "count": 511,
+  "count": 549,
   "devices": [
     {
       "id": "apple/iphone",
@@ -852,6 +852,539 @@
       "os": "IOS",
       "path": "devices/apple/iphone-duo.json",
       "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel",
+      "manufacturer": "Google",
+      "model": "Pixel",
+      "modelCodes": [],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "google/pixel-xl",
+      "manufacturer": "Google",
+      "model": "Pixel XL",
+      "modelCodes": [],
+      "releaseYear": 2016,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-xl.json",
+      "confirmedCount": 5
+    },
+    {
+      "id": "google/pixel-2",
+      "manufacturer": "Google",
+      "model": "Pixel 2",
+      "modelCodes": [],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-2.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "google/pixel-2-xl",
+      "manufacturer": "Google",
+      "model": "Pixel 2 XL",
+      "modelCodes": [],
+      "releaseYear": 2017,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-2-xl.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "google/pixel-3",
+      "manufacturer": "Google",
+      "model": "Pixel 3",
+      "modelCodes": [
+        "G013A",
+        "G013B"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-3.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "google/pixel-3-xl",
+      "manufacturer": "Google",
+      "model": "Pixel 3 XL",
+      "modelCodes": [
+        "G013C",
+        "G013D"
+      ],
+      "releaseYear": 2018,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-3-xl.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "google/pixel-3a",
+      "manufacturer": "Google",
+      "model": "Pixel 3a",
+      "modelCodes": [
+        "G020E",
+        "G020F",
+        "G020G",
+        "G020H"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-3a.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "google/pixel-3a-xl",
+      "manufacturer": "Google",
+      "model": "Pixel 3a XL",
+      "modelCodes": [
+        "G020A",
+        "G020B",
+        "G020C",
+        "G020D"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-3a-xl.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "google/pixel-4",
+      "manufacturer": "Google",
+      "model": "Pixel 4",
+      "modelCodes": [
+        "G020I",
+        "G020M",
+        "G020N"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-4.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "google/pixel-4-xl",
+      "manufacturer": "Google",
+      "model": "Pixel 4 XL",
+      "modelCodes": [
+        "G020J",
+        "G020P",
+        "G020Q"
+      ],
+      "releaseYear": 2019,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-4-xl.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "google/pixel-4a",
+      "manufacturer": "Google",
+      "model": "Pixel 4a",
+      "modelCodes": [
+        "G025J",
+        "G025N"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-4a.json",
+      "confirmedCount": 6
+    },
+    {
+      "id": "google/pixel-4a-5g",
+      "manufacturer": "Google",
+      "model": "Pixel 4a (5G)",
+      "modelCodes": [
+        "G025E",
+        "G025H",
+        "G025I",
+        "G6QU3"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-4a-5g.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "google/pixel-5",
+      "manufacturer": "Google",
+      "model": "Pixel 5",
+      "modelCodes": [
+        "G5NZ6",
+        "GD1YQ",
+        "GTT9Q"
+      ],
+      "releaseYear": 2020,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-5.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-5a",
+      "manufacturer": "Google",
+      "model": "Pixel 5a (5G)",
+      "modelCodes": [
+        "G1F8F",
+        "G4S1M"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-5a.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-6",
+      "manufacturer": "Google",
+      "model": "Pixel 6",
+      "modelCodes": [
+        "G9S9B",
+        "GB7N6",
+        "GR1YH"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-6.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-6-pro",
+      "manufacturer": "Google",
+      "model": "Pixel 6 Pro",
+      "modelCodes": [
+        "G8VOU",
+        "GF5KQ"
+      ],
+      "releaseYear": 2021,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-6-pro.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-6a",
+      "manufacturer": "Google",
+      "model": "Pixel 6a",
+      "modelCodes": [
+        "G1AZG",
+        "GB17L",
+        "GB62Z",
+        "GX7AS"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-6a.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-7",
+      "manufacturer": "Google",
+      "model": "Pixel 7",
+      "modelCodes": [
+        "G03Z5",
+        "GQML3",
+        "GVU6C"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-7.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-7-pro",
+      "manufacturer": "Google",
+      "model": "Pixel 7 Pro",
+      "modelCodes": [
+        "GE2AE",
+        "GFE4J",
+        "GP4BC"
+      ],
+      "releaseYear": 2022,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-7-pro.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-7a",
+      "manufacturer": "Google",
+      "model": "Pixel 7a",
+      "modelCodes": [
+        "G0DZQ",
+        "G82U8",
+        "GHL1X",
+        "GWKK3"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-7a.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "google/pixel-8",
+      "manufacturer": "Google",
+      "model": "Pixel 8",
+      "modelCodes": [
+        "G9BQD",
+        "GKWS6",
+        "GPJ41"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-8.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "google/pixel-8-pro",
+      "manufacturer": "Google",
+      "model": "Pixel 8 Pro",
+      "modelCodes": [
+        "G1MNW",
+        "GC3VE",
+        "GE9DP"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-8-pro.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "google/pixel-fold",
+      "manufacturer": "Google",
+      "model": "Pixel Fold",
+      "modelCodes": [
+        "G0B96",
+        "G9FPL"
+      ],
+      "releaseYear": 2023,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-fold.json",
+      "confirmedCount": 7
+    },
+    {
+      "id": "google/pixel-8a",
+      "manufacturer": "Google",
+      "model": "Pixel 8a",
+      "modelCodes": [
+        "G576D",
+        "G6GPR",
+        "G8HHN",
+        "GKV4X"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-8a.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-9",
+      "manufacturer": "Google",
+      "model": "Pixel 9",
+      "modelCodes": [
+        "G1B60",
+        "G2YBB",
+        "GUR25",
+        "GY2BB"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-9.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-9-pro",
+      "manufacturer": "Google",
+      "model": "Pixel 9 Pro",
+      "modelCodes": [
+        "GEC77",
+        "GR83Y",
+        "GWVK6"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-9-pro.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-9-pro-fold",
+      "manufacturer": "Google",
+      "model": "Pixel 9 Pro Fold",
+      "modelCodes": [
+        "GC15S",
+        "GGH2X"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-9-pro-fold.json",
+      "confirmedCount": 8
+    },
+    {
+      "id": "google/pixel-9-pro-xl",
+      "manufacturer": "Google",
+      "model": "Pixel 9 Pro XL",
+      "modelCodes": [
+        "GGX8B",
+        "GQ57S",
+        "GZC4K"
+      ],
+      "releaseYear": 2024,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-9-pro-xl.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "google/pixel-10",
+      "manufacturer": "Google",
+      "model": "Pixel 10",
+      "modelCodes": [
+        "GK2MP",
+        "GL066",
+        "GLBW0"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-10.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "google/pixel-10-pro",
+      "manufacturer": "Google",
+      "model": "Pixel 10 Pro",
+      "modelCodes": [
+        "G4QUR",
+        "GEHN3",
+        "GN4F5"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-10-pro.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "google/pixel-10-pro-fold",
+      "manufacturer": "Google",
+      "model": "Pixel 10 Pro Fold",
+      "modelCodes": [
+        "GM66V",
+        "GU0NP"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-10-pro-fold.json",
+      "confirmedCount": 9
+    },
+    {
+      "id": "google/pixel-10-pro-xl",
+      "manufacturer": "Google",
+      "model": "Pixel 10 Pro XL",
+      "modelCodes": [
+        "G45RY",
+        "GUL82",
+        "GYPW4"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-10-pro-xl.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "google/pixel-9a",
+      "manufacturer": "Google",
+      "model": "Pixel 9a",
+      "modelCodes": [
+        "G3Y12",
+        "GTF7P",
+        "GXQ96"
+      ],
+      "releaseYear": 2025,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-9a.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "google/pixel-10a",
+      "manufacturer": "Google",
+      "model": "Pixel 10a",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-10a.json",
+      "confirmedCount": 10
+    },
+    {
+      "id": "google/pixel-11",
+      "manufacturer": "Google",
+      "model": "Pixel 11",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-11.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "google/pixel-11-pro",
+      "manufacturer": "Google",
+      "model": "Pixel 11 Pro",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-11-pro.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "google/pixel-11-pro-fold",
+      "manufacturer": "Google",
+      "model": "Pixel 11 Pro Fold",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-11-pro-fold.json",
+      "confirmedCount": 0
+    },
+    {
+      "id": "google/pixel-11-pro-xl",
+      "manufacturer": "Google",
+      "model": "Pixel 11 Pro XL",
+      "modelCodes": [],
+      "releaseYear": 2026,
+      "deviceType": "PHONE",
+      "os": "ANDROID",
+      "path": "devices/google/pixel-11-pro-xl.json",
+      "confirmedCount": 0
     },
     {
       "id": "samsung/gt-c3750",

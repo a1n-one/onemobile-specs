@@ -1,0 +1,203 @@
+{
+  "id": "google/pixel-9-pro-fold",
+  "manufacturer": "Google",
+  "model": "Pixel 9 Pro Fold",
+  "modelCodes": [
+    "GC15S",
+    "GGH2X"
+  ],
+  "releaseYear": 2024,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": "Faltbar",
+  "display": "8\" OLED, 2152 × 2076, 120 Hz · Aussendisplay 6.3\"",
+  "processor": "Google Tensor G4",
+  "ram": "16 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": "48 + 10.5 + 10.5 + 10 MP",
+  "battery": "4650 mAh",
+  "charging": "45 W Kabel · 21 W kabellos",
+  "androidVersion": "Android 14",
+  "dimensions": "zugeklappt 155.2 × 77.1 × 10.5 mm · aufgeklappt 155.2 × 150.2 × 5.1 mm",
+  "weight": "257 g",
+  "ipRating": "IPX8",
+  "connectivity": "Wi-Fi 7 · Bluetooth 5.3 · NFC · USB-C 3.2",
+  "availableColors": [],
+  "updatesUntil": "7 Jahre OS- und Sicherheitsupdates ab Verfügbarkeit (laut Google)",
+  "confirmed": [
+    "releaseYear",
+    "ram",
+    "storage",
+    "battery",
+    "weight",
+    "processor",
+    "androidVersion",
+    "ipRating"
+  ],
+  "fieldSources": {
+    "releaseYear": "Google (offiziell) + TechAPI",
+    "ram": "Google (offiziell) + TechAPI",
+    "storage": "Google (offiziell) + TechAPI",
+    "battery": "Google (offiziell) + TechAPI",
+    "weight": "Google (offiziell) + TechAPI",
+    "dimensions": "Google (offiziell)",
+    "display": "Google (offiziell)",
+    "processor": "Google (offiziell) + TechAPI",
+    "androidVersion": "Google (offiziell) + TechAPI",
+    "ipRating": "Google (offiziell) + TechAPI",
+    "camera": "TechAPI",
+    "charging": "TechAPI",
+    "connectivity": "Google (offiziell) + TechAPI",
+    "updatesUntil": "Google (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://support.google.com/pixelphone/answer/7158570",
+      "license": "Herstellerangaben (Fakten)"
+    },
+    {
+      "name": "TechAPI",
+      "url": "https://github.com/GetTechAPI/TechAPI/blob/main/data/smartphone/google/2024/pixel-9-pro-fold.json",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Data from TechAPI"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2024,
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "date": {
+        "value": "2024-09-04",
+        "source": "TechAPI"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "zugeklappt 155.2 × 77.1 × 10.5 mm · aufgeklappt 155.2 × 150.2 × 5.1 mm",
+        "source": "Google (offiziell)"
+      },
+      "weight": {
+        "value": "257 g",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "ipRating": {
+        "value": "IPX8",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "8\" OLED, 2152 × 2076, 120 Hz · Aussendisplay 6.3\"",
+        "source": "Google (offiziell)"
+      },
+      "type": {
+        "value": "OLED",
+        "source": "TechAPI"
+      },
+      "density": {
+        "value": "380 ppi",
+        "source": "TechAPI"
+      },
+      "refreshRate": {
+        "value": "120 Hz",
+        "source": "TechAPI"
+      },
+      "brightness": {
+        "value": "2700 nits",
+        "source": "TechAPI"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 14",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "chipset": {
+        "value": "Google Tensor G4",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "16 GB",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "mainCamera": {
+      "modules": {
+        "value": [
+          "48 MP, f/1.7, Samsung GN3, OIS (Haupt)",
+          "10.5 MP, f/1.95 (Ultraweitwinkel)",
+          "10.5 MP, f/2.8, OIS (Tele)",
+          "10 MP, f/2.2 (inner-selfie)"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "selfieCamera": {
+      "modules": {
+        "value": [
+          "10 MP, f/2.2"
+        ],
+        "source": "TechAPI"
+      }
+    },
+    "comms": {
+      "wlan": {
+        "value": "Wi-Fi 7",
+        "source": "TechAPI"
+      },
+      "bluetooth": {
+        "value": "Bluetooth 5.3",
+        "source": "TechAPI"
+      },
+      "nfc": {
+        "value": "Ja",
+        "source": "TechAPI"
+      },
+      "usb": {
+        "value": "USB-C 3.2",
+        "source": "TechAPI"
+      },
+      "summary": {
+        "value": "Wi-Fi 7 · Bluetooth 5.3 · NFC · USB-C 3.2",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4650 mAh",
+        "source": "Google (offiziell) + TechAPI"
+      },
+      "wiredCharging": {
+        "value": "45 W",
+        "source": "TechAPI"
+      },
+      "wirelessCharging": {
+        "value": "21 W",
+        "source": "TechAPI"
+      }
+    },
+    "misc": {
+      "modelCodes": {
+        "value": [
+          "GC15S",
+          "GGH2X"
+        ],
+        "source": "TechAPI"
+      }
+    }
+  }
+}

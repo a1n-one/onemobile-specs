@@ -1,0 +1,111 @@
+{
+  "id": "google/pixel-11",
+  "manufacturer": "Google",
+  "model": "Pixel 11",
+  "modelCodes": [],
+  "releaseYear": 2026,
+  "deviceType": "PHONE",
+  "os": "ANDROID",
+  "variant": null,
+  "display": "6.3\" OLED, 2424 × 1080, 120 Hz",
+  "processor": "Google Tensor G6",
+  "ram": "12 GB",
+  "storage": "256 GB / 512 GB",
+  "camera": null,
+  "battery": "4985 mAh",
+  "charging": null,
+  "androidVersion": "Android 17",
+  "dimensions": "152.8 × 72 × 8.6 mm",
+  "weight": "197 g",
+  "ipRating": "IP68",
+  "connectivity": "Wi-Fi 6E",
+  "availableColors": [],
+  "updatesUntil": "7 Jahre OS- und Sicherheitsupdates ab Verfügbarkeit (laut Google)",
+  "confirmed": [],
+  "fieldSources": {
+    "releaseYear": "Google (offiziell)",
+    "ram": "Google (offiziell)",
+    "storage": "Google (offiziell)",
+    "battery": "Google (offiziell)",
+    "weight": "Google (offiziell)",
+    "dimensions": "Google (offiziell)",
+    "display": "Google (offiziell)",
+    "processor": "Google (offiziell)",
+    "androidVersion": "Google (offiziell)",
+    "ipRating": "Google (offiziell)",
+    "connectivity": "Google (offiziell) + TechAPI",
+    "updatesUntil": "Google (offiziell)"
+  },
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://support.google.com/pixelphone/answer/7158570",
+      "license": "Herstellerangaben (Fakten)"
+    }
+  ],
+  "updated": "2026-12-12",
+  "specs": {
+    "launch": {
+      "year": {
+        "value": 2026,
+        "source": "Google (offiziell)"
+      }
+    },
+    "body": {
+      "dimensions": {
+        "value": "152.8 × 72 × 8.6 mm",
+        "source": "Google (offiziell)"
+      },
+      "weight": {
+        "value": "197 g",
+        "source": "Google (offiziell)"
+      },
+      "ipRating": {
+        "value": "IP68",
+        "source": "Google (offiziell)"
+      }
+    },
+    "display": {
+      "summary": {
+        "value": "6.3\" OLED, 2424 × 1080, 120 Hz",
+        "source": "Google (offiziell)"
+      }
+    },
+    "platform": {
+      "os": {
+        "value": "Android",
+        "source": ""
+      },
+      "osVersions": {
+        "value": "Android 17",
+        "source": "Google (offiziell)"
+      },
+      "chipset": {
+        "value": "Google Tensor G6",
+        "source": "Google (offiziell)"
+      }
+    },
+    "memory": {
+      "ram": {
+        "value": "12 GB",
+        "source": "Google (offiziell)"
+      },
+      "storage": {
+        "value": "256 GB / 512 GB",
+        "source": "Google (offiziell)"
+      }
+    },
+    "comms": {
+      "summary": {
+        "value": "Wi-Fi 6E",
+        "source": "Google (offiziell) + TechAPI"
+      }
+    },
+    "battery": {
+      "capacity": {
+        "value": "4985 mAh",
+        "source": "Google (offiziell)"
+      }
+    }
+  }
+}
